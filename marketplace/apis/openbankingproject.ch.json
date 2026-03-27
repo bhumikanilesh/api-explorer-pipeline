@@ -1,0 +1,514 @@
+{
+  "id": "openbankingproject.ch",
+  "info": {
+    "base_url": "https://api.dev.openbankingproject.ch",
+    "description": "Check the transaction status of a payment initiation.",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "Swiss NextGen Banking API-Framework",
+    "version": "1.3.8_2020-12-14 - Swiss edition 1.3.8.1-CH"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read account list",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key",
+      "url": "https://api.dev.openbankingproject.ch/v1/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read account details",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/accounts/{{ACCOUNT-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read balance",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/accounts/{{ACCOUNT-ID}}/balances"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read transaction list of an account",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/accounts/{{ACCOUNT-ID}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read transaction details",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/accounts/{{ACCOUNT-ID}}/transactions/{{TRANSACTION_ID}}"
+    },
+    {
+      "body": {
+        "access": {
+          "accounts": [
+            {
+              "cashAccountType": "",
+              "currency": "EUR",
+              "iban": "FR7612345987650123456789014",
+              "otherAccountIdentification": "90-100100-0"
+            }
+          ],
+          "additionalInformation": {
+            "ownerName": [
+              {
+                "cashAccountType": {},
+                "currency": {},
+                "iban": {},
+                "otherAccountIdentification": {}
+              }
+            ],
+            "trustedBeneficiaries": [
+              {
+                "cashAccountType": {},
+                "currency": {},
+                "iban": {},
+                "otherAccountIdentification": {}
+              }
+            ]
+          },
+          "allPsd2": "allAccounts",
+          "availableAccounts": "allAccounts",
+          "availableAccountsWithBalance": "allAccounts",
+          "balances": [
+            {
+              "cashAccountType": "",
+              "currency": "EUR",
+              "iban": "FR7612345987650123456789014",
+              "otherAccountIdentification": "90-100100-0"
+            }
+          ],
+          "restrictedTo": [
+            ""
+          ],
+          "transactions": [
+            {
+              "cashAccountType": "",
+              "currency": "EUR",
+              "iban": "FR7612345987650123456789014",
+              "otherAccountIdentification": "90-100100-0"
+            }
+          ]
+        },
+        "combinedServiceIndicator": false,
+        "frequencyPerDay": 4,
+        "recurringIndicator": false,
+        "validUntil": "2020-12-31"
+      },
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create consent",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key",
+      "url": "https://api.dev.openbankingproject.ch/v1/consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Consent",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get consent request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get consent authorisation sub-resources request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/consents/{{CONSENT_ID}}/authorisations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Start the authorisation process for a consent",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/consents/{{CONSENT_ID}}/authorisations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read the SCA status of the consent authorisation",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/consents/{{CONSENT_ID}}/authorisations/{{AUTHORISATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update PSU Data for consents",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/consents/{{CONSENT_ID}}/authorisations/{{AUTHORISATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Consent status request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/consents/{{CONSENT_ID}}/status"
+    },
+    {
+      "body": {
+        "account": {
+          "cashAccountType": "",
+          "currency": "EUR",
+          "iban": "FR7612345987650123456789014",
+          "otherAccountIdentification": "90-100100-0"
+        },
+        "cardNumber": "",
+        "instructedAmount": {
+          "amount": "123",
+          "currency": "EUR"
+        },
+        "payee": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Confirmation of funds request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key",
+      "url": "https://api.dev.openbankingproject.ch/v1/funds-confirmations"
+    },
+    {
+      "body": {
+        "consentIds": [
+          ""
+        ],
+        "paymentIds": [
+          "1234-wertiq-983"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a signing basket resource",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key",
+      "url": "https://api.dev.openbankingproject.ch/v1/signing-baskets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the signing basket",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/signing-baskets/{{BASKET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the content of an signing basket object",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/signing-baskets/{{BASKET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get signing basket authorisation sub-resources request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/signing-baskets/{{BASKET_ID}}/authorisations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Start the authorisation process for a signing basket",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/signing-baskets/{{BASKET_ID}}/authorisations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read the SCA status of the signing basket authorisation",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/signing-baskets/{{BASKET_ID}}/authorisations/{{AUTHORISATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update PSU data for signing basket",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/signing-baskets/{{BASKET_ID}}/authorisations/{{AUTHORISATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read the status of the signing basket",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/signing-baskets/{{BASKET_ID}}/status"
+    },
+    {
+      "body": {
+        "chargeBearer": "DEBT",
+        "creditorAccount": {
+          "cashAccountType": "",
+          "currency": "EUR",
+          "iban": "FR7612345987650123456789014",
+          "otherAccountIdentification": "90-100100-0"
+        },
+        "creditorAddress": {
+          "buildingnNumber": "89",
+          "country": "FR",
+          "postCode": "75000",
+          "streetName": "rue blue",
+          "townName": "Paris"
+        },
+        "creditorAgent": {
+          "address": {
+            "addressLine1": "",
+            "addressLine2": "",
+            "buildingNumber": "",
+            "country": "SE",
+            "postCode": "",
+            "streetName": "",
+            "townName": ""
+          },
+          "bic": "AAAADEBBXXX",
+          "iid": {
+            "clearingSystemIdCode": "",
+            "clearingSystemMemberId": ""
+          },
+          "name": ""
+        },
+        "creditorAgentName": "Creditor Id 1234",
+        "creditorId": "Creditor Id 5678",
+        "creditorName": "Creditor Name",
+        "creditorNameAndAddress": "Max Masters, Main Street 1, 12345 City, Example Country",
+        "debtorAccount": {
+          "cashAccountType": "",
+          "currency": "EUR",
+          "iban": "FR7612345987650123456789014",
+          "otherAccountIdentification": "90-100100-0"
+        },
+        "debtorAgent": {
+          "bic": "AAAADEBBXXX",
+          "iid": {
+            "clearingSystemIdCode": "",
+            "clearingSystemMemberId": ""
+          }
+        },
+        "debtorId": "Debtor Id 1234",
+        "debtorName": "Debtor Name",
+        "endToEndIdentification": "",
+        "equivalentAmount": {
+          "amount": "123",
+          "currency": "EUR"
+        },
+        "exchangeRateInformation": {
+          "contractIdentification": "",
+          "exchangeRate": "",
+          "rateType": "SPOT"
+        },
+        "instructedAmount": {
+          "amount": "123",
+          "currency": "EUR"
+        },
+        "intermediaryAgent": "AAAADEBBXXX",
+        "purposeCode": "SALA",
+        "remittanceInformationStructured": {
+          "SCORorQRRorIPI": "SCOR",
+          "additionalRemittanceInformation": "",
+          "reference": "15 00011 23456 78901 23456 78901",
+          "referenceIssuer": "",
+          "referenceType": ""
+        },
+        "remittanceInformationUnstructured": "Ref Number Merchant",
+        "requestedExecutionDate": "",
+        "serviceLevel": "SEPA",
+        "transactionCurrency": "EUR",
+        "ultimateCreditor": "Ultimate Creditor",
+        "ultimateDebtor": "Ultimate Debtor"
+      },
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Payment initiation request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Payment cancellation request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get payment information",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get payment initiation authorisation sub-resources request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/authorisations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Start the authorisation process for a payment initiation",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/authorisations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read the SCA status of the payment authorisation",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/authorisations/{{AUTHORISATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update PSU data for payment initiation",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/authorisations/{{AUTHORISATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Will deliver an array of resource identifications to all generated cancellation authorisation sub-resources",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/cancellation-authorisations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Start the authorisation process for the cancellation of the addressed payment",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/cancellation-authorisations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read the SCA status of the payment cancellation's authorisation",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/cancellation-authorisations/{{AUTHORISATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update PSU data for payment initiation cancellation",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/cancellation-authorisations/{{AUTHORISATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Payment initiation status request",
+      "note": "Replace {{SWISS_NEXTGEN_BANKING_APIFRAMEWORK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.dev.openbankingproject.ch/v1/{{PAYMENT-SERVICE}}/{{PAYMENT-PRODUCT}}/{{PAYMENT_ID}}/status"
+    }
+  ]
+}

@@ -1,0 +1,894 @@
+{
+  "id": "squareup.com",
+  "info": {
+    "base_url": "https://connect.squareup.com",
+    "description": "Searches for catalog items or item variations by matching supported search attribute values, including\ncustom attribute values, against one or more of the specified query expressions.\n\nThis...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "embedding"
+    ],
+    "title": "Square Connect API",
+    "version": "2.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "request_body": {
+          "location_id": "YOUR_LOCATION_ID"
+        },
+        "request_url": "/mobile/authorization-code"
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "CreateMobileAuthorizationCode",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/mobile/authorization-code"
+    },
+    {
+      "body": {
+        "request_body": {
+          "access_token": "ACCESS_TOKEN"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SQUARE_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "RenewToken",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/oauth2/clients/{{CLIENT_ID}}/access-token/renew"
+    },
+    {
+      "body": {
+        "request_body": {
+          "access_token": "ACCESS_TOKEN",
+          "client_id": "CLIENT_ID"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SQUARE_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "RevokeToken",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/oauth2/revoke"
+    },
+    {
+      "body": {
+        "request_body": {
+          "client_id": "APPLICATION_ID",
+          "client_secret": "APPLICATION_SECRET",
+          "code": "CODE_FROM_AUTHORIZE",
+          "grant_type": "authorization_code"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "ObtainToken",
+      "url": "https://connect.squareup.com/oauth2/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListEmployees",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v1/me/employees"
+    },
+    {
+      "body": {
+        "authorized_location_ids": [
+          ""
+        ],
+        "created_at": "",
+        "email": "",
+        "external_id": "",
+        "first_name": "",
+        "id": "",
+        "last_name": "",
+        "role_ids": [
+          ""
+        ],
+        "status": "",
+        "updated_at": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "CreateEmployee",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v1/me/employees"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveEmployee",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/me/employees/{{EMPLOYEE_ID}}"
+    },
+    {
+      "body": {
+        "authorized_location_ids": [
+          ""
+        ],
+        "created_at": "",
+        "email": "",
+        "external_id": "",
+        "first_name": "",
+        "id": "",
+        "last_name": "",
+        "role_ids": [
+          ""
+        ],
+        "status": "",
+        "updated_at": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "UpdateEmployee",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/me/employees/{{EMPLOYEE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListEmployeeRoles",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v1/me/roles"
+    },
+    {
+      "body": {
+        "created_at": "",
+        "id": "",
+        "is_owner": false,
+        "name": "",
+        "permissions": [
+          ""
+        ],
+        "updated_at": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "CreateEmployeeRole",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v1/me/roles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveEmployeeRole",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/me/roles/{{ROLE_ID}}"
+    },
+    {
+      "body": {
+        "created_at": "",
+        "id": "",
+        "is_owner": false,
+        "name": "",
+        "permissions": [
+          ""
+        ],
+        "updated_at": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "UpdateEmployeeRole",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/me/roles/{{ROLE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListOrders",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveOrder",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/orders/{{ORDER_ID}}"
+    },
+    {
+      "body": {
+        "action": "",
+        "canceled_note": "",
+        "completed_note": "",
+        "refunded_note": "",
+        "shipped_tracking_number": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "UpdateOrder",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/orders/{{ORDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListPayments",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/payments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrievePayment",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/payments/{{PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListRefunds",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/refunds"
+    },
+    {
+      "body": {
+        "payment_id": "",
+        "reason": "",
+        "refunded_money": {
+          "amount": 0,
+          "currency_code": ""
+        },
+        "request_idempotence_key": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "CreateRefund",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/refunds"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListSettlements",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/settlements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveSettlement",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v1/{{LOCATION_ID}}/settlements/{{SETTLEMENT_ID}}"
+    },
+    {
+      "body": {
+        "request_body": {
+          "domain_name": "example.com"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "RegisterDomain",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/apple-pay/domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListBankAccounts",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/bank-accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GetBankAccountByV1Id",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/bank-accounts/by-v1-id/{{V1_BANK_ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GetBankAccount",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/bank-accounts/{{BANK_ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "booking": {
+          "appointment_segments": [
+            {
+              "duration_minutes": 60,
+              "service_variation_id": "RU3PBTZTK7DXZDQFCJHOK2MC",
+              "service_variation_version": 1599775456731,
+              "team_member_id": "TMXUrsBWWcHTt79t"
+            }
+          ],
+          "customer_id": "EX2QSVGTZN4K1E5QE1CBFNVQ8M",
+          "location_id": "LEQHH0YY8B42M",
+          "start_at": "2020-11-26T13:00:00Z"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "CreateBooking",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/bookings"
+    },
+    {
+      "body": {
+        "query": {
+          "filter": {
+            "location_id": "LEQHH0YY8B42M",
+            "segment_filters": [
+              {
+                "service_variation_id": "RU3PBTZTK7DXZDQFCJHOK2MC",
+                "team_member_id_filter": {
+                  "any": [
+                    "TMXUrsBWWcHTt79t",
+                    "TMaJcbiRqPIGZuS9"
+                  ]
+                }
+              }
+            ],
+            "start_at_range": {
+              "end_at": "2020-11-27T13:00:00Z",
+              "start_at": "2020-11-26T13:00:00Z"
+            }
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "SearchAvailability",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/bookings/availability/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveBusinessBookingProfile",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://connect.squareup.com/v2/bookings/business-booking-profile"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListTeamMemberBookingProfiles",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://connect.squareup.com/v2/bookings/team-member-booking-profiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveTeamMemberBookingProfile",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/bookings/team-member-booking-profiles/{{TEAM_MEMBER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveBooking",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/bookings/{{BOOKING_ID}}"
+    },
+    {
+      "body": {
+        "booking": {
+          "customer_note": "I would like to sit near the window please",
+          "version": 1
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "UpdateBooking",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/bookings/{{BOOKING_ID}}"
+    },
+    {
+      "body": {
+        "booking_version": 1
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "CancelBooking",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/bookings/{{BOOKING_ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListCards",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/cards"
+    },
+    {
+      "body": {
+        "request_body": {
+          "card": {
+            "billing_address": {
+              "address_line_1": "500 Electric Ave",
+              "address_line_2": "Suite 600",
+              "administrative_district_level_1": "NY",
+              "country": "US",
+              "locality": "New York",
+              "postal_code": "10003"
+            },
+            "cardholder_name": "Amelia Earhart",
+            "customer_id": "VDKXEEKPJN48QDG3BGGFAK05P8",
+            "reference_id": "user-id-1"
+          },
+          "idempotency_key": "4935a656-a929-4792-b97c-8848be85c27c",
+          "source_id": "cnon:uIbfJXhXETSP197M3GB"
+        },
+        "request_url": "/v2/cards"
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "CreateCard",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/cards"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveCard",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/cards/{{CARD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "DisableCard",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/cards/{{CARD_ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListCashDrawerShifts",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/cash-drawers/shifts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveCashDrawerShift",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/cash-drawers/shifts/{{SHIFT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListCashDrawerShiftEvents",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/cash-drawers/shifts/{{SHIFT_ID}}/events"
+    },
+    {
+      "body": {
+        "request_body": {
+          "object_ids": [
+            "W62UWFY35CWMYGVWK6TWJDNI",
+            "AA27W3M2GGTF3H6AVPNB77CK"
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "BatchDeleteCatalogObjects",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/catalog/batch-delete"
+    },
+    {
+      "body": {
+        "request_body": {
+          "include_related_objects": true,
+          "object_ids": [
+            "W62UWFY35CWMYGVWK6TWJDNI",
+            "AA27W3M2GGTF3H6AVPNB77CK"
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "BatchRetrieveCatalogObjects",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/catalog/batch-retrieve"
+    },
+    {
+      "body": {
+        "request_body": {
+          "batches": [
+            {
+              "objects": [
+                {
+                  "id": "#Tea",
+                  "item_data": {
+                    "category_id": "#Beverages",
+                    "description": "Hot Leaf Juice",
+                    "name": "Tea",
+                    "tax_ids": [
+                      "#SalesTax"
+                    ],
+                    "variations": [
+                      {
+                        "id": "#Tea_Mug",
+                        "item_variation_data": {
+                          "item_id": "#Tea",
+                          "name": "Mug",
+                          "price_money": {
+                            "amount": 150,
+                            "currency": "USD"
+                          },
+                          "pricing_type": "FIXED_PRICING"
+                        },
+                        "present_at_all_locations": true,
+                        "type": "ITEM_VARIATION"
+                      }
+                    ]
+                  },
+                  "present_at_all_locations": true,
+                  "type": "ITEM"
+                },
+                {
+                  "id": "#Coffee",
+                  "item_data": {
+                    "category_id": "#Beverages",
+                    "description": "Hot Bean Juice",
+                    "name": "Coffee",
+                    "tax_ids": [
+                      "#SalesTax"
+                    ],
+                    "variations": [
+                      {
+                        "id": "#Coffee_Regular",
+                        "item_variation_data": {
+                          "item_id": "#Coffee",
+                          "name": "Regular",
+                          "price_money": {
+                            "amount": 250,
+                            "currency": "USD"
+                          },
+                          "pricing_type": "FIXED_PRICING"
+                        },
+                        "present_at_all_locations": true,
+                        "type": "ITEM_VARIATION"
+                      },
+                      {
+                        "id": "#Coffee_Large",
+                        "item_variation_data": {
+                          "item_id": "#Coffee",
+                          "name": "Large",
+                          "price_money": {
+                            "amount": 350,
+                            "currency": "USD"
+                          },
+                          "pricing_type": "FIXED_PRICING"
+                        },
+                        "present_at_all_locations": true,
+                        "type": "ITEM_VARIATION"
+                      }
+                    ]
+                  },
+                  "present_at_all_locations": true,
+                  "type": "ITEM"
+                },
+                {
+                  "category_data": {
+                    "name": "Beverages"
+                  },
+                  "id": "#Beverages",
+                  "present_at_all_locations": true,
+                  "type": "CATEGORY"
+                },
+                {
+                  "id": "#SalesTax",
+                  "present_at_all_locations": true,
+                  "tax_data": {
+                    "applies_to_custom_amounts": true,
+                    "calculation_phase": "TAX_SUBTOTAL_PHASE",
+                    "enabled": true,
+                    "inclusion_type": "ADDITIVE",
+                    "name": "Sales Tax",
+                    "percentage": "5.0"
+                  },
+                  "type": "TAX"
+                }
+              ]
+            }
+          ],
+          "idempotency_key": "789ff020-f723-43a9-b4b5-43b5dc1fa3dc"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "BatchUpsertCatalogObjects",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/catalog/batch-upsert"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "CatalogInfo",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/catalog/info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "ListCatalog",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/catalog/list"
+    },
+    {
+      "body": {
+        "request_body": {
+          "idempotency_key": "af3d1afc-7212-4300-b463-0bfc5314a5ae",
+          "object": {
+            "id": "#Cocoa",
+            "item_data": {
+              "abbreviation": "Ch",
+              "description": "Hot Chocolate",
+              "name": "Cocoa",
+              "variations": [
+                {
+                  "id": "#Small",
+                  "item_variation_data": {
+                    "item_id": "#Cocoa",
+                    "name": "Small",
+                    "pricing_type": "VARIABLE_PRICING"
+                  },
+                  "type": "ITEM_VARIATION"
+                },
+                {
+                  "id": "#Large",
+                  "item_variation_data": {
+                    "item_id": "#Cocoa",
+                    "name": "Large",
+                    "price_money": {
+                      "amount": 400,
+                      "currency": "USD"
+                    },
+                    "pricing_type": "FIXED_PRICING"
+                  },
+                  "type": "ITEM_VARIATION"
+                }
+              ]
+            },
+            "type": "ITEM"
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "UpsertCatalogObject",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/catalog/object"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DeleteCatalogObject",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/catalog/object/{{OBJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "RetrieveCatalogObject",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.squareup.com/v2/catalog/object/{{OBJECT_ID}}"
+    },
+    {
+      "body": {
+        "request_body": {
+          "limit": 100,
+          "object_types": [
+            "ITEM"
+          ],
+          "query": {
+            "prefix_query": {
+              "attribute_name": "name",
+              "attribute_prefix": "tea"
+            }
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "SearchCatalogObjects",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/catalog/search"
+    },
+    {
+      "body": {
+        "request_body": {
+          "category_ids": [
+            "WINE_CATEGORY_ID"
+          ],
+          "custom_attribute_filters": [
+            {
+              "bool_filter": true,
+              "custom_attribute_definition_id": "VEGAN_DEFINITION_ID"
+            },
+            {
+              "custom_attribute_definition_id": "BRAND_DEFINITION_ID",
+              "string_filter": "Dark Horse"
+            },
+            {
+              "key": "VINTAGE",
+              "number_filter": {
+                "max": 2018,
+                "min": 2017
+              }
+            },
+            {
+              "custom_attribute_definition_id": "VARIETAL_DEFINITION_ID",
+              "selection_ids_filter": "MERLOT_SELECTION_ID"
+            }
+          ],
+          "enabled_location_ids": [
+            "ATL_LOCATION_ID"
+          ],
+          "limit": 100,
+          "product_types": [
+            "REGULAR"
+          ],
+          "sort_order": "ASC",
+          "stock_levels": [
+            "OUT",
+            "LOW"
+          ],
+          "text_filter": "red"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SQUARE_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "SearchCatalogItems",
+      "note": "Replace {{SQUARE_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.squareup.com/v2/catalog/search-catalog-items"
+    }
+  ]
+}

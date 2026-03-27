@@ -1,0 +1,1036 @@
+{
+  "id": "airbyte.local_config",
+  "info": {
+    "base_url": "http://airbyte.local",
+    "description": "Airbyte Configuration API provides AI & Machine Learning capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Airbyte Configuration API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "attemptNumber": 0,
+        "jobId": 0,
+        "stats": {
+          "bytesEmitted": 0,
+          "estimatedBytes": 0,
+          "estimatedRecords": 0,
+          "recordsCommitted": 0,
+          "recordsEmitted": 0,
+          "stateMessagesEmitted": 0
+        },
+        "streamStats": [
+          {
+            "stats": {
+              "bytesEmitted": 0,
+              "estimatedBytes": 0,
+              "estimatedRecords": 0,
+              "recordsCommitted": 0,
+              "recordsEmitted": 0,
+              "stateMessagesEmitted": 0
+            },
+            "streamName": "",
+            "streamNamespace": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "For worker to set sync stats of a running attempt.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/attempt/save_stats"
+    },
+    {
+      "body": {
+        "attemptNumber": 0,
+        "jobId": 0,
+        "syncConfig": {
+          "destinationConfiguration": {
+            "user": "charles"
+          },
+          "sourceConfiguration": {
+            "user": "charles"
+          },
+          "state": {
+            "connectionId": "",
+            "globalState": {
+              "shared_state": {},
+              "streamStates": [
+                {
+                  "streamDescriptor": {},
+                  "streamState": {}
+                }
+              ]
+            },
+            "state": {},
+            "stateType": "global",
+            "streamState": [
+              {
+                "streamDescriptor": {
+                  "name": {},
+                  "namespace": {}
+                },
+                "streamState": {}
+              }
+            ]
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "For worker to save the AttemptSyncConfig for an attempt.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/attempt/save_sync_config"
+    },
+    {
+      "body": {
+        "attemptNumber": 0,
+        "jobId": 0,
+        "processingTaskQueue": "",
+        "workflowId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "For worker to register the workflow id in attempt.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/attempt/set_workflow_in_attempt"
+    },
+    {
+      "body": {
+        "destinationId": "",
+        "geography": "auto",
+        "name": "",
+        "namespaceDefinition": "source",
+        "namespaceFormat": "${SOURCE_NAMESPACE}",
+        "nonBreakingChangesPreference": "ignore",
+        "notifySchemaChanges": false,
+        "operationIds": [
+          ""
+        ],
+        "prefix": "",
+        "resourceRequirements": {
+          "cpu_limit": "",
+          "cpu_request": "",
+          "memory_limit": "",
+          "memory_request": ""
+        },
+        "schedule": {
+          "timeUnit": "minutes",
+          "units": 0
+        },
+        "scheduleData": {
+          "basicSchedule": {
+            "timeUnit": "minutes",
+            "units": 0
+          },
+          "cron": {
+            "cronExpression": "",
+            "cronTimeZone": ""
+          }
+        },
+        "scheduleType": "manual",
+        "sourceCatalogId": "",
+        "sourceId": "",
+        "status": "active",
+        "syncCatalog": {
+          "streams": [
+            {
+              "config": {
+                "aliasName": "",
+                "cursorField": [
+                  {}
+                ],
+                "destinationSyncMode": "append",
+                "fieldSelectionEnabled": false,
+                "primaryKey": [
+                  {}
+                ],
+                "selected": false,
+                "selectedFields": [
+                  {}
+                ],
+                "suggested": false,
+                "syncMode": "full_refresh"
+              },
+              "stream": {
+                "defaultCursorField": [
+                  {}
+                ],
+                "jsonSchema": {},
+                "name": "",
+                "namespace": "",
+                "sourceDefinedCursor": false,
+                "sourceDefinedPrimaryKey": [
+                  {}
+                ],
+                "supportedSyncModes": [
+                  {}
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a connection between a source and a destination",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/create"
+    },
+    {
+      "body": {
+        "connectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete a connection",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/delete"
+    },
+    {
+      "body": {
+        "connectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get a connection",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/get"
+    },
+    {
+      "body": {
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Returns all connections for a workspace.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/list"
+    },
+    {
+      "body": {
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Returns all connections for a workspace, including deleted connections.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/list_all"
+    },
+    {
+      "body": {
+        "connectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reset the data for the connection. Deletes data generated by the connection in the destination. Resets any cursors back to initial state.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/reset"
+    },
+    {
+      "body": {
+        "connectionId": "",
+        "destination": {
+          "connectionConfiguration": {
+            "user": "charles"
+          },
+          "destinationDefinitionId": "",
+          "destinationId": "",
+          "destinationName": "",
+          "name": "",
+          "workspaceId": ""
+        },
+        "destinationId": "",
+        "name": "",
+        "namespaceDefinition": "source",
+        "namespaceFormat": "${SOURCE_NAMESPACE}",
+        "prefix": "",
+        "schedule": {
+          "timeUnit": "minutes",
+          "units": 0
+        },
+        "scheduleData": {
+          "basicSchedule": {
+            "timeUnit": "minutes",
+            "units": 0
+          },
+          "cron": {
+            "cronExpression": "",
+            "cronTimeZone": ""
+          }
+        },
+        "scheduleType": "manual",
+        "source": {
+          "connectionConfiguration": {
+            "user": "charles"
+          },
+          "name": "",
+          "sourceDefinitionId": "",
+          "sourceId": "",
+          "sourceName": "",
+          "workspaceId": ""
+        },
+        "sourceId": "",
+        "status": "active"
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Search connections",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/search"
+    },
+    {
+      "body": {
+        "connectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Trigger a manual sync of the connection",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/sync"
+    },
+    {
+      "body": {
+        "breakingChange": false,
+        "connectionId": "",
+        "geography": "auto",
+        "name": "",
+        "namespaceDefinition": "source",
+        "namespaceFormat": "${SOURCE_NAMESPACE}",
+        "nonBreakingChangesPreference": "ignore",
+        "notifySchemaChanges": false,
+        "operationIds": [
+          ""
+        ],
+        "prefix": "",
+        "resourceRequirements": {
+          "cpu_limit": "",
+          "cpu_request": "",
+          "memory_limit": "",
+          "memory_request": ""
+        },
+        "schedule": {
+          "timeUnit": "minutes",
+          "units": 0
+        },
+        "scheduleData": {
+          "basicSchedule": {
+            "timeUnit": "minutes",
+            "units": 0
+          },
+          "cron": {
+            "cronExpression": "",
+            "cronTimeZone": ""
+          }
+        },
+        "scheduleType": "manual",
+        "sourceCatalogId": "",
+        "status": "active",
+        "syncCatalog": {
+          "streams": [
+            {
+              "config": {
+                "aliasName": "",
+                "cursorField": [
+                  {}
+                ],
+                "destinationSyncMode": "append",
+                "fieldSelectionEnabled": false,
+                "primaryKey": [
+                  {}
+                ],
+                "selected": false,
+                "selectedFields": [
+                  {}
+                ],
+                "suggested": false,
+                "syncMode": "full_refresh"
+              },
+              "stream": {
+                "defaultCursorField": [
+                  {}
+                ],
+                "jsonSchema": {},
+                "name": "",
+                "namespace": "",
+                "sourceDefinedCursor": false,
+                "sourceDefinedPrimaryKey": [
+                  {}
+                ],
+                "supportedSyncModes": [
+                  {}
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update a connection",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/connections/update"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": "",
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get specification for a destinationDefinition",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definition_specifications/get"
+    },
+    {
+      "body": {
+        "destinationDefinition": {
+          "dockerImageTag": "",
+          "dockerRepository": "",
+          "documentationUrl": "",
+          "icon": "",
+          "name": "",
+          "resourceRequirements": {
+            "default": {
+              "cpu_limit": "",
+              "cpu_request": "",
+              "memory_limit": "",
+              "memory_request": ""
+            },
+            "jobSpecific": [
+              {
+                "jobType": "get_spec",
+                "resourceRequirements": {
+                  "cpu_limit": {},
+                  "cpu_request": {},
+                  "memory_limit": {},
+                  "memory_request": {}
+                }
+              }
+            ]
+          }
+        },
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a custom destinationDefinition for the given workspace",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/create_custom"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete a destination definition",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/delete"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get destinationDefinition",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/get"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": "",
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get a destinationDefinition that is configured for the given workspace",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/get_for_workspace"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": "",
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "grant a private, non-custom destinationDefinition to a given workspace",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/grant_definition"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "List all the destinationDefinitions the current Airbyte deployment is configured to use",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/list"
+    },
+    {
+      "body": {
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List all the destinationDefinitions the given workspace is configured to use",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/list_for_workspace"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "List the latest destinationDefinitions Airbyte supports",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/list_latest"
+    },
+    {
+      "body": {
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List all private, non-custom destinationDefinitions, and for each indicate whether the given workspace has a grant for using the definition. Used by admins to view and modify a given workspace's grants.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/list_private"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": "",
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "revoke a grant to a private, non-custom destinationDefinition from a given workspace",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/revoke_definition"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": "",
+        "dockerImageTag": "",
+        "resourceRequirements": {
+          "default": {
+            "cpu_limit": "",
+            "cpu_request": "",
+            "memory_limit": "",
+            "memory_request": ""
+          },
+          "jobSpecific": [
+            {
+              "jobType": "get_spec",
+              "resourceRequirements": {
+                "cpu_limit": "",
+                "cpu_request": "",
+                "memory_limit": "",
+                "memory_request": ""
+              }
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update destinationDefinition",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_definitions/update"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": "",
+        "destinationId": "",
+        "oAuthInputConfiguration": {},
+        "queryParams": {},
+        "redirectUrl": "",
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Given a destination def ID generate an access/refresh token etc.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_oauths/complete_oauth"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": "",
+        "destinationId": "",
+        "oAuthInputConfiguration": {},
+        "redirectUrl": "",
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Given a destination connector definition ID, return the URL to the consent screen where to redirect the user to.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_oauths/get_consent_url"
+    },
+    {
+      "body": {
+        "destinationDefinitionId": "",
+        "params": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Sets instancewide variables to be used for the oauth flow when creating this destination. When set, these variables will be injected into a connector's configuration before any interaction with the connector image itself. This enables running oauth flows with consistent variables e.g: the company's Google Ads developer_token, client_id, and client_secret without the user having to know about these variables.\n",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destination_oauths/oauth_params/create"
+    },
+    {
+      "body": {
+        "destinationId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check connection to the destination",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/check_connection"
+    },
+    {
+      "body": {
+        "connectionConfiguration": {
+          "user": "charles"
+        },
+        "destinationId": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check connection for a proposed update to a destination",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/check_connection_for_update"
+    },
+    {
+      "body": {
+        "destinationCloneId": "",
+        "destinationConfiguration": {
+          "connectionConfiguration": {
+            "user": "charles"
+          },
+          "name": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Clone destination",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/clone"
+    },
+    {
+      "body": {
+        "connectionConfiguration": {
+          "user": "charles"
+        },
+        "destinationDefinitionId": "",
+        "name": "",
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a destination",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/create"
+    },
+    {
+      "body": {
+        "destinationId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete the destination",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/delete"
+    },
+    {
+      "body": {
+        "destinationId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get configured destination",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/get"
+    },
+    {
+      "body": {
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List configured destinations for a workspace",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/list"
+    },
+    {
+      "body": {
+        "connectionConfiguration": {
+          "user": "charles"
+        },
+        "destinationDefinitionId": "",
+        "destinationId": "",
+        "destinationName": "",
+        "name": "",
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Search destinations",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/search"
+    },
+    {
+      "body": {
+        "connectionConfiguration": {
+          "user": "charles"
+        },
+        "destinationId": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update a destination",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/destinations/update"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Health Check",
+      "url": "http://airbyte.local/v1/health"
+    },
+    {
+      "body": {
+        "id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cancels a job",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/jobs/cancel"
+    },
+    {
+      "body": {
+        "id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get information about a job",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/jobs/get"
+    },
+    {
+      "body": {
+        "id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Gets all information needed to debug this job",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/jobs/get_debug_info"
+    },
+    {
+      "body": {
+        "connectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/jobs/get_last_replication_job",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/jobs/get_last_replication_job"
+    },
+    {
+      "body": {
+        "id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get information about a job excluding attempt info and logs",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/jobs/get_light"
+    },
+    {
+      "body": {
+        "id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get normalization status to determine if we can bypass normalization phase",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/jobs/get_normalization_status"
+    },
+    {
+      "body": {
+        "configId": "",
+        "configTypes": [
+          "check_connection_source"
+        ],
+        "includingJobId": 0,
+        "pagination": {
+          "pageSize": 0,
+          "rowOffset": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Returns recent jobs for a connection. Jobs are returned in descending order by createdAt.",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/jobs/list"
+    },
+    {
+      "body": {
+        "logType": "server"
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get logs",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/logs/get"
+    },
+    {
+      "body": {
+        "customerioConfiguration": {},
+        "notificationType": "slack",
+        "sendOnFailure": true,
+        "sendOnSuccess": false,
+        "slackConfiguration": {
+          "webhook": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Try sending a notifications",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/notifications/try"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the openapi specification",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/openapi"
+    },
+    {
+      "body": {
+        "dbt": {
+          "dbtArguments": "",
+          "dockerImage": "",
+          "gitRepoBranch": "",
+          "gitRepoUrl": ""
+        },
+        "normalization": {
+          "option": "basic"
+        },
+        "operatorType": "normalization",
+        "webhook": {
+          "dbtCloud": {
+            "accountId": 0,
+            "jobId": 0
+          },
+          "executionBody": "",
+          "executionUrl": "",
+          "webhookConfigId": "",
+          "webhookType": "dbtCloud"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check if an operation to be created is valid",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/operations/check"
+    },
+    {
+      "body": {
+        "name": "",
+        "operatorConfiguration": {
+          "dbt": {
+            "dbtArguments": "",
+            "dockerImage": "",
+            "gitRepoBranch": "",
+            "gitRepoUrl": ""
+          },
+          "normalization": {
+            "option": "basic"
+          },
+          "operatorType": "normalization",
+          "webhook": {
+            "dbtCloud": {
+              "accountId": 0,
+              "jobId": 0
+            },
+            "executionBody": "",
+            "executionUrl": "",
+            "webhookConfigId": "",
+            "webhookType": "dbtCloud"
+          }
+        },
+        "workspaceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an operation to be applied as part of a connection pipeline",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/operations/create"
+    },
+    {
+      "body": {
+        "operationId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AIRBYTE_CONFIGURATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete an operation",
+      "note": "Replace {{AIRBYTE_CONFIGURATION_API_KEY}} with your API key",
+      "url": "http://airbyte.local/v1/operations/delete"
+    }
+  ]
+}

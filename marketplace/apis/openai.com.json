@@ -1,0 +1,407 @@
+{
+  "id": "openai.com",
+  "info": {
+    "base_url": "https://api.openai.com/v1",
+    "description": "OpenAI API provides AI & Machine Learning capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "OpenAI API",
+    "version": "1.2.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "documents": "['Japan is an island country in East Asia, located in the northwest Pacific Ocean.', 'Tokyo is the capital and most populous prefecture of Japan.']",
+        "examples": "[['What is the capital of Canada?', 'Ottawa'], ['Which province is Ottawa in?', 'Ontario']]",
+        "examples_context": "Ottawa, Canada's capital, is located in the east of southern Ontario, near the city of Montréal and the U.S. border.",
+        "expand": [
+          {}
+        ],
+        "file": "",
+        "logit_bias": {},
+        "logprobs": null,
+        "max_rerank": 200,
+        "max_tokens": 16,
+        "model": "",
+        "n": 1,
+        "question": "What is the capital of Japan?",
+        "return_metadata": false,
+        "return_prompt": false,
+        "search_model": "ada",
+        "stop": "\n",
+        "temperature": 0,
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Answers the specified question using the provided documents and examples.\n\nThe endpoint first [searches](/docs/api-reference/searches) over provided documents or files to find relevant context. The relevant context is combined with the provided examples and question to create the prompt for [completion](/docs/api-reference/completions).\n",
+      "url": "https://api.openai.com/v1/answers"
+    },
+    {
+      "body": {
+        "file": "",
+        "language": "",
+        "model": "",
+        "prompt": "",
+        "response_format": "json",
+        "temperature": 0
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Transcribes audio into the input language.",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.openai.com/v1/audio/transcriptions"
+    },
+    {
+      "body": {
+        "file": "",
+        "model": "",
+        "prompt": "",
+        "response_format": "json",
+        "temperature": 0
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Translates audio into into English.",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.openai.com/v1/audio/translations"
+    },
+    {
+      "body": {
+        "frequency_penalty": 0,
+        "logit_bias": {},
+        "max_tokens": "inf",
+        "messages": [
+          {
+            "content": "",
+            "name": "",
+            "role": "system"
+          }
+        ],
+        "model": "",
+        "n": 1,
+        "presence_penalty": 0,
+        "stop": "",
+        "stream": false,
+        "temperature": 1,
+        "top_p": 1,
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a completion for the chat message",
+      "url": "https://api.openai.com/v1/chat/completions"
+    },
+    {
+      "body": {
+        "examples": "[['Do not see this film.', 'Negative'], ['Smart, provocative and blisteringly funny.', 'Positive']]",
+        "expand": [
+          {}
+        ],
+        "file": "",
+        "labels": [
+          "Positive",
+          "Negative"
+        ],
+        "logit_bias": {},
+        "logprobs": null,
+        "max_examples": 200,
+        "model": "",
+        "query": "The plot is not very attractive.",
+        "return_metadata": false,
+        "return_prompt": false,
+        "search_model": "ada",
+        "temperature": 0,
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Classifies the specified `query` using provided examples.\n\nThe endpoint first [searches](/docs/api-reference/searches) over the labeled examples\nto select the ones most relevant for the particular query. Then, the relevant examples\nare combined with the query to construct a prompt to produce the final label via the\n[completions](/docs/api-reference/completions) endpoint.\n\nLabeled examples can be provided via an uploaded `file`, or explicitly listed in the\nrequest using the `examples` parameter for quick tests and small scale use cases.\n",
+      "url": "https://api.openai.com/v1/classifications"
+    },
+    {
+      "body": {
+        "best_of": 1,
+        "echo": false,
+        "frequency_penalty": 0,
+        "logit_bias": {},
+        "logprobs": null,
+        "max_tokens": 16,
+        "model": "",
+        "n": 1,
+        "presence_penalty": 0,
+        "prompt": "This is a test.",
+        "stop": "\n",
+        "stream": false,
+        "suffix": "test.",
+        "temperature": 1,
+        "top_p": 1,
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a completion for the provided prompt and parameters",
+      "url": "https://api.openai.com/v1/completions"
+    },
+    {
+      "body": {
+        "input": "What day of the wek is it?",
+        "instruction": "Fix the spelling mistakes.",
+        "model": "",
+        "n": 1,
+        "temperature": 1,
+        "top_p": 1
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a new edit for the provided input, instruction, and parameters.",
+      "url": "https://api.openai.com/v1/edits"
+    },
+    {
+      "body": {
+        "input": "The quick brown fox jumped over the lazy dog",
+        "model": "",
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates an embedding vector representing the input text.",
+      "url": "https://api.openai.com/v1/embeddings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists the currently available (non-finetuned) models, and provides basic information about each one such as the owner and availability.",
+      "url": "https://api.openai.com/v1/engines"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieves a model instance, providing basic information about it such as the owner and availability.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/engines/{{ENGINE_ID}}"
+    },
+    {
+      "body": {
+        "documents": "['White House', 'hospital', 'school']",
+        "file": "",
+        "max_rerank": 200,
+        "query": "the president",
+        "return_metadata": false,
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "The search endpoint computes similarity scores between provided query and documents. Documents can be passed directly to the API if there are no more than 200 of them.\n\nTo go beyond the 200 document limit, documents can be processed offline and then used for efficient retrieval at query time. When `file` is set, the search endpoint searches over all the documents in the given file and returns up to the `max_rerank` number of documents. These documents will be returned along with their search scores.\n\nThe similarity score is a positive score that usually ranges from 0 to 300 (but can sometimes go higher), where a score above 200 usually means the document is semantically similar to the query.\n",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/engines/{{ENGINE_ID}}/search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns a list of files that belong to the user's organization.",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.openai.com/v1/files"
+    },
+    {
+      "body": {
+        "file": "",
+        "purpose": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a file that contains document(s) to be used across various endpoints/features. Currently, the size of all the files uploaded by one organization can be up to 1 GB. Please contact us if you need to increase the storage limit.\n",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.openai.com/v1/files"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a file.",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns information about a specific file.",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns the contents of the specified file",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/files/{{FILE_ID}}/content"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List your organization's fine-tuning jobs\n",
+      "url": "https://api.openai.com/v1/fine-tunes"
+    },
+    {
+      "body": {
+        "batch_size": null,
+        "classification_betas": [
+          0.6,
+          1,
+          1.5,
+          2
+        ],
+        "classification_n_classes": null,
+        "classification_positive_class": "",
+        "compute_classification_metrics": false,
+        "learning_rate_multiplier": null,
+        "model": "curie",
+        "n_epochs": 4,
+        "prompt_loss_weight": 0.01,
+        "suffix": "",
+        "training_file": "file-ajSREls59WBbvgSzJSVWxMCB",
+        "validation_file": "file-XjSREls59WBbvgSzJSVWxMCa"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a job that fine-tunes a specified model from a given dataset.\n\nResponse includes details of the enqueued job including job status and the name of the fine-tuned models once complete.\n\n[Learn more about Fine-tuning](/docs/guides/fine-tuning)\n",
+      "url": "https://api.openai.com/v1/fine-tunes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets info about the fine-tune job.\n\n[Learn more about Fine-tuning](/docs/guides/fine-tuning)\n",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/fine-tunes/{{FINE_TUNE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Immediately cancel a fine-tune job.\n",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/fine-tunes/{{FINE_TUNE_ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get fine-grained status updates for a fine-tune job.\n",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/fine-tunes/{{FINE_TUNE_ID}}/events"
+    },
+    {
+      "body": {
+        "image": "",
+        "mask": "",
+        "n": 1,
+        "prompt": "A cute baby sea otter wearing a beret",
+        "response_format": "url",
+        "size": "1024x1024",
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates an edited or extended image given an original image and a prompt.",
+      "url": "https://api.openai.com/v1/images/edits"
+    },
+    {
+      "body": {
+        "n": 1,
+        "prompt": "A cute baby sea otter",
+        "response_format": "url",
+        "size": "1024x1024",
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates an image given a prompt.",
+      "url": "https://api.openai.com/v1/images/generations"
+    },
+    {
+      "body": {
+        "image": "",
+        "n": 1,
+        "response_format": "url",
+        "size": "1024x1024",
+        "user": "user-1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a variation of a given image.",
+      "url": "https://api.openai.com/v1/images/variations"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists the currently available models, and provides basic information about each one such as the owner and availability.",
+      "url": "https://api.openai.com/v1/models"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a fine-tuned model. You must have the Owner role in your organization.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/models/{{MODEL}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieves a model instance, providing basic information about the model such as the owner and permissioning.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.openai.com/v1/models/{{MODEL}}"
+    },
+    {
+      "body": {
+        "input": "I want to kill them.",
+        "model": "text-moderation-stable"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Classifies if text violates OpenAI's Content Policy",
+      "url": "https://api.openai.com/v1/moderations"
+    }
+  ]
+}

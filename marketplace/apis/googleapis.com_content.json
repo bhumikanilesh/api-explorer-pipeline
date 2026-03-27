@@ -1,0 +1,1471 @@
+{
+  "id": "googleapis.com_content",
+  "info": {
+    "base_url": "https://shoppingcontent.googleapis.com/content/v2.1",
+    "description": "Requests review and then activates the BoG program in your Merchant Center account for the first time. Moves the program to the REVIEW_PENDING state. This method is only available to selected...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation"
+    ],
+    "title": "Content API for Shopping",
+    "version": "v2.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts/authinfo",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/authinfo"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "account": {
+              "accountManagement": "",
+              "adsLinks": [
+                {
+                  "adsId": {},
+                  "status": {}
+                }
+              ],
+              "adultContent": false,
+              "automaticImprovements": {
+                "imageImprovements": {
+                  "accountImageImprovementsSettings": {},
+                  "effectiveAllowAutomaticImageImprovements": {}
+                },
+                "itemUpdates": {
+                  "accountItemUpdatesSettings": {},
+                  "effectiveAllowAvailabilityUpdates": {},
+                  "effectiveAllowConditionUpdates": {},
+                  "effectiveAllowPriceUpdates": {},
+                  "effectiveAllowStrictAvailabilityUpdates": {}
+                },
+                "shippingImprovements": {
+                  "allowShippingImprovements": {}
+                }
+              },
+              "automaticLabelIds": [
+                ""
+              ],
+              "businessInformation": {
+                "address": {
+                  "country": {},
+                  "locality": {},
+                  "postalCode": {},
+                  "region": {},
+                  "streetAddress": {}
+                },
+                "customerService": {
+                  "email": {},
+                  "phoneNumber": {},
+                  "url": {}
+                },
+                "koreanBusinessRegistrationNumber": "",
+                "phoneNumber": "",
+                "phoneVerificationStatus": ""
+              },
+              "conversionSettings": {
+                "freeListingsAutoTaggingEnabled": false
+              },
+              "cssId": "",
+              "googleMyBusinessLink": {
+                "gmbAccountId": "",
+                "gmbEmail": "",
+                "status": ""
+              },
+              "id": "",
+              "kind": "",
+              "labelIds": [
+                ""
+              ],
+              "name": "",
+              "sellerId": "",
+              "users": [
+                {
+                  "admin": {},
+                  "emailAddress": {},
+                  "orderManager": {},
+                  "paymentsAnalyst": {},
+                  "paymentsManager": {},
+                  "reportingManager": {}
+                }
+              ],
+              "websiteUrl": "",
+              "youtubeChannelLinks": [
+                {
+                  "channelId": {},
+                  "status": {}
+                }
+              ]
+            },
+            "accountId": "",
+            "batchId": 0,
+            "force": false,
+            "labelIds": [
+              ""
+            ],
+            "linkRequest": {
+              "action": "",
+              "linkType": "",
+              "linkedAccountId": "",
+              "services": [
+                ""
+              ]
+            },
+            "merchantId": "",
+            "method": "",
+            "overwrite": false,
+            "view": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /accounts/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/batch"
+    },
+    {
+      "body": {
+        "accessToken": "",
+        "expiresIn": "",
+        "purpose": "ACCOUNT_CREDENTIALS_PURPOSE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/credentials",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/credentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts/{accountId}/labels",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/labels"
+    },
+    {
+      "body": {
+        "accountId": "",
+        "description": "",
+        "labelId": "",
+        "labelType": "LABEL_TYPE_UNSPECIFIED",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/labels",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/labels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /accounts/{accountId}/labels/{labelId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/labels/{{LABEL_ID}}"
+    },
+    {
+      "body": {
+        "accountId": "",
+        "description": "",
+        "labelId": "",
+        "labelType": "LABEL_TYPE_UNSPECIFIED",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /accounts/{accountId}/labels/{labelId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/labels/{{LABEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts/{accountId}/returncarrier",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/returncarrier"
+    },
+    {
+      "body": {
+        "carrierAccountId": "",
+        "carrierAccountName": "",
+        "carrierAccountNumber": "",
+        "carrierCode": "CARRIER_CODE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/returncarrier",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/returncarrier"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /accounts/{accountId}/returncarrier/{carrierAccountId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/returncarrier/{{CARRIER_ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "carrierAccountId": "",
+        "carrierAccountName": "",
+        "carrierAccountNumber": "",
+        "carrierCode": "CARRIER_CODE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /accounts/{accountId}/returncarrier/{carrierAccountId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounts/{{ACCOUNT_ID}}/returncarrier/{{CARRIER_ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "accountId": "",
+            "batchId": 0,
+            "destinations": [
+              ""
+            ],
+            "merchantId": "",
+            "method": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /accountstatuses/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accountstatuses/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "accountId": "",
+            "accountTax": {
+              "accountId": "",
+              "kind": "",
+              "rules": [
+                {
+                  "country": {},
+                  "locationId": {},
+                  "ratePercent": {},
+                  "shippingTaxed": {},
+                  "useGlobalRate": {}
+                }
+              ]
+            },
+            "batchId": 0,
+            "merchantId": "",
+            "method": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /accounttax/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/accounttax/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "datafeed": {
+              "attributeLanguage": "",
+              "contentType": "",
+              "fetchSchedule": {
+                "dayOfMonth": 0,
+                "fetchUrl": "",
+                "hour": 0,
+                "minuteOfHour": 0,
+                "password": "",
+                "paused": false,
+                "timeZone": "",
+                "username": "",
+                "weekday": ""
+              },
+              "fileName": "",
+              "format": {
+                "columnDelimiter": "",
+                "fileEncoding": "",
+                "quotingMode": ""
+              },
+              "id": "",
+              "kind": "",
+              "name": "",
+              "targets": [
+                {
+                  "country": {},
+                  "excludedDestinations": {},
+                  "feedLabel": {},
+                  "includedDestinations": {},
+                  "language": {},
+                  "targetCountries": {}
+                }
+              ]
+            },
+            "datafeedId": "",
+            "merchantId": "",
+            "method": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /datafeeds/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/datafeeds/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "country": "",
+            "datafeedId": "",
+            "feedLabel": "",
+            "language": "",
+            "merchantId": "",
+            "method": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /datafeedstatuses/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/datafeedstatuses/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "accountId": "",
+            "batchId": 0,
+            "contactEmail": "",
+            "contactName": "",
+            "country": "",
+            "gmbEmail": "",
+            "liaSettings": {
+              "accountId": "",
+              "countrySettings": [
+                {
+                  "about": {},
+                  "country": {},
+                  "hostedLocalStorefrontActive": {},
+                  "inventory": {},
+                  "onDisplayToOrder": {},
+                  "posDataProvider": {},
+                  "storePickupActive": {}
+                }
+              ],
+              "kind": ""
+            },
+            "merchantId": "",
+            "method": "",
+            "posDataProviderId": "",
+            "posExternalAccountId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /liasettings/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/liasettings/batch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /liasettings/posdataproviders",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/liasettings/posdataproviders"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "localInventory": {
+              "availability": "",
+              "customAttributes": [
+                {
+                  "groupValues": {},
+                  "name": {},
+                  "value": {}
+                }
+              ],
+              "instoreProductLocation": "",
+              "kind": "",
+              "pickupMethod": "",
+              "pickupSla": "",
+              "price": {
+                "currency": "",
+                "value": ""
+              },
+              "quantity": 0,
+              "salePrice": {
+                "currency": "",
+                "value": ""
+              },
+              "salePriceEffectiveDate": "",
+              "storeCode": ""
+            },
+            "merchantId": "",
+            "method": "",
+            "productId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /localinventory/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/localinventory/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "inventory": {
+              "contentLanguage": "",
+              "gtin": "",
+              "itemId": "",
+              "kind": "",
+              "price": {
+                "currency": "",
+                "value": ""
+              },
+              "quantity": "",
+              "storeCode": "",
+              "targetCountry": "",
+              "timestamp": ""
+            },
+            "merchantId": "",
+            "method": "",
+            "sale": {
+              "contentLanguage": "",
+              "gtin": "",
+              "itemId": "",
+              "kind": "",
+              "price": {
+                "currency": "",
+                "value": ""
+              },
+              "quantity": "",
+              "saleId": "",
+              "storeCode": "",
+              "targetCountry": "",
+              "timestamp": ""
+            },
+            "store": {
+              "gcidCategory": [
+                ""
+              ],
+              "kind": "",
+              "phoneNumber": "",
+              "placeId": "",
+              "storeAddress": "",
+              "storeCode": "",
+              "storeName": "",
+              "websiteUrl": ""
+            },
+            "storeCode": "",
+            "targetMerchantId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /pos/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/pos/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "feedId": "",
+            "merchantId": "",
+            "method": "",
+            "product": {
+              "additionalImageLinks": [
+                ""
+              ],
+              "additionalSizeType": "",
+              "adsGrouping": "",
+              "adsLabels": [
+                ""
+              ],
+              "adsRedirect": "",
+              "adult": false,
+              "ageGroup": "",
+              "availability": "",
+              "availabilityDate": "",
+              "brand": "",
+              "canonicalLink": "",
+              "channel": "",
+              "color": "",
+              "condition": "",
+              "contentLanguage": "",
+              "costOfGoodsSold": {
+                "currency": "",
+                "value": ""
+              },
+              "customAttributes": [
+                {
+                  "groupValues": {},
+                  "name": {},
+                  "value": {}
+                }
+              ],
+              "customLabel0": "",
+              "customLabel1": "",
+              "customLabel2": "",
+              "customLabel3": "",
+              "customLabel4": "",
+              "description": "",
+              "displayAdsId": "",
+              "displayAdsLink": "",
+              "displayAdsSimilarIds": [
+                ""
+              ],
+              "displayAdsTitle": "",
+              "displayAdsValue": 0.0,
+              "energyEfficiencyClass": "",
+              "excludedDestinations": [
+                ""
+              ],
+              "expirationDate": "",
+              "externalSellerId": "",
+              "feedLabel": "",
+              "gender": "",
+              "googleProductCategory": "",
+              "gtin": "",
+              "id": "",
+              "identifierExists": false,
+              "imageLink": "",
+              "includedDestinations": [
+                ""
+              ],
+              "installment": {
+                "amount": {
+                  "currency": {},
+                  "value": {}
+                },
+                "months": ""
+              },
+              "isBundle": false,
+              "itemGroupId": "",
+              "kind": "",
+              "lifestyleImageLinks": [
+                ""
+              ],
+              "link": "",
+              "linkTemplate": "",
+              "loyaltyPoints": {
+                "name": "",
+                "pointsValue": "",
+                "ratio": 0.0
+              },
+              "material": "",
+              "maxEnergyEfficiencyClass": "",
+              "maxHandlingTime": "",
+              "minEnergyEfficiencyClass": "",
+              "minHandlingTime": "",
+              "mobileLink": "",
+              "mobileLinkTemplate": "",
+              "mpn": "",
+              "multipack": "",
+              "offerId": "",
+              "pattern": "",
+              "pause": "",
+              "pickupMethod": "",
+              "pickupSla": "",
+              "price": {
+                "currency": "",
+                "value": ""
+              },
+              "productDetails": [
+                {
+                  "attributeName": {},
+                  "attributeValue": {},
+                  "sectionName": {}
+                }
+              ],
+              "productHeight": {
+                "unit": "",
+                "value": 0.0
+              },
+              "productHighlights": [
+                ""
+              ],
+              "productLength": {
+                "unit": "",
+                "value": 0.0
+              },
+              "productTypes": [
+                ""
+              ],
+              "productWeight": {
+                "unit": "",
+                "value": 0.0
+              },
+              "productWidth": {
+                "unit": "",
+                "value": 0.0
+              },
+              "promotionIds": [
+                ""
+              ],
+              "salePrice": {
+                "currency": "",
+                "value": ""
+              },
+              "salePriceEffectiveDate": "",
+              "sellOnGoogleQuantity": "",
+              "shipping": [
+                {
+                  "country": {},
+                  "locationGroupName": {},
+                  "locationId": {},
+                  "maxHandlingTime": {},
+                  "maxTransitTime": {},
+                  "minHandlingTime": {},
+                  "minTransitTime": {},
+                  "postalCode": {},
+                  "price": {},
+                  "region": {},
+                  "service": {}
+                }
+              ],
+              "shippingHeight": {
+                "unit": "",
+                "value": 0.0
+              },
+              "shippingLabel": "",
+              "shippingLength": {
+                "unit": "",
+                "value": 0.0
+              },
+              "shippingWeight": {
+                "unit": "",
+                "value": 0.0
+              },
+              "shippingWidth": {
+                "unit": "",
+                "value": 0.0
+              },
+              "shoppingAdsExcludedCountries": [
+                ""
+              ],
+              "sizeSystem": "",
+              "sizeType": "",
+              "sizes": [
+                ""
+              ],
+              "source": "",
+              "subscriptionCost": {
+                "amount": {
+                  "currency": {},
+                  "value": {}
+                },
+                "period": "",
+                "periodLength": ""
+              },
+              "targetCountry": "",
+              "taxCategory": "",
+              "taxes": [
+                {
+                  "country": {},
+                  "locationId": {},
+                  "postalCode": {},
+                  "rate": {},
+                  "region": {},
+                  "taxShip": {}
+                }
+              ],
+              "title": "",
+              "transitTimeLabel": "",
+              "unitPricingBaseMeasure": {
+                "unit": "",
+                "value": ""
+              },
+              "unitPricingMeasure": {
+                "unit": "",
+                "value": 0.0
+              }
+            },
+            "productId": "",
+            "updateMask": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /products/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/products/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "destinations": [
+              ""
+            ],
+            "includeAttributes": false,
+            "merchantId": "",
+            "method": "",
+            "productId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /productstatuses/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/productstatuses/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "merchantId": "",
+            "method": "",
+            "productId": "",
+            "regionalInventory": {
+              "availability": "",
+              "customAttributes": [
+                {
+                  "groupValues": {},
+                  "name": {},
+                  "value": {}
+                }
+              ],
+              "kind": "",
+              "price": {
+                "currency": "",
+                "value": ""
+              },
+              "regionId": "",
+              "salePrice": {
+                "currency": "",
+                "value": ""
+              },
+              "salePriceEffectiveDate": ""
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /regionalinventory/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/regionalinventory/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "merchantId": "",
+            "method": "",
+            "returnAddress": {
+              "address": {
+                "country": "",
+                "locality": "",
+                "postalCode": "",
+                "recipientName": "",
+                "region": "",
+                "streetAddress": [
+                  {}
+                ]
+              },
+              "country": "",
+              "kind": "",
+              "label": "",
+              "phoneNumber": "",
+              "returnAddressId": ""
+            },
+            "returnAddressId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /returnaddress/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/returnaddress/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "batchId": 0,
+            "merchantId": "",
+            "method": "",
+            "returnPolicy": {
+              "country": "",
+              "kind": "",
+              "label": "",
+              "name": "",
+              "nonFreeReturnReasons": [
+                ""
+              ],
+              "policy": {
+                "lastReturnDate": "",
+                "numberOfDays": "",
+                "type": ""
+              },
+              "returnPolicyId": "",
+              "returnShippingFee": {
+                "currency": "",
+                "value": ""
+              },
+              "seasonalOverrides": [
+                {
+                  "endDate": {},
+                  "name": {},
+                  "policy": {},
+                  "startDate": {}
+                }
+              ]
+            },
+            "returnPolicyId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /returnpolicy/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/returnpolicy/batch"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "accountId": "",
+            "batchId": 0,
+            "merchantId": "",
+            "method": "",
+            "shippingSettings": {
+              "accountId": "",
+              "postalCodeGroups": [
+                {
+                  "country": {},
+                  "name": {},
+                  "postalCodeRanges": {}
+                }
+              ],
+              "services": [
+                {
+                  "active": {},
+                  "currency": {},
+                  "deliveryCountry": {},
+                  "deliveryTime": {},
+                  "eligibility": {},
+                  "minimumOrderValue": {},
+                  "minimumOrderValueTable": {},
+                  "name": {},
+                  "pickupService": {},
+                  "rateGroups": {},
+                  "shipmentType": {}
+                }
+              ],
+              "warehouses": [
+                {
+                  "businessDayConfig": {},
+                  "cutoffTime": {},
+                  "handlingDays": {},
+                  "name": {},
+                  "shippingAddress": {}
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /shippingsettings/batch",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/shippingsettings/batch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{cssGroupId}/csses",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{CSS_GROUP_ID}}/csses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{cssGroupId}/csses/{cssDomainId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{CSS_GROUP_ID}}/csses/{{CSS_DOMAIN_ID}}"
+    },
+    {
+      "body": {
+        "labelIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /{cssGroupId}/csses/{cssDomainId}/updatelabels",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{CSS_GROUP_ID}}/csses/{{CSS_DOMAIN_ID}}/updatelabels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{merchantId}/accounts",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts"
+    },
+    {
+      "body": {
+        "accountManagement": "",
+        "adsLinks": [
+          {
+            "adsId": "",
+            "status": ""
+          }
+        ],
+        "adultContent": false,
+        "automaticImprovements": {
+          "imageImprovements": {
+            "accountImageImprovementsSettings": {
+              "allowAutomaticImageImprovements": false
+            },
+            "effectiveAllowAutomaticImageImprovements": false
+          },
+          "itemUpdates": {
+            "accountItemUpdatesSettings": {
+              "allowAvailabilityUpdates": false,
+              "allowConditionUpdates": false,
+              "allowPriceUpdates": false,
+              "allowStrictAvailabilityUpdates": false
+            },
+            "effectiveAllowAvailabilityUpdates": false,
+            "effectiveAllowConditionUpdates": false,
+            "effectiveAllowPriceUpdates": false,
+            "effectiveAllowStrictAvailabilityUpdates": false
+          },
+          "shippingImprovements": {
+            "allowShippingImprovements": false
+          }
+        },
+        "automaticLabelIds": [
+          ""
+        ],
+        "businessInformation": {
+          "address": {
+            "country": "",
+            "locality": "",
+            "postalCode": "",
+            "region": "",
+            "streetAddress": ""
+          },
+          "customerService": {
+            "email": "",
+            "phoneNumber": "",
+            "url": ""
+          },
+          "koreanBusinessRegistrationNumber": "",
+          "phoneNumber": "",
+          "phoneVerificationStatus": ""
+        },
+        "conversionSettings": {
+          "freeListingsAutoTaggingEnabled": false
+        },
+        "cssId": "",
+        "googleMyBusinessLink": {
+          "gmbAccountId": "",
+          "gmbEmail": "",
+          "status": ""
+        },
+        "id": "",
+        "kind": "",
+        "labelIds": [
+          ""
+        ],
+        "name": "",
+        "sellerId": "",
+        "users": [
+          {
+            "admin": false,
+            "emailAddress": "",
+            "orderManager": false,
+            "paymentsAnalyst": false,
+            "paymentsManager": false,
+            "reportingManager": false
+          }
+        ],
+        "websiteUrl": "",
+        "youtubeChannelLinks": [
+          {
+            "channelId": "",
+            "status": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/accounts",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /{merchantId}/accounts/{accountId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{merchantId}/accounts/{accountId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "accountManagement": "",
+        "adsLinks": [
+          {
+            "adsId": "",
+            "status": ""
+          }
+        ],
+        "adultContent": false,
+        "automaticImprovements": {
+          "imageImprovements": {
+            "accountImageImprovementsSettings": {
+              "allowAutomaticImageImprovements": false
+            },
+            "effectiveAllowAutomaticImageImprovements": false
+          },
+          "itemUpdates": {
+            "accountItemUpdatesSettings": {
+              "allowAvailabilityUpdates": false,
+              "allowConditionUpdates": false,
+              "allowPriceUpdates": false,
+              "allowStrictAvailabilityUpdates": false
+            },
+            "effectiveAllowAvailabilityUpdates": false,
+            "effectiveAllowConditionUpdates": false,
+            "effectiveAllowPriceUpdates": false,
+            "effectiveAllowStrictAvailabilityUpdates": false
+          },
+          "shippingImprovements": {
+            "allowShippingImprovements": false
+          }
+        },
+        "automaticLabelIds": [
+          ""
+        ],
+        "businessInformation": {
+          "address": {
+            "country": "",
+            "locality": "",
+            "postalCode": "",
+            "region": "",
+            "streetAddress": ""
+          },
+          "customerService": {
+            "email": "",
+            "phoneNumber": "",
+            "url": ""
+          },
+          "koreanBusinessRegistrationNumber": "",
+          "phoneNumber": "",
+          "phoneVerificationStatus": ""
+        },
+        "conversionSettings": {
+          "freeListingsAutoTaggingEnabled": false
+        },
+        "cssId": "",
+        "googleMyBusinessLink": {
+          "gmbAccountId": "",
+          "gmbEmail": "",
+          "status": ""
+        },
+        "id": "",
+        "kind": "",
+        "labelIds": [
+          ""
+        ],
+        "name": "",
+        "sellerId": "",
+        "users": [
+          {
+            "admin": false,
+            "emailAddress": "",
+            "orderManager": false,
+            "paymentsAnalyst": false,
+            "paymentsManager": false,
+            "reportingManager": false
+          }
+        ],
+        "websiteUrl": "",
+        "youtubeChannelLinks": [
+          {
+            "channelId": "",
+            "status": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /{merchantId}/accounts/{accountId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/accounts/{accountId}/claimwebsite",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}/claimwebsite"
+    },
+    {
+      "body": {
+        "action": "",
+        "eCommercePlatformLinkInfo": {
+          "externalAccountId": ""
+        },
+        "linkType": "",
+        "linkedAccountId": "",
+        "paymentServiceProviderLinkInfo": {
+          "externalAccountBusinessCountry": "",
+          "externalAccountId": ""
+        },
+        "services": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/accounts/{accountId}/link",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}/link"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{merchantId}/accounts/{accountId}/listlinks",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}/listlinks"
+    },
+    {
+      "body": {
+        "languageCode": "",
+        "phoneNumber": "",
+        "phoneRegionCode": "",
+        "phoneVerificationMethod": "PHONE_VERIFICATION_METHOD_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/accounts/{accountId}/requestphoneverification",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}/requestphoneverification"
+    },
+    {
+      "body": {
+        "labelIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/accounts/{accountId}/updatelabels",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}/updatelabels"
+    },
+    {
+      "body": {
+        "phoneVerificationMethod": "PHONE_VERIFICATION_METHOD_UNSPECIFIED",
+        "verificationCode": "",
+        "verificationId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/accounts/{accountId}/verifyphonenumber",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounts/{{ACCOUNT_ID}}/verifyphonenumber"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{merchantId}/accountstatuses",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accountstatuses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{merchantId}/accountstatuses/{accountId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accountstatuses/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{merchantId}/accounttax",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounttax"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{merchantId}/accounttax/{accountId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounttax/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "accountId": "",
+        "kind": "",
+        "rules": [
+          {
+            "country": "",
+            "locationId": "",
+            "ratePercent": "",
+            "shippingTaxed": false,
+            "useGlobalRate": false
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /{merchantId}/accounttax/{accountId}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/accounttax/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{merchantId}/buyongoogleprograms/{regionCode}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/buyongoogleprograms/{{REGION_CODE}}"
+    },
+    {
+      "body": {
+        "businessModel": [
+          "BUSINESS_MODEL_UNSPECIFIED"
+        ],
+        "customerServicePendingEmail": "",
+        "customerServicePendingPhoneNumber": "",
+        "customerServicePendingPhoneRegionCode": "",
+        "customerServiceVerifiedEmail": "",
+        "customerServiceVerifiedPhoneNumber": "",
+        "customerServiceVerifiedPhoneRegionCode": "",
+        "onlineSalesChannel": "ONLINE_SALES_CHANNEL_UNSPECIFIED",
+        "participationStage": "PROGRAM_PARTICIPATION_STAGE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /{merchantId}/buyongoogleprograms/{regionCode}",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/buyongoogleprograms/{{REGION_CODE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/buyongoogleprograms/{regionCode}/activate",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/buyongoogleprograms/{{REGION_CODE}}/activate"
+    },
+    {
+      "body": {
+        "customerServiceEmail": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/buyongoogleprograms/{regionCode}/onboard",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/buyongoogleprograms/{{REGION_CODE}}/onboard"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/buyongoogleprograms/{regionCode}/pause",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/buyongoogleprograms/{{REGION_CODE}}/pause"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENT_API_FOR_SHOPPING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /{merchantId}/buyongoogleprograms/{regionCode}/requestreview",
+      "note": "Replace {{CONTENT_API_FOR_SHOPPING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://shoppingcontent.googleapis.com/content/v2.1/{{MERCHANT_ID}}/buyongoogleprograms/{{REGION_CODE}}/requestreview"
+    }
+  ]
+}

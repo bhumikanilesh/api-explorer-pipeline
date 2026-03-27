@@ -1,0 +1,232 @@
+{
+  "id": "azure.com_cognitiveservices-Personalizer",
+  "info": {
+    "base_url": "https://azure.local/personalizer/v1.0",
+    "description": "Submit a Personalizer rank request, to get which of the provided actions should be used in the provided context.",
+    "source": "apis.guru",
+    "tags": [
+      "text-generation"
+    ],
+    "title": "Personalizer Client",
+    "version": "v1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Reset Policy.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/configurations/policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Policy.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/configurations/policy"
+    },
+    {
+      "body": {
+        "arguments": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Policy.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/configurations/policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Service Configuration.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/configurations/service"
+    },
+    {
+      "body": {
+        "defaultReward": 0.0,
+        "explorationPercentage": 0.0,
+        "logMirrorEnabled": false,
+        "logMirrorSasUri": "",
+        "logRetentionDays": 0,
+        "modelExportFrequency": "",
+        "rewardAggregation": "",
+        "rewardWaitTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Service Configuration.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/configurations/service"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Evaluations.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/evaluations"
+    },
+    {
+      "body": {
+        "enableOfflineExperimentation": false,
+        "endTime": "",
+        "name": "",
+        "policies": [
+          {
+            "arguments": "",
+            "name": ""
+          }
+        ],
+        "startTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Evaluation.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/evaluations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Evaluation.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/personalizer/v1.0/evaluations/{{EVALUATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Evaluation.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/personalizer/v1.0/evaluations/{{EVALUATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Activate Event.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/personalizer/v1.0/events/{{EVENT_ID}}/activate"
+    },
+    {
+      "body": {
+        "value": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Post Reward.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/personalizer/v1.0/events/{{EVENT_ID}}/reward"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes Logs.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/logs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Log Properties.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/logs/properties"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Reset Model.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/model"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Model.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/model"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Model Properties.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/model/properties"
+    },
+    {
+      "body": {
+        "actions": [
+          {
+            "features": [
+              {}
+            ],
+            "id": ""
+          }
+        ],
+        "contextFeatures": [
+          {}
+        ],
+        "deferActivation": false,
+        "eventId": "",
+        "excludedActions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PERSONALIZER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Post Rank.",
+      "note": "Replace {{PERSONALIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/personalizer/v1.0/rank"
+    }
+  ]
+}

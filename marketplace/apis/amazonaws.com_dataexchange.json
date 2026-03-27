@@ -1,0 +1,447 @@
+{
+  "id": "amazonaws.com_dataexchange",
+  "info": {
+    "base_url": "http://dataexchange.{region}.amazonaws.com",
+    "description": "This operation removes one or more tags from a resource.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Data Exchange",
+    "version": "2017-07-25"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/jobs/{JobId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/jobs/{JobId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/jobs/{JobId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "AssetType": "S3_SNAPSHOT",
+        "Description": "",
+        "Name": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/data-sets",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/data-sets",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets"
+    },
+    {
+      "body": {
+        "Action": {
+          "ExportRevisionToS3": {
+            "Encryption": {
+              "KmsKeyArn": {},
+              "Type": {}
+            },
+            "RevisionDestination": {
+              "Bucket": {},
+              "KeyPattern": {}
+            }
+          }
+        },
+        "Event": {
+          "RevisionPublished": {
+            "DataSetId": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/event-actions",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/event-actions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/event-actions",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/event-actions"
+    },
+    {
+      "body": {
+        "Details": {
+          "CreateS3DataAccessFromS3Bucket": {
+            "AssetSource": {
+              "Bucket": {},
+              "KeyPrefixes": {},
+              "Keys": {},
+              "KmsKeysToGrant": {}
+            },
+            "DataSetId": {},
+            "RevisionId": {}
+          },
+          "ExportAssetToSignedUrl": {
+            "AssetId": {},
+            "DataSetId": {},
+            "RevisionId": {}
+          },
+          "ExportAssetsToS3": {
+            "AssetDestinations": {},
+            "DataSetId": {},
+            "Encryption": {
+              "KmsKeyArn": {},
+              "Type": {}
+            },
+            "RevisionId": {}
+          },
+          "ExportRevisionsToS3": {
+            "DataSetId": {},
+            "Encryption": {
+              "KmsKeyArn": {},
+              "Type": {}
+            },
+            "RevisionDestinations": {}
+          },
+          "ImportAssetFromApiGatewayApi": {
+            "ApiDescription": {},
+            "ApiId": {},
+            "ApiKey": {},
+            "ApiName": {},
+            "ApiSpecificationMd5Hash": {},
+            "DataSetId": {},
+            "ProtocolType": {},
+            "RevisionId": {},
+            "Stage": {}
+          },
+          "ImportAssetFromSignedUrl": {
+            "AssetName": {},
+            "DataSetId": {},
+            "Md5Hash": {},
+            "RevisionId": {}
+          },
+          "ImportAssetsFromLakeFormationTagPolicy": {
+            "CatalogId": {},
+            "DataSetId": {},
+            "Database": {
+              "Expression": {},
+              "Permissions": {}
+            },
+            "RevisionId": {},
+            "RoleArn": {},
+            "Table": {
+              "Expression": {},
+              "Permissions": {}
+            }
+          },
+          "ImportAssetsFromRedshiftDataShares": {
+            "AssetSources": {},
+            "DataSetId": {},
+            "RevisionId": {}
+          },
+          "ImportAssetsFromS3": {
+            "AssetSources": {},
+            "DataSetId": {},
+            "RevisionId": {}
+          }
+        },
+        "Type": "IMPORT_ASSETS_FROM_S3"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/jobs",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/jobs",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/jobs"
+    },
+    {
+      "body": {
+        "Comment": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/data-sets/{DataSetId}/revisions",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/data-sets/{DataSetId}/revisions",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/data-sets/{DataSetId}/revisions/{RevisionId}/assets/{AssetId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions/{{REVISION_ID}}/assets/{{ASSET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/data-sets/{DataSetId}/revisions/{RevisionId}/assets/{AssetId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions/{{REVISION_ID}}/assets/{{ASSET_ID}}"
+    },
+    {
+      "body": {
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/data-sets/{DataSetId}/revisions/{RevisionId}/assets/{AssetId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions/{{REVISION_ID}}/assets/{{ASSET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/data-sets/{DataSetId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/data-sets/{DataSetId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/data-sets/{DataSetId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/event-actions/{EventActionId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/event-actions/{{EVENT_ACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/event-actions/{EventActionId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/event-actions/{{EVENT_ACTION_ID}}"
+    },
+    {
+      "body": {
+        "Action": {
+          "ExportRevisionToS3": {
+            "Encryption": {
+              "KmsKeyArn": {},
+              "Type": {}
+            },
+            "RevisionDestination": {
+              "Bucket": {},
+              "KeyPattern": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/event-actions/{EventActionId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/event-actions/{{EVENT_ACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/data-sets/{DataSetId}/revisions/{RevisionId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions/{{REVISION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/data-sets/{DataSetId}/revisions/{RevisionId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions/{{REVISION_ID}}"
+    },
+    {
+      "body": {
+        "Comment": "",
+        "Finalized": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/data-sets/{DataSetId}/revisions/{RevisionId}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions/{{REVISION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/data-sets/{DataSetId}/revisions/{RevisionId}/assets",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions/{{REVISION_ID}}/assets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{ResourceArn}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{ResourceArn}",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "RevocationComment": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/data-sets/{DataSetId}/revisions/{RevisionId}/revoke",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1/data-sets/{{DATA_SET_ID}}/revisions/{{REVISION_ID}}/revoke"
+    },
+    {
+      "body": {
+        "Body": "",
+        "x-amzn-dataexchange-header-": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1#x-amzn-dataexchange-asset-id&x-amzn-dataexchange-data-set-id&x-amzn-dataexchange-revision-id",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/v1#x-amzn-dataexchange-asset-id&x-amzn-dataexchange-data-set-id&x-amzn-dataexchange-revision-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_DATA_EXCHANGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{ResourceArn}#tagKeys",
+      "note": "Replace {{AWS_DATA_EXCHANGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://dataexchange.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    }
+  ]
+}

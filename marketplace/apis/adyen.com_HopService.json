@@ -1,0 +1,66 @@
+{
+  "id": "adyen.com_HopService",
+  "info": {
+    "base_url": "https://cal-test.adyen.com/cal/services/Hop/v6",
+    "description": "Returns a link to a PCI compliance questionnaire that you can send to your account holder.\n > You should only use this endpoint if you have a [partner platform...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Hosted onboarding API",
+    "version": "6"
+  },
+  "requests": [
+    {
+      "body": {
+        "accountHolderCode": "",
+        "collectInformation": {
+          "bankDetails": false,
+          "businessDetails": false,
+          "individualDetails": false,
+          "legalArrangementDetails": false,
+          "pciQuestionnaire": false,
+          "shareholderDetails": false
+        },
+        "editMode": false,
+        "mobileOAuthCallbackUrl": "",
+        "platformName": "",
+        "returnUrl": "",
+        "shopperLocale": "",
+        "showPages": {
+          "bankDetailsSummaryPage": false,
+          "bankVerificationPage": false,
+          "businessDetailsSummaryPage": false,
+          "checksOverviewPage": false,
+          "individualDetailsSummaryPage": false,
+          "legalArrangementsDetailsSummaryPage": false,
+          "manualBankAccountPage": false,
+          "shareholderDetailsSummaryPage": false,
+          "welcomePage": false
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{HOSTED_ONBOARDING_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get a link to a Adyen-hosted onboarding page",
+      "note": "Replace {{HOSTED_ONBOARDING_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Hop/v6/getOnboardingUrl"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "returnUrl": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{HOSTED_ONBOARDING_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get a link to a PCI compliance questionnaire",
+      "note": "Replace {{HOSTED_ONBOARDING_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Hop/v6/getPciQuestionnaireUrl"
+    }
+  ]
+}

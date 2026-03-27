@@ -1,0 +1,179 @@
+{
+  "id": "pay1.de_link",
+  "info": {
+    "base_url": "https://onelink.pay1.de/api",
+    "description": "PAYONE Link API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "PAYONE Link API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYONE_LINK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all payment links.",
+      "note": "Replace {{PAYONE_LINK_API_KEY}} with your API key",
+      "url": "https://onelink.pay1.de/api/v1/payment-links"
+    },
+    {
+      "body": {
+        "accountId": "12345",
+        "active": true,
+        "backgroundImage": "linear-gradient(to bottom right, #ffffff, #3295d6)",
+        "billing": {
+          "addressAddition": "7th floor",
+          "city": "Kiel",
+          "company": "PAYONE GmbH",
+          "country": "DE",
+          "firstName": "John",
+          "lastName": "Doe",
+          "state": "",
+          "street": "Fraunhoferstr. 2-4",
+          "zip": "24118"
+        },
+        "currency": "EUR",
+        "description": "This payment is awesome!!",
+        "email": "",
+        "errorUrl": "",
+        "expiration": "2020-02-20",
+        "intent": "authorization",
+        "invoiceInformation": {
+          "invoiceId": "",
+          "invoiceText": ""
+        },
+        "language": "en_US",
+        "logo": "https://www.payone.com/wp-content/uploads/2018/12/Payone-Logo-2020.jpg",
+        "merchantId": "12345",
+        "mode": "live",
+        "notifyUrl": "",
+        "paymentMethods": [
+          "visa",
+          "mastercard"
+        ],
+        "portalId": "1234567",
+        "reference": "payment_1",
+        "shipping": {
+          "addressAddition": "7th floor",
+          "city": "Kiel",
+          "company": "PAYONE GmbH",
+          "country": "DE",
+          "firstName": "John",
+          "lastName": "Doe",
+          "state": "",
+          "street": "Fraunhoferstr. 2-4",
+          "zip": "24118"
+        },
+        "shoppingCart": [
+          {
+            "deliveryDateEnd": "2021-01-01",
+            "deliveryDateStart": "2021-01-01",
+            "description": "Potatoes",
+            "number": "73883HFJ",
+            "price": 1999,
+            "quantity": 1,
+            "type": "goods",
+            "vatRate": 20
+          }
+        ],
+        "successUrl": "",
+        "userId": "12345678"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYONE_LINK_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a payment link.",
+      "note": "Replace {{PAYONE_LINK_API_KEY}} with your API key",
+      "url": "https://onelink.pay1.de/api/v1/payment-links"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYONE_LINK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get payment link by id.",
+      "note": "Replace {{PAYONE_LINK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://onelink.pay1.de/api/v1/payment-links/{{LINK_ID}}"
+    },
+    {
+      "body": {
+        "accountId": "12345",
+        "active": true,
+        "backgroundImage": "linear-gradient(to bottom right, #ffffff, #3295d6)",
+        "billing": {
+          "addressAddition": "7th floor",
+          "city": "Kiel",
+          "company": "PAYONE GmbH",
+          "country": "DE",
+          "firstName": "John",
+          "lastName": "Doe",
+          "state": "",
+          "street": "Fraunhoferstr. 2-4",
+          "zip": "24118"
+        },
+        "currency": "EUR",
+        "description": "This payment is awesome!!",
+        "email": "",
+        "errorUrl": "",
+        "expiration": "2020-02-20",
+        "intent": "authorization",
+        "invoiceInformation": {
+          "invoiceId": "",
+          "invoiceText": ""
+        },
+        "language": "en_US",
+        "logo": "https://www.payone.com/wp-content/uploads/2018/12/Payone-Logo-2020.jpg",
+        "merchantId": "12345",
+        "mode": "live",
+        "notifyUrl": "",
+        "paymentMethods": [
+          "visa",
+          "mastercard"
+        ],
+        "portalId": "1234567",
+        "reference": "payment_1",
+        "shipping": {
+          "addressAddition": "7th floor",
+          "city": "Kiel",
+          "company": "PAYONE GmbH",
+          "country": "DE",
+          "firstName": "John",
+          "lastName": "Doe",
+          "state": "",
+          "street": "Fraunhoferstr. 2-4",
+          "zip": "24118"
+        },
+        "shoppingCart": [
+          {
+            "deliveryDateEnd": "2021-01-01",
+            "deliveryDateStart": "2021-01-01",
+            "description": "Potatoes",
+            "number": "73883HFJ",
+            "price": 1999,
+            "quantity": 1,
+            "type": "goods",
+            "vatRate": 20
+          }
+        ],
+        "successUrl": "",
+        "userId": "12345678"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYONE_LINK_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a payment link.",
+      "note": "Replace {{PAYONE_LINK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://onelink.pay1.de/api/v1/payment-links/{{LINK_ID}}"
+    }
+  ]
+}

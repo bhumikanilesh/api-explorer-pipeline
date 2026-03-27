@@ -1,0 +1,625 @@
+{
+  "id": "tradematic.com",
+  "info": {
+    "base_url": "https://api.tradematic.com",
+    "description": "Get tasks list",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Tradematic Cloud API",
+    "version": "1.0.2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get autofollow strategies list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/autofollow/strategies"
+    },
+    {
+      "body": {
+        "strategy": {
+          "apr": "",
+          "author": "",
+          "content": "",
+          "description": "",
+          "drawdown": "",
+          "guid": "",
+          "limitorder": "",
+          "marketname": "",
+          "multiposition": "",
+          "name": "",
+          "positionsize": "",
+          "strategytypeid": "",
+          "symbols": "",
+          "timeframe": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create new autofollow strategy",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/autofollow/strategies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get autofollow strategy by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/autofollow/strategies/{{STRATEGYID}}"
+    },
+    {
+      "body": {
+        "strategy": {
+          "author": "",
+          "description": "",
+          "limitorder": "",
+          "marketname": "",
+          "multiposition": "",
+          "name": "",
+          "symbols": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update autofollow strategy",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/autofollow/strategies/{{STRATEGYID}}"
+    },
+    {
+      "body": {
+        "strategy": {
+          "rules": {
+            "longentry": [
+              {
+                "id": "",
+                "name": "",
+                "parameters": [
+                  {}
+                ],
+                "validnot": "",
+                "validor": ""
+              }
+            ],
+            "longexit": [
+              {
+                "id": "",
+                "name": "",
+                "parameters": [
+                  {}
+                ],
+                "validnot": "",
+                "validor": ""
+              }
+            ]
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update rules for strategy that was created with strategy builder",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/autofollow/strategies/{{STRATEGYID}}/content"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get positions for strategy",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/autofollow/strategies/{{STRATEGYID}}/positions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get trading signals for strategy",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/autofollow/strategies/{{STRATEGYID}}/signals"
+    },
+    {
+      "body": {
+        "signal": {
+          "position": "",
+          "price": "",
+          "shares": "",
+          "size": "",
+          "symbol": "",
+          "timestamp": "",
+          "type": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Send a new signal for autofollow strategy",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/autofollow/strategies/{{STRATEGYID}}/signals"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get strategy builder rules list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/builder/rules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get strategy builder rules by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/builder/rules/{{RULEID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get API keys",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/client/apikeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create new API key",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/client/apikeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete API key",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/client/apikeys/{{KEYID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get users list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/client/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Logs user into the system",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/client/users/login"
+    },
+    {
+      "body": {
+        "user": {
+          "name": "",
+          "password": "",
+          "username": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Register a new user",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/client/users/register"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get user by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/client/users/{{USERID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get trading accounts list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/cloud/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get trading account by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/accounts/{{ACCOUNTID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Close all positions by account",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/accounts/{{ACCOUNTID}}/closeall"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get orders list by account",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/accounts/{{ACCOUNTID}}/orders"
+    },
+    {
+      "body": {
+        "order": {
+          "buy": "",
+          "price": "",
+          "shares": "",
+          "symbol": "",
+          "type": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Place a new order",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/accounts/{{ACCOUNTID}}/orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Cancel an order by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/accounts/{{ACCOUNTID}}/orders/{{ORDERID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get account equity and cash snapshots",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/accounts/{{ACCOUNTID}}/snapshots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Syhchronize an account with account active strategies",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/accounts/{{ACCOUNTID}}/sync"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get trades list by account",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/accounts/{{ACCOUNTID}}/trades"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get commands list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/cloud/commands"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get command by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/commands/{{COMMANDID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get connections list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/cloud/connections"
+    },
+    {
+      "body": {
+        "connection": {
+          "active": "",
+          "connectorid": "",
+          "host": "",
+          "login": "",
+          "password": "",
+          "port": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a new connection",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/cloud/connections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete connection by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/connections/{{CONNECTIONID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get connection by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/connections/{{CONNECTIONID}}"
+    },
+    {
+      "body": {
+        "connection": {
+          "active": "",
+          "connectorid": "",
+          "host": "",
+          "login": "",
+          "password": "",
+          "port": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update existing connection",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/connections/{{CONNECTIONID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get available connectors list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/cloud/connectors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get connector by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/connectors/{{CONNECTORID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get sessions list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/cloud/sessions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get session by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/sessions/{{SESSIONID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get list of active (executing) strategies",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/cloud/strategies"
+    },
+    {
+      "body": {
+        "data": {
+          "accountid": "",
+          "strategyid": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Start a strategy execution for account",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/cloud/strategies/start"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get active (executing) strategy by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/strategies/{{STRATEGYID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Stop a strategy execution by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/cloud/strategies/{{STRATEGYID}}/stop"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get markets list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/marketdata/markets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get market by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/marketdata/markets/{{MARKETID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get symbols list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/marketdata/symbols"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get symbol by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/marketdata/symbols/{{SYMBOLID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get historical data for instrument",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/marketdata/symbols/{{SYMBOLID}}/histdata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get news list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/news/news"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get news by ID",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tradematic.com/news/news/{{NEWSID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Ping",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/ping"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRADEMATIC_CLOUD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get tasks list",
+      "note": "Replace {{TRADEMATIC_CLOUD_API_KEY}} with your API key",
+      "url": "https://api.tradematic.com/taskmanager/tasks"
+    }
+  ]
+}

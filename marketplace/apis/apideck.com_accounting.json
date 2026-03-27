@@ -1,0 +1,2058 @@
+{
+  "id": "apideck.com_accounting",
+  "info": {
+    "base_url": "https://unify.apideck.com",
+    "description": "Create Tax Rate",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Accounting API",
+    "version": "9.3.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get BalanceSheet",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/balance-sheet"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Bills",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/bills"
+    },
+    {
+      "body": {
+        "balance": 27500,
+        "bill_date": "2020-09-30",
+        "bill_number": "10001",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "deposit": 0,
+        "downstream_id": "12345",
+        "due_date": "2020-10-30",
+        "id": "12345",
+        "ledger_account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "line_items": [
+          {
+            "code": "120-C",
+            "created_at": "2020-09-30T07:43:32.000Z",
+            "created_by": "12345",
+            "department_id": "1234",
+            "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+            "discount_percentage": 0.01,
+            "id": "12345",
+            "item": {
+              "code": "120-C",
+              "id": "12344",
+              "name": "Model Y"
+            },
+            "ledger_account": {
+              "code": "453",
+              "id": "123456",
+              "name": "Bank account",
+              "nominal_code": "N091"
+            },
+            "line_number": 1,
+            "location_id": "1234",
+            "quantity": 1,
+            "row_id": "12345",
+            "row_version": "1-12345",
+            "tax_amount": 27500,
+            "tax_rate": {
+              "code": "N-T",
+              "id": "123456",
+              "name": "GST on Purchases",
+              "rate": 10
+            },
+            "total_amount": 27500,
+            "type": "expense_account",
+            "unit_of_measure": "pc.",
+            "unit_price": 27500.5,
+            "updated_at": "2020-09-30T07:43:32.000Z",
+            "updated_by": "12345"
+          }
+        ],
+        "notes": "Some notes about this bill.",
+        "paid_date": "2020-10-30",
+        "po_number": "90000117",
+        "reference": "123456",
+        "row_version": "1-12345",
+        "status": "draft",
+        "sub_total": 27500,
+        "supplier": {
+          "address": {
+            "city": "San Francisco",
+            "contact_name": "Elon Musk",
+            "country": "US",
+            "county": "Santa Clara",
+            "email": "elon@musk.com",
+            "fax": "122-111-1111",
+            "id": "123",
+            "latitude": "40.759211",
+            "line1": "Main street",
+            "line2": "apt #",
+            "line3": "Suite #",
+            "line4": "delivery instructions",
+            "longitude": "-73.984638",
+            "name": "HQ US",
+            "phone_number": "111-111-1111",
+            "postal_code": "94104",
+            "row_version": "1-12345",
+            "salutation": "Mr",
+            "state": "CA",
+            "street_number": "25",
+            "string": "25 Spring Street, Blackburn, VIC 3130",
+            "type": "primary",
+            "website": "https://elonmusk.com"
+          },
+          "company_name": "The boring company",
+          "display_name": "Windsurf Shop",
+          "id": "12345"
+        },
+        "tax_code": "1234",
+        "tax_inclusive": true,
+        "terms": "Net 30 days",
+        "total": 27500,
+        "total_tax": 2500,
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Bill",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/bills"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Bill",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/bills/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Bill",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/bills/{{ID}}"
+    },
+    {
+      "body": {
+        "balance": 27500,
+        "bill_date": "2020-09-30",
+        "bill_number": "10001",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "deposit": 0,
+        "downstream_id": "12345",
+        "due_date": "2020-10-30",
+        "id": "12345",
+        "ledger_account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "line_items": [
+          {
+            "code": "120-C",
+            "created_at": "2020-09-30T07:43:32.000Z",
+            "created_by": "12345",
+            "department_id": "1234",
+            "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+            "discount_percentage": 0.01,
+            "id": "12345",
+            "item": {
+              "code": "120-C",
+              "id": "12344",
+              "name": "Model Y"
+            },
+            "ledger_account": {
+              "code": "453",
+              "id": "123456",
+              "name": "Bank account",
+              "nominal_code": "N091"
+            },
+            "line_number": 1,
+            "location_id": "1234",
+            "quantity": 1,
+            "row_id": "12345",
+            "row_version": "1-12345",
+            "tax_amount": 27500,
+            "tax_rate": {
+              "code": "N-T",
+              "id": "123456",
+              "name": "GST on Purchases",
+              "rate": 10
+            },
+            "total_amount": 27500,
+            "type": "expense_account",
+            "unit_of_measure": "pc.",
+            "unit_price": 27500.5,
+            "updated_at": "2020-09-30T07:43:32.000Z",
+            "updated_by": "12345"
+          }
+        ],
+        "notes": "Some notes about this bill.",
+        "paid_date": "2020-10-30",
+        "po_number": "90000117",
+        "reference": "123456",
+        "row_version": "1-12345",
+        "status": "draft",
+        "sub_total": 27500,
+        "supplier": {
+          "address": {
+            "city": "San Francisco",
+            "contact_name": "Elon Musk",
+            "country": "US",
+            "county": "Santa Clara",
+            "email": "elon@musk.com",
+            "fax": "122-111-1111",
+            "id": "123",
+            "latitude": "40.759211",
+            "line1": "Main street",
+            "line2": "apt #",
+            "line3": "Suite #",
+            "line4": "delivery instructions",
+            "longitude": "-73.984638",
+            "name": "HQ US",
+            "phone_number": "111-111-1111",
+            "postal_code": "94104",
+            "row_version": "1-12345",
+            "salutation": "Mr",
+            "state": "CA",
+            "street_number": "25",
+            "string": "25 Spring Street, Blackburn, VIC 3130",
+            "type": "primary",
+            "website": "https://elonmusk.com"
+          },
+          "company_name": "The boring company",
+          "display_name": "Windsurf Shop",
+          "id": "12345"
+        },
+        "tax_code": "1234",
+        "tax_inclusive": true,
+        "terms": "Net 30 days",
+        "total": 27500,
+        "total_tax": 2500,
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Bill",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/bills/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get company info",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/company-info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Credit Notes",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/credit-notes"
+    },
+    {
+      "body": {
+        "account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "allocations": [
+          {
+            "amount": 49.99,
+            "code": "N091",
+            "id": "123456",
+            "type": "invoice"
+          }
+        ],
+        "balance": 27500,
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "customer": {
+          "company_name": "The boring company",
+          "display_id": "CUST00101",
+          "display_name": "Windsurf Shop",
+          "id": "12345",
+          "name": "Windsurf Shop"
+        },
+        "date_issued": "2021-05-01T12:00:00.000Z",
+        "date_paid": "2021-05-01T12:00:00.000Z",
+        "id": "123456",
+        "line_items": [
+          {
+            "code": "120-C",
+            "created_at": "2020-09-30T07:43:32.000Z",
+            "created_by": "12345",
+            "department_id": "1234",
+            "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+            "discount_amount": 19.99,
+            "discount_percentage": 0.01,
+            "id": "12345",
+            "item": {
+              "code": "120-C",
+              "id": "12344",
+              "name": "Model Y"
+            },
+            "ledger_account": {
+              "code": "453",
+              "id": "123456",
+              "name": "Bank account",
+              "nominal_code": "N091"
+            },
+            "line_number": 1,
+            "location_id": "1234",
+            "quantity": 1,
+            "row_id": "12345",
+            "row_version": "1-12345",
+            "tax_amount": 27500,
+            "tax_rate": {
+              "code": "N-T",
+              "id": "123456",
+              "name": "GST on Purchases",
+              "rate": 10
+            },
+            "total_amount": 27500,
+            "type": "sales_item",
+            "unit_of_measure": "pc.",
+            "unit_price": 27500.5,
+            "updated_at": "2020-09-30T07:43:32.000Z",
+            "updated_by": "12345"
+          }
+        ],
+        "note": "Some notes about this credit note",
+        "number": "OIT00546",
+        "reference": "123456",
+        "remaining_credit": 27500,
+        "row_version": "1-12345",
+        "status": "authorised",
+        "sub_total": 27500,
+        "tax_code": "1234",
+        "tax_inclusive": true,
+        "terms": "Some terms about this credit note",
+        "total_amount": 49.99,
+        "total_tax": 2500,
+        "type": "accounts_receivable_credit",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Credit Note",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/credit-notes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Credit Note",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/credit-notes/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Credit Note",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/credit-notes/{{ID}}"
+    },
+    {
+      "body": {
+        "account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "allocations": [
+          {
+            "amount": 49.99,
+            "code": "N091",
+            "id": "123456",
+            "type": "invoice"
+          }
+        ],
+        "balance": 27500,
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "customer": {
+          "company_name": "The boring company",
+          "display_id": "CUST00101",
+          "display_name": "Windsurf Shop",
+          "id": "12345",
+          "name": "Windsurf Shop"
+        },
+        "date_issued": "2021-05-01T12:00:00.000Z",
+        "date_paid": "2021-05-01T12:00:00.000Z",
+        "id": "123456",
+        "line_items": [
+          {
+            "code": "120-C",
+            "created_at": "2020-09-30T07:43:32.000Z",
+            "created_by": "12345",
+            "department_id": "1234",
+            "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+            "discount_amount": 19.99,
+            "discount_percentage": 0.01,
+            "id": "12345",
+            "item": {
+              "code": "120-C",
+              "id": "12344",
+              "name": "Model Y"
+            },
+            "ledger_account": {
+              "code": "453",
+              "id": "123456",
+              "name": "Bank account",
+              "nominal_code": "N091"
+            },
+            "line_number": 1,
+            "location_id": "1234",
+            "quantity": 1,
+            "row_id": "12345",
+            "row_version": "1-12345",
+            "tax_amount": 27500,
+            "tax_rate": {
+              "code": "N-T",
+              "id": "123456",
+              "name": "GST on Purchases",
+              "rate": 10
+            },
+            "total_amount": 27500,
+            "type": "sales_item",
+            "unit_of_measure": "pc.",
+            "unit_price": 27500.5,
+            "updated_at": "2020-09-30T07:43:32.000Z",
+            "updated_by": "12345"
+          }
+        ],
+        "note": "Some notes about this credit note",
+        "number": "OIT00546",
+        "reference": "123456",
+        "remaining_credit": 27500,
+        "row_version": "1-12345",
+        "status": "authorised",
+        "sub_total": 27500,
+        "tax_code": "1234",
+        "tax_inclusive": true,
+        "terms": "Some terms about this credit note",
+        "total_amount": 49.99,
+        "total_tax": 2500,
+        "type": "accounts_receivable_credit",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Credit Note",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/credit-notes/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Customers",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/customers"
+    },
+    {
+      "body": {
+        "account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "addresses": [
+          {
+            "city": "San Francisco",
+            "contact_name": "Elon Musk",
+            "country": "US",
+            "county": "Santa Clara",
+            "email": "elon@musk.com",
+            "fax": "122-111-1111",
+            "id": "123",
+            "latitude": "40.759211",
+            "line1": "Main street",
+            "line2": "apt #",
+            "line3": "Suite #",
+            "line4": "delivery instructions",
+            "longitude": "-73.984638",
+            "name": "HQ US",
+            "phone_number": "111-111-1111",
+            "postal_code": "94104",
+            "row_version": "1-12345",
+            "salutation": "Mr",
+            "state": "CA",
+            "street_number": "25",
+            "string": "25 Spring Street, Blackburn, VIC 3130",
+            "type": "primary",
+            "website": "https://elonmusk.com"
+          }
+        ],
+        "bank_accounts": [
+          {
+            "account_name": "SPACEX LLC",
+            "account_number": "123465",
+            "account_type": "credit_card",
+            "bank_code": "BNH",
+            "bic": "AUDSCHGGXXX",
+            "branch_identifier": "001",
+            "bsb_number": "062-001",
+            "currency": "USD",
+            "iban": "CH2989144532982975332"
+          }
+        ],
+        "company_name": "SpaceX",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "display_id": "EMP00101",
+        "display_name": "Windsurf Shop",
+        "downstream_id": "12345",
+        "emails": [
+          {
+            "email": "elon@musk.com",
+            "id": "123",
+            "type": "primary"
+          }
+        ],
+        "first_name": "Elon",
+        "id": "12345",
+        "individual": true,
+        "last_name": "Musk",
+        "middle_name": "D.",
+        "notes": "Some notes about this customer",
+        "parent": {
+          "id": "12345",
+          "name": "Windsurf Shop"
+        },
+        "phone_numbers": [
+          {
+            "area_code": "323",
+            "country_code": "1",
+            "extension": "105",
+            "id": "12345",
+            "number": "111-111-1111",
+            "type": "primary"
+          }
+        ],
+        "project": false,
+        "row_version": "1-12345",
+        "status": "active",
+        "suffix": "Jr.",
+        "tax_number": "US123945459",
+        "tax_rate": {
+          "code": "N-T",
+          "id": "123456",
+          "name": "GST on Purchases",
+          "rate": 10
+        },
+        "title": "CEO",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345",
+        "websites": [
+          {
+            "id": "12345",
+            "type": "primary",
+            "url": "http://example.com"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Customer",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/customers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Customer",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/customers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Customer",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/customers/{{ID}}"
+    },
+    {
+      "body": {
+        "account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "addresses": [
+          {
+            "city": "San Francisco",
+            "contact_name": "Elon Musk",
+            "country": "US",
+            "county": "Santa Clara",
+            "email": "elon@musk.com",
+            "fax": "122-111-1111",
+            "id": "123",
+            "latitude": "40.759211",
+            "line1": "Main street",
+            "line2": "apt #",
+            "line3": "Suite #",
+            "line4": "delivery instructions",
+            "longitude": "-73.984638",
+            "name": "HQ US",
+            "phone_number": "111-111-1111",
+            "postal_code": "94104",
+            "row_version": "1-12345",
+            "salutation": "Mr",
+            "state": "CA",
+            "street_number": "25",
+            "string": "25 Spring Street, Blackburn, VIC 3130",
+            "type": "primary",
+            "website": "https://elonmusk.com"
+          }
+        ],
+        "bank_accounts": [
+          {
+            "account_name": "SPACEX LLC",
+            "account_number": "123465",
+            "account_type": "credit_card",
+            "bank_code": "BNH",
+            "bic": "AUDSCHGGXXX",
+            "branch_identifier": "001",
+            "bsb_number": "062-001",
+            "currency": "USD",
+            "iban": "CH2989144532982975332"
+          }
+        ],
+        "company_name": "SpaceX",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "display_id": "EMP00101",
+        "display_name": "Windsurf Shop",
+        "downstream_id": "12345",
+        "emails": [
+          {
+            "email": "elon@musk.com",
+            "id": "123",
+            "type": "primary"
+          }
+        ],
+        "first_name": "Elon",
+        "id": "12345",
+        "individual": true,
+        "last_name": "Musk",
+        "middle_name": "D.",
+        "notes": "Some notes about this customer",
+        "parent": {
+          "id": "12345",
+          "name": "Windsurf Shop"
+        },
+        "phone_numbers": [
+          {
+            "area_code": "323",
+            "country_code": "1",
+            "extension": "105",
+            "id": "12345",
+            "number": "111-111-1111",
+            "type": "primary"
+          }
+        ],
+        "project": false,
+        "row_version": "1-12345",
+        "status": "active",
+        "suffix": "Jr.",
+        "tax_number": "US123945459",
+        "tax_rate": {
+          "code": "N-T",
+          "id": "123456",
+          "name": "GST on Purchases",
+          "rate": 10
+        },
+        "title": "CEO",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345",
+        "websites": [
+          {
+            "id": "12345",
+            "type": "primary",
+            "url": "http://example.com"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Customer",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/customers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Invoice Items",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/invoice-items"
+    },
+    {
+      "body": {
+        "active": true,
+        "asset_account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "code": "120-C",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+        "expense_account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "id": "123456",
+        "income_account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "inventory_date": "2020-10-30",
+        "name": "Model Y",
+        "purchase_details": {
+          "tax_inclusive": true,
+          "tax_rate": {
+            "code": "N-T",
+            "id": "123456",
+            "name": "GST on Purchases",
+            "rate": 10
+          },
+          "unit_of_measure": "pc.",
+          "unit_price": 27500.5
+        },
+        "purchased": true,
+        "quantity": 1,
+        "row_version": "1-12345",
+        "sales_details": {
+          "tax_inclusive": true,
+          "tax_rate": {
+            "code": "N-T",
+            "id": "123456",
+            "name": "GST on Purchases",
+            "rate": 10
+          },
+          "unit_of_measure": "pc.",
+          "unit_price": 27500.5
+        },
+        "sold": true,
+        "taxable": true,
+        "tracked": true,
+        "type": "inventory",
+        "unit_price": 27500.5,
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Invoice Item",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/invoice-items"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Invoice Item",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/invoice-items/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Invoice Item",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/invoice-items/{{ID}}"
+    },
+    {
+      "body": {
+        "active": true,
+        "asset_account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "code": "120-C",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+        "expense_account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "id": "123456",
+        "income_account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "inventory_date": "2020-10-30",
+        "name": "Model Y",
+        "purchase_details": {
+          "tax_inclusive": true,
+          "tax_rate": {
+            "code": "N-T",
+            "id": "123456",
+            "name": "GST on Purchases",
+            "rate": 10
+          },
+          "unit_of_measure": "pc.",
+          "unit_price": 27500.5
+        },
+        "purchased": true,
+        "quantity": 1,
+        "row_version": "1-12345",
+        "sales_details": {
+          "tax_inclusive": true,
+          "tax_rate": {
+            "code": "N-T",
+            "id": "123456",
+            "name": "GST on Purchases",
+            "rate": 10
+          },
+          "unit_of_measure": "pc.",
+          "unit_price": 27500.5
+        },
+        "sold": true,
+        "taxable": true,
+        "tracked": true,
+        "type": "inventory",
+        "unit_price": 27500.5,
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Invoice Item",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/invoice-items/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Invoices",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/invoices"
+    },
+    {
+      "body": {
+        "balance": 27500,
+        "billing_address": {
+          "city": "San Francisco",
+          "contact_name": "Elon Musk",
+          "country": "US",
+          "county": "Santa Clara",
+          "email": "elon@musk.com",
+          "fax": "122-111-1111",
+          "id": "123",
+          "latitude": "40.759211",
+          "line1": "Main street",
+          "line2": "apt #",
+          "line3": "Suite #",
+          "line4": "delivery instructions",
+          "longitude": "-73.984638",
+          "name": "HQ US",
+          "phone_number": "111-111-1111",
+          "postal_code": "94104",
+          "row_version": "1-12345",
+          "salutation": "Mr",
+          "state": "CA",
+          "street_number": "25",
+          "string": "25 Spring Street, Blackburn, VIC 3130",
+          "type": "primary",
+          "website": "https://elonmusk.com"
+        },
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "customer": {
+          "company_name": "The boring company",
+          "display_id": "CUST00101",
+          "display_name": "Windsurf Shop",
+          "id": "12345",
+          "name": "Windsurf Shop"
+        },
+        "customer_memo": "Thank you for your business and have a great day!",
+        "deposit": 0,
+        "discount_amount": 25,
+        "discount_percentage": 5.5,
+        "downstream_id": "12345",
+        "due_date": "2020-09-30",
+        "id": "12345",
+        "invoice_date": "2020-09-30",
+        "invoice_sent": true,
+        "line_items": [
+          {
+            "code": "120-C",
+            "created_at": "2020-09-30T07:43:32.000Z",
+            "created_by": "12345",
+            "department_id": "1234",
+            "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+            "discount_amount": 19.99,
+            "discount_percentage": 0.01,
+            "id": "12345",
+            "item": {
+              "code": "120-C",
+              "id": "12344",
+              "name": "Model Y"
+            },
+            "ledger_account": {
+              "code": "453",
+              "id": "123456",
+              "name": "Bank account",
+              "nominal_code": "N091"
+            },
+            "line_number": 1,
+            "location_id": "1234",
+            "quantity": 1,
+            "row_id": "12345",
+            "row_version": "1-12345",
+            "tax_amount": 27500,
+            "tax_rate": {
+              "code": "N-T",
+              "id": "123456",
+              "name": "GST on Purchases",
+              "rate": 10
+            },
+            "total_amount": 27500,
+            "type": "sales_item",
+            "unit_of_measure": "pc.",
+            "unit_price": 27500.5,
+            "updated_at": "2020-09-30T07:43:32.000Z",
+            "updated_by": "12345"
+          }
+        ],
+        "number": "OIT00546",
+        "po_number": "90000117",
+        "reference": "123456",
+        "row_version": "1-12345",
+        "shipping_address": {
+          "city": "San Francisco",
+          "contact_name": "Elon Musk",
+          "country": "US",
+          "county": "Santa Clara",
+          "email": "elon@musk.com",
+          "fax": "122-111-1111",
+          "id": "123",
+          "latitude": "40.759211",
+          "line1": "Main street",
+          "line2": "apt #",
+          "line3": "Suite #",
+          "line4": "delivery instructions",
+          "longitude": "-73.984638",
+          "name": "HQ US",
+          "phone_number": "111-111-1111",
+          "postal_code": "94104",
+          "row_version": "1-12345",
+          "salutation": "Mr",
+          "state": "CA",
+          "street_number": "25",
+          "string": "25 Spring Street, Blackburn, VIC 3130",
+          "type": "primary",
+          "website": "https://elonmusk.com"
+        },
+        "source_document_url": "https://www.invoicesolution.com/invoice/123456",
+        "status": "draft",
+        "sub_total": 27500,
+        "tax_code": "1234",
+        "tax_inclusive": true,
+        "template_id": "123456",
+        "terms": "Net 30 days",
+        "total": 27500,
+        "total_tax": 2500,
+        "type": "service",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Invoice",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/invoices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Invoice",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/invoices/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Invoice",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/invoices/{{ID}}"
+    },
+    {
+      "body": {
+        "balance": 27500,
+        "billing_address": {
+          "city": "San Francisco",
+          "contact_name": "Elon Musk",
+          "country": "US",
+          "county": "Santa Clara",
+          "email": "elon@musk.com",
+          "fax": "122-111-1111",
+          "id": "123",
+          "latitude": "40.759211",
+          "line1": "Main street",
+          "line2": "apt #",
+          "line3": "Suite #",
+          "line4": "delivery instructions",
+          "longitude": "-73.984638",
+          "name": "HQ US",
+          "phone_number": "111-111-1111",
+          "postal_code": "94104",
+          "row_version": "1-12345",
+          "salutation": "Mr",
+          "state": "CA",
+          "street_number": "25",
+          "string": "25 Spring Street, Blackburn, VIC 3130",
+          "type": "primary",
+          "website": "https://elonmusk.com"
+        },
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "customer": {
+          "company_name": "The boring company",
+          "display_id": "CUST00101",
+          "display_name": "Windsurf Shop",
+          "id": "12345",
+          "name": "Windsurf Shop"
+        },
+        "customer_memo": "Thank you for your business and have a great day!",
+        "deposit": 0,
+        "discount_amount": 25,
+        "discount_percentage": 5.5,
+        "downstream_id": "12345",
+        "due_date": "2020-09-30",
+        "id": "12345",
+        "invoice_date": "2020-09-30",
+        "invoice_sent": true,
+        "line_items": [
+          {
+            "code": "120-C",
+            "created_at": "2020-09-30T07:43:32.000Z",
+            "created_by": "12345",
+            "department_id": "1234",
+            "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+            "discount_amount": 19.99,
+            "discount_percentage": 0.01,
+            "id": "12345",
+            "item": {
+              "code": "120-C",
+              "id": "12344",
+              "name": "Model Y"
+            },
+            "ledger_account": {
+              "code": "453",
+              "id": "123456",
+              "name": "Bank account",
+              "nominal_code": "N091"
+            },
+            "line_number": 1,
+            "location_id": "1234",
+            "quantity": 1,
+            "row_id": "12345",
+            "row_version": "1-12345",
+            "tax_amount": 27500,
+            "tax_rate": {
+              "code": "N-T",
+              "id": "123456",
+              "name": "GST on Purchases",
+              "rate": 10
+            },
+            "total_amount": 27500,
+            "type": "sales_item",
+            "unit_of_measure": "pc.",
+            "unit_price": 27500.5,
+            "updated_at": "2020-09-30T07:43:32.000Z",
+            "updated_by": "12345"
+          }
+        ],
+        "number": "OIT00546",
+        "po_number": "90000117",
+        "reference": "123456",
+        "row_version": "1-12345",
+        "shipping_address": {
+          "city": "San Francisco",
+          "contact_name": "Elon Musk",
+          "country": "US",
+          "county": "Santa Clara",
+          "email": "elon@musk.com",
+          "fax": "122-111-1111",
+          "id": "123",
+          "latitude": "40.759211",
+          "line1": "Main street",
+          "line2": "apt #",
+          "line3": "Suite #",
+          "line4": "delivery instructions",
+          "longitude": "-73.984638",
+          "name": "HQ US",
+          "phone_number": "111-111-1111",
+          "postal_code": "94104",
+          "row_version": "1-12345",
+          "salutation": "Mr",
+          "state": "CA",
+          "street_number": "25",
+          "string": "25 Spring Street, Blackburn, VIC 3130",
+          "type": "primary",
+          "website": "https://elonmusk.com"
+        },
+        "source_document_url": "https://www.invoicesolution.com/invoice/123456",
+        "status": "draft",
+        "sub_total": 27500,
+        "tax_code": "1234",
+        "tax_inclusive": true,
+        "template_id": "123456",
+        "terms": "Net 30 days",
+        "total": 27500,
+        "total_tax": 2500,
+        "type": "service",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Invoice",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/invoices/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Journal Entries",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/journal-entries"
+    },
+    {
+      "body": {
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "id": "12345",
+        "journal_symbol": "IND",
+        "line_items": [
+          {
+            "department_id": "12345",
+            "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+            "id": "12345",
+            "ledger_account": {
+              "code": "453",
+              "id": "123456",
+              "name": "Bank account",
+              "nominal_code": "N091"
+            },
+            "location_id": "12345",
+            "tax_amount": 27500,
+            "tax_rate": {
+              "code": "N-T",
+              "id": "123456",
+              "name": "GST on Purchases",
+              "rate": 10
+            },
+            "total_amount": 27500,
+            "tracking_category": {
+              "id": "123456",
+              "name": "New York"
+            },
+            "type": "debit"
+          }
+        ],
+        "memo": "Thank you for your business and have a great day!",
+        "posted_at": "2020-09-30T07:43:32.000Z",
+        "row_version": "1-12345",
+        "title": "Purchase Invoice-Inventory (USD): 2019/02/01 Batch Summary Entry",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Journal Entry",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/journal-entries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Journal Entry",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/journal-entries/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Journal Entry",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/journal-entries/{{ID}}"
+    },
+    {
+      "body": {
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "id": "12345",
+        "journal_symbol": "IND",
+        "line_items": [
+          {
+            "department_id": "12345",
+            "description": "Model Y is a fully electric, mid-size SUV, with seating for up to seven, dual motor AWD and unparalleled protection.",
+            "id": "12345",
+            "ledger_account": {
+              "code": "453",
+              "id": "123456",
+              "name": "Bank account",
+              "nominal_code": "N091"
+            },
+            "location_id": "12345",
+            "tax_amount": 27500,
+            "tax_rate": {
+              "code": "N-T",
+              "id": "123456",
+              "name": "GST on Purchases",
+              "rate": 10
+            },
+            "total_amount": 27500,
+            "tracking_category": {
+              "id": "123456",
+              "name": "New York"
+            },
+            "type": "debit"
+          }
+        ],
+        "memo": "Thank you for your business and have a great day!",
+        "posted_at": "2020-09-30T07:43:32.000Z",
+        "row_version": "1-12345",
+        "title": "Purchase Invoice-Inventory (USD): 2019/02/01 Batch Summary Entry",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Journal Entry",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/journal-entries/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Ledger Accounts",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/ledger-accounts"
+    },
+    {
+      "body": {
+        "active": true,
+        "bank_account": {
+          "account_name": "SPACEX LLC",
+          "account_number": "123465",
+          "account_type": "credit_card",
+          "bank_code": "BNH",
+          "bic": "AUDSCHGGXXX",
+          "branch_identifier": "001",
+          "bsb_number": "062-001",
+          "currency": "USD",
+          "iban": "CH2989144532982975332"
+        },
+        "categories": [
+          {
+            "id": "12345",
+            "name": "Finance Charges Expense"
+          }
+        ],
+        "classification": "asset",
+        "code": "453",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "current_balance": 20000,
+        "description": "Main checking account",
+        "display_id": "1-12345",
+        "fully_qualified_name": "Asset.Bank.Checking_Account",
+        "header": true,
+        "id": "12345",
+        "last_reconciliation_date": "2020-09-30",
+        "level": 1,
+        "name": "Bank account",
+        "nominal_code": "N091",
+        "opening_balance": 75000,
+        "parent_account": {
+          "display_id": "1-1100",
+          "id": "12345",
+          "name": "Bank Accounts"
+        },
+        "row_version": "1-12345",
+        "status": "active",
+        "sub_account": false,
+        "sub_accounts": [
+          {
+            "account_sub_name": "Petty Cash",
+            "id": "12345"
+          }
+        ],
+        "sub_type": "CHECKING_ACCOUNT",
+        "tax_rate": {
+          "code": "N-T",
+          "id": "123456",
+          "name": "GST on Purchases",
+          "rate": 10
+        },
+        "tax_type": "NONE",
+        "type": "bank",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Ledger Account",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/ledger-accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Ledger Account",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/ledger-accounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Ledger Account",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/ledger-accounts/{{ID}}"
+    },
+    {
+      "body": {
+        "active": true,
+        "bank_account": {
+          "account_name": "SPACEX LLC",
+          "account_number": "123465",
+          "account_type": "credit_card",
+          "bank_code": "BNH",
+          "bic": "AUDSCHGGXXX",
+          "branch_identifier": "001",
+          "bsb_number": "062-001",
+          "currency": "USD",
+          "iban": "CH2989144532982975332"
+        },
+        "categories": [
+          {
+            "id": "12345",
+            "name": "Finance Charges Expense"
+          }
+        ],
+        "classification": "asset",
+        "code": "453",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "current_balance": 20000,
+        "description": "Main checking account",
+        "display_id": "1-12345",
+        "fully_qualified_name": "Asset.Bank.Checking_Account",
+        "header": true,
+        "id": "12345",
+        "last_reconciliation_date": "2020-09-30",
+        "level": 1,
+        "name": "Bank account",
+        "nominal_code": "N091",
+        "opening_balance": 75000,
+        "parent_account": {
+          "display_id": "1-1100",
+          "id": "12345",
+          "name": "Bank Accounts"
+        },
+        "row_version": "1-12345",
+        "status": "active",
+        "sub_account": false,
+        "sub_accounts": [
+          {
+            "account_sub_name": "Petty Cash",
+            "id": "12345"
+          }
+        ],
+        "sub_type": "CHECKING_ACCOUNT",
+        "tax_rate": {
+          "code": "N-T",
+          "id": "123456",
+          "name": "GST on Purchases",
+          "rate": 10
+        },
+        "tax_type": "NONE",
+        "type": "bank",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Ledger Account",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/ledger-accounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Payments",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/payments"
+    },
+    {
+      "body": {
+        "account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "accounts_receivable_account_id": "123456",
+        "accounts_receivable_account_type": "Account",
+        "allocations": [
+          {
+            "amount": 49.99,
+            "code": "N091",
+            "id": "123456",
+            "type": "invoice"
+          }
+        ],
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "customer": {
+          "company_name": "The boring company",
+          "display_id": "CUST00101",
+          "display_name": "Windsurf Shop",
+          "id": "12345",
+          "name": "Windsurf Shop"
+        },
+        "display_id": "123456",
+        "downstream_id": "12345",
+        "id": "123456",
+        "note": "Some notes about this payment",
+        "payment_method": "Credit Card",
+        "payment_method_id": "123456",
+        "payment_method_reference": "123456",
+        "reconciled": true,
+        "reference": "123456",
+        "row_version": "1-12345",
+        "status": "authorised",
+        "supplier": {
+          "address": {
+            "city": "San Francisco",
+            "contact_name": "Elon Musk",
+            "country": "US",
+            "county": "Santa Clara",
+            "email": "elon@musk.com",
+            "fax": "122-111-1111",
+            "id": "123",
+            "latitude": "40.759211",
+            "line1": "Main street",
+            "line2": "apt #",
+            "line3": "Suite #",
+            "line4": "delivery instructions",
+            "longitude": "-73.984638",
+            "name": "HQ US",
+            "phone_number": "111-111-1111",
+            "postal_code": "94104",
+            "row_version": "1-12345",
+            "salutation": "Mr",
+            "state": "CA",
+            "street_number": "25",
+            "string": "25 Spring Street, Blackburn, VIC 3130",
+            "type": "primary",
+            "website": "https://elonmusk.com"
+          },
+          "company_name": "The boring company",
+          "display_name": "Windsurf Shop",
+          "id": "12345"
+        },
+        "total_amount": 49.99,
+        "transaction_date": "2021-05-01T12:00:00.000Z",
+        "type": "accounts_receivable",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Payment",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/payments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Payment",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/payments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Payment",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/payments/{{ID}}"
+    },
+    {
+      "body": {
+        "account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "accounts_receivable_account_id": "123456",
+        "accounts_receivable_account_type": "Account",
+        "allocations": [
+          {
+            "amount": 49.99,
+            "code": "N091",
+            "id": "123456",
+            "type": "invoice"
+          }
+        ],
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "currency_rate": 0.69,
+        "customer": {
+          "company_name": "The boring company",
+          "display_id": "CUST00101",
+          "display_name": "Windsurf Shop",
+          "id": "12345",
+          "name": "Windsurf Shop"
+        },
+        "display_id": "123456",
+        "downstream_id": "12345",
+        "id": "123456",
+        "note": "Some notes about this payment",
+        "payment_method": "Credit Card",
+        "payment_method_id": "123456",
+        "payment_method_reference": "123456",
+        "reconciled": true,
+        "reference": "123456",
+        "row_version": "1-12345",
+        "status": "authorised",
+        "supplier": {
+          "address": {
+            "city": "San Francisco",
+            "contact_name": "Elon Musk",
+            "country": "US",
+            "county": "Santa Clara",
+            "email": "elon@musk.com",
+            "fax": "122-111-1111",
+            "id": "123",
+            "latitude": "40.759211",
+            "line1": "Main street",
+            "line2": "apt #",
+            "line3": "Suite #",
+            "line4": "delivery instructions",
+            "longitude": "-73.984638",
+            "name": "HQ US",
+            "phone_number": "111-111-1111",
+            "postal_code": "94104",
+            "row_version": "1-12345",
+            "salutation": "Mr",
+            "state": "CA",
+            "street_number": "25",
+            "string": "25 Spring Street, Blackburn, VIC 3130",
+            "type": "primary",
+            "website": "https://elonmusk.com"
+          },
+          "company_name": "The boring company",
+          "display_name": "Windsurf Shop",
+          "id": "12345"
+        },
+        "total_amount": 49.99,
+        "transaction_date": "2021-05-01T12:00:00.000Z",
+        "type": "accounts_receivable",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Payment",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/payments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Profit and Loss",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/profit-and-loss"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Suppliers",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/suppliers"
+    },
+    {
+      "body": {
+        "account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "addresses": [
+          {
+            "city": "San Francisco",
+            "contact_name": "Elon Musk",
+            "country": "US",
+            "county": "Santa Clara",
+            "email": "elon@musk.com",
+            "fax": "122-111-1111",
+            "id": "123",
+            "latitude": "40.759211",
+            "line1": "Main street",
+            "line2": "apt #",
+            "line3": "Suite #",
+            "line4": "delivery instructions",
+            "longitude": "-73.984638",
+            "name": "HQ US",
+            "phone_number": "111-111-1111",
+            "postal_code": "94104",
+            "row_version": "1-12345",
+            "salutation": "Mr",
+            "state": "CA",
+            "street_number": "25",
+            "string": "25 Spring Street, Blackburn, VIC 3130",
+            "type": "primary",
+            "website": "https://elonmusk.com"
+          }
+        ],
+        "bank_accounts": [
+          {
+            "account_name": "SPACEX LLC",
+            "account_number": "123465",
+            "account_type": "credit_card",
+            "bank_code": "BNH",
+            "bic": "AUDSCHGGXXX",
+            "branch_identifier": "001",
+            "bsb_number": "062-001",
+            "currency": "USD",
+            "iban": "CH2989144532982975332"
+          }
+        ],
+        "company_name": "SpaceX",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "display_id": "EMP00101",
+        "display_name": "Windsurf Shop",
+        "downstream_id": "12345",
+        "emails": [
+          {
+            "email": "elon@musk.com",
+            "id": "123",
+            "type": "primary"
+          }
+        ],
+        "first_name": "Elon",
+        "id": "12345",
+        "individual": true,
+        "last_name": "Musk",
+        "middle_name": "D.",
+        "notes": "Some notes about this supplier",
+        "phone_numbers": [
+          {
+            "area_code": "323",
+            "country_code": "1",
+            "extension": "105",
+            "id": "12345",
+            "number": "111-111-1111",
+            "type": "primary"
+          }
+        ],
+        "row_version": "1-12345",
+        "status": "active",
+        "suffix": "Jr.",
+        "tax_number": "US123945459",
+        "tax_rate": {
+          "code": "N-T",
+          "id": "123456",
+          "name": "GST on Purchases",
+          "rate": 10
+        },
+        "title": "CEO",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345",
+        "websites": [
+          {
+            "id": "12345",
+            "type": "primary",
+            "url": "http://example.com"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Supplier",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/suppliers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Supplier",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/suppliers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Supplier",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/suppliers/{{ID}}"
+    },
+    {
+      "body": {
+        "account": {
+          "code": "453",
+          "id": "123456",
+          "name": "Bank account",
+          "nominal_code": "N091"
+        },
+        "addresses": [
+          {
+            "city": "San Francisco",
+            "contact_name": "Elon Musk",
+            "country": "US",
+            "county": "Santa Clara",
+            "email": "elon@musk.com",
+            "fax": "122-111-1111",
+            "id": "123",
+            "latitude": "40.759211",
+            "line1": "Main street",
+            "line2": "apt #",
+            "line3": "Suite #",
+            "line4": "delivery instructions",
+            "longitude": "-73.984638",
+            "name": "HQ US",
+            "phone_number": "111-111-1111",
+            "postal_code": "94104",
+            "row_version": "1-12345",
+            "salutation": "Mr",
+            "state": "CA",
+            "street_number": "25",
+            "string": "25 Spring Street, Blackburn, VIC 3130",
+            "type": "primary",
+            "website": "https://elonmusk.com"
+          }
+        ],
+        "bank_accounts": [
+          {
+            "account_name": "SPACEX LLC",
+            "account_number": "123465",
+            "account_type": "credit_card",
+            "bank_code": "BNH",
+            "bic": "AUDSCHGGXXX",
+            "branch_identifier": "001",
+            "bsb_number": "062-001",
+            "currency": "USD",
+            "iban": "CH2989144532982975332"
+          }
+        ],
+        "company_name": "SpaceX",
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "currency": "USD",
+        "display_id": "EMP00101",
+        "display_name": "Windsurf Shop",
+        "downstream_id": "12345",
+        "emails": [
+          {
+            "email": "elon@musk.com",
+            "id": "123",
+            "type": "primary"
+          }
+        ],
+        "first_name": "Elon",
+        "id": "12345",
+        "individual": true,
+        "last_name": "Musk",
+        "middle_name": "D.",
+        "notes": "Some notes about this supplier",
+        "phone_numbers": [
+          {
+            "area_code": "323",
+            "country_code": "1",
+            "extension": "105",
+            "id": "12345",
+            "number": "111-111-1111",
+            "type": "primary"
+          }
+        ],
+        "row_version": "1-12345",
+        "status": "active",
+        "suffix": "Jr.",
+        "tax_number": "US123945459",
+        "tax_rate": {
+          "code": "N-T",
+          "id": "123456",
+          "name": "GST on Purchases",
+          "rate": 10
+        },
+        "title": "CEO",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345",
+        "websites": [
+          {
+            "id": "12345",
+            "type": "primary",
+            "url": "http://example.com"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Supplier",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/accounting/suppliers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Tax Rates",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/tax-rates"
+    },
+    {
+      "body": {
+        "code": "ABN",
+        "components": [
+          {
+            "compound": true,
+            "id": "10",
+            "name": "GST",
+            "rate": 10
+          }
+        ],
+        "created_at": "2020-09-30T07:43:32.000Z",
+        "created_by": "12345",
+        "description": "Reduced rate GST Purchases",
+        "effective_tax_rate": 10,
+        "id": "1234",
+        "name": "GST on Purchases",
+        "original_tax_rate_id": "12345",
+        "report_tax_type": "NONE",
+        "row_version": "1-12345",
+        "status": "active",
+        "tax_payable_account_id": "123456",
+        "tax_remitted_account_id": "123456",
+        "total_tax_rate": 10,
+        "type": "NONE",
+        "updated_at": "2020-09-30T07:43:32.000Z",
+        "updated_by": "12345"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ACCOUNTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Tax Rate",
+      "note": "Replace {{ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/accounting/tax-rates"
+    }
+  ]
+}

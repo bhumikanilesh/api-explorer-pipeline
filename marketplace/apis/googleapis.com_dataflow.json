@@ -1,0 +1,2340 @@
+{
+  "id": "googleapis.com_dataflow",
+  "info": {
+    "base_url": "https://dataflow.googleapis.com/",
+    "description": "Launch a template.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Dataflow API",
+    "version": "v1b3"
+  },
+  "requests": [
+    {
+      "body": {
+        "location": "",
+        "workerMessages": [
+          {
+            "labels": {},
+            "time": "",
+            "workerHealthReport": {
+              "msg": "",
+              "pods": [
+                {}
+              ],
+              "reportInterval": "",
+              "vmBrokenCode": "",
+              "vmIsBroken": false,
+              "vmIsHealthy": false,
+              "vmStartupTime": ""
+            },
+            "workerLifecycleEvent": {
+              "containerStartTime": "",
+              "event": "UNKNOWN_EVENT",
+              "metadata": {}
+            },
+            "workerMessageCode": {
+              "code": "",
+              "parameters": {}
+            },
+            "workerMetrics": {
+              "containers": {},
+              "cpuTime": [
+                {
+                  "rate": {},
+                  "timestamp": {},
+                  "totalMs": {}
+                }
+              ],
+              "memoryInfo": [
+                {
+                  "currentLimitBytes": {},
+                  "currentOoms": {},
+                  "currentRssBytes": {},
+                  "timestamp": {},
+                  "totalGbMs": {}
+                }
+              ]
+            },
+            "workerShutdownNotice": {
+              "reason": ""
+            },
+            "workerThreadScalingReport": {
+              "currentThreadCount": 0
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/WorkerMessages",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/WorkerMessages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/jobs",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs"
+    },
+    {
+      "body": {
+        "clientRequestId": "",
+        "createTime": "",
+        "createdFromSnapshotId": "",
+        "currentState": "JOB_STATE_UNKNOWN",
+        "currentStateTime": "",
+        "environment": {
+          "clusterManagerApiService": "",
+          "dataset": "",
+          "debugOptions": {
+            "enableHotKeyLogging": false
+          },
+          "experiments": [
+            ""
+          ],
+          "flexResourceSchedulingGoal": "FLEXRS_UNSPECIFIED",
+          "internalExperiments": {},
+          "sdkPipelineOptions": {},
+          "serviceAccountEmail": "",
+          "serviceKmsKeyName": "",
+          "serviceOptions": [
+            ""
+          ],
+          "shuffleMode": "SHUFFLE_MODE_UNSPECIFIED",
+          "tempStoragePrefix": "",
+          "userAgent": {},
+          "version": {},
+          "workerPools": [
+            {
+              "autoscalingSettings": {
+                "algorithm": "AUTOSCALING_ALGORITHM_UNKNOWN",
+                "maxNumWorkers": 0
+              },
+              "dataDisks": [
+                {
+                  "diskType": {},
+                  "mountPoint": {},
+                  "sizeGb": {}
+                }
+              ],
+              "defaultPackageSet": "DEFAULT_PACKAGE_SET_UNKNOWN",
+              "diskSizeGb": 0,
+              "diskSourceImage": "",
+              "diskType": "",
+              "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+              "kind": "",
+              "machineType": "",
+              "metadata": {},
+              "network": "",
+              "numThreadsPerWorker": 0,
+              "numWorkers": 0,
+              "onHostMaintenance": "",
+              "packages": [
+                {
+                  "location": {},
+                  "name": {}
+                }
+              ],
+              "poolArgs": {},
+              "sdkHarnessContainerImages": [
+                {
+                  "capabilities": {},
+                  "containerImage": {},
+                  "environmentId": {},
+                  "useSingleCorePerContainer": {}
+                }
+              ],
+              "subnetwork": "",
+              "taskrunnerSettings": {
+                "alsologtostderr": false,
+                "baseTaskDir": "",
+                "baseUrl": "",
+                "commandlinesFileName": "",
+                "continueOnException": false,
+                "dataflowApiVersion": "",
+                "harnessCommand": "",
+                "languageHint": "",
+                "logDir": "",
+                "logToSerialconsole": false,
+                "logUploadLocation": "",
+                "oauthScopes": [
+                  {}
+                ],
+                "parallelWorkerSettings": {
+                  "baseUrl": {},
+                  "reportingEnabled": {},
+                  "servicePath": {},
+                  "shuffleServicePath": {},
+                  "tempStoragePrefix": {},
+                  "workerId": {}
+                },
+                "streamingWorkerMainClass": "",
+                "taskGroup": "",
+                "taskUser": "",
+                "tempStoragePrefix": "",
+                "vmId": "",
+                "workflowFileName": ""
+              },
+              "teardownPolicy": "TEARDOWN_POLICY_UNKNOWN",
+              "workerHarnessContainerImage": "",
+              "zone": ""
+            }
+          ],
+          "workerRegion": "",
+          "workerZone": ""
+        },
+        "executionInfo": {
+          "stages": {}
+        },
+        "id": "",
+        "jobMetadata": {
+          "bigTableDetails": [
+            {
+              "instanceId": "",
+              "projectId": "",
+              "tableId": ""
+            }
+          ],
+          "bigqueryDetails": [
+            {
+              "dataset": "",
+              "projectId": "",
+              "query": "",
+              "table": ""
+            }
+          ],
+          "datastoreDetails": [
+            {
+              "namespace": "",
+              "projectId": ""
+            }
+          ],
+          "fileDetails": [
+            {
+              "filePattern": ""
+            }
+          ],
+          "pubsubDetails": [
+            {
+              "subscription": "",
+              "topic": ""
+            }
+          ],
+          "sdkVersion": {
+            "sdkSupportStatus": "UNKNOWN",
+            "version": "",
+            "versionDisplayName": ""
+          },
+          "spannerDetails": [
+            {
+              "databaseId": "",
+              "instanceId": "",
+              "projectId": ""
+            }
+          ],
+          "userDisplayProperties": {}
+        },
+        "labels": {},
+        "location": "",
+        "name": "",
+        "pipelineDescription": {
+          "displayData": [
+            {
+              "boolValue": false,
+              "durationValue": "",
+              "floatValue": 0.0,
+              "int64Value": "",
+              "javaClassValue": "",
+              "key": "",
+              "label": "",
+              "namespace": "",
+              "shortStrValue": "",
+              "strValue": "",
+              "timestampValue": "",
+              "url": ""
+            }
+          ],
+          "executionPipelineStage": [
+            {
+              "componentSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "userName": {}
+                }
+              ],
+              "componentTransform": [
+                {
+                  "name": {},
+                  "originalTransform": {},
+                  "userName": {}
+                }
+              ],
+              "id": "",
+              "inputSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "sizeBytes": {},
+                  "userName": {}
+                }
+              ],
+              "kind": "UNKNOWN_KIND",
+              "name": "",
+              "outputSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "sizeBytes": {},
+                  "userName": {}
+                }
+              ],
+              "prerequisiteStage": [
+                ""
+              ]
+            }
+          ],
+          "originalPipelineTransform": [
+            {
+              "displayData": [
+                {
+                  "boolValue": {},
+                  "durationValue": {},
+                  "floatValue": {},
+                  "int64Value": {},
+                  "javaClassValue": {},
+                  "key": {},
+                  "label": {},
+                  "namespace": {},
+                  "shortStrValue": {},
+                  "strValue": {},
+                  "timestampValue": {},
+                  "url": {}
+                }
+              ],
+              "id": "",
+              "inputCollectionName": [
+                ""
+              ],
+              "kind": "UNKNOWN_KIND",
+              "name": "",
+              "outputCollectionName": [
+                ""
+              ]
+            }
+          ],
+          "stepNamesHash": ""
+        },
+        "projectId": "",
+        "replaceJobId": "",
+        "replacedByJobId": "",
+        "requestedState": "JOB_STATE_UNKNOWN",
+        "satisfiesPzs": false,
+        "stageStates": [
+          {
+            "currentStateTime": "",
+            "executionStageName": "",
+            "executionStageState": "JOB_STATE_UNKNOWN"
+          }
+        ],
+        "startTime": "",
+        "steps": [
+          {
+            "kind": "",
+            "name": "",
+            "properties": {}
+          }
+        ],
+        "stepsLocation": "",
+        "tempFiles": [
+          ""
+        ],
+        "transformNameMapping": {},
+        "type": "JOB_TYPE_UNKNOWN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/jobs",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/jobs/{jobId}",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "clientRequestId": "",
+        "createTime": "",
+        "createdFromSnapshotId": "",
+        "currentState": "JOB_STATE_UNKNOWN",
+        "currentStateTime": "",
+        "environment": {
+          "clusterManagerApiService": "",
+          "dataset": "",
+          "debugOptions": {
+            "enableHotKeyLogging": false
+          },
+          "experiments": [
+            ""
+          ],
+          "flexResourceSchedulingGoal": "FLEXRS_UNSPECIFIED",
+          "internalExperiments": {},
+          "sdkPipelineOptions": {},
+          "serviceAccountEmail": "",
+          "serviceKmsKeyName": "",
+          "serviceOptions": [
+            ""
+          ],
+          "shuffleMode": "SHUFFLE_MODE_UNSPECIFIED",
+          "tempStoragePrefix": "",
+          "userAgent": {},
+          "version": {},
+          "workerPools": [
+            {
+              "autoscalingSettings": {
+                "algorithm": "AUTOSCALING_ALGORITHM_UNKNOWN",
+                "maxNumWorkers": 0
+              },
+              "dataDisks": [
+                {
+                  "diskType": {},
+                  "mountPoint": {},
+                  "sizeGb": {}
+                }
+              ],
+              "defaultPackageSet": "DEFAULT_PACKAGE_SET_UNKNOWN",
+              "diskSizeGb": 0,
+              "diskSourceImage": "",
+              "diskType": "",
+              "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+              "kind": "",
+              "machineType": "",
+              "metadata": {},
+              "network": "",
+              "numThreadsPerWorker": 0,
+              "numWorkers": 0,
+              "onHostMaintenance": "",
+              "packages": [
+                {
+                  "location": {},
+                  "name": {}
+                }
+              ],
+              "poolArgs": {},
+              "sdkHarnessContainerImages": [
+                {
+                  "capabilities": {},
+                  "containerImage": {},
+                  "environmentId": {},
+                  "useSingleCorePerContainer": {}
+                }
+              ],
+              "subnetwork": "",
+              "taskrunnerSettings": {
+                "alsologtostderr": false,
+                "baseTaskDir": "",
+                "baseUrl": "",
+                "commandlinesFileName": "",
+                "continueOnException": false,
+                "dataflowApiVersion": "",
+                "harnessCommand": "",
+                "languageHint": "",
+                "logDir": "",
+                "logToSerialconsole": false,
+                "logUploadLocation": "",
+                "oauthScopes": [
+                  {}
+                ],
+                "parallelWorkerSettings": {
+                  "baseUrl": {},
+                  "reportingEnabled": {},
+                  "servicePath": {},
+                  "shuffleServicePath": {},
+                  "tempStoragePrefix": {},
+                  "workerId": {}
+                },
+                "streamingWorkerMainClass": "",
+                "taskGroup": "",
+                "taskUser": "",
+                "tempStoragePrefix": "",
+                "vmId": "",
+                "workflowFileName": ""
+              },
+              "teardownPolicy": "TEARDOWN_POLICY_UNKNOWN",
+              "workerHarnessContainerImage": "",
+              "zone": ""
+            }
+          ],
+          "workerRegion": "",
+          "workerZone": ""
+        },
+        "executionInfo": {
+          "stages": {}
+        },
+        "id": "",
+        "jobMetadata": {
+          "bigTableDetails": [
+            {
+              "instanceId": "",
+              "projectId": "",
+              "tableId": ""
+            }
+          ],
+          "bigqueryDetails": [
+            {
+              "dataset": "",
+              "projectId": "",
+              "query": "",
+              "table": ""
+            }
+          ],
+          "datastoreDetails": [
+            {
+              "namespace": "",
+              "projectId": ""
+            }
+          ],
+          "fileDetails": [
+            {
+              "filePattern": ""
+            }
+          ],
+          "pubsubDetails": [
+            {
+              "subscription": "",
+              "topic": ""
+            }
+          ],
+          "sdkVersion": {
+            "sdkSupportStatus": "UNKNOWN",
+            "version": "",
+            "versionDisplayName": ""
+          },
+          "spannerDetails": [
+            {
+              "databaseId": "",
+              "instanceId": "",
+              "projectId": ""
+            }
+          ],
+          "userDisplayProperties": {}
+        },
+        "labels": {},
+        "location": "",
+        "name": "",
+        "pipelineDescription": {
+          "displayData": [
+            {
+              "boolValue": false,
+              "durationValue": "",
+              "floatValue": 0.0,
+              "int64Value": "",
+              "javaClassValue": "",
+              "key": "",
+              "label": "",
+              "namespace": "",
+              "shortStrValue": "",
+              "strValue": "",
+              "timestampValue": "",
+              "url": ""
+            }
+          ],
+          "executionPipelineStage": [
+            {
+              "componentSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "userName": {}
+                }
+              ],
+              "componentTransform": [
+                {
+                  "name": {},
+                  "originalTransform": {},
+                  "userName": {}
+                }
+              ],
+              "id": "",
+              "inputSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "sizeBytes": {},
+                  "userName": {}
+                }
+              ],
+              "kind": "UNKNOWN_KIND",
+              "name": "",
+              "outputSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "sizeBytes": {},
+                  "userName": {}
+                }
+              ],
+              "prerequisiteStage": [
+                ""
+              ]
+            }
+          ],
+          "originalPipelineTransform": [
+            {
+              "displayData": [
+                {
+                  "boolValue": {},
+                  "durationValue": {},
+                  "floatValue": {},
+                  "int64Value": {},
+                  "javaClassValue": {},
+                  "key": {},
+                  "label": {},
+                  "namespace": {},
+                  "shortStrValue": {},
+                  "strValue": {},
+                  "timestampValue": {},
+                  "url": {}
+                }
+              ],
+              "id": "",
+              "inputCollectionName": [
+                ""
+              ],
+              "kind": "UNKNOWN_KIND",
+              "name": "",
+              "outputCollectionName": [
+                ""
+              ]
+            }
+          ],
+          "stepNamesHash": ""
+        },
+        "projectId": "",
+        "replaceJobId": "",
+        "replacedByJobId": "",
+        "requestedState": "JOB_STATE_UNKNOWN",
+        "satisfiesPzs": false,
+        "stageStates": [
+          {
+            "currentStateTime": "",
+            "executionStageName": "",
+            "executionStageState": "JOB_STATE_UNKNOWN"
+          }
+        ],
+        "startTime": "",
+        "steps": [
+          {
+            "kind": "",
+            "name": "",
+            "properties": {}
+          }
+        ],
+        "stepsLocation": "",
+        "tempFiles": [
+          ""
+        ],
+        "transformNameMapping": {},
+        "type": "JOB_TYPE_UNKNOWN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /v1b3/projects/{projectId}/jobs/{jobId}",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "componentId": "",
+        "location": "",
+        "workerId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/jobs/{jobId}/debug/getConfig",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}/debug/getConfig"
+    },
+    {
+      "body": {
+        "componentId": "",
+        "data": "",
+        "dataFormat": "DATA_FORMAT_UNSPECIFIED",
+        "location": "",
+        "workerId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/jobs/{jobId}/debug/sendCapture",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}/debug/sendCapture"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/jobs/{jobId}/messages",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/jobs/{jobId}/metrics",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}/metrics"
+    },
+    {
+      "body": {
+        "currentWorkerTime": "",
+        "location": "",
+        "requestedLeaseDuration": "",
+        "unifiedWorkerRequest": {},
+        "workItemTypes": [
+          ""
+        ],
+        "workerCapabilities": [
+          ""
+        ],
+        "workerId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/jobs/{jobId}/workItems:lease",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}/workItems:lease"
+    },
+    {
+      "body": {
+        "currentWorkerTime": "",
+        "location": "",
+        "unifiedWorkerRequest": {},
+        "workItemStatuses": [
+          {
+            "completed": false,
+            "counterUpdates": [
+              {
+                "boolean": false,
+                "cumulative": false,
+                "distribution": {
+                  "count": {},
+                  "histogram": {},
+                  "max": {},
+                  "min": {},
+                  "sum": {},
+                  "sumOfSquares": {}
+                },
+                "floatingPoint": 0.0,
+                "floatingPointList": {
+                  "elements": {}
+                },
+                "floatingPointMean": {
+                  "count": {},
+                  "sum": {}
+                },
+                "integer": {
+                  "highBits": {},
+                  "lowBits": {}
+                },
+                "integerGauge": {
+                  "timestamp": {},
+                  "value": {}
+                },
+                "integerList": {
+                  "elements": {}
+                },
+                "integerMean": {
+                  "count": {},
+                  "sum": {}
+                },
+                "internal": {},
+                "nameAndKind": {
+                  "kind": {},
+                  "name": {}
+                },
+                "shortId": "",
+                "stringList": {
+                  "elements": {}
+                },
+                "structuredNameAndMetadata": {
+                  "metadata": {},
+                  "name": {}
+                }
+              }
+            ],
+            "dynamicSourceSplit": {
+              "primary": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              },
+              "residual": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              }
+            },
+            "errors": [
+              {
+                "code": 0,
+                "details": [
+                  {}
+                ],
+                "message": ""
+              }
+            ],
+            "metricUpdates": [
+              {
+                "cumulative": false,
+                "distribution": {},
+                "gauge": {},
+                "internal": {},
+                "kind": "",
+                "meanCount": {},
+                "meanSum": {},
+                "name": {
+                  "context": {},
+                  "name": {},
+                  "origin": {}
+                },
+                "scalar": {},
+                "set": {},
+                "updateTime": ""
+              }
+            ],
+            "progress": {
+              "percentComplete": 0.0,
+              "position": {
+                "byteOffset": "",
+                "concatPosition": {
+                  "index": {},
+                  "position": {}
+                },
+                "end": false,
+                "key": "",
+                "recordIndex": "",
+                "shufflePosition": ""
+              },
+              "remainingTime": ""
+            },
+            "reportIndex": "",
+            "reportedProgress": {
+              "consumedParallelism": {
+                "isInfinite": false,
+                "value": 0.0
+              },
+              "fractionConsumed": 0.0,
+              "position": {
+                "byteOffset": "",
+                "concatPosition": {
+                  "index": {},
+                  "position": {}
+                },
+                "end": false,
+                "key": "",
+                "recordIndex": "",
+                "shufflePosition": ""
+              },
+              "remainingParallelism": {
+                "isInfinite": false,
+                "value": 0.0
+              }
+            },
+            "requestedLeaseDuration": "",
+            "sourceFork": {
+              "primary": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              },
+              "primarySource": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              },
+              "residual": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              },
+              "residualSource": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              }
+            },
+            "sourceOperationResponse": {
+              "getMetadata": {
+                "metadata": {
+                  "estimatedSizeBytes": {},
+                  "infinite": {},
+                  "producesSortedKeys": {}
+                }
+              },
+              "split": {
+                "bundles": [
+                  {}
+                ],
+                "outcome": "SOURCE_SPLIT_OUTCOME_UNKNOWN",
+                "shards": [
+                  {}
+                ]
+              }
+            },
+            "stopPosition": {
+              "byteOffset": "",
+              "concatPosition": {
+                "index": 0,
+                "position": {}
+              },
+              "end": false,
+              "key": "",
+              "recordIndex": "",
+              "shufflePosition": ""
+            },
+            "totalThrottlerWaitTimeSeconds": 0.0,
+            "workItemId": ""
+          }
+        ],
+        "workerId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/jobs/{jobId}/workItems:reportStatus",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}/workItems:reportStatus"
+    },
+    {
+      "body": {
+        "description": "",
+        "location": "",
+        "snapshotSources": false,
+        "ttl": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/jobs/{jobId}:snapshot",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs/{{JOB_ID}}:snapshot"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/jobs:aggregated",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/jobs:aggregated"
+    },
+    {
+      "body": {
+        "location": "",
+        "workerMessages": [
+          {
+            "labels": {},
+            "time": "",
+            "workerHealthReport": {
+              "msg": "",
+              "pods": [
+                {}
+              ],
+              "reportInterval": "",
+              "vmBrokenCode": "",
+              "vmIsBroken": false,
+              "vmIsHealthy": false,
+              "vmStartupTime": ""
+            },
+            "workerLifecycleEvent": {
+              "containerStartTime": "",
+              "event": "UNKNOWN_EVENT",
+              "metadata": {}
+            },
+            "workerMessageCode": {
+              "code": "",
+              "parameters": {}
+            },
+            "workerMetrics": {
+              "containers": {},
+              "cpuTime": [
+                {
+                  "rate": {},
+                  "timestamp": {},
+                  "totalMs": {}
+                }
+              ],
+              "memoryInfo": [
+                {
+                  "currentLimitBytes": {},
+                  "currentOoms": {},
+                  "currentRssBytes": {},
+                  "timestamp": {},
+                  "totalGbMs": {}
+                }
+              ]
+            },
+            "workerShutdownNotice": {
+              "reason": ""
+            },
+            "workerThreadScalingReport": {
+              "currentThreadCount": 0
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/WorkerMessages",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/WorkerMessages"
+    },
+    {
+      "body": {
+        "launchParameter": {
+          "containerSpec": {
+            "defaultEnvironment": {
+              "additionalExperiments": [
+                ""
+              ],
+              "additionalUserLabels": {},
+              "autoscalingAlgorithm": "AUTOSCALING_ALGORITHM_UNKNOWN",
+              "diskSizeGb": 0,
+              "dumpHeapOnOom": false,
+              "enableLauncherVmSerialPortLogging": false,
+              "enableStreamingEngine": false,
+              "flexrsGoal": "FLEXRS_UNSPECIFIED",
+              "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+              "kmsKeyName": "",
+              "launcherMachineType": "",
+              "machineType": "",
+              "maxWorkers": 0,
+              "network": "",
+              "numWorkers": 0,
+              "saveHeapDumpsToGcsPath": "",
+              "sdkContainerImage": "",
+              "serviceAccountEmail": "",
+              "stagingLocation": "",
+              "subnetwork": "",
+              "tempLocation": "",
+              "workerRegion": "",
+              "workerZone": "",
+              "zone": ""
+            },
+            "image": "",
+            "imageRepositoryCertPath": "",
+            "imageRepositoryPasswordSecretId": "",
+            "imageRepositoryUsernameSecretId": "",
+            "metadata": {
+              "description": "",
+              "name": "",
+              "parameters": [
+                {
+                  "customMetadata": {},
+                  "groupName": {},
+                  "helpText": {},
+                  "isOptional": {},
+                  "label": {},
+                  "name": {},
+                  "paramType": {},
+                  "parentName": {},
+                  "parentTriggerValues": {},
+                  "regexes": {}
+                }
+              ]
+            },
+            "sdkInfo": {
+              "language": "UNKNOWN",
+              "version": ""
+            }
+          },
+          "containerSpecGcsPath": "",
+          "environment": {
+            "additionalExperiments": [
+              ""
+            ],
+            "additionalUserLabels": {},
+            "autoscalingAlgorithm": "AUTOSCALING_ALGORITHM_UNKNOWN",
+            "diskSizeGb": 0,
+            "dumpHeapOnOom": false,
+            "enableLauncherVmSerialPortLogging": false,
+            "enableStreamingEngine": false,
+            "flexrsGoal": "FLEXRS_UNSPECIFIED",
+            "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+            "kmsKeyName": "",
+            "launcherMachineType": "",
+            "machineType": "",
+            "maxWorkers": 0,
+            "network": "",
+            "numWorkers": 0,
+            "saveHeapDumpsToGcsPath": "",
+            "sdkContainerImage": "",
+            "serviceAccountEmail": "",
+            "stagingLocation": "",
+            "subnetwork": "",
+            "tempLocation": "",
+            "workerRegion": "",
+            "workerZone": "",
+            "zone": ""
+          },
+          "jobName": "",
+          "launchOptions": {},
+          "parameters": {},
+          "transformNameMappings": {},
+          "update": false
+        },
+        "validateOnly": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/flexTemplates:launch",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/flexTemplates:launch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/jobs",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs"
+    },
+    {
+      "body": {
+        "clientRequestId": "",
+        "createTime": "",
+        "createdFromSnapshotId": "",
+        "currentState": "JOB_STATE_UNKNOWN",
+        "currentStateTime": "",
+        "environment": {
+          "clusterManagerApiService": "",
+          "dataset": "",
+          "debugOptions": {
+            "enableHotKeyLogging": false
+          },
+          "experiments": [
+            ""
+          ],
+          "flexResourceSchedulingGoal": "FLEXRS_UNSPECIFIED",
+          "internalExperiments": {},
+          "sdkPipelineOptions": {},
+          "serviceAccountEmail": "",
+          "serviceKmsKeyName": "",
+          "serviceOptions": [
+            ""
+          ],
+          "shuffleMode": "SHUFFLE_MODE_UNSPECIFIED",
+          "tempStoragePrefix": "",
+          "userAgent": {},
+          "version": {},
+          "workerPools": [
+            {
+              "autoscalingSettings": {
+                "algorithm": "AUTOSCALING_ALGORITHM_UNKNOWN",
+                "maxNumWorkers": 0
+              },
+              "dataDisks": [
+                {
+                  "diskType": {},
+                  "mountPoint": {},
+                  "sizeGb": {}
+                }
+              ],
+              "defaultPackageSet": "DEFAULT_PACKAGE_SET_UNKNOWN",
+              "diskSizeGb": 0,
+              "diskSourceImage": "",
+              "diskType": "",
+              "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+              "kind": "",
+              "machineType": "",
+              "metadata": {},
+              "network": "",
+              "numThreadsPerWorker": 0,
+              "numWorkers": 0,
+              "onHostMaintenance": "",
+              "packages": [
+                {
+                  "location": {},
+                  "name": {}
+                }
+              ],
+              "poolArgs": {},
+              "sdkHarnessContainerImages": [
+                {
+                  "capabilities": {},
+                  "containerImage": {},
+                  "environmentId": {},
+                  "useSingleCorePerContainer": {}
+                }
+              ],
+              "subnetwork": "",
+              "taskrunnerSettings": {
+                "alsologtostderr": false,
+                "baseTaskDir": "",
+                "baseUrl": "",
+                "commandlinesFileName": "",
+                "continueOnException": false,
+                "dataflowApiVersion": "",
+                "harnessCommand": "",
+                "languageHint": "",
+                "logDir": "",
+                "logToSerialconsole": false,
+                "logUploadLocation": "",
+                "oauthScopes": [
+                  {}
+                ],
+                "parallelWorkerSettings": {
+                  "baseUrl": {},
+                  "reportingEnabled": {},
+                  "servicePath": {},
+                  "shuffleServicePath": {},
+                  "tempStoragePrefix": {},
+                  "workerId": {}
+                },
+                "streamingWorkerMainClass": "",
+                "taskGroup": "",
+                "taskUser": "",
+                "tempStoragePrefix": "",
+                "vmId": "",
+                "workflowFileName": ""
+              },
+              "teardownPolicy": "TEARDOWN_POLICY_UNKNOWN",
+              "workerHarnessContainerImage": "",
+              "zone": ""
+            }
+          ],
+          "workerRegion": "",
+          "workerZone": ""
+        },
+        "executionInfo": {
+          "stages": {}
+        },
+        "id": "",
+        "jobMetadata": {
+          "bigTableDetails": [
+            {
+              "instanceId": "",
+              "projectId": "",
+              "tableId": ""
+            }
+          ],
+          "bigqueryDetails": [
+            {
+              "dataset": "",
+              "projectId": "",
+              "query": "",
+              "table": ""
+            }
+          ],
+          "datastoreDetails": [
+            {
+              "namespace": "",
+              "projectId": ""
+            }
+          ],
+          "fileDetails": [
+            {
+              "filePattern": ""
+            }
+          ],
+          "pubsubDetails": [
+            {
+              "subscription": "",
+              "topic": ""
+            }
+          ],
+          "sdkVersion": {
+            "sdkSupportStatus": "UNKNOWN",
+            "version": "",
+            "versionDisplayName": ""
+          },
+          "spannerDetails": [
+            {
+              "databaseId": "",
+              "instanceId": "",
+              "projectId": ""
+            }
+          ],
+          "userDisplayProperties": {}
+        },
+        "labels": {},
+        "location": "",
+        "name": "",
+        "pipelineDescription": {
+          "displayData": [
+            {
+              "boolValue": false,
+              "durationValue": "",
+              "floatValue": 0.0,
+              "int64Value": "",
+              "javaClassValue": "",
+              "key": "",
+              "label": "",
+              "namespace": "",
+              "shortStrValue": "",
+              "strValue": "",
+              "timestampValue": "",
+              "url": ""
+            }
+          ],
+          "executionPipelineStage": [
+            {
+              "componentSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "userName": {}
+                }
+              ],
+              "componentTransform": [
+                {
+                  "name": {},
+                  "originalTransform": {},
+                  "userName": {}
+                }
+              ],
+              "id": "",
+              "inputSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "sizeBytes": {},
+                  "userName": {}
+                }
+              ],
+              "kind": "UNKNOWN_KIND",
+              "name": "",
+              "outputSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "sizeBytes": {},
+                  "userName": {}
+                }
+              ],
+              "prerequisiteStage": [
+                ""
+              ]
+            }
+          ],
+          "originalPipelineTransform": [
+            {
+              "displayData": [
+                {
+                  "boolValue": {},
+                  "durationValue": {},
+                  "floatValue": {},
+                  "int64Value": {},
+                  "javaClassValue": {},
+                  "key": {},
+                  "label": {},
+                  "namespace": {},
+                  "shortStrValue": {},
+                  "strValue": {},
+                  "timestampValue": {},
+                  "url": {}
+                }
+              ],
+              "id": "",
+              "inputCollectionName": [
+                ""
+              ],
+              "kind": "UNKNOWN_KIND",
+              "name": "",
+              "outputCollectionName": [
+                ""
+              ]
+            }
+          ],
+          "stepNamesHash": ""
+        },
+        "projectId": "",
+        "replaceJobId": "",
+        "replacedByJobId": "",
+        "requestedState": "JOB_STATE_UNKNOWN",
+        "satisfiesPzs": false,
+        "stageStates": [
+          {
+            "currentStateTime": "",
+            "executionStageName": "",
+            "executionStageState": "JOB_STATE_UNKNOWN"
+          }
+        ],
+        "startTime": "",
+        "steps": [
+          {
+            "kind": "",
+            "name": "",
+            "properties": {}
+          }
+        ],
+        "stepsLocation": "",
+        "tempFiles": [
+          ""
+        ],
+        "transformNameMapping": {},
+        "type": "JOB_TYPE_UNKNOWN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/jobs",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "clientRequestId": "",
+        "createTime": "",
+        "createdFromSnapshotId": "",
+        "currentState": "JOB_STATE_UNKNOWN",
+        "currentStateTime": "",
+        "environment": {
+          "clusterManagerApiService": "",
+          "dataset": "",
+          "debugOptions": {
+            "enableHotKeyLogging": false
+          },
+          "experiments": [
+            ""
+          ],
+          "flexResourceSchedulingGoal": "FLEXRS_UNSPECIFIED",
+          "internalExperiments": {},
+          "sdkPipelineOptions": {},
+          "serviceAccountEmail": "",
+          "serviceKmsKeyName": "",
+          "serviceOptions": [
+            ""
+          ],
+          "shuffleMode": "SHUFFLE_MODE_UNSPECIFIED",
+          "tempStoragePrefix": "",
+          "userAgent": {},
+          "version": {},
+          "workerPools": [
+            {
+              "autoscalingSettings": {
+                "algorithm": "AUTOSCALING_ALGORITHM_UNKNOWN",
+                "maxNumWorkers": 0
+              },
+              "dataDisks": [
+                {
+                  "diskType": {},
+                  "mountPoint": {},
+                  "sizeGb": {}
+                }
+              ],
+              "defaultPackageSet": "DEFAULT_PACKAGE_SET_UNKNOWN",
+              "diskSizeGb": 0,
+              "diskSourceImage": "",
+              "diskType": "",
+              "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+              "kind": "",
+              "machineType": "",
+              "metadata": {},
+              "network": "",
+              "numThreadsPerWorker": 0,
+              "numWorkers": 0,
+              "onHostMaintenance": "",
+              "packages": [
+                {
+                  "location": {},
+                  "name": {}
+                }
+              ],
+              "poolArgs": {},
+              "sdkHarnessContainerImages": [
+                {
+                  "capabilities": {},
+                  "containerImage": {},
+                  "environmentId": {},
+                  "useSingleCorePerContainer": {}
+                }
+              ],
+              "subnetwork": "",
+              "taskrunnerSettings": {
+                "alsologtostderr": false,
+                "baseTaskDir": "",
+                "baseUrl": "",
+                "commandlinesFileName": "",
+                "continueOnException": false,
+                "dataflowApiVersion": "",
+                "harnessCommand": "",
+                "languageHint": "",
+                "logDir": "",
+                "logToSerialconsole": false,
+                "logUploadLocation": "",
+                "oauthScopes": [
+                  {}
+                ],
+                "parallelWorkerSettings": {
+                  "baseUrl": {},
+                  "reportingEnabled": {},
+                  "servicePath": {},
+                  "shuffleServicePath": {},
+                  "tempStoragePrefix": {},
+                  "workerId": {}
+                },
+                "streamingWorkerMainClass": "",
+                "taskGroup": "",
+                "taskUser": "",
+                "tempStoragePrefix": "",
+                "vmId": "",
+                "workflowFileName": ""
+              },
+              "teardownPolicy": "TEARDOWN_POLICY_UNKNOWN",
+              "workerHarnessContainerImage": "",
+              "zone": ""
+            }
+          ],
+          "workerRegion": "",
+          "workerZone": ""
+        },
+        "executionInfo": {
+          "stages": {}
+        },
+        "id": "",
+        "jobMetadata": {
+          "bigTableDetails": [
+            {
+              "instanceId": "",
+              "projectId": "",
+              "tableId": ""
+            }
+          ],
+          "bigqueryDetails": [
+            {
+              "dataset": "",
+              "projectId": "",
+              "query": "",
+              "table": ""
+            }
+          ],
+          "datastoreDetails": [
+            {
+              "namespace": "",
+              "projectId": ""
+            }
+          ],
+          "fileDetails": [
+            {
+              "filePattern": ""
+            }
+          ],
+          "pubsubDetails": [
+            {
+              "subscription": "",
+              "topic": ""
+            }
+          ],
+          "sdkVersion": {
+            "sdkSupportStatus": "UNKNOWN",
+            "version": "",
+            "versionDisplayName": ""
+          },
+          "spannerDetails": [
+            {
+              "databaseId": "",
+              "instanceId": "",
+              "projectId": ""
+            }
+          ],
+          "userDisplayProperties": {}
+        },
+        "labels": {},
+        "location": "",
+        "name": "",
+        "pipelineDescription": {
+          "displayData": [
+            {
+              "boolValue": false,
+              "durationValue": "",
+              "floatValue": 0.0,
+              "int64Value": "",
+              "javaClassValue": "",
+              "key": "",
+              "label": "",
+              "namespace": "",
+              "shortStrValue": "",
+              "strValue": "",
+              "timestampValue": "",
+              "url": ""
+            }
+          ],
+          "executionPipelineStage": [
+            {
+              "componentSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "userName": {}
+                }
+              ],
+              "componentTransform": [
+                {
+                  "name": {},
+                  "originalTransform": {},
+                  "userName": {}
+                }
+              ],
+              "id": "",
+              "inputSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "sizeBytes": {},
+                  "userName": {}
+                }
+              ],
+              "kind": "UNKNOWN_KIND",
+              "name": "",
+              "outputSource": [
+                {
+                  "name": {},
+                  "originalTransformOrCollection": {},
+                  "sizeBytes": {},
+                  "userName": {}
+                }
+              ],
+              "prerequisiteStage": [
+                ""
+              ]
+            }
+          ],
+          "originalPipelineTransform": [
+            {
+              "displayData": [
+                {
+                  "boolValue": {},
+                  "durationValue": {},
+                  "floatValue": {},
+                  "int64Value": {},
+                  "javaClassValue": {},
+                  "key": {},
+                  "label": {},
+                  "namespace": {},
+                  "shortStrValue": {},
+                  "strValue": {},
+                  "timestampValue": {},
+                  "url": {}
+                }
+              ],
+              "id": "",
+              "inputCollectionName": [
+                ""
+              ],
+              "kind": "UNKNOWN_KIND",
+              "name": "",
+              "outputCollectionName": [
+                ""
+              ]
+            }
+          ],
+          "stepNamesHash": ""
+        },
+        "projectId": "",
+        "replaceJobId": "",
+        "replacedByJobId": "",
+        "requestedState": "JOB_STATE_UNKNOWN",
+        "satisfiesPzs": false,
+        "stageStates": [
+          {
+            "currentStateTime": "",
+            "executionStageName": "",
+            "executionStageState": "JOB_STATE_UNKNOWN"
+          }
+        ],
+        "startTime": "",
+        "steps": [
+          {
+            "kind": "",
+            "name": "",
+            "properties": {}
+          }
+        ],
+        "stepsLocation": "",
+        "tempFiles": [
+          ""
+        ],
+        "transformNameMapping": {},
+        "type": "JOB_TYPE_UNKNOWN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "componentId": "",
+        "location": "",
+        "workerId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/debug/getConfig",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/debug/getConfig"
+    },
+    {
+      "body": {
+        "componentId": "",
+        "data": "",
+        "dataFormat": "DATA_FORMAT_UNSPECIFIED",
+        "location": "",
+        "workerId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/debug/sendCapture",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/debug/sendCapture"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/executionDetails",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/executionDetails"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/messages",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/metrics",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/metrics"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/snapshots",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/snapshots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/stages/{stageId}/executionDetails",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/stages/{{STAGE_ID}}/executionDetails"
+    },
+    {
+      "body": {
+        "currentWorkerTime": "",
+        "location": "",
+        "requestedLeaseDuration": "",
+        "unifiedWorkerRequest": {},
+        "workItemTypes": [
+          ""
+        ],
+        "workerCapabilities": [
+          ""
+        ],
+        "workerId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/workItems:lease",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/workItems:lease"
+    },
+    {
+      "body": {
+        "currentWorkerTime": "",
+        "location": "",
+        "unifiedWorkerRequest": {},
+        "workItemStatuses": [
+          {
+            "completed": false,
+            "counterUpdates": [
+              {
+                "boolean": false,
+                "cumulative": false,
+                "distribution": {
+                  "count": {},
+                  "histogram": {},
+                  "max": {},
+                  "min": {},
+                  "sum": {},
+                  "sumOfSquares": {}
+                },
+                "floatingPoint": 0.0,
+                "floatingPointList": {
+                  "elements": {}
+                },
+                "floatingPointMean": {
+                  "count": {},
+                  "sum": {}
+                },
+                "integer": {
+                  "highBits": {},
+                  "lowBits": {}
+                },
+                "integerGauge": {
+                  "timestamp": {},
+                  "value": {}
+                },
+                "integerList": {
+                  "elements": {}
+                },
+                "integerMean": {
+                  "count": {},
+                  "sum": {}
+                },
+                "internal": {},
+                "nameAndKind": {
+                  "kind": {},
+                  "name": {}
+                },
+                "shortId": "",
+                "stringList": {
+                  "elements": {}
+                },
+                "structuredNameAndMetadata": {
+                  "metadata": {},
+                  "name": {}
+                }
+              }
+            ],
+            "dynamicSourceSplit": {
+              "primary": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              },
+              "residual": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              }
+            },
+            "errors": [
+              {
+                "code": 0,
+                "details": [
+                  {}
+                ],
+                "message": ""
+              }
+            ],
+            "metricUpdates": [
+              {
+                "cumulative": false,
+                "distribution": {},
+                "gauge": {},
+                "internal": {},
+                "kind": "",
+                "meanCount": {},
+                "meanSum": {},
+                "name": {
+                  "context": {},
+                  "name": {},
+                  "origin": {}
+                },
+                "scalar": {},
+                "set": {},
+                "updateTime": ""
+              }
+            ],
+            "progress": {
+              "percentComplete": 0.0,
+              "position": {
+                "byteOffset": "",
+                "concatPosition": {
+                  "index": {},
+                  "position": {}
+                },
+                "end": false,
+                "key": "",
+                "recordIndex": "",
+                "shufflePosition": ""
+              },
+              "remainingTime": ""
+            },
+            "reportIndex": "",
+            "reportedProgress": {
+              "consumedParallelism": {
+                "isInfinite": false,
+                "value": 0.0
+              },
+              "fractionConsumed": 0.0,
+              "position": {
+                "byteOffset": "",
+                "concatPosition": {
+                  "index": {},
+                  "position": {}
+                },
+                "end": false,
+                "key": "",
+                "recordIndex": "",
+                "shufflePosition": ""
+              },
+              "remainingParallelism": {
+                "isInfinite": false,
+                "value": 0.0
+              }
+            },
+            "requestedLeaseDuration": "",
+            "sourceFork": {
+              "primary": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              },
+              "primarySource": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              },
+              "residual": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              },
+              "residualSource": {
+                "derivationMode": "SOURCE_DERIVATION_MODE_UNKNOWN",
+                "source": {
+                  "baseSpecs": {},
+                  "codec": {},
+                  "doesNotNeedSplitting": {},
+                  "metadata": {},
+                  "spec": {}
+                }
+              }
+            },
+            "sourceOperationResponse": {
+              "getMetadata": {
+                "metadata": {
+                  "estimatedSizeBytes": {},
+                  "infinite": {},
+                  "producesSortedKeys": {}
+                }
+              },
+              "split": {
+                "bundles": [
+                  {}
+                ],
+                "outcome": "SOURCE_SPLIT_OUTCOME_UNKNOWN",
+                "shards": [
+                  {}
+                ]
+              }
+            },
+            "stopPosition": {
+              "byteOffset": "",
+              "concatPosition": {
+                "index": 0,
+                "position": {}
+              },
+              "end": false,
+              "key": "",
+              "recordIndex": "",
+              "shufflePosition": ""
+            },
+            "totalThrottlerWaitTimeSeconds": 0.0,
+            "workItemId": ""
+          }
+        ],
+        "workerId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}/workItems:reportStatus",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}/workItems:reportStatus"
+    },
+    {
+      "body": {
+        "description": "",
+        "location": "",
+        "snapshotSources": false,
+        "ttl": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/jobs/{jobId}:snapshot",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/jobs/{{JOB_ID}}:snapshot"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/snapshots",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/snapshots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1b3/projects/{projectId}/locations/{location}/snapshots/{snapshotId}",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/snapshots/{{SNAPSHOT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/snapshots/{snapshotId}",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/snapshots/{{SNAPSHOT_ID}}"
+    },
+    {
+      "body": {
+        "environment": {
+          "additionalExperiments": [
+            ""
+          ],
+          "additionalUserLabels": {},
+          "bypassTempDirValidation": false,
+          "enableStreamingEngine": false,
+          "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+          "kmsKeyName": "",
+          "machineType": "",
+          "maxWorkers": 0,
+          "network": "",
+          "numWorkers": 0,
+          "serviceAccountEmail": "",
+          "subnetwork": "",
+          "tempLocation": "",
+          "workerRegion": "",
+          "workerZone": "",
+          "zone": ""
+        },
+        "gcsPath": "",
+        "jobName": "",
+        "location": "",
+        "parameters": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/templates",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/templates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/locations/{location}/templates:get",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/templates:get"
+    },
+    {
+      "body": {
+        "environment": {
+          "additionalExperiments": [
+            ""
+          ],
+          "additionalUserLabels": {},
+          "bypassTempDirValidation": false,
+          "enableStreamingEngine": false,
+          "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+          "kmsKeyName": "",
+          "machineType": "",
+          "maxWorkers": 0,
+          "network": "",
+          "numWorkers": 0,
+          "serviceAccountEmail": "",
+          "subnetwork": "",
+          "tempLocation": "",
+          "workerRegion": "",
+          "workerZone": "",
+          "zone": ""
+        },
+        "jobName": "",
+        "parameters": {},
+        "transformNameMapping": {},
+        "update": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/locations/{location}/templates:launch",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/locations/{{LOCATION}}/templates:launch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1b3/projects/{projectId}/snapshots",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/snapshots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/snapshots",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/snapshots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/snapshots/{snapshotId}",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/snapshots/{{SNAPSHOT_ID}}"
+    },
+    {
+      "body": {
+        "environment": {
+          "additionalExperiments": [
+            ""
+          ],
+          "additionalUserLabels": {},
+          "bypassTempDirValidation": false,
+          "enableStreamingEngine": false,
+          "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+          "kmsKeyName": "",
+          "machineType": "",
+          "maxWorkers": 0,
+          "network": "",
+          "numWorkers": 0,
+          "serviceAccountEmail": "",
+          "subnetwork": "",
+          "tempLocation": "",
+          "workerRegion": "",
+          "workerZone": "",
+          "zone": ""
+        },
+        "gcsPath": "",
+        "jobName": "",
+        "location": "",
+        "parameters": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/templates",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/templates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1b3/projects/{projectId}/templates:get",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/templates:get"
+    },
+    {
+      "body": {
+        "environment": {
+          "additionalExperiments": [
+            ""
+          ],
+          "additionalUserLabels": {},
+          "bypassTempDirValidation": false,
+          "enableStreamingEngine": false,
+          "ipConfiguration": "WORKER_IP_UNSPECIFIED",
+          "kmsKeyName": "",
+          "machineType": "",
+          "maxWorkers": 0,
+          "network": "",
+          "numWorkers": 0,
+          "serviceAccountEmail": "",
+          "subnetwork": "",
+          "tempLocation": "",
+          "workerRegion": "",
+          "workerZone": "",
+          "zone": ""
+        },
+        "jobName": "",
+        "parameters": {},
+        "transformNameMapping": {},
+        "update": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFLOW_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1b3/projects/{projectId}/templates:launch",
+      "note": "Replace {{DATAFLOW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dataflow.googleapis.com//v1b3/projects/{{PROJECT_ID}}/templates:launch"
+    }
+  ]
+}

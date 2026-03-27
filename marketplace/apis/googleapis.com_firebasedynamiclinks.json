@@ -1,0 +1,199 @@
+{
+  "id": "googleapis.com_firebasedynamiclinks",
+  "info": {
+    "base_url": "https://firebasedynamiclinks.googleapis.com/",
+    "description": "Fetches analytics stats of a short Dynamic Link for a given duration. Metrics include number of clicks, redirects, installs, app first opens, and app reopens.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Firebase Dynamic Links API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "appInstallationTime": "",
+        "bundleId": "",
+        "device": {
+          "deviceModelName": "",
+          "languageCode": "",
+          "languageCodeFromWebview": "",
+          "languageCodeRaw": "",
+          "screenResolutionHeight": "",
+          "screenResolutionWidth": "",
+          "timezone": ""
+        },
+        "iosVersion": "",
+        "retrievalMethod": "UNKNOWN_PAYLOAD_RETRIEVAL_METHOD",
+        "sdkVersion": "",
+        "uniqueMatchLinkToCheck": "",
+        "visualStyle": "UNKNOWN_VISUAL_STYLE"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIREBASE_DYNAMIC_LINKS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/installAttribution",
+      "note": "Replace {{FIREBASE_DYNAMIC_LINKS_API_KEY}} with your API key",
+      "url": "https://firebasedynamiclinks.googleapis.com//v1/installAttribution"
+    },
+    {
+      "body": {
+        "dynamicLinkInfo": {
+          "analyticsInfo": {
+            "googlePlayAnalytics": {
+              "gclid": "",
+              "utmCampaign": "",
+              "utmContent": "",
+              "utmMedium": "",
+              "utmSource": "",
+              "utmTerm": ""
+            },
+            "itunesConnectAnalytics": {
+              "at": "",
+              "ct": "",
+              "mt": "",
+              "pt": ""
+            }
+          },
+          "androidInfo": {
+            "androidFallbackLink": "",
+            "androidLink": "",
+            "androidMinPackageVersionCode": "",
+            "androidPackageName": ""
+          },
+          "desktopInfo": {
+            "desktopFallbackLink": ""
+          },
+          "domainUriPrefix": "",
+          "dynamicLinkDomain": "",
+          "iosInfo": {
+            "iosAppStoreId": "",
+            "iosBundleId": "",
+            "iosCustomScheme": "",
+            "iosFallbackLink": "",
+            "iosIpadBundleId": "",
+            "iosIpadFallbackLink": "",
+            "iosMinimumVersion": ""
+          },
+          "link": "",
+          "navigationInfo": {
+            "enableForcedRedirect": false
+          },
+          "socialMetaTagInfo": {
+            "socialDescription": "",
+            "socialImageLink": "",
+            "socialTitle": ""
+          }
+        },
+        "longDynamicLink": "",
+        "name": "",
+        "sdkVersion": "",
+        "suffix": {
+          "customSuffix": "",
+          "option": "OPTION_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIREBASE_DYNAMIC_LINKS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/managedShortLinks:create",
+      "note": "Replace {{FIREBASE_DYNAMIC_LINKS_API_KEY}} with your API key",
+      "url": "https://firebasedynamiclinks.googleapis.com//v1/managedShortLinks:create"
+    },
+    {
+      "body": {
+        "bundleId": "",
+        "requestedLink": "",
+        "sdkVersion": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIREBASE_DYNAMIC_LINKS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/reopenAttribution",
+      "note": "Replace {{FIREBASE_DYNAMIC_LINKS_API_KEY}} with your API key",
+      "url": "https://firebasedynamiclinks.googleapis.com//v1/reopenAttribution"
+    },
+    {
+      "body": {
+        "dynamicLinkInfo": {
+          "analyticsInfo": {
+            "googlePlayAnalytics": {
+              "gclid": "",
+              "utmCampaign": "",
+              "utmContent": "",
+              "utmMedium": "",
+              "utmSource": "",
+              "utmTerm": ""
+            },
+            "itunesConnectAnalytics": {
+              "at": "",
+              "ct": "",
+              "mt": "",
+              "pt": ""
+            }
+          },
+          "androidInfo": {
+            "androidFallbackLink": "",
+            "androidLink": "",
+            "androidMinPackageVersionCode": "",
+            "androidPackageName": ""
+          },
+          "desktopInfo": {
+            "desktopFallbackLink": ""
+          },
+          "domainUriPrefix": "",
+          "dynamicLinkDomain": "",
+          "iosInfo": {
+            "iosAppStoreId": "",
+            "iosBundleId": "",
+            "iosCustomScheme": "",
+            "iosFallbackLink": "",
+            "iosIpadBundleId": "",
+            "iosIpadFallbackLink": "",
+            "iosMinimumVersion": ""
+          },
+          "link": "",
+          "navigationInfo": {
+            "enableForcedRedirect": false
+          },
+          "socialMetaTagInfo": {
+            "socialDescription": "",
+            "socialImageLink": "",
+            "socialTitle": ""
+          }
+        },
+        "longDynamicLink": "",
+        "sdkVersion": "",
+        "suffix": {
+          "customSuffix": "",
+          "option": "OPTION_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIREBASE_DYNAMIC_LINKS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/shortLinks",
+      "note": "Replace {{FIREBASE_DYNAMIC_LINKS_API_KEY}} with your API key",
+      "url": "https://firebasedynamiclinks.googleapis.com//v1/shortLinks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIREBASE_DYNAMIC_LINKS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{dynamicLink}/linkStats",
+      "note": "Replace {{FIREBASE_DYNAMIC_LINKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://firebasedynamiclinks.googleapis.com//v1/{{DYNAMIC_LINK}}/linkStats"
+    }
+  ]
+}

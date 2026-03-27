@@ -1,0 +1,573 @@
+{
+  "id": "googleapis.com_cloudkms",
+  "info": {
+    "base_url": "https://cloudkms.googleapis.com/",
+    "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Cloud Key Management Service (KMS) API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "lengthBytes": 0,
+        "protectionLevel": "PROTECTION_LEVEL_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{location}:generateRandomBytes",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{LOCATION}}:generateRandomBytes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "algorithm": "CRYPTO_KEY_VERSION_ALGORITHM_UNSPECIFIED",
+        "attestation": {
+          "certChains": {
+            "caviumCerts": [
+              ""
+            ],
+            "googleCardCerts": [
+              ""
+            ],
+            "googlePartitionCerts": [
+              ""
+            ]
+          },
+          "content": "",
+          "format": "ATTESTATION_FORMAT_UNSPECIFIED"
+        },
+        "createTime": "",
+        "destroyEventTime": "",
+        "destroyTime": "",
+        "externalDestructionFailureReason": "",
+        "externalProtectionLevelOptions": {
+          "ekmConnectionKeyPath": "",
+          "externalKeyUri": ""
+        },
+        "generateTime": "",
+        "generationFailureReason": "",
+        "importFailureReason": "",
+        "importJob": "",
+        "importTime": "",
+        "name": "",
+        "protectionLevel": "PROTECTION_LEVEL_UNSPECIFIED",
+        "reimportEligible": false,
+        "state": "CRYPTO_KEY_VERSION_STATE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/{name}",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}/locations",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}/publicKey",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}/publicKey"
+    },
+    {
+      "body": {
+        "ciphertext": "",
+        "ciphertextCrc32c": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:asymmetricDecrypt",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:asymmetricDecrypt"
+    },
+    {
+      "body": {
+        "data": "",
+        "dataCrc32c": "",
+        "digest": {
+          "sha256": "",
+          "sha384": "",
+          "sha512": ""
+        },
+        "digestCrc32c": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:asymmetricSign",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:asymmetricSign"
+    },
+    {
+      "body": {
+        "additionalAuthenticatedData": "",
+        "additionalAuthenticatedDataCrc32c": "",
+        "ciphertext": "",
+        "ciphertextCrc32c": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:decrypt",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:decrypt"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:destroy",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:destroy"
+    },
+    {
+      "body": {
+        "additionalAuthenticatedData": "",
+        "additionalAuthenticatedDataCrc32c": "",
+        "plaintext": "",
+        "plaintextCrc32c": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:encrypt",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:encrypt"
+    },
+    {
+      "body": {
+        "data": "",
+        "dataCrc32c": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:macSign",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:macSign"
+    },
+    {
+      "body": {
+        "data": "",
+        "dataCrc32c": "",
+        "mac": "",
+        "macCrc32c": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:macVerify",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:macVerify"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:restore",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:restore"
+    },
+    {
+      "body": {
+        "cryptoKeyVersionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:updatePrimaryVersion",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:updatePrimaryVersion"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}:verifyConnectivity",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{NAME}}:verifyConnectivity"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/cryptoKeyVersions",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/cryptoKeyVersions"
+    },
+    {
+      "body": {
+        "algorithm": "CRYPTO_KEY_VERSION_ALGORITHM_UNSPECIFIED",
+        "attestation": {
+          "certChains": {
+            "caviumCerts": [
+              ""
+            ],
+            "googleCardCerts": [
+              ""
+            ],
+            "googlePartitionCerts": [
+              ""
+            ]
+          },
+          "content": "",
+          "format": "ATTESTATION_FORMAT_UNSPECIFIED"
+        },
+        "createTime": "",
+        "destroyEventTime": "",
+        "destroyTime": "",
+        "externalDestructionFailureReason": "",
+        "externalProtectionLevelOptions": {
+          "ekmConnectionKeyPath": "",
+          "externalKeyUri": ""
+        },
+        "generateTime": "",
+        "generationFailureReason": "",
+        "importFailureReason": "",
+        "importJob": "",
+        "importTime": "",
+        "name": "",
+        "protectionLevel": "PROTECTION_LEVEL_UNSPECIFIED",
+        "reimportEligible": false,
+        "state": "CRYPTO_KEY_VERSION_STATE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/cryptoKeyVersions",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/cryptoKeyVersions"
+    },
+    {
+      "body": {
+        "algorithm": "CRYPTO_KEY_VERSION_ALGORITHM_UNSPECIFIED",
+        "cryptoKeyVersion": "",
+        "importJob": "",
+        "rsaAesWrappedKey": "",
+        "wrappedKey": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/cryptoKeyVersions:import",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/cryptoKeyVersions:import"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/cryptoKeys",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/cryptoKeys"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "cryptoKeyBackend": "",
+        "destroyScheduledDuration": "",
+        "importOnly": false,
+        "labels": {},
+        "name": "",
+        "nextRotationTime": "",
+        "primary": {
+          "algorithm": "CRYPTO_KEY_VERSION_ALGORITHM_UNSPECIFIED",
+          "attestation": {
+            "certChains": {
+              "caviumCerts": [
+                ""
+              ],
+              "googleCardCerts": [
+                ""
+              ],
+              "googlePartitionCerts": [
+                ""
+              ]
+            },
+            "content": "",
+            "format": "ATTESTATION_FORMAT_UNSPECIFIED"
+          },
+          "createTime": "",
+          "destroyEventTime": "",
+          "destroyTime": "",
+          "externalDestructionFailureReason": "",
+          "externalProtectionLevelOptions": {
+            "ekmConnectionKeyPath": "",
+            "externalKeyUri": ""
+          },
+          "generateTime": "",
+          "generationFailureReason": "",
+          "importFailureReason": "",
+          "importJob": "",
+          "importTime": "",
+          "name": "",
+          "protectionLevel": "PROTECTION_LEVEL_UNSPECIFIED",
+          "reimportEligible": false,
+          "state": "CRYPTO_KEY_VERSION_STATE_UNSPECIFIED"
+        },
+        "purpose": "CRYPTO_KEY_PURPOSE_UNSPECIFIED",
+        "rotationPeriod": "",
+        "versionTemplate": {
+          "algorithm": "CRYPTO_KEY_VERSION_ALGORITHM_UNSPECIFIED",
+          "protectionLevel": "PROTECTION_LEVEL_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/cryptoKeys",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/cryptoKeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/ekmConnections",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/ekmConnections"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "cryptoSpacePath": "",
+        "etag": "",
+        "keyManagementMode": "KEY_MANAGEMENT_MODE_UNSPECIFIED",
+        "name": "",
+        "serviceResolvers": [
+          {
+            "endpointFilter": "",
+            "hostname": "",
+            "serverCertificates": [
+              {
+                "issuer": "",
+                "notAfterTime": "",
+                "notBeforeTime": "",
+                "parsed": false,
+                "rawDer": "",
+                "serialNumber": "",
+                "sha256Fingerprint": "",
+                "subject": "",
+                "subjectAlternativeDnsNames": [
+                  {}
+                ]
+              }
+            ],
+            "serviceDirectoryService": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/ekmConnections",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/ekmConnections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/importJobs",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/importJobs"
+    },
+    {
+      "body": {
+        "attestation": {
+          "certChains": {
+            "caviumCerts": [
+              ""
+            ],
+            "googleCardCerts": [
+              ""
+            ],
+            "googlePartitionCerts": [
+              ""
+            ]
+          },
+          "content": "",
+          "format": "ATTESTATION_FORMAT_UNSPECIFIED"
+        },
+        "createTime": "",
+        "expireEventTime": "",
+        "expireTime": "",
+        "generateTime": "",
+        "importMethod": "IMPORT_METHOD_UNSPECIFIED",
+        "name": "",
+        "protectionLevel": "PROTECTION_LEVEL_UNSPECIFIED",
+        "publicKey": {
+          "pem": ""
+        },
+        "state": "IMPORT_JOB_STATE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/importJobs",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/importJobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/keyRings",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/keyRings"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/keyRings",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{PARENT}}/keyRings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{resource}:getIamPolicy",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{RESOURCE}}:getIamPolicy"
+    },
+    {
+      "body": {
+        "policy": {
+          "auditConfigs": [
+            {
+              "auditLogConfigs": [
+                {
+                  "exemptedMembers": {},
+                  "logType": {}
+                }
+              ],
+              "service": ""
+            }
+          ],
+          "bindings": [
+            {
+              "condition": {
+                "description": "",
+                "expression": "",
+                "location": "",
+                "title": ""
+              },
+              "members": [
+                ""
+              ],
+              "role": ""
+            }
+          ],
+          "etag": "",
+          "version": 0
+        },
+        "updateMask": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{resource}:setIamPolicy",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{RESOURCE}}:setIamPolicy"
+    },
+    {
+      "body": {
+        "permissions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{resource}:testIamPermissions",
+      "note": "Replace {{CLOUD_KEY_MANAGEMENT_SERVICE_KMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudkms.googleapis.com//v1/{{RESOURCE}}:testIamPermissions"
+    }
+  ]
+}

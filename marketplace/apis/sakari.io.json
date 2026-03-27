@@ -1,0 +1,368 @@
+{
+  "id": "sakari.io",
+  "info": {
+    "base_url": "https://api.sakari.io",
+    "description": "Sakari provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Sakari",
+    "version": "1.0.1"
+  },
+  "requests": [
+    {
+      "body": {
+        "client_id": "00000000-0000-0000-0000-00000000000",
+        "client_secret": "00000000-0000-0000-0000-00000000000",
+        "grant_type": "client_credentials"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get token for accessing APIs",
+      "url": "https://api.sakari.io/oauth2/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch campaigns",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/campaigns"
+    },
+    {
+      "body": {
+        "filters": {
+          "attributes": [
+            ""
+          ],
+          "contacts": [
+            ""
+          ],
+          "tags": [
+            ""
+          ]
+        },
+        "template": "",
+        "trigger": {
+          "code": "M"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create campaign",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/campaigns"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a campaign",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/campaigns/{{CAMPAIGN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch campaign by ID",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/campaigns/{{CAMPAIGN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Updates a campaign",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/campaigns/{{CAMPAIGN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch contacts",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/contacts"
+    },
+    {
+      "body": {
+        "attributes": {},
+        "email": "chris@sakari.io",
+        "firstName": "Chris",
+        "id": "",
+        "lastName": "Bloggs",
+        "mobile": {
+          "country": "",
+          "number": "123-456-7890"
+        },
+        "tags": [
+          {
+            "tag": "",
+            "visible": false
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create contact",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/contacts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a contact",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/contacts/{{CONTACT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch contact by ID",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/contacts/{{CONTACT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Updates a contact",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/contacts/{{CONTACT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch conversations",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/conversations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch conversation by ID",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/conversations/{{CONVERSATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Closes a conversation",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/conversations/{{CONVERSATION_ID}}/close"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch messages",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/messages"
+    },
+    {
+      "body": {
+        "contacts": [
+          {
+            "attributes": {},
+            "email": "chris@sakari.io",
+            "firstName": "Chris",
+            "id": "",
+            "lastName": "Bloggs",
+            "mobile": {
+              "country": "",
+              "number": "123-456-7890"
+            },
+            "tags": [
+              {
+                "tag": {},
+                "visible": {}
+              }
+            ]
+          }
+        ],
+        "conversationStrategy": "",
+        "conversations": [
+          ""
+        ],
+        "filters": {
+          "attributes": [
+            {}
+          ],
+          "tags": [
+            ""
+          ]
+        },
+        "media": [
+          {
+            "url": ""
+          }
+        ],
+        "phoneNumberFilter": {
+          "group": {
+            "id": ""
+          }
+        },
+        "template": "",
+        "type": "SMS"
+      },
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send Messages",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch message by id",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/messages/{{MESSAGE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch templates",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/templates"
+    },
+    {
+      "body": {
+        "name": "",
+        "template": "Hi {{{firstName}}}. Grab 20% off today only at ABC Shoes",
+        "type": "SMS"
+      },
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create template",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/templates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a template",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/templates/{{TEMPLATE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch template by ID",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/templates/{{TEMPLATE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Updates a template",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/templates/{{TEMPLATE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Fetch active webhooks",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/webhooks"
+    },
+    {
+      "body": {
+        "eventTypes": [
+          "contact-created"
+        ],
+        "url": "https://myserver.com/send/callback/here"
+      },
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Subscribe to message events",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unsubscribe to message events",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sakari.io/v1/accounts/{{ACCOUNT_ID}}/webhooks/{{URL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SAKARI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Share file - use to host a file and generate a short link to be used directly in a message or as a link to media for a MMS",
+      "note": "Replace {{SAKARI_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.sakari.io/v1/tools/sharefile"
+    }
+  ]
+}

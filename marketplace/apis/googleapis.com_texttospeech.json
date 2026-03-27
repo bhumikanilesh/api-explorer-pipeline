@@ -1,0 +1,120 @@
+{
+  "id": "googleapis.com_texttospeech",
+  "info": {
+    "base_url": "https://texttospeech.googleapis.com/",
+    "description": "Synthesizes long form text asynchronously.",
+    "source": "apis.guru",
+    "tags": [
+      "text-generation",
+      "voice"
+    ],
+    "title": "Cloud Text-to-Speech API",
+    "version": "v1beta1"
+  },
+  "requests": [
+    {
+      "body": {
+        "audioConfig": {
+          "audioEncoding": "AUDIO_ENCODING_UNSPECIFIED",
+          "effectsProfileId": [
+            ""
+          ],
+          "pitch": 0.0,
+          "sampleRateHertz": 0,
+          "speakingRate": 0.0,
+          "volumeGainDb": 0.0
+        },
+        "enableTimePointing": [
+          "TIMEPOINT_TYPE_UNSPECIFIED"
+        ],
+        "input": {
+          "ssml": "",
+          "text": ""
+        },
+        "voice": {
+          "customVoice": {
+            "model": "",
+            "reportedUsage": "REPORTED_USAGE_UNSPECIFIED"
+          },
+          "languageCode": "",
+          "name": "",
+          "ssmlGender": "SSML_VOICE_GENDER_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TEXTTOSPEECH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/text:synthesize",
+      "note": "Replace {{CLOUD_TEXTTOSPEECH_API_KEY}} with your API key",
+      "url": "https://texttospeech.googleapis.com//v1beta1/text:synthesize"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TEXTTOSPEECH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/voices",
+      "note": "Replace {{CLOUD_TEXTTOSPEECH_API_KEY}} with your API key",
+      "url": "https://texttospeech.googleapis.com//v1beta1/voices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TEXTTOSPEECH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}",
+      "note": "Replace {{CLOUD_TEXTTOSPEECH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://texttospeech.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TEXTTOSPEECH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}/operations",
+      "note": "Replace {{CLOUD_TEXTTOSPEECH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://texttospeech.googleapis.com//v1beta1/{{NAME}}/operations"
+    },
+    {
+      "body": {
+        "audioConfig": {
+          "audioEncoding": "AUDIO_ENCODING_UNSPECIFIED",
+          "effectsProfileId": [
+            ""
+          ],
+          "pitch": 0.0,
+          "sampleRateHertz": 0,
+          "speakingRate": 0.0,
+          "volumeGainDb": 0.0
+        },
+        "input": {
+          "ssml": "",
+          "text": ""
+        },
+        "outputGcsUri": "",
+        "voice": {
+          "customVoice": {
+            "model": "",
+            "reportedUsage": "REPORTED_USAGE_UNSPECIFIED"
+          },
+          "languageCode": "",
+          "name": "",
+          "ssmlGender": "SSML_VOICE_GENDER_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TEXTTOSPEECH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}:synthesizeLongAudio",
+      "note": "Replace {{CLOUD_TEXTTOSPEECH_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://texttospeech.googleapis.com//v1beta1/{{PARENT}}:synthesizeLongAudio"
+    }
+  ]
+}

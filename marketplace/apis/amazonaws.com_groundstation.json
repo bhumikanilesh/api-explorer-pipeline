@@ -1,0 +1,614 @@
+{
+  "id": "amazonaws.com_groundstation",
+  "info": {
+    "base_url": "http://groundstation.{region}.amazonaws.com",
+    "description": "For use by AWS Ground Station Agent and shouldn't be called directly.  Update the status of the agent.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Ground Station",
+    "version": "2019-05-23"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /contact/{contactId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/contact/{{CONTACT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /contact/{contactId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/contact/{{CONTACT_ID}}"
+    },
+    {
+      "body": {
+        "configData": {
+          "antennaDownlinkConfig": {
+            "spectrumConfig": {
+              "bandwidth": {},
+              "centerFrequency": {},
+              "polarization": {}
+            }
+          },
+          "antennaDownlinkDemodDecodeConfig": {
+            "decodeConfig": {
+              "unvalidatedJSON": {}
+            },
+            "demodulationConfig": {
+              "unvalidatedJSON": {}
+            },
+            "spectrumConfig": {
+              "bandwidth": {},
+              "centerFrequency": {},
+              "polarization": {}
+            }
+          },
+          "antennaUplinkConfig": {
+            "spectrumConfig": {
+              "centerFrequency": {},
+              "polarization": {}
+            },
+            "targetEirp": {
+              "units": {},
+              "value": {}
+            },
+            "transmitDisabled": {}
+          },
+          "dataflowEndpointConfig": {
+            "dataflowEndpointName": {},
+            "dataflowEndpointRegion": {}
+          },
+          "s3RecordingConfig": {
+            "bucketArn": {},
+            "prefix": {},
+            "roleArn": {}
+          },
+          "trackingConfig": {
+            "autotrack": {}
+          },
+          "uplinkEchoConfig": {
+            "antennaUplinkConfigArn": {},
+            "enabled": {}
+          }
+        },
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /config",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /config",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/config"
+    },
+    {
+      "body": {
+        "contactPostPassDurationSeconds": 0,
+        "contactPrePassDurationSeconds": 0,
+        "endpointDetails": [
+          {
+            "awsGroundStationAgentEndpoint": {
+              "agentStatus": {},
+              "auditResults": {},
+              "egressAddress": {},
+              "ingressAddress": {},
+              "name": {}
+            },
+            "endpoint": {
+              "address": {},
+              "mtu": {},
+              "name": {},
+              "status": {}
+            },
+            "healthReasons": {},
+            "healthStatus": {},
+            "securityDetails": {
+              "roleArn": {},
+              "securityGroupIds": {},
+              "subnetIds": {}
+            }
+          }
+        ],
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /dataflowEndpointGroup",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/dataflowEndpointGroup"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /dataflowEndpointGroup",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/dataflowEndpointGroup"
+    },
+    {
+      "body": {
+        "enabled": false,
+        "ephemeris": {
+          "oem": {
+            "oemData": {},
+            "s3Object": {
+              "bucket": {},
+              "key": {},
+              "version": {}
+            }
+          },
+          "tle": {
+            "s3Object": {
+              "bucket": {},
+              "key": {},
+              "version": {}
+            },
+            "tleData": {}
+          }
+        },
+        "expirationTime": "",
+        "kmsKeyArn": "",
+        "name": "",
+        "priority": 0,
+        "satelliteId": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ephemeris",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/ephemeris"
+    },
+    {
+      "body": {
+        "contactPostPassDurationSeconds": 0,
+        "contactPrePassDurationSeconds": 0,
+        "dataflowEdges": [
+          [
+            ""
+          ]
+        ],
+        "minimumViableContactDurationSeconds": 0,
+        "name": "",
+        "streamsKmsKey": {
+          "kmsAliasArn": {},
+          "kmsKeyArn": {}
+        },
+        "streamsKmsRole": "",
+        "tags": {},
+        "trackingConfigArn": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /missionprofile",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/missionprofile"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /missionprofile",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/missionprofile"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /config/{configType}/{configId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/config/{{CONFIG_TYPE}}/{{CONFIG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /config/{configType}/{configId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/config/{{CONFIG_TYPE}}/{{CONFIG_ID}}"
+    },
+    {
+      "body": {
+        "configData": {
+          "antennaDownlinkConfig": {
+            "spectrumConfig": {
+              "bandwidth": {},
+              "centerFrequency": {},
+              "polarization": {}
+            }
+          },
+          "antennaDownlinkDemodDecodeConfig": {
+            "decodeConfig": {
+              "unvalidatedJSON": {}
+            },
+            "demodulationConfig": {
+              "unvalidatedJSON": {}
+            },
+            "spectrumConfig": {
+              "bandwidth": {},
+              "centerFrequency": {},
+              "polarization": {}
+            }
+          },
+          "antennaUplinkConfig": {
+            "spectrumConfig": {
+              "centerFrequency": {},
+              "polarization": {}
+            },
+            "targetEirp": {
+              "units": {},
+              "value": {}
+            },
+            "transmitDisabled": {}
+          },
+          "dataflowEndpointConfig": {
+            "dataflowEndpointName": {},
+            "dataflowEndpointRegion": {}
+          },
+          "s3RecordingConfig": {
+            "bucketArn": {},
+            "prefix": {},
+            "roleArn": {}
+          },
+          "trackingConfig": {
+            "autotrack": {}
+          },
+          "uplinkEchoConfig": {
+            "antennaUplinkConfigArn": {},
+            "enabled": {}
+          }
+        },
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /config/{configType}/{configId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/config/{{CONFIG_TYPE}}/{{CONFIG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /dataflowEndpointGroup/{dataflowEndpointGroupId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/dataflowEndpointGroup/{{DATAFLOW_ENDPOINT_GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /dataflowEndpointGroup/{dataflowEndpointGroupId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/dataflowEndpointGroup/{{DATAFLOW_ENDPOINT_GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /ephemeris/{ephemerisId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/ephemeris/{{EPHEMERIS_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /ephemeris/{ephemerisId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/ephemeris/{{EPHEMERIS_ID}}"
+    },
+    {
+      "body": {
+        "enabled": false,
+        "name": "",
+        "priority": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /ephemeris/{ephemerisId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/ephemeris/{{EPHEMERIS_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /missionprofile/{missionProfileId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/missionprofile/{{MISSION_PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /missionprofile/{missionProfileId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/missionprofile/{{MISSION_PROFILE_ID}}"
+    },
+    {
+      "body": {
+        "contactPostPassDurationSeconds": 0,
+        "contactPrePassDurationSeconds": 0,
+        "dataflowEdges": [
+          [
+            ""
+          ]
+        ],
+        "minimumViableContactDurationSeconds": 0,
+        "name": "",
+        "streamsKmsKey": {
+          "kmsAliasArn": {},
+          "kmsKeyArn": {}
+        },
+        "streamsKmsRole": "",
+        "trackingConfigArn": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /missionprofile/{missionProfileId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/missionprofile/{{MISSION_PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /agent/{agentId}/configuration",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/agent/{{AGENT_ID}}/configuration"
+    },
+    {
+      "body": {
+        "month": 0,
+        "year": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /minute-usage",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/minute-usage"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /satellite/{satelliteId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/satellite/{{SATELLITE_ID}}"
+    },
+    {
+      "body": {
+        "endTime": "",
+        "groundStation": "",
+        "maxResults": 0,
+        "missionProfileArn": "",
+        "nextToken": "",
+        "satelliteArn": "",
+        "startTime": "",
+        "statusList": [
+          "AVAILABLE"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /contacts",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/contacts"
+    },
+    {
+      "body": {
+        "endTime": "",
+        "satelliteId": "",
+        "startTime": "",
+        "statusList": [
+          "VALIDATING"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ephemerides",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/ephemerides"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /groundstation",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/groundstation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /satellite",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/satellite"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "agentDetails": {
+          "agentCpuCores": {},
+          "agentVersion": {},
+          "componentVersions": {},
+          "instanceId": {},
+          "instanceType": {},
+          "reservedCpuCores": {}
+        },
+        "discoveryData": {
+          "capabilityArns": {},
+          "privateIpAddresses": {},
+          "publicIpAddresses": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /agent",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/agent"
+    },
+    {
+      "body": {
+        "endTime": "",
+        "groundStation": "",
+        "missionProfileArn": "",
+        "satelliteArn": "",
+        "startTime": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /contact",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/contact"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "aggregateStatus": {
+          "signatureMap": {},
+          "status": {}
+        },
+        "componentStatuses": [
+          {
+            "bytesReceived": {},
+            "bytesSent": {},
+            "capabilityArn": {},
+            "componentType": {},
+            "dataflowId": {},
+            "packetsDropped": {},
+            "status": {}
+          }
+        ],
+        "taskId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GROUND_STATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /agent/{agentId}",
+      "note": "Replace {{AWS_GROUND_STATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://groundstation.{{REGION}}.amazonaws.com/agent/{{AGENT_ID}}"
+    }
+  ]
+}

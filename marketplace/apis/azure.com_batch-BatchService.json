@@ -1,0 +1,2251 @@
+{
+  "id": "azure.com_batch-BatchService",
+  "info": {
+    "base_url": "https://azure.local",
+    "description": "You cannot enable automatic scaling on a Pool if a resize operation is in progress on the Pool. If automatic scaling of the Pool is currently disabled, you must specify a valid autoscale formula as...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "BatchService",
+    "version": "2019-08-01.10.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all of the applications available in the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/applications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets information about the specified Application.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/applications/{{APPLICATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all of the Certificates that have been added to the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/certificates"
+    },
+    {
+      "body": {
+        "certificateFormat": "pfx",
+        "data": "",
+        "password": "",
+        "thumbprint": "",
+        "thumbprintAlgorithm": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a Certificate to the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/certificates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a Certificate from the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/certificates(thumbprintAlgorithm={{THUMBPRINT_ALGORITHM}},thumbprint={{THUMBPRINT}})"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /certificates(thumbprintAlgorithm={thumbprintAlgorithm},thumbprint={thumbprint})",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/certificates(thumbprintAlgorithm={{THUMBPRINT_ALGORITHM}},thumbprint={{THUMBPRINT}})"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Cancels a failed deletion of a Certificate from the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/certificates(thumbprintAlgorithm={{THUMBPRINT_ALGORITHM}},thumbprint={{THUMBPRINT}})/canceldelete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all of the Jobs in the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/jobs"
+    },
+    {
+      "body": {
+        "commonEnvironmentSettings": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "constraints": {
+          "maxTaskRetryCount": 0,
+          "maxWallClockTime": ""
+        },
+        "displayName": "",
+        "id": "",
+        "jobManagerTask": {
+          "allowLowPriorityNode": false,
+          "applicationPackageReferences": [
+            {
+              "applicationId": "",
+              "version": ""
+            }
+          ],
+          "authenticationTokenSettings": {
+            "access": [
+              "job"
+            ]
+          },
+          "commandLine": "",
+          "constraints": {
+            "maxTaskRetryCount": 0,
+            "maxWallClockTime": "",
+            "retentionTime": ""
+          },
+          "containerSettings": {
+            "containerRunOptions": "",
+            "imageName": "",
+            "registry": {
+              "password": "",
+              "registryServer": "",
+              "username": ""
+            },
+            "workingDirectory": "taskWorkingDirectory"
+          },
+          "displayName": "",
+          "environmentSettings": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "id": "",
+          "killJobOnCompletion": false,
+          "outputFiles": [
+            {
+              "destination": {
+                "container": {
+                  "containerUrl": {},
+                  "path": {}
+                }
+              },
+              "filePattern": "",
+              "uploadOptions": {
+                "uploadCondition": "tasksuccess"
+              }
+            }
+          ],
+          "resourceFiles": [
+            {
+              "autoStorageContainerName": "",
+              "blobPrefix": "",
+              "fileMode": "",
+              "filePath": "",
+              "httpUrl": "",
+              "storageContainerUrl": ""
+            }
+          ],
+          "runExclusive": false,
+          "userIdentity": {
+            "autoUser": {
+              "elevationLevel": "nonadmin",
+              "scope": "task"
+            },
+            "username": ""
+          }
+        },
+        "jobPreparationTask": {
+          "commandLine": "",
+          "constraints": {
+            "maxTaskRetryCount": 0,
+            "maxWallClockTime": "",
+            "retentionTime": ""
+          },
+          "containerSettings": {
+            "containerRunOptions": "",
+            "imageName": "",
+            "registry": {
+              "password": "",
+              "registryServer": "",
+              "username": ""
+            },
+            "workingDirectory": "taskWorkingDirectory"
+          },
+          "environmentSettings": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "id": "",
+          "rerunOnNodeRebootAfterSuccess": false,
+          "resourceFiles": [
+            {
+              "autoStorageContainerName": "",
+              "blobPrefix": "",
+              "fileMode": "",
+              "filePath": "",
+              "httpUrl": "",
+              "storageContainerUrl": ""
+            }
+          ],
+          "userIdentity": {
+            "autoUser": {
+              "elevationLevel": "nonadmin",
+              "scope": "task"
+            },
+            "username": ""
+          },
+          "waitForSuccess": false
+        },
+        "jobReleaseTask": {
+          "commandLine": "",
+          "containerSettings": {
+            "containerRunOptions": "",
+            "imageName": "",
+            "registry": {
+              "password": "",
+              "registryServer": "",
+              "username": ""
+            },
+            "workingDirectory": "taskWorkingDirectory"
+          },
+          "environmentSettings": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "id": "",
+          "maxWallClockTime": "",
+          "resourceFiles": [
+            {
+              "autoStorageContainerName": "",
+              "blobPrefix": "",
+              "fileMode": "",
+              "filePath": "",
+              "httpUrl": "",
+              "storageContainerUrl": ""
+            }
+          ],
+          "retentionTime": "",
+          "userIdentity": {
+            "autoUser": {
+              "elevationLevel": "nonadmin",
+              "scope": "task"
+            },
+            "username": ""
+          }
+        },
+        "metadata": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "networkConfiguration": {
+          "subnetId": ""
+        },
+        "onAllTasksComplete": "noaction",
+        "onTaskFailure": "noaction",
+        "poolInfo": {
+          "autoPoolSpecification": {
+            "autoPoolIdPrefix": "",
+            "keepAlive": false,
+            "pool": {
+              "applicationLicenses": [
+                ""
+              ],
+              "applicationPackageReferences": [
+                {
+                  "applicationId": {},
+                  "version": {}
+                }
+              ],
+              "autoScaleEvaluationInterval": "",
+              "autoScaleFormula": "",
+              "certificateReferences": [
+                {
+                  "storeLocation": {},
+                  "storeName": {},
+                  "thumbprint": {},
+                  "thumbprintAlgorithm": {},
+                  "visibility": {}
+                }
+              ],
+              "cloudServiceConfiguration": {
+                "osFamily": "",
+                "osVersion": ""
+              },
+              "displayName": "",
+              "enableAutoScale": false,
+              "enableInterNodeCommunication": false,
+              "maxTasksPerNode": 0,
+              "metadata": [
+                {
+                  "name": {},
+                  "value": {}
+                }
+              ],
+              "mountConfiguration": [
+                {
+                  "azureBlobFileSystemConfiguration": {},
+                  "azureFileShareConfiguration": {},
+                  "cifsMountConfiguration": {},
+                  "nfsMountConfiguration": {}
+                }
+              ],
+              "networkConfiguration": {
+                "dynamicVNetAssignmentScope": "none",
+                "endpointConfiguration": {},
+                "publicIPs": [
+                  {}
+                ],
+                "subnetId": ""
+              },
+              "resizeTimeout": "",
+              "startTask": {
+                "commandLine": "",
+                "containerSettings": {},
+                "environmentSettings": [
+                  {}
+                ],
+                "maxTaskRetryCount": 0,
+                "resourceFiles": [
+                  {}
+                ],
+                "userIdentity": {},
+                "waitForSuccess": false
+              },
+              "targetDedicatedNodes": 0,
+              "targetLowPriorityNodes": 0,
+              "taskSchedulingPolicy": {
+                "nodeFillType": "spread"
+              },
+              "userAccounts": [
+                {
+                  "elevationLevel": {},
+                  "linuxUserConfiguration": {},
+                  "name": {},
+                  "password": {},
+                  "windowsUserConfiguration": {}
+                }
+              ],
+              "virtualMachineConfiguration": {
+                "containerConfiguration": {},
+                "dataDisks": [
+                  {}
+                ],
+                "imageReference": {},
+                "licenseType": "",
+                "nodeAgentSKUId": "",
+                "windowsConfiguration": {}
+              },
+              "vmSize": ""
+            },
+            "poolLifetimeOption": "jobschedule"
+          },
+          "poolId": ""
+        },
+        "priority": 0,
+        "usesTaskDependencies": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a Job to the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets information about the specified Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "constraints": {
+          "maxTaskRetryCount": 0,
+          "maxWallClockTime": ""
+        },
+        "metadata": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "onAllTasksComplete": "noaction",
+        "poolInfo": {
+          "autoPoolSpecification": {
+            "autoPoolIdPrefix": "",
+            "keepAlive": false,
+            "pool": {
+              "applicationLicenses": [
+                ""
+              ],
+              "applicationPackageReferences": [
+                {
+                  "applicationId": {},
+                  "version": {}
+                }
+              ],
+              "autoScaleEvaluationInterval": "",
+              "autoScaleFormula": "",
+              "certificateReferences": [
+                {
+                  "storeLocation": {},
+                  "storeName": {},
+                  "thumbprint": {},
+                  "thumbprintAlgorithm": {},
+                  "visibility": {}
+                }
+              ],
+              "cloudServiceConfiguration": {
+                "osFamily": "",
+                "osVersion": ""
+              },
+              "displayName": "",
+              "enableAutoScale": false,
+              "enableInterNodeCommunication": false,
+              "maxTasksPerNode": 0,
+              "metadata": [
+                {
+                  "name": {},
+                  "value": {}
+                }
+              ],
+              "mountConfiguration": [
+                {
+                  "azureBlobFileSystemConfiguration": {},
+                  "azureFileShareConfiguration": {},
+                  "cifsMountConfiguration": {},
+                  "nfsMountConfiguration": {}
+                }
+              ],
+              "networkConfiguration": {
+                "dynamicVNetAssignmentScope": "none",
+                "endpointConfiguration": {},
+                "publicIPs": [
+                  {}
+                ],
+                "subnetId": ""
+              },
+              "resizeTimeout": "",
+              "startTask": {
+                "commandLine": "",
+                "containerSettings": {},
+                "environmentSettings": [
+                  {}
+                ],
+                "maxTaskRetryCount": 0,
+                "resourceFiles": [
+                  {}
+                ],
+                "userIdentity": {},
+                "waitForSuccess": false
+              },
+              "targetDedicatedNodes": 0,
+              "targetLowPriorityNodes": 0,
+              "taskSchedulingPolicy": {
+                "nodeFillType": "spread"
+              },
+              "userAccounts": [
+                {
+                  "elevationLevel": {},
+                  "linuxUserConfiguration": {},
+                  "name": {},
+                  "password": {},
+                  "windowsUserConfiguration": {}
+                }
+              ],
+              "virtualMachineConfiguration": {
+                "containerConfiguration": {},
+                "dataDisks": [
+                  {}
+                ],
+                "imageReference": {},
+                "licenseType": "",
+                "nodeAgentSKUId": "",
+                "windowsConfiguration": {}
+              },
+              "vmSize": ""
+            },
+            "poolLifetimeOption": "jobschedule"
+          },
+          "poolId": ""
+        },
+        "priority": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates the properties of the specified Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "constraints": {
+          "maxTaskRetryCount": 0,
+          "maxWallClockTime": ""
+        },
+        "metadata": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "onAllTasksComplete": "noaction",
+        "poolInfo": {
+          "autoPoolSpecification": {
+            "autoPoolIdPrefix": "",
+            "keepAlive": false,
+            "pool": {
+              "applicationLicenses": [
+                ""
+              ],
+              "applicationPackageReferences": [
+                {
+                  "applicationId": {},
+                  "version": {}
+                }
+              ],
+              "autoScaleEvaluationInterval": "",
+              "autoScaleFormula": "",
+              "certificateReferences": [
+                {
+                  "storeLocation": {},
+                  "storeName": {},
+                  "thumbprint": {},
+                  "thumbprintAlgorithm": {},
+                  "visibility": {}
+                }
+              ],
+              "cloudServiceConfiguration": {
+                "osFamily": "",
+                "osVersion": ""
+              },
+              "displayName": "",
+              "enableAutoScale": false,
+              "enableInterNodeCommunication": false,
+              "maxTasksPerNode": 0,
+              "metadata": [
+                {
+                  "name": {},
+                  "value": {}
+                }
+              ],
+              "mountConfiguration": [
+                {
+                  "azureBlobFileSystemConfiguration": {},
+                  "azureFileShareConfiguration": {},
+                  "cifsMountConfiguration": {},
+                  "nfsMountConfiguration": {}
+                }
+              ],
+              "networkConfiguration": {
+                "dynamicVNetAssignmentScope": "none",
+                "endpointConfiguration": {},
+                "publicIPs": [
+                  {}
+                ],
+                "subnetId": ""
+              },
+              "resizeTimeout": "",
+              "startTask": {
+                "commandLine": "",
+                "containerSettings": {},
+                "environmentSettings": [
+                  {}
+                ],
+                "maxTaskRetryCount": 0,
+                "resourceFiles": [
+                  {}
+                ],
+                "userIdentity": {},
+                "waitForSuccess": false
+              },
+              "targetDedicatedNodes": 0,
+              "targetLowPriorityNodes": 0,
+              "taskSchedulingPolicy": {
+                "nodeFillType": "spread"
+              },
+              "userAccounts": [
+                {
+                  "elevationLevel": {},
+                  "linuxUserConfiguration": {},
+                  "name": {},
+                  "password": {},
+                  "windowsUserConfiguration": {}
+                }
+              ],
+              "virtualMachineConfiguration": {
+                "containerConfiguration": {},
+                "dataDisks": [
+                  {}
+                ],
+                "imageReference": {},
+                "licenseType": "",
+                "nodeAgentSKUId": "",
+                "windowsConfiguration": {}
+              },
+              "vmSize": ""
+            },
+            "poolLifetimeOption": "jobschedule"
+          },
+          "poolId": ""
+        },
+        "priority": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates the properties of the specified Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "value": [
+          {
+            "affinityInfo": {
+              "affinityId": ""
+            },
+            "applicationPackageReferences": [
+              {
+                "applicationId": "",
+                "version": ""
+              }
+            ],
+            "authenticationTokenSettings": {
+              "access": [
+                "job"
+              ]
+            },
+            "commandLine": "",
+            "constraints": {
+              "maxTaskRetryCount": 0,
+              "maxWallClockTime": "",
+              "retentionTime": ""
+            },
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "dependsOn": {
+              "taskIdRanges": [
+                {
+                  "end": {},
+                  "start": {}
+                }
+              ],
+              "taskIds": [
+                ""
+              ]
+            },
+            "displayName": "",
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "exitConditions": {
+              "default": {
+                "dependencyAction": "satisfy",
+                "jobAction": "none"
+              },
+              "exitCodeRanges": [
+                {
+                  "end": {},
+                  "exitOptions": {},
+                  "start": {}
+                }
+              ],
+              "exitCodes": [
+                {
+                  "code": {},
+                  "exitOptions": {}
+                }
+              ],
+              "fileUploadError": {
+                "dependencyAction": "satisfy",
+                "jobAction": "none"
+              },
+              "preProcessingError": {
+                "dependencyAction": "satisfy",
+                "jobAction": "none"
+              }
+            },
+            "id": "",
+            "multiInstanceSettings": {
+              "commonResourceFiles": [
+                {
+                  "autoStorageContainerName": {},
+                  "blobPrefix": {},
+                  "fileMode": {},
+                  "filePath": {},
+                  "httpUrl": {},
+                  "storageContainerUrl": {}
+                }
+              ],
+              "coordinationCommandLine": "",
+              "numberOfInstances": 0
+            },
+            "outputFiles": [
+              {
+                "destination": {
+                  "container": {}
+                },
+                "filePattern": "",
+                "uploadOptions": {
+                  "uploadCondition": {}
+                }
+              }
+            ],
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": "nonadmin",
+                "scope": "task"
+              },
+              "username": ""
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a collection of Tasks to the specified Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/addtaskcollection"
+    },
+    {
+      "body": {
+        "disableTasks": "requeue"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Disables the specified Job, preventing new Tasks from running.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Enables the specified Job, allowing new Tasks to run.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the execution status of the Job Preparation and Job Release Task for the specified Job across the Compute Nodes where the Job has run.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/jobpreparationandreleasetaskstatus"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the Task counts for the specified Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/taskcounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all of the Tasks that are associated with the specified Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks"
+    },
+    {
+      "body": {
+        "affinityInfo": {
+          "affinityId": ""
+        },
+        "applicationPackageReferences": [
+          {
+            "applicationId": "",
+            "version": ""
+          }
+        ],
+        "authenticationTokenSettings": {
+          "access": [
+            "job"
+          ]
+        },
+        "commandLine": "",
+        "constraints": {
+          "maxTaskRetryCount": 0,
+          "maxWallClockTime": "",
+          "retentionTime": ""
+        },
+        "containerSettings": {
+          "containerRunOptions": "",
+          "imageName": "",
+          "registry": {
+            "password": "",
+            "registryServer": "",
+            "username": ""
+          },
+          "workingDirectory": "taskWorkingDirectory"
+        },
+        "dependsOn": {
+          "taskIdRanges": [
+            {
+              "end": 0,
+              "start": 0
+            }
+          ],
+          "taskIds": [
+            ""
+          ]
+        },
+        "displayName": "",
+        "environmentSettings": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "exitConditions": {
+          "default": {
+            "dependencyAction": "satisfy",
+            "jobAction": "none"
+          },
+          "exitCodeRanges": [
+            {
+              "end": 0,
+              "exitOptions": {
+                "dependencyAction": "satisfy",
+                "jobAction": "none"
+              },
+              "start": 0
+            }
+          ],
+          "exitCodes": [
+            {
+              "code": 0,
+              "exitOptions": {
+                "dependencyAction": "satisfy",
+                "jobAction": "none"
+              }
+            }
+          ],
+          "fileUploadError": {
+            "dependencyAction": "satisfy",
+            "jobAction": "none"
+          },
+          "preProcessingError": {
+            "dependencyAction": "satisfy",
+            "jobAction": "none"
+          }
+        },
+        "id": "",
+        "multiInstanceSettings": {
+          "commonResourceFiles": [
+            {
+              "autoStorageContainerName": "",
+              "blobPrefix": "",
+              "fileMode": "",
+              "filePath": "",
+              "httpUrl": "",
+              "storageContainerUrl": ""
+            }
+          ],
+          "coordinationCommandLine": "",
+          "numberOfInstances": 0
+        },
+        "outputFiles": [
+          {
+            "destination": {
+              "container": {
+                "containerUrl": "",
+                "path": ""
+              }
+            },
+            "filePattern": "",
+            "uploadOptions": {
+              "uploadCondition": "tasksuccess"
+            }
+          }
+        ],
+        "resourceFiles": [
+          {
+            "autoStorageContainerName": "",
+            "blobPrefix": "",
+            "fileMode": "",
+            "filePath": "",
+            "httpUrl": "",
+            "storageContainerUrl": ""
+          }
+        ],
+        "userIdentity": {
+          "autoUser": {
+            "elevationLevel": "nonadmin",
+            "scope": "task"
+          },
+          "username": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a Task to the specified Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a Task from the specified Job.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets information about the specified Task.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}"
+    },
+    {
+      "body": {
+        "constraints": {
+          "maxTaskRetryCount": 0,
+          "maxWallClockTime": "",
+          "retentionTime": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /jobs/{jobId}/tasks/{taskId}",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the files in a Task's directory on its Compute Node.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}/files"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the specified Task file from the Compute Node where the Task ran.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}/files/{{FILE_PATH}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /jobs/{jobId}/tasks/{taskId}/files/{filePath}",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}/files/{{FILE_PATH}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Reactivates a Task, allowing it to run again even if its retry count has been exhausted.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}/reactivate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all of the subtasks that are associated with the specified multi-instance Task.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}/subtasksinfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Terminates the specified Task.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/tasks/{{TASK_ID}}/terminate"
+    },
+    {
+      "body": {
+        "terminateReason": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Terminates the specified Job, marking it as completed.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobs/{{JOB_ID}}/terminate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all of the Job Schedules in the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/jobschedules"
+    },
+    {
+      "body": {
+        "displayName": "",
+        "id": "",
+        "jobSpecification": {
+          "commonEnvironmentSettings": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "constraints": {
+            "maxTaskRetryCount": 0,
+            "maxWallClockTime": ""
+          },
+          "displayName": "",
+          "jobManagerTask": {
+            "allowLowPriorityNode": false,
+            "applicationPackageReferences": [
+              {
+                "applicationId": "",
+                "version": ""
+              }
+            ],
+            "authenticationTokenSettings": {
+              "access": [
+                "job"
+              ]
+            },
+            "commandLine": "",
+            "constraints": {
+              "maxTaskRetryCount": 0,
+              "maxWallClockTime": "",
+              "retentionTime": ""
+            },
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "displayName": "",
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "killJobOnCompletion": false,
+            "outputFiles": [
+              {
+                "destination": {
+                  "container": {}
+                },
+                "filePattern": "",
+                "uploadOptions": {
+                  "uploadCondition": {}
+                }
+              }
+            ],
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "runExclusive": false,
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            }
+          },
+          "jobPreparationTask": {
+            "commandLine": "",
+            "constraints": {
+              "maxTaskRetryCount": 0,
+              "maxWallClockTime": "",
+              "retentionTime": ""
+            },
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "rerunOnNodeRebootAfterSuccess": false,
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            },
+            "waitForSuccess": false
+          },
+          "jobReleaseTask": {
+            "commandLine": "",
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "maxWallClockTime": "",
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "retentionTime": "",
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            }
+          },
+          "metadata": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "networkConfiguration": {
+            "subnetId": ""
+          },
+          "onAllTasksComplete": "noaction",
+          "onTaskFailure": "noaction",
+          "poolInfo": {
+            "autoPoolSpecification": {
+              "autoPoolIdPrefix": "",
+              "keepAlive": false,
+              "pool": {
+                "applicationLicenses": [
+                  {}
+                ],
+                "applicationPackageReferences": [
+                  {}
+                ],
+                "autoScaleEvaluationInterval": "",
+                "autoScaleFormula": "",
+                "certificateReferences": [
+                  {}
+                ],
+                "cloudServiceConfiguration": {},
+                "displayName": "",
+                "enableAutoScale": false,
+                "enableInterNodeCommunication": false,
+                "maxTasksPerNode": 0,
+                "metadata": [
+                  {}
+                ],
+                "mountConfiguration": [
+                  {}
+                ],
+                "networkConfiguration": {},
+                "resizeTimeout": "",
+                "startTask": {},
+                "targetDedicatedNodes": 0,
+                "targetLowPriorityNodes": 0,
+                "taskSchedulingPolicy": {},
+                "userAccounts": [
+                  {}
+                ],
+                "virtualMachineConfiguration": {},
+                "vmSize": ""
+              },
+              "poolLifetimeOption": "jobschedule"
+            },
+            "poolId": ""
+          },
+          "priority": 0,
+          "usesTaskDependencies": false
+        },
+        "metadata": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "schedule": {
+          "doNotRunAfter": "",
+          "doNotRunUntil": "",
+          "recurrenceInterval": "",
+          "startWindow": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a Job Schedule to the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/jobschedules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a Job Schedule from the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobschedules/{{JOB_SCHEDULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /jobschedules/{jobScheduleId}",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobschedules/{{JOB_SCHEDULE_ID}}"
+    },
+    {
+      "body": {
+        "jobSpecification": {
+          "commonEnvironmentSettings": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "constraints": {
+            "maxTaskRetryCount": 0,
+            "maxWallClockTime": ""
+          },
+          "displayName": "",
+          "jobManagerTask": {
+            "allowLowPriorityNode": false,
+            "applicationPackageReferences": [
+              {
+                "applicationId": "",
+                "version": ""
+              }
+            ],
+            "authenticationTokenSettings": {
+              "access": [
+                "job"
+              ]
+            },
+            "commandLine": "",
+            "constraints": {
+              "maxTaskRetryCount": 0,
+              "maxWallClockTime": "",
+              "retentionTime": ""
+            },
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "displayName": "",
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "killJobOnCompletion": false,
+            "outputFiles": [
+              {
+                "destination": {
+                  "container": {}
+                },
+                "filePattern": "",
+                "uploadOptions": {
+                  "uploadCondition": {}
+                }
+              }
+            ],
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "runExclusive": false,
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            }
+          },
+          "jobPreparationTask": {
+            "commandLine": "",
+            "constraints": {
+              "maxTaskRetryCount": 0,
+              "maxWallClockTime": "",
+              "retentionTime": ""
+            },
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "rerunOnNodeRebootAfterSuccess": false,
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            },
+            "waitForSuccess": false
+          },
+          "jobReleaseTask": {
+            "commandLine": "",
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "maxWallClockTime": "",
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "retentionTime": "",
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            }
+          },
+          "metadata": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "networkConfiguration": {
+            "subnetId": ""
+          },
+          "onAllTasksComplete": "noaction",
+          "onTaskFailure": "noaction",
+          "poolInfo": {
+            "autoPoolSpecification": {
+              "autoPoolIdPrefix": "",
+              "keepAlive": false,
+              "pool": {
+                "applicationLicenses": [
+                  {}
+                ],
+                "applicationPackageReferences": [
+                  {}
+                ],
+                "autoScaleEvaluationInterval": "",
+                "autoScaleFormula": "",
+                "certificateReferences": [
+                  {}
+                ],
+                "cloudServiceConfiguration": {},
+                "displayName": "",
+                "enableAutoScale": false,
+                "enableInterNodeCommunication": false,
+                "maxTasksPerNode": 0,
+                "metadata": [
+                  {}
+                ],
+                "mountConfiguration": [
+                  {}
+                ],
+                "networkConfiguration": {},
+                "resizeTimeout": "",
+                "startTask": {},
+                "targetDedicatedNodes": 0,
+                "targetLowPriorityNodes": 0,
+                "taskSchedulingPolicy": {},
+                "userAccounts": [
+                  {}
+                ],
+                "virtualMachineConfiguration": {},
+                "vmSize": ""
+              },
+              "poolLifetimeOption": "jobschedule"
+            },
+            "poolId": ""
+          },
+          "priority": 0,
+          "usesTaskDependencies": false
+        },
+        "metadata": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "schedule": {
+          "doNotRunAfter": "",
+          "doNotRunUntil": "",
+          "recurrenceInterval": "",
+          "startWindow": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates the properties of the specified Job Schedule.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobschedules/{{JOB_SCHEDULE_ID}}"
+    },
+    {
+      "body": {
+        "jobSpecification": {
+          "commonEnvironmentSettings": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "constraints": {
+            "maxTaskRetryCount": 0,
+            "maxWallClockTime": ""
+          },
+          "displayName": "",
+          "jobManagerTask": {
+            "allowLowPriorityNode": false,
+            "applicationPackageReferences": [
+              {
+                "applicationId": "",
+                "version": ""
+              }
+            ],
+            "authenticationTokenSettings": {
+              "access": [
+                "job"
+              ]
+            },
+            "commandLine": "",
+            "constraints": {
+              "maxTaskRetryCount": 0,
+              "maxWallClockTime": "",
+              "retentionTime": ""
+            },
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "displayName": "",
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "killJobOnCompletion": false,
+            "outputFiles": [
+              {
+                "destination": {
+                  "container": {}
+                },
+                "filePattern": "",
+                "uploadOptions": {
+                  "uploadCondition": {}
+                }
+              }
+            ],
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "runExclusive": false,
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            }
+          },
+          "jobPreparationTask": {
+            "commandLine": "",
+            "constraints": {
+              "maxTaskRetryCount": 0,
+              "maxWallClockTime": "",
+              "retentionTime": ""
+            },
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "rerunOnNodeRebootAfterSuccess": false,
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            },
+            "waitForSuccess": false
+          },
+          "jobReleaseTask": {
+            "commandLine": "",
+            "containerSettings": {
+              "containerRunOptions": "",
+              "imageName": "",
+              "registry": {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              },
+              "workingDirectory": "taskWorkingDirectory"
+            },
+            "environmentSettings": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "id": "",
+            "maxWallClockTime": "",
+            "resourceFiles": [
+              {
+                "autoStorageContainerName": "",
+                "blobPrefix": "",
+                "fileMode": "",
+                "filePath": "",
+                "httpUrl": "",
+                "storageContainerUrl": ""
+              }
+            ],
+            "retentionTime": "",
+            "userIdentity": {
+              "autoUser": {
+                "elevationLevel": {},
+                "scope": "task"
+              },
+              "username": ""
+            }
+          },
+          "metadata": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "networkConfiguration": {
+            "subnetId": ""
+          },
+          "onAllTasksComplete": "noaction",
+          "onTaskFailure": "noaction",
+          "poolInfo": {
+            "autoPoolSpecification": {
+              "autoPoolIdPrefix": "",
+              "keepAlive": false,
+              "pool": {
+                "applicationLicenses": [
+                  {}
+                ],
+                "applicationPackageReferences": [
+                  {}
+                ],
+                "autoScaleEvaluationInterval": "",
+                "autoScaleFormula": "",
+                "certificateReferences": [
+                  {}
+                ],
+                "cloudServiceConfiguration": {},
+                "displayName": "",
+                "enableAutoScale": false,
+                "enableInterNodeCommunication": false,
+                "maxTasksPerNode": 0,
+                "metadata": [
+                  {}
+                ],
+                "mountConfiguration": [
+                  {}
+                ],
+                "networkConfiguration": {},
+                "resizeTimeout": "",
+                "startTask": {},
+                "targetDedicatedNodes": 0,
+                "targetLowPriorityNodes": 0,
+                "taskSchedulingPolicy": {},
+                "userAccounts": [
+                  {}
+                ],
+                "virtualMachineConfiguration": {},
+                "vmSize": ""
+              },
+              "poolLifetimeOption": "jobschedule"
+            },
+            "poolId": ""
+          },
+          "priority": 0,
+          "usesTaskDependencies": false
+        },
+        "metadata": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "schedule": {
+          "doNotRunAfter": "",
+          "doNotRunUntil": "",
+          "recurrenceInterval": "",
+          "startWindow": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates the properties of the specified Job Schedule.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobschedules/{{JOB_SCHEDULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Disables a Job Schedule.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobschedules/{{JOB_SCHEDULE_ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Enables a Job Schedule.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobschedules/{{JOB_SCHEDULE_ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the Jobs that have been created under the specified Job Schedule.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobschedules/{{JOB_SCHEDULE_ID}}/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Terminates a Job Schedule.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/jobschedules/{{JOB_SCHEDULE_ID}}/terminate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets lifetime summary statistics for all of the Jobs in the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/lifetimejobstats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets lifetime summary statistics for all of the Pools in the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/lifetimepoolstats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /nodecounts",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/nodecounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all of the Pools in the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/pools"
+    },
+    {
+      "body": {
+        "applicationLicenses": [
+          ""
+        ],
+        "applicationPackageReferences": [
+          {
+            "applicationId": "",
+            "version": ""
+          }
+        ],
+        "autoScaleEvaluationInterval": "",
+        "autoScaleFormula": "",
+        "certificateReferences": [
+          {
+            "storeLocation": "currentuser",
+            "storeName": "",
+            "thumbprint": "",
+            "thumbprintAlgorithm": "",
+            "visibility": [
+              "starttask"
+            ]
+          }
+        ],
+        "cloudServiceConfiguration": {
+          "osFamily": "",
+          "osVersion": ""
+        },
+        "displayName": "",
+        "enableAutoScale": false,
+        "enableInterNodeCommunication": false,
+        "id": "",
+        "maxTasksPerNode": 0,
+        "metadata": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "mountConfiguration": [
+          {
+            "azureBlobFileSystemConfiguration": {
+              "accountKey": "",
+              "accountName": "",
+              "blobfuseOptions": "",
+              "containerName": "",
+              "relativeMountPath": "",
+              "sasKey": ""
+            },
+            "azureFileShareConfiguration": {
+              "accountKey": "",
+              "accountName": "",
+              "azureFileUrl": "",
+              "mountOptions": "",
+              "relativeMountPath": ""
+            },
+            "cifsMountConfiguration": {
+              "mountOptions": "",
+              "password": "",
+              "relativeMountPath": "",
+              "source": "",
+              "username": ""
+            },
+            "nfsMountConfiguration": {
+              "mountOptions": "",
+              "relativeMountPath": "",
+              "source": ""
+            }
+          }
+        ],
+        "networkConfiguration": {
+          "dynamicVNetAssignmentScope": "none",
+          "endpointConfiguration": {
+            "inboundNATPools": [
+              {
+                "backendPort": 0,
+                "frontendPortRangeEnd": 0,
+                "frontendPortRangeStart": 0,
+                "name": "",
+                "networkSecurityGroupRules": [
+                  {}
+                ],
+                "protocol": "tcp"
+              }
+            ]
+          },
+          "publicIPs": [
+            ""
+          ],
+          "subnetId": ""
+        },
+        "resizeTimeout": "",
+        "startTask": {
+          "commandLine": "",
+          "containerSettings": {
+            "containerRunOptions": "",
+            "imageName": "",
+            "registry": {
+              "password": "",
+              "registryServer": "",
+              "username": ""
+            },
+            "workingDirectory": "taskWorkingDirectory"
+          },
+          "environmentSettings": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "maxTaskRetryCount": 0,
+          "resourceFiles": [
+            {
+              "autoStorageContainerName": "",
+              "blobPrefix": "",
+              "fileMode": "",
+              "filePath": "",
+              "httpUrl": "",
+              "storageContainerUrl": ""
+            }
+          ],
+          "userIdentity": {
+            "autoUser": {
+              "elevationLevel": "nonadmin",
+              "scope": "task"
+            },
+            "username": ""
+          },
+          "waitForSuccess": false
+        },
+        "targetDedicatedNodes": 0,
+        "targetLowPriorityNodes": 0,
+        "taskSchedulingPolicy": {
+          "nodeFillType": "spread"
+        },
+        "userAccounts": [
+          {
+            "elevationLevel": "nonadmin",
+            "linuxUserConfiguration": {
+              "gid": 0,
+              "sshPrivateKey": "",
+              "uid": 0
+            },
+            "name": "",
+            "password": "",
+            "windowsUserConfiguration": {
+              "loginMode": "batch"
+            }
+          }
+        ],
+        "virtualMachineConfiguration": {
+          "containerConfiguration": {
+            "containerImageNames": [
+              ""
+            ],
+            "containerRegistries": [
+              {
+                "password": "",
+                "registryServer": "",
+                "username": ""
+              }
+            ],
+            "type": "dockerCompatible"
+          },
+          "dataDisks": [
+            {
+              "caching": "none",
+              "diskSizeGB": 0,
+              "lun": 0,
+              "storageAccountType": "standard_lrs"
+            }
+          ],
+          "imageReference": {
+            "offer": "",
+            "publisher": "",
+            "sku": "",
+            "version": "",
+            "virtualMachineImageId": ""
+          },
+          "licenseType": "",
+          "nodeAgentSKUId": "",
+          "windowsConfiguration": {
+            "enableAutomaticUpdates": false
+          }
+        },
+        "vmSize": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a Pool to the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key",
+      "url": "https://azure.local/pools"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a Pool from the specified Account.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/pools/{{POOL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /pools/{poolId}",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/pools/{{POOL_ID}}"
+    },
+    {
+      "body": {
+        "applicationPackageReferences": [
+          {
+            "applicationId": "",
+            "version": ""
+          }
+        ],
+        "certificateReferences": [
+          {
+            "storeLocation": "currentuser",
+            "storeName": "",
+            "thumbprint": "",
+            "thumbprintAlgorithm": "",
+            "visibility": [
+              "starttask"
+            ]
+          }
+        ],
+        "metadata": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "startTask": {
+          "commandLine": "",
+          "containerSettings": {
+            "containerRunOptions": "",
+            "imageName": "",
+            "registry": {
+              "password": "",
+              "registryServer": "",
+              "username": ""
+            },
+            "workingDirectory": "taskWorkingDirectory"
+          },
+          "environmentSettings": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "maxTaskRetryCount": 0,
+          "resourceFiles": [
+            {
+              "autoStorageContainerName": "",
+              "blobPrefix": "",
+              "fileMode": "",
+              "filePath": "",
+              "httpUrl": "",
+              "storageContainerUrl": ""
+            }
+          ],
+          "userIdentity": {
+            "autoUser": {
+              "elevationLevel": "nonadmin",
+              "scope": "task"
+            },
+            "username": ""
+          },
+          "waitForSuccess": false
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates the properties of the specified Pool.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/pools/{{POOL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Disables automatic scaling for a Pool.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/pools/{{POOL_ID}}/disableautoscale"
+    },
+    {
+      "body": {
+        "autoScaleEvaluationInterval": "",
+        "autoScaleFormula": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Enables automatic scaling for a Pool.",
+      "note": "Replace {{BATCHSERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/pools/{{POOL_ID}}/enableautoscale"
+    }
+  ]
+}

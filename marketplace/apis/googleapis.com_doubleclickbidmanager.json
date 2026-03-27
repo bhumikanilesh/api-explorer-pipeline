@@ -1,0 +1,171 @@
+{
+  "id": "googleapis.com_doubleclickbidmanager",
+  "info": {
+    "base_url": "https://doubleclickbidmanager.googleapis.com/v2",
+    "description": "Runs a stored query to generate a report.",
+    "source": "apis.guru",
+    "tags": [
+      "text-generation"
+    ],
+    "title": "DoubleClick Bid Manager API",
+    "version": "v2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOUBLECLICK_BID_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /queries",
+      "note": "Replace {{DOUBLECLICK_BID_MANAGER_API_KEY}} with your API key",
+      "url": "https://doubleclickbidmanager.googleapis.com/v2/queries"
+    },
+    {
+      "body": {
+        "metadata": {
+          "dataRange": {
+            "customEndDate": {
+              "day": 0,
+              "month": 0,
+              "year": 0
+            },
+            "customStartDate": {
+              "day": 0,
+              "month": 0,
+              "year": 0
+            },
+            "range": "RANGE_UNSPECIFIED"
+          },
+          "format": "FORMAT_UNSPECIFIED",
+          "sendNotification": false,
+          "shareEmailAddress": [
+            ""
+          ],
+          "title": ""
+        },
+        "params": {
+          "filters": [
+            {
+              "type": "",
+              "value": ""
+            }
+          ],
+          "groupBys": [
+            ""
+          ],
+          "metrics": [
+            ""
+          ],
+          "options": {
+            "includeOnlyTargetedUserLists": false,
+            "pathQueryOptions": {
+              "channelGrouping": {
+                "fallbackName": "",
+                "name": "",
+                "rules": [
+                  {}
+                ]
+              },
+              "pathFilters": [
+                {
+                  "eventFilters": {},
+                  "pathMatchPosition": {}
+                }
+              ]
+            }
+          },
+          "type": "REPORT_TYPE_UNSPECIFIED"
+        },
+        "queryId": "",
+        "schedule": {
+          "endDate": {
+            "day": 0,
+            "month": 0,
+            "year": 0
+          },
+          "frequency": "FREQUENCY_UNSPECIFIED",
+          "nextRunTimezoneCode": "",
+          "startDate": {
+            "day": 0,
+            "month": 0,
+            "year": 0
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DOUBLECLICK_BID_MANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /queries",
+      "note": "Replace {{DOUBLECLICK_BID_MANAGER_API_KEY}} with your API key",
+      "url": "https://doubleclickbidmanager.googleapis.com/v2/queries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOUBLECLICK_BID_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /queries/{queryId}",
+      "note": "Replace {{DOUBLECLICK_BID_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://doubleclickbidmanager.googleapis.com/v2/queries/{{QUERY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOUBLECLICK_BID_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /queries/{queryId}",
+      "note": "Replace {{DOUBLECLICK_BID_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://doubleclickbidmanager.googleapis.com/v2/queries/{{QUERY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOUBLECLICK_BID_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /queries/{queryId}/reports",
+      "note": "Replace {{DOUBLECLICK_BID_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://doubleclickbidmanager.googleapis.com/v2/queries/{{QUERY_ID}}/reports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOUBLECLICK_BID_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /queries/{queryId}/reports/{reportId}",
+      "note": "Replace {{DOUBLECLICK_BID_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://doubleclickbidmanager.googleapis.com/v2/queries/{{QUERY_ID}}/reports/{{REPORT_ID}}"
+    },
+    {
+      "body": {
+        "dataRange": {
+          "customEndDate": {
+            "day": 0,
+            "month": 0,
+            "year": 0
+          },
+          "customStartDate": {
+            "day": 0,
+            "month": 0,
+            "year": 0
+          },
+          "range": "RANGE_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DOUBLECLICK_BID_MANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /queries/{queryId}:run",
+      "note": "Replace {{DOUBLECLICK_BID_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://doubleclickbidmanager.googleapis.com/v2/queries/{{QUERY_ID}}:run"
+    }
+  ]
+}

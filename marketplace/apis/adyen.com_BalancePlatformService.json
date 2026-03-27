@@ -1,0 +1,848 @@
+{
+  "id": "adyen.com_BalancePlatformService",
+  "info": {
+    "base_url": "https://balanceplatform-api-test.adyen.com/bcl/v2",
+    "description": "Validates bank account identification details. You can use this endpoint to validate bank account details before you [make a...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "finance"
+    ],
+    "title": "Configuration API",
+    "version": "2"
+  },
+  "requests": [
+    {
+      "body": {
+        "balancePlatform": "",
+        "capabilities": {},
+        "contactDetails": {
+          "address": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "email": "",
+          "phone": {
+            "number": "",
+            "type": "landline"
+          },
+          "webAddress": ""
+        },
+        "description": "",
+        "legalEntityId": "",
+        "reference": "",
+        "timeZone": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create an account holder",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/accountHolders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get an account holder",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/accountHolders/{{ID}}"
+    },
+    {
+      "body": {
+        "balancePlatform": "",
+        "capabilities": {},
+        "contactDetails": {
+          "address": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "email": "",
+          "phone": {
+            "number": "",
+            "type": "landline"
+          },
+          "webAddress": ""
+        },
+        "description": "",
+        "id": "",
+        "legalEntityId": "",
+        "primaryBalanceAccount": "",
+        "reference": "",
+        "status": "active",
+        "timeZone": "",
+        "verificationDeadlines": [
+          {
+            "capabilities": [
+              "acceptExternalFunding"
+            ],
+            "expiresAt": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PATCH",
+      "name": "Update an account holder",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/accountHolders/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all balance accounts of an account holder",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/accountHolders/{{ID}}/balanceAccounts"
+    },
+    {
+      "body": {
+        "accountHolderId": "",
+        "defaultCurrencyCode": "",
+        "description": "",
+        "reference": "",
+        "timeZone": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create a balance account",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all sweeps for a balance account",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts/{{BALANCE_ACCOUNT_ID}}/sweeps"
+    },
+    {
+      "body": {
+        "category": "bank",
+        "counterparty": {
+          "balanceAccountId": "",
+          "merchantAccount": "",
+          "transferInstrumentId": ""
+        },
+        "currency": "",
+        "description": "",
+        "id": "",
+        "priorities": [
+          "crossBorder"
+        ],
+        "reason": "amountLimitExceeded",
+        "schedule": {
+          "cronExpression": "",
+          "type": "daily"
+        },
+        "status": "active",
+        "sweepAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "targetAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "triggerAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "type": "pull"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create a sweep",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts/{{BALANCE_ACCOUNT_ID}}/sweeps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a sweep",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts/{{BALANCE_ACCOUNT_ID}}/sweeps/{{SWEEP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a sweep",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts/{{BALANCE_ACCOUNT_ID}}/sweeps/{{SWEEP_ID}}"
+    },
+    {
+      "body": {
+        "category": "bank",
+        "counterparty": {
+          "balanceAccountId": "",
+          "merchantAccount": "",
+          "transferInstrumentId": ""
+        },
+        "currency": "",
+        "description": "",
+        "id": "",
+        "priorities": [
+          "crossBorder"
+        ],
+        "reason": "amountLimitExceeded",
+        "schedule": {
+          "cronExpression": "",
+          "type": "daily"
+        },
+        "status": "active",
+        "sweepAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "targetAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "triggerAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "type": "pull"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PATCH",
+      "name": "Update a sweep",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts/{{BALANCE_ACCOUNT_ID}}/sweeps/{{SWEEP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a balance account",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts/{{ID}}"
+    },
+    {
+      "body": {
+        "accountHolderId": "",
+        "defaultCurrencyCode": "",
+        "description": "",
+        "reference": "",
+        "status": "active",
+        "timeZone": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PATCH",
+      "name": "Update a balance account",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all payment instruments for a balance account",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balanceAccounts/{{ID}}/paymentInstruments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a balance platform",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balancePlatforms/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all account holders under a balance platform",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/balancePlatforms/{{ID}}/accountHolders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a grant account",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/grantAccounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all available grant offers",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/grantOffers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a grant offer",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/grantOffers/{{GRANT_OFFER_ID}}"
+    },
+    {
+      "body": {
+        "balancePlatform": "",
+        "description": "",
+        "properties": {},
+        "reference": "",
+        "txVariant": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create a payment instrument group",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/paymentInstrumentGroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a payment instrument group",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/paymentInstrumentGroups/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all transaction rules for a payment instrument group",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/paymentInstrumentGroups/{{ID}}/transactionRules"
+    },
+    {
+      "body": {
+        "balanceAccountId": "",
+        "card": {
+          "authentication": {
+            "email": "",
+            "password": "",
+            "phone": {
+              "number": "",
+              "type": "landline"
+            }
+          },
+          "brand": "",
+          "brandVariant": "",
+          "cardholderName": "",
+          "configuration": {
+            "activation": "",
+            "activationUrl": "",
+            "bulkAddress": {
+              "city": "",
+              "company": "",
+              "country": "",
+              "email": "",
+              "houseNumberOrName": "",
+              "mobile": "",
+              "postalCode": "",
+              "stateOrProvince": "",
+              "street": ""
+            },
+            "cardImageId": "",
+            "carrier": "",
+            "carrierImageId": "",
+            "configurationProfileId": "",
+            "currency": "",
+            "envelope": "",
+            "insert": "",
+            "language": "",
+            "logoImageId": "",
+            "pinMailer": "",
+            "shipmentMethod": ""
+          },
+          "deliveryContact": {
+            "address": {
+              "city": "",
+              "country": "",
+              "line1": "",
+              "line2": "",
+              "line3": "",
+              "postalCode": "",
+              "stateOrProvince": ""
+            },
+            "email": "",
+            "fullPhoneNumber": "",
+            "name": {
+              "firstName": "",
+              "lastName": ""
+            },
+            "phoneNumber": {
+              "phoneCountryCode": "",
+              "phoneNumber": "",
+              "phoneType": "Fax"
+            },
+            "webAddress": ""
+          },
+          "formFactor": "physical"
+        },
+        "description": "",
+        "issuingCountryCode": "",
+        "paymentInstrumentGroupId": "",
+        "reference": "",
+        "status": "active",
+        "statusReason": "accountClosure",
+        "type": "bankAccount"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create a payment instrument",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/paymentInstruments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a payment instrument",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/paymentInstruments/{{ID}}"
+    },
+    {
+      "body": {
+        "balanceAccountId": "",
+        "card": {
+          "authentication": {
+            "email": "",
+            "password": "",
+            "phone": {
+              "number": "",
+              "type": "landline"
+            }
+          },
+          "brand": "",
+          "brandVariant": "",
+          "cardholderName": "",
+          "configuration": {
+            "activation": "",
+            "activationUrl": "",
+            "bulkAddress": {
+              "city": "",
+              "company": "",
+              "country": "",
+              "email": "",
+              "houseNumberOrName": "",
+              "mobile": "",
+              "postalCode": "",
+              "stateOrProvince": "",
+              "street": ""
+            },
+            "cardImageId": "",
+            "carrier": "",
+            "carrierImageId": "",
+            "configurationProfileId": "",
+            "currency": "",
+            "envelope": "",
+            "insert": "",
+            "language": "",
+            "logoImageId": "",
+            "pinMailer": "",
+            "shipmentMethod": ""
+          },
+          "deliveryContact": {
+            "address": {
+              "city": "",
+              "country": "",
+              "line1": "",
+              "line2": "",
+              "line3": "",
+              "postalCode": "",
+              "stateOrProvince": ""
+            },
+            "email": "",
+            "fullPhoneNumber": "",
+            "name": {
+              "firstName": "",
+              "lastName": ""
+            },
+            "phoneNumber": {
+              "phoneCountryCode": "",
+              "phoneNumber": "",
+              "phoneType": "Fax"
+            },
+            "webAddress": ""
+          },
+          "formFactor": "physical"
+        },
+        "status": "active",
+        "statusComment": "",
+        "statusReason": "accountClosure"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PATCH",
+      "name": "Update a payment instrument",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/paymentInstruments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the PAN of a payment instrument",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/paymentInstruments/{{ID}}/reveal"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all transaction rules for a payment instrument",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/paymentInstruments/{{ID}}/transactionRules"
+    },
+    {
+      "body": {
+        "aggregationLevel": "",
+        "description": "",
+        "endDate": "",
+        "entityKey": {
+          "entityReference": "",
+          "entityType": ""
+        },
+        "interval": {
+          "dayOfMonth": 0,
+          "dayOfWeek": "friday",
+          "duration": {
+            "unit": "days",
+            "value": 0
+          },
+          "timeOfDay": "",
+          "timeZone": "",
+          "type": "daily"
+        },
+        "outcomeType": "hardBlock",
+        "reference": "",
+        "requestType": "authentication",
+        "ruleRestrictions": {
+          "activeNetworkTokens": {
+            "operation": "",
+            "value": 0
+          },
+          "brandVariants": {
+            "operation": "",
+            "value": [
+              ""
+            ]
+          },
+          "countries": {
+            "operation": "",
+            "value": [
+              ""
+            ]
+          },
+          "dayOfWeek": {
+            "operation": "",
+            "value": [
+              "friday"
+            ]
+          },
+          "differentCurrencies": {
+            "operation": "",
+            "value": false
+          },
+          "entryModes": {
+            "operation": "",
+            "value": [
+              "barcode"
+            ]
+          },
+          "internationalTransaction": {
+            "operation": "",
+            "value": false
+          },
+          "matchingTransactions": {
+            "operation": "",
+            "value": 0
+          },
+          "mccs": {
+            "operation": "",
+            "value": [
+              ""
+            ]
+          },
+          "merchantNames": {
+            "operation": "",
+            "value": [
+              {
+                "operation": "contains",
+                "value": ""
+              }
+            ]
+          },
+          "merchants": {
+            "operation": "",
+            "value": [
+              {
+                "acquirerId": "",
+                "merchantId": ""
+              }
+            ]
+          },
+          "processingTypes": {
+            "operation": "",
+            "value": [
+              "atmWithdraw"
+            ]
+          },
+          "timeOfDay": {
+            "operation": "",
+            "value": {
+              "endTime": "",
+              "startTime": ""
+            }
+          },
+          "totalAmount": {
+            "operation": "",
+            "value": {
+              "currency": "",
+              "value": 0
+            }
+          }
+        },
+        "score": 0,
+        "startDate": "",
+        "status": "active",
+        "type": "allowList"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create a transaction rule",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/transactionRules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a transaction rule",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/transactionRules/{{TRANSACTION_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a transaction rule",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/transactionRules/{{TRANSACTION_RULE_ID}}"
+    },
+    {
+      "body": {
+        "aggregationLevel": "",
+        "description": "",
+        "endDate": "",
+        "entityKey": {
+          "entityReference": "",
+          "entityType": ""
+        },
+        "interval": {
+          "dayOfMonth": 0,
+          "dayOfWeek": "friday",
+          "duration": {
+            "unit": "days",
+            "value": 0
+          },
+          "timeOfDay": "",
+          "timeZone": "",
+          "type": "daily"
+        },
+        "outcomeType": "hardBlock",
+        "reference": "",
+        "requestType": "authentication",
+        "ruleRestrictions": {
+          "activeNetworkTokens": {
+            "operation": "",
+            "value": 0
+          },
+          "brandVariants": {
+            "operation": "",
+            "value": [
+              ""
+            ]
+          },
+          "countries": {
+            "operation": "",
+            "value": [
+              ""
+            ]
+          },
+          "dayOfWeek": {
+            "operation": "",
+            "value": [
+              "friday"
+            ]
+          },
+          "differentCurrencies": {
+            "operation": "",
+            "value": false
+          },
+          "entryModes": {
+            "operation": "",
+            "value": [
+              "barcode"
+            ]
+          },
+          "internationalTransaction": {
+            "operation": "",
+            "value": false
+          },
+          "matchingTransactions": {
+            "operation": "",
+            "value": 0
+          },
+          "mccs": {
+            "operation": "",
+            "value": [
+              ""
+            ]
+          },
+          "merchantNames": {
+            "operation": "",
+            "value": [
+              {
+                "operation": "contains",
+                "value": ""
+              }
+            ]
+          },
+          "merchants": {
+            "operation": "",
+            "value": [
+              {
+                "acquirerId": "",
+                "merchantId": ""
+              }
+            ]
+          },
+          "processingTypes": {
+            "operation": "",
+            "value": [
+              "atmWithdraw"
+            ]
+          },
+          "timeOfDay": {
+            "operation": "",
+            "value": {
+              "endTime": "",
+              "startTime": ""
+            }
+          },
+          "totalAmount": {
+            "operation": "",
+            "value": {
+              "currency": "",
+              "value": 0
+            }
+          }
+        },
+        "score": 0,
+        "startDate": "",
+        "status": "active",
+        "type": "allowList"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PATCH",
+      "name": "Update a transaction rule",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/transactionRules/{{TRANSACTION_RULE_ID}}"
+    },
+    {
+      "body": {
+        "accountIdentification": {
+          "accountNumber": "",
+          "bsbCode": "",
+          "type": "auLocal"
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGURATION_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Validate a bank account",
+      "note": "Replace {{CONFIGURATION_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/bcl/v2/validateBankAccountIdentification"
+    }
+  ]
+}

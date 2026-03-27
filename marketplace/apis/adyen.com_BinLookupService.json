@@ -1,0 +1,75 @@
+{
+  "id": "adyen.com_BinLookupService",
+  "info": {
+    "base_url": "https://pal-test.adyen.com/pal/servlet/BinLookup/v54",
+    "description": ">This API is available only for merchants operating in Australia, the EU, and the UK.\n\nUse the Adyen Cost Estimation API to pre-calculate interchange and scheme fee costs. Knowing these costs prior...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "finance"
+    ],
+    "title": "Adyen BinLookup API",
+    "version": "54"
+  },
+  "requests": [
+    {
+      "body": {
+        "additionalData": {},
+        "brands": [
+          ""
+        ],
+        "cardNumber": "",
+        "merchantAccount": "",
+        "recurringDetailReference": "",
+        "shopperReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_BINLOOKUP_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check if 3D Secure is available",
+      "note": "Replace {{ADYEN_BINLOOKUP_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/BinLookup/v54/get3dsAvailability"
+    },
+    {
+      "body": {
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "assumptions": {
+          "assume3DSecureAuthenticated": false,
+          "assumeLevel3Data": false,
+          "installments": 0
+        },
+        "cardNumber": "",
+        "encryptedCardNumber": "",
+        "merchantAccount": "",
+        "merchantDetails": {
+          "countryCode": "",
+          "enrolledIn3DSecure": false,
+          "mcc": ""
+        },
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "selectedRecurringDetailReference": "",
+        "shopperInteraction": "Ecommerce",
+        "shopperReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_BINLOOKUP_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get a fees cost estimate",
+      "note": "Replace {{ADYEN_BINLOOKUP_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/BinLookup/v54/getCostEstimate"
+    }
+  ]
+}

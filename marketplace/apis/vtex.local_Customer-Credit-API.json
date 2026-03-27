@@ -1,0 +1,350 @@
+{
+  "id": "vtex.local_Customer-Credit-API",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "Create or change store configuration data.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Customer Credit API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Search all accounts",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/creditcontrol/accounts"
+    },
+    {
+      "body": {
+        "creditLimit": "number",
+        "description": "description",
+        "document": "number",
+        "documentType": "CPF ou CNPJ ou Other",
+        "email": "email",
+        "tolerance": "1 is 100%"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Open an Account",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/creditcontrol/accounts"
+    },
+    {
+      "body": {
+        "creditLimit": "number",
+        "email": "email"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Open or Change Account",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "document": "number",
+        "documentType": "CPF ou CNPJ ou Other",
+        "email": "email"
+      },
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Close an Account",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an Account by Id",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "description": "string",
+        "email": "email"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update email and description of a account",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "value": 10000
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Change credit limit of an Account",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/creditlimit"
+    },
+    {
+      "body": {
+        "claims": {
+          "email": "USER-EMAIL"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add an account Holder",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/holders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an account holder",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/holders/{{HOLDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve invoice by creditAccountId",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/invoices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Cancel Invoice",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/invoices/{{INVOICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Invoice by Id",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/invoices/{{INVOICE_ID}}"
+    },
+    {
+      "body": {
+        "observation": "string (optional)",
+        "paymentLink": "string (URL) (optional)",
+        "status": "string"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Change Invoice",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/invoices/{{INVOICE_ID}}"
+    },
+    {
+      "body": {
+        "value": "number (FULL invoice value [deprecated])"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Mark an invoice as Paid",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/invoices/{{INVOICE_ID}}/payments"
+    },
+    {
+      "body": {
+        "dueDays": "number (integer)"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Postpone an invoice",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/invoices/{{INVOICE_ID}}/postponement"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Account statements",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/statements"
+    },
+    {
+      "body": {
+        "value": "-number"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Decrease balance of an account",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/statements/{{STATEMENT_ID}}"
+    },
+    {
+      "body": {
+        "value": 0.2
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Change tolerance of an account",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/tolerance"
+    },
+    {
+      "body": {
+        "expirationDate": "date in ISO8601 (UTC) dateformat (optional default is 1(one) day)",
+        "installments": "integer (optional default is 1)",
+        "settle": false,
+        "value": "decimal (required)"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a Pre Authorization",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/transaction"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Cancel a Pre Authorization",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/transactions/{{TRANSACTION_ID}}"
+    },
+    {
+      "body": {
+        "expirationDate": "date in ISO8601 (UTC) dateformat (optional default is 1(one) day)",
+        "installments": "integer (optional default is 1)",
+        "settle": false,
+        "value": "decimal (required)"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create a Pre Authorization (using id)",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/transactions/{{TRANSACTION_ID}}"
+    },
+    {
+      "body": {
+        "value": "decimal (required)"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Partial or Total Refund a Settlement",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/transactions/{{TRANSACTION_ID}}/refunds"
+    },
+    {
+      "body": {
+        "value": "decimal (required)"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create or Update Settlement",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/creditcontrol/accounts/{{CREDIT_ACCOUNT_ID}}/transactions/{{TRANSACTION_ID}}/settlement"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Search all invoices",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/creditcontrol/invoices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve store configuration",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/creditcontrol/storeconfig"
+    },
+    {
+      "body": {
+        "automaticCheckingAccountCreationEnabled": false,
+        "dailyInterestRate": "number(percent 0.1=10%) (float)",
+        "defaultCreditValue": "number (decimal)",
+        "invoicePostponementLimit": "number (int)",
+        "maxPostponementDays": "number (int",
+        "maxPreAuthorizationGrowthRate": "number (percent 0.1=10%) (float)",
+        "myCreditsEnabled": false,
+        "postponementEnabled": false,
+        "taxRate": "number(percent 0.1=10%) (float)",
+        "toleranceEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOMER_CREDIT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create or change store configuration",
+      "note": "Replace {{CUSTOMER_CREDIT_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/creditcontrol/storeconfig"
+    }
+  ]
+}

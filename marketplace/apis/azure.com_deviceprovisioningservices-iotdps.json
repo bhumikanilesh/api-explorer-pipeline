@@ -1,0 +1,214 @@
+{
+  "id": "azure.com_deviceprovisioningservices-iotdps",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Gets the list of valid SKUs and tiers for a provisioning service.",
+    "source": "apis.guru",
+    "tags": [
+      "image-generation"
+    ],
+    "title": "iotDpsClient",
+    "version": "2018-01-22"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Devices/operations",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Devices/operations"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check if a provisioning service name is available.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Devices/checkProvisioningServiceNameAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the provisioning services in a subscription.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Devices/provisioningServices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the Provisioning Service",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the non-security related metadata of the provisioning service.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an existing provisioning service's tags.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or update the metadata of the provisioning service.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/certificates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the Provisioning Service Certificate.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/certificates/{{CERTIFICATE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/certificates/{{CERTIFICATE_NAME}}"
+    },
+    {
+      "body": {
+        "certificate": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Upload the certificate to the provisioning service.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/certificates/{{CERTIFICATE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/certificates/{{CERTIFICATE_NAME}}/generateVerificationCode"
+    },
+    {
+      "body": {
+        "certificate": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Verify certificate's private key possession.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/certificates/{{CERTIFICATE_NAME}}/verify"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Get a shared access policy by name from a provisioning service.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/keys/{{KEY_NAME}}/listkeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Get the security metadata for a provisioning service.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/listkeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/operationresults/{operationId}",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/operationresults/{{OPERATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{IOTDPSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the list of valid SKUs for a provisioning service.",
+      "note": "Replace {{IOTDPSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Devices/provisioningServices/{{PROVISIONING_SERVICE_NAME}}/skus"
+    }
+  ]
+}

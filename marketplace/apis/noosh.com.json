@@ -1,0 +1,673 @@
+{
+  "id": "noosh.com",
+  "info": {
+    "base_url": "http://example.com:80/v1",
+    "description": "Attach children projects to specific Project",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Noosh API application",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Tags from Workgroup and Project.",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/1.1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/fileTags"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Files from Project.  Works for Regular and Remote Files",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/1.1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/files"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Upload File to Project.  A multipart/form-data request with a name \"file\"",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/1.1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/files"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get File from Project.  Works for Regular and Remote Files",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/1.1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List a specific spec of project Level",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/1.1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/specs/{{SPEC_ID}}"
+    },
+    {
+      "body": {
+        "first_level_custom_fields": {
+          "property_attributes": [
+            {
+              "attribute_id": "1",
+              "attribute_value": {},
+              "label": "sample label",
+              "param_id": "1",
+              "param_name": "sample param_name"
+            }
+          ],
+          "property_id": "1",
+          "property_name": "sample property_name"
+        },
+        "header_custom_fields": {
+          "property_attributes": [
+            {
+              "attribute_id": "1",
+              "attribute_value": {},
+              "label": "sample label",
+              "param_id": "1",
+              "param_name": "sample param_name"
+            }
+          ],
+          "property_id": "1",
+          "property_name": "sample property_name"
+        },
+        "product_type_id": "1",
+        "quantity_1": "1",
+        "quantity_2": "1",
+        "quantity_3": "1",
+        "quantity_4": "1",
+        "quantity_5": "1",
+        "second_level_custom_fields": [
+          {
+            "property_attributes": [
+              {
+                "attribute_id": "1",
+                "attribute_value": {},
+                "label": "sample label",
+                "param_id": "1",
+                "param_name": "sample param_name"
+              }
+            ],
+            "property_id": "1",
+            "property_name": "sample property_name"
+          }
+        ],
+        "sku": "sample sku",
+        "spec_name": "sample spec_name",
+        "spec_type_id": "1",
+        "versions": [
+          {
+            "description": "sample description",
+            "qty": "1"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a specific Spec",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/1.1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/specs/{{SPEC_ID}}"
+    },
+    {
+      "body": {
+        "role_id": "1",
+        "team_template_id": "1",
+        "user_id": "1"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Invite a team member or all the members of team template for the specific project.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/1.1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/teammembers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Spec Type Fields",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/1.1/workgroups/{{WORKGROUP_ID}}/specTypes/{{SPEC_TYPE_ID}}/specTypeFields"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all countries",
+      "url": "http://example.com:80/v1/v1/countries"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the workgroups",
+      "url": "http://example.com:80/v1/v1/workgroups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List current user's automatic invitations info ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/automaticInvitations"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Billing Recipients",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/billingRecipients"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the buy orders of workgroup",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/buyOrders"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific buy order of workgroup",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/buyOrders/{{ORDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List client workgroups",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/clientWorkgroups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific client workgroups",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/clientWorkgroups/{{CLIENT_WORKGROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the project categories of client side",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/clientWorkgroups/{{CLIENT_WORKGROUP_ID}}/projectCategory"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List projec home user fields of client workgroup",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/clientWorkgroups/{{CLIENT_WORKGROUP_ID}}/projectHomeUserFields"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the project status of client",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/clientWorkgroups/{{CLIENT_WORKGROUP_ID}}/projectStatus"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the contacts",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/contacts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Contact Info",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/contacts/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get custom task status of workgroup level",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/customTaskStatus"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get custom task types of workgroup level",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/customTaskTypes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all deactivation reasons",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/deactivationReasons"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get default task priority list",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/defaultTaskPriority"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get default task status list",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/defaultTaskStatus"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Detail workgroup info",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/detail"
+    },
+    {
+      "body": {
+        "address_line1": "sample address_line1",
+        "address_line2": "sample address_line2",
+        "address_line3": "sample address_line3",
+        "city": "sample city",
+        "country": "sample country",
+        "custom_fields": [
+          {
+            "date_value": "",
+            "number_value": {},
+            "param_name": "sample param_name",
+            "string_value": "sample string_value"
+          }
+        ],
+        "decimal_places": "1",
+        "postal": "sample postal",
+        "state": "sample state",
+        "workgroup_name": "sample workgroup_name"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a specific Workgroup",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/detail"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Exchange Rate List",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/exchangeRate"
+    },
+    {
+      "body": {
+        "exchange_rates": [
+          {
+            "activate_date": "",
+            "buClientWorkgroupId": "1",
+            "currency": "sample currency",
+            "rate": {},
+            "target": "sample target"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Exchange Rates",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/exchangeRate"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List my time cards",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/myTimeCards"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific my time cards",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/myTimeCards/{{TIME_CARD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get product type of workgroup level",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/productTypes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get product type of spec level by workgroupId",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/productTypesOfSpecTypes"
+    },
+    {
+      "body": {
+        "enableDifferentiatePrdTypePreference": "false",
+        "spec_prdType_list": [
+          {
+            "prdType_labels": [
+              "sample prdType_labels"
+            ],
+            "spec_type_id": "1"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register product types for spec types",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/productTypesOfSpecTypes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Upload Profile Image.  A multipart/form-data request with a name \"file\"",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/profileImage"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the project categories",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projectCategory"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List projec home user fields",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projectHomeUserFields"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the project status",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projectStatus"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the projects",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects"
+    },
+    {
+      "body": {
+        "client_account": "sample client_account",
+        "client_user_id": "1",
+        "client_workgroup_id": "1",
+        "comments": "sample comments",
+        "completion_date": "",
+        "custom_fields": [
+          {
+            "date_value": "",
+            "number_value": {},
+            "param_name": "sample param_name",
+            "string_value": "sample string_value"
+          }
+        ],
+        "deactivation_reason_id": "1",
+        "is_active": "false",
+        "is_hot": "false",
+        "is_paper_direct": "false",
+        "project_category_id": "1",
+        "project_description": "sample project_description",
+        "project_name": "sample project_name",
+        "project_number": "sample project_number",
+        "project_owner_user_id": "1",
+        "project_status_id": "1"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Archieve a specific Project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific Project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {
+        "client_user_id": "1",
+        "client_workgroup_id": "1",
+        "comments": "sample comments",
+        "completion_date": "",
+        "custom_fields": [
+          {
+            "date_value": "",
+            "number_value": {},
+            "param_name": "sample param_name",
+            "string_value": "sample string_value"
+          }
+        ],
+        "deactivation_reason_id": "1",
+        "is_active": "false",
+        "is_hot": "false",
+        "project_category_id": "1",
+        "project_description": "sample project_description",
+        "project_name": "sample project_name",
+        "project_number": "sample project_number",
+        "project_status_id": "1"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Patch a specific Project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {
+        "client_account": "sample client_account",
+        "client_user_id": "1",
+        "client_workgroup_id": "1",
+        "comments": "sample comments",
+        "completion_date": "",
+        "custom_fields": [
+          {
+            "date_value": "",
+            "number_value": {},
+            "param_name": "sample param_name",
+            "string_value": "sample string_value"
+          }
+        ],
+        "deactivation_reason_id": "1",
+        "is_active": "false",
+        "is_hot": "false",
+        "is_paper_direct": "false",
+        "project_category_id": "1",
+        "project_description": "sample project_description",
+        "project_name": "sample project_name",
+        "project_number": "sample project_number",
+        "project_owner_user_id": "1",
+        "project_status_id": "1"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a specific Project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the buy orders",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/buyOrders"
+    },
+    {
+      "body": {
+        "buyer_user_id": "1",
+        "comments": "sample comments",
+        "custom_fields": [
+          {
+            "date_value": "",
+            "number_value": {},
+            "param_name": "sample param_name",
+            "string_value": "sample string_value"
+          }
+        ],
+        "invoice_or_billing_recipient": "1",
+        "order_completion_date": "",
+        "order_items": [
+          {
+            "completion_date": "",
+            "custom_fields": [
+              {
+                "date_value": "",
+                "number_value": {},
+                "param_name": "sample param_name",
+                "string_value": "sample string_value"
+              }
+            ],
+            "ex_tax_value_calculated": {},
+            "notes": "sample notes",
+            "per": "1",
+            "price": {},
+            "quantity": {},
+            "shipping": {},
+            "spec_id": "1",
+            "spec_reference_id": "1",
+            "tax": "sample tax"
+          }
+        ],
+        "other_selection_reason": "sample other_selection_reason",
+        "payment_method_id": "1",
+        "payment_reference_no": "sample payment_reference_no",
+        "sellOrder": "false",
+        "shipping": {},
+        "supplier_reference": "sample supplier_reference",
+        "supplier_selection_reason_id": "1",
+        "supplier_user_id": "1",
+        "tax": "sample tax",
+        "title": "sample title"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a quick buy order",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/buyOrders"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific buy order",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/buyOrders/{{ORDER_ID}}"
+    },
+    {
+      "body": {
+        "action": "sample action",
+        "budget_type_field_id": "1",
+        "comments": "sample comments",
+        "custom_fields": [
+          {
+            "date_value": "",
+            "number_value": {},
+            "param_name": "sample param_name",
+            "string_value": "sample string_value"
+          }
+        ],
+        "order_completion_date": "",
+        "order_id": "1",
+        "other_selection_reason": "sample other_selection_reason",
+        "overs_percent": {},
+        "payment_method_id": "1",
+        "payment_reference_no": "sample payment_reference_no",
+        "reject_reason": "sample reject_reason",
+        "supplier_selection_reason_id": "1",
+        "unders_percent": {}
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a specific buy order",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/buyOrders/{{ORDER_ID}}"
+    },
+    {
+      "body": {
+        "childProjectIds": [
+          "1"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Attach children projects to specific Project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://example.com:80/v1/v1/workgroups/{{WORKGROUP_ID}}/projects/{{PROJECT_ID}}/children"
+    }
+  ]
+}

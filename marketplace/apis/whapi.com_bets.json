@@ -1,0 +1,108 @@
+{
+  "id": "whapi.com_bets",
+  "info": {
+    "base_url": "https://sandbox.whapi.com/v2/bets",
+    "description": "Allows a trusted application to cash in a bet (take a return on a bet) on behalf of the customer. If the customers monitor bets they can cash in a bet at any point before the event ends.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Bets API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "bets": [
+          {
+            "delayedBetId": "",
+            "freeBetId": "",
+            "legs": [
+              {
+                "parts": [
+                  {}
+                ],
+                "sort": "",
+                "type": ""
+              }
+            ],
+            "number": 0,
+            "stake": 0.0,
+            "typeCode": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Places a multiple or a complex bet.",
+      "url": "https://sandbox.whapi.com/v2/bets/bet/complex"
+    },
+    {
+      "body": {
+        "delayedBetId": "",
+        "freeBetId": "",
+        "priceDen": 0,
+        "priceNum": 0,
+        "priceType": "",
+        "selectionId": "",
+        "stake": 0.0,
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Places a single bet",
+      "url": "https://sandbox.whapi.com/v2/bets/bet/single"
+    },
+    {
+      "body": {
+        "legs": [
+          {
+            "parts": [
+              {
+                "includeInMultiple": false,
+                "priceDen": 0,
+                "priceNum": 0,
+                "priceType": 0,
+                "selectionId": 0
+              }
+            ],
+            "sort": "",
+            "type": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /betslips",
+      "url": "https://sandbox.whapi.com/v2/bets/betslips"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns available free bets",
+      "url": "https://sandbox.whapi.com/v2/bets/freebets"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieves the customer’s bet history.",
+      "url": "https://sandbox.whapi.com/v2/bets/history"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Allows a trusted application to cash in a bet (take a return on a bet) on behalf of the customer",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.whapi.com/v2/bets/{{BET_ID}}/cashin"
+    }
+  ]
+}

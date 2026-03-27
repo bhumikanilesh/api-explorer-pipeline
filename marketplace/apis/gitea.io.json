@@ -1,0 +1,661 @@
+{
+  "id": "gitea.io",
+  "info": {
+    "base_url": "/api/v1",
+    "description": "Gitea API. provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Gitea API.",
+    "version": "1.20.0+dev-93-g6886706f5"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns the Person actor for a user",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/activitypub/user/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Send to the inbox",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/activitypub/user/{{USERNAME}}/inbox"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List cron tasks",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/admin/cron"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Run cron task",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/cron/{{TASK}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List system's webhooks",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/admin/hooks"
+    },
+    {
+      "body": {
+        "active": false,
+        "authorization_header": "",
+        "branch_filter": "",
+        "config": {},
+        "events": [
+          ""
+        ],
+        "type": "dingtalk"
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a hook",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/admin/hooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a hook",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/hooks/{{ID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "authorization_header": "",
+        "branch_filter": "",
+        "config": {},
+        "events": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a hook",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/hooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all organizations",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/admin/orgs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List unadopted repositories",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/admin/unadopted"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete unadopted files",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/unadopted/{{OWNER}}/{{REPO}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Adopt unadopted files as a repository",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/unadopted/{{OWNER}}/{{REPO}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all users",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/admin/users"
+    },
+    {
+      "body": {
+        "created_at": "",
+        "email": "",
+        "full_name": "",
+        "login_name": "",
+        "must_change_password": false,
+        "password": "",
+        "restricted": false,
+        "send_notify": false,
+        "source_id": 0,
+        "username": "",
+        "visibility": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a user",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/admin/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a user",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/users/{{USERNAME}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "admin": false,
+        "allow_create_organization": false,
+        "allow_git_hook": false,
+        "allow_import_local": false,
+        "description": "",
+        "email": "",
+        "full_name": "",
+        "location": "",
+        "login_name": "",
+        "max_repo_creation": 0,
+        "must_change_password": false,
+        "password": "",
+        "prohibit_login": false,
+        "restricted": false,
+        "source_id": 0,
+        "visibility": "",
+        "website": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Edit an existing user",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/users/{{USERNAME}}"
+    },
+    {
+      "body": {
+        "key": "",
+        "read_only": false,
+        "title": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a public key on behalf of a user",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/users/{{USERNAME}}/keys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a user's public key",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/users/{{USERNAME}}/keys/{{ID}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "full_name": "",
+        "location": "",
+        "repo_admin_change_team_access": false,
+        "username": "",
+        "visibility": "public",
+        "website": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/users/{{USERNAME}}/orgs"
+    },
+    {
+      "body": {
+        "auto_init": false,
+        "default_branch": "",
+        "description": "",
+        "gitignores": "",
+        "issue_labels": "",
+        "license": "",
+        "name": "",
+        "private": false,
+        "readme": "",
+        "template": false,
+        "trust_model": "default"
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a repository on behalf of a user",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/admin/users/{{USERNAME}}/repos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a hook",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/amdin/hooks/{{ID}}"
+    },
+    {
+      "body": {
+        "Context": "",
+        "Mode": "",
+        "Text": "",
+        "Wiki": false
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Render a markdown document as HTML",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/markdown"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Render raw markdown as HTML",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/markdown/raw"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns the nodeinfo of the Gitea application",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/nodeinfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List users's notification threads",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/notifications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Mark notification threads as read, pinned or unread",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/notifications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Check if unread notifications exist",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/notifications/new"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get notification thread by ID",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/notifications/threads/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "PATCH",
+      "name": "Mark notification thread as read by ID",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/notifications/threads/{{ID}}"
+    },
+    {
+      "body": {
+        "auto_init": false,
+        "default_branch": "",
+        "description": "",
+        "gitignores": "",
+        "issue_labels": "",
+        "license": "",
+        "name": "",
+        "private": false,
+        "readme": "",
+        "template": false,
+        "trust_model": "default"
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a repository in an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/org/{{ORG}}/repos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get list of organizations",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/orgs"
+    },
+    {
+      "body": {
+        "description": "",
+        "full_name": "",
+        "location": "",
+        "repo_admin_change_team_access": false,
+        "username": "",
+        "visibility": "public",
+        "website": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key",
+      "url": "/api/v1/orgs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "full_name": "",
+        "location": "",
+        "repo_admin_change_team_access": false,
+        "visibility": "public",
+        "website": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Edit an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List an organization's webhooks",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/hooks"
+    },
+    {
+      "body": {
+        "active": false,
+        "authorization_header": "",
+        "branch_filter": "",
+        "config": {},
+        "events": [
+          ""
+        ],
+        "type": "dingtalk"
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a hook",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/hooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a hook",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/hooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a hook",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/hooks/{{ID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "authorization_header": "",
+        "branch_filter": "",
+        "config": {},
+        "events": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a hook",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/hooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List an organization's labels",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/labels"
+    },
+    {
+      "body": {
+        "color": "#00aabb",
+        "description": "",
+        "exclusive": false,
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a label for an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/labels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a label",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/labels/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a single label",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/labels/{{ID}}"
+    },
+    {
+      "body": {
+        "color": "#00aabb",
+        "description": "",
+        "exclusive": false,
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a label",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/labels/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List an organization's members",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a member from an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/members/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Check if a user is a member of an organization",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/members/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List an organization's public members",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/public_members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{GITEA_API_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Conceal a user's membership",
+      "note": "Replace {{GITEA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orgs/{{ORG}}/public_members/{{USERNAME}}"
+    }
+  ]
+}

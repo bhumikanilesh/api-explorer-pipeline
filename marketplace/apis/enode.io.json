@@ -1,0 +1,325 @@
+{
+  "id": "enode.io",
+  "info": {
+    "base_url": "https://api.test.enode.io/",
+    "description": "Trigger a test payload to be sent to your configured Firehose Webhook url.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Enode API",
+    "version": "1.3.10"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Chargers",
+      "note": "Replace {{ENODE_API_KEY}} with your API key",
+      "url": "https://api.test.enode.io//chargers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Charger",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//chargers/{{CHARGER_ID}}"
+    },
+    {
+      "body": {
+        "action": "START"
+      },
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Control Charging",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//chargers/{{CHARGER_ID}}/charging"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Charging Locations",
+      "note": "Replace {{ENODE_API_KEY}} with your API key",
+      "url": "https://api.test.enode.io//charging-locations"
+    },
+    {
+      "body": {
+        "id": "8d90101b-3f2f-462a-bbb4-1ed320d33bbe",
+        "latitude": 59.911491,
+        "longitude": 10.757933,
+        "name": "Home"
+      },
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Charging Location",
+      "note": "Replace {{ENODE_API_KEY}} with your API key",
+      "url": "https://api.test.enode.io//charging-locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Charging Location",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//charging-locations/{{CHARGING_LOCATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Charging Location",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//charging-locations/{{CHARGING_LOCATION_ID}}"
+    },
+    {
+      "body": {
+        "id": "8d90101b-3f2f-462a-bbb4-1ed320d33bbe",
+        "latitude": 59.911491,
+        "longitude": 10.757933,
+        "name": "Home"
+      },
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Charging Location",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//charging-locations/{{CHARGING_LOCATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Check Service Readiness",
+      "url": "https://api.test.enode.io//health/ready"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Check Available Vendors",
+      "url": "https://api.test.enode.io//health/vendors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get My User",
+      "note": "Replace {{ENODE_API_KEY}} with your API key",
+      "url": "https://api.test.enode.io//me"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Disconnect Vendor",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//me/vendors/{{VENDOR}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get User Charging Statistics",
+      "note": "Replace {{ENODE_API_KEY}} with your API key",
+      "url": "https://api.test.enode.io//statistics/charging"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unlink User",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deauthorize User",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//users/{{USER_ID}}/authorization"
+    },
+    {
+      "body": {
+        "forceLanguage": "nb-NO",
+        "linkMultiple": false,
+        "userImage": "https://cdn.website.example/user/x/profile.jpg",
+        "userName": "Ola",
+        "vendor": "TESLA"
+      },
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Link User",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//users/{{USER_ID}}/link"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Vehicles",
+      "note": "Replace {{ENODE_API_KEY}} with your API key",
+      "url": "https://api.test.enode.io//vehicles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Vehicle",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Vehicle Charge State",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}/charge-state"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Start / Stop Charging",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}/charging"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Vehicle Information",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}/information"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Vehicle Location",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}/location"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Vehicle Odometer",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}/odometer"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Vehicle Smart Charging Policy",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}/smart-charging-policy"
+    },
+    {
+      "body": {
+        "deadline": "08:00",
+        "isEnabled": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Vehicle Smart Charging Policy",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}/smart-charging-policy"
+    },
+    {
+      "body": {
+        "properties": [
+          "LOCATION",
+          "BATTERY_LEVEL"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start Watching Vehicle",
+      "note": "Replace {{ENODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.enode.io//vehicles/{{VEHICLE_ID}}/watch"
+    },
+    {
+      "body": {
+        "secret": "0Kvs1tAUQ69FOMBiWlt5XJSrruXMhWDiVbyrWaNm",
+        "url": "https://brainpower.co/enode-webhooks/firehose"
+      },
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Firehose Webhook",
+      "note": "Replace {{ENODE_API_KEY}} with your API key",
+      "url": "https://api.test.enode.io//webhooks/firehose"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ENODE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Test Firehose Webhook",
+      "note": "Replace {{ENODE_API_KEY}} with your API key",
+      "url": "https://api.test.enode.io//webhooks/firehose/test"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "azure.com_databox",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "This method does all necessary pre-job creation validation under resource group.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "DataBoxManagementClient",
+    "version": "2019-09-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.DataBox/operations",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.DataBox/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.DataBox/jobs",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataBox/jobs"
+    },
+    {
+      "body": {
+        "country": "",
+        "location": "",
+        "skuNames": [
+          "DataBox"
+        ],
+        "transferType": "ImportToAzure"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.DataBox/locations/{location}/availableSkus",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataBox/locations/{{LOCATION}}/availableSkus"
+    },
+    {
+      "body": {
+        "scheduleAvailabilityRequest": {
+          "skuName": "DataBox",
+          "storageLocation": ""
+        },
+        "transportAvailabilityRequest": {
+          "skuName": "DataBox"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.DataBox/locations/{location}/regionConfiguration",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataBox/locations/{{LOCATION}}/regionConfiguration"
+    },
+    {
+      "body": {
+        "validationType": "ValidateAddress"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.DataBox/locations/{location}/validateAddress",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataBox/locations/{{LOCATION}}/validateAddress"
+    },
+    {
+      "body": {
+        "individualRequestDetails": [
+          {
+            "validationType": "ValidateAddress"
+          }
+        ],
+        "validationCategory": "JobCreationValidation"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.DataBox/locations/{location}/validateInputs",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataBox/locations/{{LOCATION}}/validateInputs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs/{jobName}",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/jobs/{{JOB_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs/{jobName}",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/jobs/{{JOB_NAME}}"
+    },
+    {
+      "body": {
+        "properties": {
+          "destinationAccountDetails": [
+            {
+              "accountId": "",
+              "dataDestinationType": "StorageAccount",
+              "sharePassword": ""
+            }
+          ],
+          "details": {
+            "contactDetails": {
+              "contactName": "",
+              "emailList": [
+                ""
+              ],
+              "mobile": "",
+              "notificationPreference": [
+                {
+                  "sendNotification": {},
+                  "stageName": {}
+                }
+              ],
+              "phone": "",
+              "phoneExtension": ""
+            },
+            "shippingAddress": {
+              "addressType": "None",
+              "city": "",
+              "companyName": "",
+              "country": "",
+              "postalCode": "",
+              "stateOrProvince": "",
+              "streetAddress1": "",
+              "streetAddress2": "",
+              "streetAddress3": "",
+              "zipExtendedCode": ""
+            }
+          }
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs/{jobName}",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/jobs/{{JOB_NAME}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "sku": {
+          "displayName": "",
+          "family": "",
+          "name": "DataBox"
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs/{jobName}",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/jobs/{{JOB_NAME}}"
+    },
+    {
+      "body": {
+        "endTime": "",
+        "shipmentLocation": "",
+        "startTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs/{jobName}/bookShipmentPickUp",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/jobs/{{JOB_NAME}}/bookShipmentPickUp"
+    },
+    {
+      "body": {
+        "reason": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs/{jobName}/cancel",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/jobs/{{JOB_NAME}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs/{jobName}/listCredentials",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/jobs/{{JOB_NAME}}/listCredentials"
+    },
+    {
+      "body": {
+        "country": "",
+        "location": "",
+        "skuNames": [
+          "DataBox"
+        ],
+        "transferType": "ImportToAzure"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/locations/{location}/availableSkus",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/locations/{{LOCATION}}/availableSkus"
+    },
+    {
+      "body": {
+        "individualRequestDetails": [
+          {
+            "validationType": "ValidateAddress"
+          }
+        ],
+        "validationCategory": "JobCreationValidation"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATABOXMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/locations/{location}/validateInputs",
+      "note": "Replace {{DATABOXMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataBox/locations/{{LOCATION}}/validateInputs"
+    }
+  ]
+}

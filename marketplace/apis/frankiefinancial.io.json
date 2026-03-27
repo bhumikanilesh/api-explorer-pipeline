@@ -1,0 +1,2955 @@
+{
+  "id": "frankiefinancial.io",
+  "info": {
+    "base_url": "https://api.demo.frankiefinancial.io/compliance/v1.2",
+    "description": "Whenever you request that a transaction be put into the background, there needs to be a mechanism for notifying you that the request has been completed. This notification will push you the high-level...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "communication",
+      "finance"
+    ],
+    "title": "Frankie Financial API",
+    "version": "1.5.3"
+  },
+  "requests": [
+    {
+      "body": {
+        "company_code": "",
+        "country": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Retrieve a business profile from any country (AUS included).",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/business/international/profile"
+    },
+    {
+      "body": {
+        "country": "",
+        "organisation_name": "",
+        "organisation_number": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Search for a business from any country (AUS included).",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/business/international/search"
+    },
+    {
+      "body": {
+        "organisation": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Business Entity and Query UBO (AUS Only)",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/business/ownership/query"
+    },
+    {
+      "body": {
+        "addresses": [
+          {
+            "addressId": "",
+            "addressType": "RESIDENTIAL1",
+            "buildingName": "Tower of Babel",
+            "careOf": "",
+            "country": "TST",
+            "endDate": "",
+            "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+            "postalCode": "123-TST",
+            "region": "Test County",
+            "startDate": "",
+            "state": "TS",
+            "streetName": "Test Eagle West",
+            "streetNumber": "42a",
+            "streetType": "Road",
+            "suburb": "Testburb",
+            "town": "Testville",
+            "unitNumber": "Suite 1006"
+          }
+        ],
+        "dateOfBirth": {
+          "country": "AUS",
+          "dateOfBirth": "1978-11-12",
+          "locality": "Brisbane",
+          "yearOfBirth": "1978"
+        },
+        "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "entityProfile": "",
+        "entityType": "INDIVIDUAL",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "flags": [
+          {
+            "flag": "",
+            "value": 0
+          }
+        ],
+        "gender": "F",
+        "identityDocs": [
+          {
+            "country": "AUS",
+            "createdFromScan": "true",
+            "docScan": [
+              {
+                "ScanDelete": false,
+                "scanCreated": "2020-06-02",
+                "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+                "scanDataRetrievalState": "NORMAL",
+                "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+                "scanFilename": "Important Document - ID1234567.pdf",
+                "scanMIME": "image/png",
+                "scanPageNum": 1,
+                "scanSide": "F",
+                "scanType": "PDF"
+              }
+            ],
+            "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "documentStatus": "DOC_SCANNED",
+            "extraData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "idExpiry": "2020-02-01",
+            "idIssued": "1972-11-04",
+            "idNumber": "123456789",
+            "idSubType": "",
+            "idType": "DRIVERS_LICENCE",
+            "manuallyModified": "false",
+            "region": "VIC"
+          }
+        ],
+        "name": {
+          "displayName": "Jane Cecily Smith",
+          "familyName": "Smith",
+          "givenName": "Jane",
+          "honourific": "Duchess",
+          "middleName": "Cecily"
+        },
+        "organisationData": {
+          "adverseCreditDataPresent": false,
+          "class": {
+            "code": "",
+            "description": ""
+          },
+          "disclosingEntityIndicator": false,
+          "includesNonBeneficiallyHeld": false,
+          "kycCustomerType": "",
+          "lastCheckDate": "",
+          "ownershipResolved": false,
+          "registeredName": "",
+          "registration": {
+            "date": "",
+            "previousNumber": "",
+            "state": ""
+          },
+          "shareStructure": [
+            {
+              "amountDue": 0.0,
+              "amountPaid": 0.0,
+              "classCode": "",
+              "classTitle": "",
+              "docNumber": "",
+              "docNumberQualifier": "",
+              "sharesIssued": 0,
+              "status": ""
+            }
+          ],
+          "startDate": "",
+          "status": {
+            "code": "",
+            "description": ""
+          },
+          "subclass": {
+            "code": "",
+            "description": ""
+          },
+          "type": {
+            "code": "",
+            "description": ""
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Run Report(s) against a new or existing organisation entity (AUS Only).",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/business/reports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Run KYC/AML Checks on Organisation and/or Associated Individuals.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/business/{{ENTITY_ID}}/verify"
+    },
+    {
+      "body": {
+        "country": "AUS",
+        "createdFromScan": "true",
+        "docScan": [
+          {
+            "ScanDelete": false,
+            "scanCreated": "2020-06-02",
+            "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+            "scanDataRetrievalState": "NORMAL",
+            "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "scanFilename": "Important Document - ID1234567.pdf",
+            "scanMIME": "image/png",
+            "scanPageNum": 1,
+            "scanSide": "F",
+            "scanType": "PDF"
+          }
+        ],
+        "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "idExpiry": "2020-02-01",
+        "idIssued": "1972-11-04",
+        "idNumber": "123456789",
+        "idSubType": "",
+        "idType": "DRIVERS_LICENCE",
+        "manuallyModified": "false",
+        "region": "VIC"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create New Document.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document"
+    },
+    {
+      "body": {
+        "compareDocument": {
+          "country": "AUS",
+          "createdFromScan": "true",
+          "docScan": [
+            {
+              "ScanDelete": false,
+              "scanCreated": "2020-06-02",
+              "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+              "scanDataRetrievalState": "NORMAL",
+              "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "scanFilename": "Important Document - ID1234567.pdf",
+              "scanMIME": "image/png",
+              "scanPageNum": 1,
+              "scanSide": "F",
+              "scanType": "PDF"
+            }
+          ],
+          "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "documentStatus": "DOC_SCANNED",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "idExpiry": "2020-02-01",
+          "idIssued": "1972-11-04",
+          "idNumber": "123456789",
+          "idSubType": "",
+          "idType": "DRIVERS_LICENCE",
+          "manuallyModified": "false",
+          "region": "VIC"
+        },
+        "toDocument": {
+          "country": "AUS",
+          "createdFromScan": "true",
+          "docScan": [
+            {
+              "ScanDelete": false,
+              "scanCreated": "2020-06-02",
+              "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+              "scanDataRetrievalState": "NORMAL",
+              "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "scanFilename": "Important Document - ID1234567.pdf",
+              "scanMIME": "image/png",
+              "scanPageNum": 1,
+              "scanSide": "F",
+              "scanType": "PDF"
+            }
+          ],
+          "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "documentStatus": "DOC_SCANNED",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "idExpiry": "2020-02-01",
+          "idIssued": "1972-11-04",
+          "idNumber": "123456789",
+          "idSubType": "",
+          "idType": "DRIVERS_LICENCE",
+          "manuallyModified": "false",
+          "region": "VIC"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Document and Compare to Original.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/new/compare"
+    },
+    {
+      "body": {
+        "country": "AUS",
+        "createdFromScan": "true",
+        "docScan": [
+          {
+            "ScanDelete": false,
+            "scanCreated": "2020-06-02",
+            "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+            "scanDataRetrievalState": "NORMAL",
+            "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "scanFilename": "Important Document - ID1234567.pdf",
+            "scanMIME": "image/png",
+            "scanPageNum": 1,
+            "scanSide": "F",
+            "scanType": "PDF"
+          }
+        ],
+        "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "idExpiry": "2020-02-01",
+        "idIssued": "1972-11-04",
+        "idNumber": "123456789",
+        "idSubType": "",
+        "idType": "DRIVERS_LICENCE",
+        "manuallyModified": "false",
+        "region": "VIC"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create and OCR Scan Document.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/new/scan"
+    },
+    {
+      "body": {
+        "country": "AUS",
+        "createdFromScan": "true",
+        "docScan": [
+          {
+            "ScanDelete": false,
+            "scanCreated": "2020-06-02",
+            "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+            "scanDataRetrievalState": "NORMAL",
+            "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "scanFilename": "Important Document - ID1234567.pdf",
+            "scanMIME": "image/png",
+            "scanPageNum": 1,
+            "scanSide": "F",
+            "scanType": "PDF"
+          }
+        ],
+        "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "idExpiry": "2020-02-01",
+        "idIssued": "1972-11-04",
+        "idNumber": "123456789",
+        "idSubType": "",
+        "idType": "DRIVERS_LICENCE",
+        "manuallyModified": "false",
+        "region": "VIC"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Document and Run Utility Price Comparison.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/new/utility/process/compare"
+    },
+    {
+      "body": {
+        "document": {
+          "country": "AUS",
+          "createdFromScan": "true",
+          "docScan": [
+            {
+              "ScanDelete": false,
+              "scanCreated": "2020-06-02",
+              "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+              "scanDataRetrievalState": "NORMAL",
+              "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "scanFilename": "Important Document - ID1234567.pdf",
+              "scanMIME": "image/png",
+              "scanPageNum": 1,
+              "scanSide": "F",
+              "scanType": "PDF"
+            }
+          ],
+          "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "documentStatus": "DOC_SCANNED",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "idExpiry": "2020-02-01",
+          "idIssued": "1972-11-04",
+          "idNumber": "123456789",
+          "idSubType": "",
+          "idType": "DRIVERS_LICENCE",
+          "manuallyModified": "false",
+          "region": "VIC"
+        },
+        "entityData": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create and Verify Document.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/new/verify"
+    },
+    {
+      "body": {
+        "country": "AUS",
+        "createdFromScan": "true",
+        "docScan": [
+          {
+            "ScanDelete": false,
+            "scanCreated": "2020-06-02",
+            "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+            "scanDataRetrievalState": "NORMAL",
+            "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "scanFilename": "Important Document - ID1234567.pdf",
+            "scanMIME": "image/png",
+            "scanPageNum": 1,
+            "scanSide": "F",
+            "scanType": "PDF"
+          }
+        ],
+        "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "idExpiry": "2020-02-01",
+        "idIssued": "1972-11-04",
+        "idNumber": "123456789",
+        "idSubType": "",
+        "idType": "DRIVERS_LICENCE",
+        "manuallyModified": "false",
+        "region": "VIC"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Search For a Document !! EXPERIMENTAL !!",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Document.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Document Details",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {
+        "country": "AUS",
+        "createdFromScan": "true",
+        "docScan": [
+          {
+            "ScanDelete": false,
+            "scanCreated": "2020-06-02",
+            "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+            "scanDataRetrievalState": "NORMAL",
+            "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "scanFilename": "Important Document - ID1234567.pdf",
+            "scanMIME": "image/png",
+            "scanPageNum": 1,
+            "scanSide": "F",
+            "scanType": "PDF"
+          }
+        ],
+        "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "idExpiry": "2020-02-01",
+        "idIssued": "1972-11-04",
+        "idNumber": "123456789",
+        "idSubType": "",
+        "idType": "DRIVERS_LICENCE",
+        "manuallyModified": "false",
+        "region": "VIC"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Existing Document.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Document Verification Check Details.\n",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}/checks"
+    },
+    {
+      "body": {
+        "compareDocument": {
+          "country": "AUS",
+          "createdFromScan": "true",
+          "docScan": [
+            {
+              "ScanDelete": false,
+              "scanCreated": "2020-06-02",
+              "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+              "scanDataRetrievalState": "NORMAL",
+              "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "scanFilename": "Important Document - ID1234567.pdf",
+              "scanMIME": "image/png",
+              "scanPageNum": 1,
+              "scanSide": "F",
+              "scanType": "PDF"
+            }
+          ],
+          "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "documentStatus": "DOC_SCANNED",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "idExpiry": "2020-02-01",
+          "idIssued": "1972-11-04",
+          "idNumber": "123456789",
+          "idSubType": "",
+          "idType": "DRIVERS_LICENCE",
+          "manuallyModified": "false",
+          "region": "VIC"
+        },
+        "toDocument": {
+          "country": "AUS",
+          "createdFromScan": "true",
+          "docScan": [
+            {
+              "ScanDelete": false,
+              "scanCreated": "2020-06-02",
+              "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+              "scanDataRetrievalState": "NORMAL",
+              "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "scanFilename": "Important Document - ID1234567.pdf",
+              "scanMIME": "image/png",
+              "scanPageNum": 1,
+              "scanSide": "F",
+              "scanType": "PDF"
+            }
+          ],
+          "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "documentStatus": "DOC_SCANNED",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "idExpiry": "2020-02-01",
+          "idIssued": "1972-11-04",
+          "idNumber": "123456789",
+          "idSubType": "",
+          "idType": "DRIVERS_LICENCE",
+          "manuallyModified": "false",
+          "region": "VIC"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Document and Compare to Original.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}/compare"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Document and Scan Data",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}/full"
+    },
+    {
+      "body": {
+        "country": "AUS",
+        "createdFromScan": "true",
+        "docScan": [
+          {
+            "ScanDelete": false,
+            "scanCreated": "2020-06-02",
+            "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+            "scanDataRetrievalState": "NORMAL",
+            "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "scanFilename": "Important Document - ID1234567.pdf",
+            "scanMIME": "image/png",
+            "scanPageNum": 1,
+            "scanSide": "F",
+            "scanType": "PDF"
+          }
+        ],
+        "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "idExpiry": "2020-02-01",
+        "idIssued": "1972-11-04",
+        "idNumber": "123456789",
+        "idSubType": "",
+        "idType": "DRIVERS_LICENCE",
+        "manuallyModified": "false",
+        "region": "VIC"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update and OCR Scan Document",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}/scan"
+    },
+    {
+      "body": {
+        "country": "AUS",
+        "createdFromScan": "true",
+        "docScan": [
+          {
+            "ScanDelete": false,
+            "scanCreated": "2020-06-02",
+            "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+            "scanDataRetrievalState": "NORMAL",
+            "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "scanFilename": "Important Document - ID1234567.pdf",
+            "scanMIME": "image/png",
+            "scanPageNum": 1,
+            "scanSide": "F",
+            "scanType": "PDF"
+          }
+        ],
+        "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "idExpiry": "2020-02-01",
+        "idIssued": "1972-11-04",
+        "idNumber": "123456789",
+        "idSubType": "",
+        "idType": "DRIVERS_LICENCE",
+        "manuallyModified": "false",
+        "region": "VIC"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Document and Run Utility Price Comparison.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}/utility/process/compare"
+    },
+    {
+      "body": {
+        "correlationId": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+        "details": {
+          "concessionCard": {
+            "concessionEvidenceType": "Health Care Card",
+            "concessionType": "NSW Government Life Support Rebate",
+            "customerReferenceNumber": "123456789",
+            "endDate": "2022-10",
+            "firstName": "John",
+            "lastName": "Doe",
+            "startDate": "2018-10"
+          },
+          "vulnerabilities": {
+            "dependencyType": "Life Support"
+          }
+        },
+        "planId": "123456"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Provide Explicit Consent to Switch Utility Plans.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}/utility/process/consent"
+    },
+    {
+      "body": {
+        "confirmation": [
+          [
+            "terms_and_conditions",
+            "product_details"
+          ]
+        ],
+        "correlationId": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+        "details": {
+          "customerDetails": {
+            "address": "Level 3, 9 Help Street, Chatswood, NSW 2067",
+            "dateOfBirth": "22/04/1983",
+            "email": "jane.doe@email.com",
+            "evidenceOfIdentity": {
+              "DriversLicence": {
+                "expiryDate": "10/2022",
+                "number": "1234567890",
+                "state": "NSW",
+                "type": "driverslicence"
+              },
+              "MedicareCard": {
+                "cardColor": "green",
+                "expiryDate": "2022-10",
+                "middleName": "",
+                "number": "1234567890",
+                "referenceNumber": "1",
+                "type": "medicare"
+              },
+              "Passport": {
+                "country": "Australia",
+                "expiryDate": "10/2022",
+                "number": "B765435",
+                "type": "passport"
+              }
+            },
+            "mobile": "+555 13384337",
+            "name": {
+              "first": "Jane",
+              "last": "Doe",
+              "middle": "Joan",
+              "title": "Miss"
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Initiate Switching of Utility Plan.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}/utility/process/switch"
+    },
+    {
+      "body": {
+        "document": {
+          "country": "AUS",
+          "createdFromScan": "true",
+          "docScan": [
+            {
+              "ScanDelete": false,
+              "scanCreated": "2020-06-02",
+              "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+              "scanDataRetrievalState": "NORMAL",
+              "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "scanFilename": "Important Document - ID1234567.pdf",
+              "scanMIME": "image/png",
+              "scanPageNum": 1,
+              "scanSide": "F",
+              "scanType": "PDF"
+            }
+          ],
+          "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "documentStatus": "DOC_SCANNED",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "idExpiry": "2020-02-01",
+          "idIssued": "1972-11-04",
+          "idNumber": "123456789",
+          "idSubType": "",
+          "idType": "DRIVERS_LICENCE",
+          "manuallyModified": "false",
+          "region": "VIC"
+        },
+        "entityData": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update and Verify Document.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/document/{{DOCUMENT_ID}}/verify"
+    },
+    {
+      "body": {
+        "addresses": [
+          {
+            "addressId": "",
+            "addressType": "RESIDENTIAL1",
+            "buildingName": "Tower of Babel",
+            "careOf": "",
+            "country": "TST",
+            "endDate": "",
+            "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+            "postalCode": "123-TST",
+            "region": "Test County",
+            "startDate": "",
+            "state": "TS",
+            "streetName": "Test Eagle West",
+            "streetNumber": "42a",
+            "streetType": "Road",
+            "suburb": "Testburb",
+            "town": "Testville",
+            "unitNumber": "Suite 1006"
+          }
+        ],
+        "dateOfBirth": {
+          "country": "AUS",
+          "dateOfBirth": "1978-11-12",
+          "locality": "Brisbane",
+          "yearOfBirth": "1978"
+        },
+        "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "entityProfile": "",
+        "entityType": "INDIVIDUAL",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "flags": [
+          {
+            "flag": "",
+            "value": 0
+          }
+        ],
+        "gender": "F",
+        "identityDocs": [
+          {
+            "country": "AUS",
+            "createdFromScan": "true",
+            "docScan": [
+              {
+                "ScanDelete": false,
+                "scanCreated": "2020-06-02",
+                "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+                "scanDataRetrievalState": "NORMAL",
+                "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+                "scanFilename": "Important Document - ID1234567.pdf",
+                "scanMIME": "image/png",
+                "scanPageNum": 1,
+                "scanSide": "F",
+                "scanType": "PDF"
+              }
+            ],
+            "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "documentStatus": "DOC_SCANNED",
+            "extraData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "idExpiry": "2020-02-01",
+            "idIssued": "1972-11-04",
+            "idNumber": "123456789",
+            "idSubType": "",
+            "idType": "DRIVERS_LICENCE",
+            "manuallyModified": "false",
+            "region": "VIC"
+          }
+        ],
+        "name": {
+          "displayName": "Jane Cecily Smith",
+          "familyName": "Smith",
+          "givenName": "Jane",
+          "honourific": "Duchess",
+          "middleName": "Cecily"
+        },
+        "organisationData": {
+          "adverseCreditDataPresent": false,
+          "class": {
+            "code": "",
+            "description": ""
+          },
+          "disclosingEntityIndicator": false,
+          "includesNonBeneficiallyHeld": false,
+          "kycCustomerType": "",
+          "lastCheckDate": "",
+          "ownershipResolved": false,
+          "registeredName": "",
+          "registration": {
+            "date": "",
+            "previousNumber": "",
+            "state": ""
+          },
+          "shareStructure": [
+            {
+              "amountDue": 0.0,
+              "amountPaid": 0.0,
+              "classCode": "",
+              "classTitle": "",
+              "docNumber": "",
+              "docNumberQualifier": "",
+              "sharesIssued": 0,
+              "status": ""
+            }
+          ],
+          "startDate": "",
+          "status": {
+            "code": "",
+            "description": ""
+          },
+          "subclass": {
+            "code": "",
+            "description": ""
+          },
+          "type": {
+            "code": "",
+            "description": ""
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create New Entity.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity"
+    },
+    {
+      "body": {
+        "applicantId": "",
+        "applicationId": "",
+        "entity": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        },
+        "referrer": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Entity and Get IDV Token",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/new/idvalidate/getToken"
+    },
+    {
+      "body": {
+        "deviceCheckDetails": [
+          {
+            "activityType": "SIGNUP",
+            "additionalData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "checkSessionKey": "",
+            "checkType": "DEVICE"
+          }
+        ],
+        "entity": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Entity and Push Self-Verification Link",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/new/verify/pushToMobile"
+    },
+    {
+      "body": {
+        "deviceCheckDetails": [
+          {
+            "activityType": "SIGNUP",
+            "additionalData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "checkSessionKey": "",
+            "checkType": "DEVICE"
+          }
+        ],
+        "entity": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create and Verify Entity",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/new/verify/{{CHECK_TYPE}}/{{RESULT_LEVEL}}"
+    },
+    {
+      "body": {
+        "addresses": [
+          {
+            "addressId": "",
+            "addressType": "RESIDENTIAL1",
+            "buildingName": "Tower of Babel",
+            "careOf": "",
+            "country": "TST",
+            "endDate": "",
+            "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+            "postalCode": "123-TST",
+            "region": "Test County",
+            "startDate": "",
+            "state": "TS",
+            "streetName": "Test Eagle West",
+            "streetNumber": "42a",
+            "streetType": "Road",
+            "suburb": "Testburb",
+            "town": "Testville",
+            "unitNumber": "Suite 1006"
+          }
+        ],
+        "dateOfBirth": {
+          "country": "AUS",
+          "dateOfBirth": "1978-11-12",
+          "locality": "Brisbane",
+          "yearOfBirth": "1978"
+        },
+        "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "entityProfile": "",
+        "entityType": "INDIVIDUAL",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "flags": [
+          {
+            "flag": "",
+            "value": 0
+          }
+        ],
+        "gender": "F",
+        "identityDocs": [
+          {
+            "country": "AUS",
+            "createdFromScan": "true",
+            "docScan": [
+              {
+                "ScanDelete": false,
+                "scanCreated": "2020-06-02",
+                "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+                "scanDataRetrievalState": "NORMAL",
+                "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+                "scanFilename": "Important Document - ID1234567.pdf",
+                "scanMIME": "image/png",
+                "scanPageNum": 1,
+                "scanSide": "F",
+                "scanType": "PDF"
+              }
+            ],
+            "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "documentStatus": "DOC_SCANNED",
+            "extraData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "idExpiry": "2020-02-01",
+            "idIssued": "1972-11-04",
+            "idNumber": "123456789",
+            "idSubType": "",
+            "idType": "DRIVERS_LICENCE",
+            "manuallyModified": "false",
+            "region": "VIC"
+          }
+        ],
+        "name": {
+          "displayName": "Jane Cecily Smith",
+          "familyName": "Smith",
+          "givenName": "Jane",
+          "honourific": "Duchess",
+          "middleName": "Cecily"
+        },
+        "organisationData": {
+          "adverseCreditDataPresent": false,
+          "class": {
+            "code": "",
+            "description": ""
+          },
+          "disclosingEntityIndicator": false,
+          "includesNonBeneficiallyHeld": false,
+          "kycCustomerType": "",
+          "lastCheckDate": "",
+          "ownershipResolved": false,
+          "registeredName": "",
+          "registration": {
+            "date": "",
+            "previousNumber": "",
+            "state": ""
+          },
+          "shareStructure": [
+            {
+              "amountDue": 0.0,
+              "amountPaid": 0.0,
+              "classCode": "",
+              "classTitle": "",
+              "docNumber": "",
+              "docNumberQualifier": "",
+              "sharesIssued": 0,
+              "status": ""
+            }
+          ],
+          "startDate": "",
+          "status": {
+            "code": "",
+            "description": ""
+          },
+          "subclass": {
+            "code": "",
+            "description": ""
+          },
+          "type": {
+            "code": "",
+            "description": ""
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Search for Entity",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Entity",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Entity Details",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}"
+    },
+    {
+      "body": {
+        "addresses": [
+          {
+            "addressId": "",
+            "addressType": "RESIDENTIAL1",
+            "buildingName": "Tower of Babel",
+            "careOf": "",
+            "country": "TST",
+            "endDate": "",
+            "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+            "postalCode": "123-TST",
+            "region": "Test County",
+            "startDate": "",
+            "state": "TS",
+            "streetName": "Test Eagle West",
+            "streetNumber": "42a",
+            "streetType": "Road",
+            "suburb": "Testburb",
+            "town": "Testville",
+            "unitNumber": "Suite 1006"
+          }
+        ],
+        "dateOfBirth": {
+          "country": "AUS",
+          "dateOfBirth": "1978-11-12",
+          "locality": "Brisbane",
+          "yearOfBirth": "1978"
+        },
+        "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+        "entityProfile": "",
+        "entityType": "INDIVIDUAL",
+        "extraData": [
+          {
+            "kvpKey": "Extra.Information",
+            "kvpType": "general.string",
+            "kvpValue": "123-456-789A"
+          }
+        ],
+        "flags": [
+          {
+            "flag": "",
+            "value": 0
+          }
+        ],
+        "gender": "F",
+        "identityDocs": [
+          {
+            "country": "AUS",
+            "createdFromScan": "true",
+            "docScan": [
+              {
+                "ScanDelete": false,
+                "scanCreated": "2020-06-02",
+                "scanData": "VGhpcyBpcyBzb21lIGV4YW1wbGUgZGF0YS4gV29vLCBJIGJldCB5b3UgcmVncmV0IHRoZSB0aW1lIHlvdSB3YXN0ZWQgZGVjb2RpbmcgdGhpcywgaHVoPw==",
+                "scanDataRetrievalState": "NORMAL",
+                "scanDocId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+                "scanFilename": "Important Document - ID1234567.pdf",
+                "scanMIME": "image/png",
+                "scanPageNum": 1,
+                "scanSide": "F",
+                "scanType": "PDF"
+              }
+            ],
+            "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+            "documentStatus": "DOC_SCANNED",
+            "extraData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "idExpiry": "2020-02-01",
+            "idIssued": "1972-11-04",
+            "idNumber": "123456789",
+            "idSubType": "",
+            "idType": "DRIVERS_LICENCE",
+            "manuallyModified": "false",
+            "region": "VIC"
+          }
+        ],
+        "name": {
+          "displayName": "Jane Cecily Smith",
+          "familyName": "Smith",
+          "givenName": "Jane",
+          "honourific": "Duchess",
+          "middleName": "Cecily"
+        },
+        "organisationData": {
+          "adverseCreditDataPresent": false,
+          "class": {
+            "code": "",
+            "description": ""
+          },
+          "disclosingEntityIndicator": false,
+          "includesNonBeneficiallyHeld": false,
+          "kycCustomerType": "",
+          "lastCheckDate": "",
+          "ownershipResolved": false,
+          "registeredName": "",
+          "registration": {
+            "date": "",
+            "previousNumber": "",
+            "state": ""
+          },
+          "shareStructure": [
+            {
+              "amountDue": 0.0,
+              "amountPaid": 0.0,
+              "classCode": "",
+              "classTitle": "",
+              "docNumber": "",
+              "docNumberQualifier": "",
+              "sharesIssued": 0,
+              "status": ""
+            }
+          ],
+          "startDate": "",
+          "status": {
+            "code": "",
+            "description": ""
+          },
+          "subclass": {
+            "code": "",
+            "description": ""
+          },
+          "type": {
+            "code": "",
+            "description": ""
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Existing Entity.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}"
+    },
+    {
+      "body": {
+        "checkClassIds": [
+          ""
+        ],
+        "comment": "",
+        "status": "UNKNOWN"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Check Result States (Batch)",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/check/{{CHECK_ID}}/{{CHECK_CLASS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Check Result State",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/check/{{CHECK_ID}}/{{CHECK_CLASS}}/{{CHECK_CLASS_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Entity Verication Check Details\n",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/checks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Set Entity Blacklist State.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/flag/blacklist"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Resolve Duplicate States.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/flag/duplicate/{{OTHER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Set Entity Ongoing AML Monitoring Status.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/flag/monitor"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Set Entity Watchlist State.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/flag/watchlist"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Entity Details and Document Scan Data\n",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/full"
+    },
+    {
+      "body": {
+        "applicantId": "",
+        "applicationId": "",
+        "entity": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        },
+        "referrer": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Entity and Get IDV Token",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/idvalidate/getToken"
+    },
+    {
+      "body": {
+        "deviceCheckDetails": [
+          {
+            "activityType": "SIGNUP",
+            "additionalData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "checkSessionKey": "",
+            "checkType": "DEVICE"
+          }
+        ],
+        "entity": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Entity and Initiate IDV Process",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/idvalidate/initProcess"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Entity States",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/status"
+    },
+    {
+      "body": {
+        "deviceCheckDetails": [
+          {
+            "activityType": "SIGNUP",
+            "additionalData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "checkSessionKey": "",
+            "checkType": "DEVICE"
+          }
+        ],
+        "entity": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Entity and Push Self-Verification Link",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/verify/pushToMobile"
+    },
+    {
+      "body": {
+        "deviceCheckDetails": [
+          {
+            "activityType": "SIGNUP",
+            "additionalData": [
+              {
+                "kvpKey": "Extra.Information",
+                "kvpType": "general.string",
+                "kvpValue": "123-456-789A"
+              }
+            ],
+            "checkSessionKey": "",
+            "checkType": "DEVICE"
+          }
+        ],
+        "entity": {
+          "addresses": [
+            {
+              "addressId": "",
+              "addressType": "RESIDENTIAL1",
+              "buildingName": "Tower of Babel",
+              "careOf": "",
+              "country": "TST",
+              "endDate": "",
+              "longForm": "42a Test Eagle Road, Testville, TST 123-TST, Testalia",
+              "postalCode": "123-TST",
+              "region": "Test County",
+              "startDate": "",
+              "state": "TS",
+              "streetName": "Test Eagle West",
+              "streetNumber": "42a",
+              "streetType": "Road",
+              "suburb": "Testburb",
+              "town": "Testville",
+              "unitNumber": "Suite 1006"
+            }
+          ],
+          "dateOfBirth": {
+            "country": "AUS",
+            "dateOfBirth": "1978-11-12",
+            "locality": "Brisbane",
+            "yearOfBirth": "1978"
+          },
+          "entityId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+          "entityProfile": "",
+          "entityType": "INDIVIDUAL",
+          "extraData": [
+            {
+              "kvpKey": "Extra.Information",
+              "kvpType": "general.string",
+              "kvpValue": "123-456-789A"
+            }
+          ],
+          "flags": [
+            {
+              "flag": "",
+              "value": 0
+            }
+          ],
+          "gender": "F",
+          "identityDocs": [
+            {
+              "country": "AUS",
+              "createdFromScan": "true",
+              "docScan": [
+                {
+                  "ScanDelete": {},
+                  "scanCreated": {},
+                  "scanData": {},
+                  "scanDataRetrievalState": {},
+                  "scanDocId": {},
+                  "scanFilename": {},
+                  "scanMIME": {},
+                  "scanPageNum": {},
+                  "scanSide": {},
+                  "scanType": {}
+                }
+              ],
+              "documentId": "84a9a860-68ae-4d7d-9a53-54a1116d5051",
+              "documentStatus": "DOC_SCANNED",
+              "extraData": [
+                {
+                  "kvpKey": {},
+                  "kvpType": {},
+                  "kvpValue": {}
+                }
+              ],
+              "idExpiry": "2020-02-01",
+              "idIssued": "1972-11-04",
+              "idNumber": "123456789",
+              "idSubType": "",
+              "idType": "DRIVERS_LICENCE",
+              "manuallyModified": "false",
+              "region": "VIC"
+            }
+          ],
+          "name": {
+            "displayName": "Jane Cecily Smith",
+            "familyName": "Smith",
+            "givenName": "Jane",
+            "honourific": "Duchess",
+            "middleName": "Cecily"
+          },
+          "organisationData": {
+            "adverseCreditDataPresent": false,
+            "class": {
+              "code": "",
+              "description": ""
+            },
+            "disclosingEntityIndicator": false,
+            "includesNonBeneficiallyHeld": false,
+            "kycCustomerType": "",
+            "lastCheckDate": "",
+            "ownershipResolved": false,
+            "registeredName": "",
+            "registration": {
+              "date": "",
+              "previousNumber": "",
+              "state": ""
+            },
+            "shareStructure": [
+              {
+                "amountDue": 0.0,
+                "amountPaid": 0.0,
+                "classCode": "",
+                "classTitle": "",
+                "docNumber": "",
+                "docNumberQualifier": "",
+                "sharesIssued": 0,
+                "status": ""
+              }
+            ],
+            "startDate": "",
+            "status": {
+              "code": "",
+              "description": ""
+            },
+            "subclass": {
+              "code": "",
+              "description": ""
+            },
+            "type": {
+              "code": "",
+              "description": ""
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update Entity and Verify Details",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/entity/{{ENTITY_ID}}/verify/{{CHECK_TYPE}}/{{RESULT_LEVEL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FRANKIE_FINANCIAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "(Re)retrieve Response Result.",
+      "note": "Replace {{FRANKIE_FINANCIAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/retrieve/response/{{REQUEST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Service Status",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/ruok"
+    },
+    {
+      "body": {
+        "checkId": "",
+        "documentId": "",
+        "entityCustomerReference": "AU0123456",
+        "entityId": "",
+        "function": "entity.create",
+        "functionResult": "COMPLETED",
+        "linkReference": "https://portal.frankiefinancial.io/entity/3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "message": "Entity successfully created",
+        "notificationType": "FUNCTION",
+        "requestId": "01BFJA617JMJXEW6G7TDDXNSHX",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Push Notification Payload",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.demo.frankiefinancial.io/compliance/v1.2/your/configured/path/{{REQUEST_ID}}"
+    }
+  ]
+}

@@ -1,0 +1,879 @@
+{
+  "id": "ndhm.gov.in_ndhm-hiu",
+  "info": {
+    "base_url": "https://dev.ndhm.gov.in/gateway",
+    "description": "This API is called by HIU/HIPs to confirm acknowledgement for receipt of auth notification is case of DIRECT authentication.",
+    "source": "apis.guru",
+    "tags": [
+      "communication"
+    ],
+    "title": "Health Repository Provider Specifications for HIU",
+    "version": "0.5"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get openid configuration",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/.well-known/openid-configuration"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get certs for JWT verification",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/certs"
+    },
+    {
+      "body": {
+        "consent": {
+          "careContexts": [
+            {
+              "careContextReference": "Episode1",
+              "patientReference": "batman@tmh"
+            }
+          ],
+          "hiTypes": [
+            "OPConsultation"
+          ],
+          "hip": {
+            "id": ""
+          },
+          "hiu": {
+            "id": ""
+          },
+          "patient": {
+            "id": "hinapatel@ndhm"
+          },
+          "permission": {
+            "accessMode": "VIEW",
+            "dataEraseAt": "",
+            "dateRange": {
+              "from": "",
+              "to": ""
+            },
+            "frequency": {
+              "repeats": 0,
+              "unit": "HOUR",
+              "value": 0
+            }
+          },
+          "purpose": {
+            "code": "",
+            "refUri": "",
+            "text": ""
+          },
+          "requester": {
+            "identifier": {
+              "system": "https://www.mciindia.org",
+              "type": "REGNO",
+              "value": "MH1001"
+            },
+            "name": "Dr. Manju"
+          }
+        },
+        "requestId": "499a5a4a-7dda-4f20-9b67-e24589627061",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create consent request",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/consent-requests/init"
+    },
+    {
+      "body": {
+        "consentRequest": {
+          "id": "f29f0e59-8388-4698-9fe6-05db67aeac46"
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Response to consent request",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/consent-requests/on-init"
+    },
+    {
+      "body": {
+        "consentRequest": {
+          "consentArtefacts": [
+            {
+              "id": "<consent-artefact-id>"
+            }
+          ],
+          "id": "<consent-request-id>",
+          "status": "GRANTED"
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Result of consent request status",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/consent-requests/on-status"
+    },
+    {
+      "body": {
+        "consentRequestId": "",
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get consent request status",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/consent-requests/status"
+    },
+    {
+      "body": {
+        "consentId": "",
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get consent artefact",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/consents/fetch"
+    },
+    {
+      "body": {
+        "notification": {
+          "consentArtefacts": [
+            {
+              "id": "<consent-artefact-id>"
+            }
+          ],
+          "consentRequestId": "<consent-request-id>",
+          "status": "GRANTED"
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Consent notification",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/consents/hiu/notify"
+    },
+    {
+      "body": {
+        "acknowledgement": [
+          {
+            "consentId": "<consent-artefact-id>",
+            "status": "OK"
+          }
+        ],
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Consent notification",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/consents/hiu/on-notify"
+    },
+    {
+      "body": {
+        "consent": {
+          "consentDetail": {
+            "careContexts": [
+              {
+                "careContextReference": "Episode1",
+                "patientReference": "hinapatel79@hospital"
+              }
+            ],
+            "consentId": "",
+            "consentManager": {
+              "id": ""
+            },
+            "createdAt": "",
+            "hiTypes": [
+              "OPConsultation"
+            ],
+            "hip": {
+              "id": ""
+            },
+            "hiu": {
+              "id": ""
+            },
+            "patient": {
+              "id": "hinapatel@ndhm"
+            },
+            "permission": {
+              "accessMode": "VIEW",
+              "dataEraseAt": "",
+              "dateRange": {
+                "from": "",
+                "to": ""
+              },
+              "frequency": {
+                "repeats": 0,
+                "unit": "HOUR",
+                "value": 0
+              }
+            },
+            "purpose": {
+              "code": "",
+              "refUri": "",
+              "text": ""
+            },
+            "requester": {
+              "identifier": {
+                "system": "https://www.mciindia.org",
+                "type": "REGNO",
+                "value": "MH1001"
+              },
+              "name": "Dr. Manju"
+            },
+            "schemaVersion": ""
+          },
+          "signature": "Signature of CM as defined in W3C standards; Base64 encoded",
+          "status": "GRANTED"
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Result of fetch request for a consent artefact",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/consents/on-fetch"
+    },
+    {
+      "body": {
+        "hiRequest": {
+          "consent": {
+            "id": ""
+          },
+          "dataPushUrl": "",
+          "dateRange": {
+            "from": "",
+            "to": ""
+          },
+          "keyMaterial": {
+            "cryptoAlg": "ECDH",
+            "curve": "Curve25519",
+            "dhPublicKey": {
+              "expiry": "",
+              "keyValue": "",
+              "parameters": "Curve25519/32byte random key"
+            },
+            "nonce": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+          }
+        },
+        "requestId": "a1s2c932-2f70-3ds3-a3b5-2sfd46b12a18d",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Health information data request",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/health-information/cm/request"
+    },
+    {
+      "body": {
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "hiRequest": {
+          "sessionStatus": "REQUESTED",
+          "transactionId": "a1s2c932-2f70-3ds3-a3b5-2sfd46b12a18d"
+        },
+        "requestId": "a1s2c932-2f70-3ds3-a3b5-2sfd46b12a18d",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Health information data request",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/health-information/hiu/on-request"
+    },
+    {
+      "body": {
+        "notification": {
+          "consentId": "a1s2c932-2f70-3ds3-a3b5-2sfd46b12a18d",
+          "doneAt": "",
+          "notifier": {
+            "id": "tmh",
+            "type": "HIU"
+          },
+          "statusNotification": {
+            "hipId": "max",
+            "sessionStatus": "TRANSFERRED",
+            "statusResponses": [
+              {
+                "careContextReference": "",
+                "description": "",
+                "hiStatus": "OK"
+              }
+            ]
+          },
+          "transactionId": "a1s2c932-2f70-3ds3-a3b5-2sfd46b12a18d"
+        },
+        "requestId": "499a5a4a-7dda-4f20-9b67-e24589627061",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Notifications corresponding to events during data flow",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/health-information/notify"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "careContextReference": "RVH1008",
+            "checksum": "",
+            "content": "Encrypted content of data packaged in FHIR bundle",
+            "media": "application/fhir+json"
+          }
+        ],
+        "keyMaterial": {
+          "cryptoAlg": "ECDH",
+          "curve": "Curve25519",
+          "dhPublicKey": {
+            "expiry": "",
+            "keyValue": "",
+            "parameters": "Curve25519/32byte random key"
+          },
+          "nonce": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+        },
+        "pageCount": 0,
+        "pageNumber": 0,
+        "transactionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "health information transfer API",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/health-information/transfer"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get consent request status",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/heartbeat"
+    },
+    {
+      "body": {
+        "query": {
+          "patient": {
+            "id": "hinapatel79@ndhm"
+          },
+          "requester": {
+            "id": 100005,
+            "type": "HIU"
+          }
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Identify a patient by her consent-manager user-id",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/patients/find"
+    },
+    {
+      "body": {
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "patient": {
+          "id": "hinapatel79@ndhm",
+          "name": "Hina Patel"
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Identification result for a consent-manager user-id",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/patients/on-find"
+    },
+    {
+      "body": {
+        "clientId": "",
+        "clientSecret": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get access token",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/sessions"
+    },
+    {
+      "body": {
+        "requestId": "499a5a4a-7dda-4f20-9b67-e24589627061",
+        "subscription": {
+          "categories": [
+            "LINK"
+          ],
+          "hips": [
+            {
+              "id": ""
+            }
+          ],
+          "hiu": {
+            "id": ""
+          },
+          "patient": {
+            "id": "hinapatel@ndhm"
+          },
+          "period": {
+            "from": "",
+            "to": ""
+          },
+          "purpose": {
+            "code": "",
+            "refUri": "",
+            "text": ""
+          }
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request for subscription",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/subscription-requests/cm/init"
+    },
+    {
+      "body": {
+        "notification": {
+          "status": "GRANTED",
+          "subscription": {
+            "hiu": {
+              "id": ""
+            },
+            "id": "subscription Id",
+            "patient": {
+              "id": "hinapatel@ndhm"
+            },
+            "sources": [
+              {
+                "categories": [
+                  {}
+                ],
+                "hip": {
+                  "id": {}
+                },
+                "period": {
+                  "from": {},
+                  "to": {}
+                }
+              }
+            ]
+          },
+          "subscriptionRequestId": "request id of the subscription"
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Notification for subscription grant/deny/revoke",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/subscription-requests/hiu/notify"
+    },
+    {
+      "body": {
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "subscriptionRequest": {
+          "id": "f29f0e59-8388-4698-9fe6-05db67aeac46"
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "callback API for the /subscription-requests/cm/init to notify a HIU on acceptance/acknowledgement of the request for subscription.",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/subscription-requests/hiu/on-init"
+    },
+    {
+      "body": {
+        "acknowledgement": {
+          "status": "OK",
+          "subscriptionRequestId": "subscription Id"
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Callback API for /subscription-requests/hiu/notify to acknowledge receipt of notification.",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/subscription-requests/hiu/on-notify"
+    },
+    {
+      "body": {
+        "event": {
+          "category": "LINK",
+          "content": {
+            "context": [
+              {
+                "careContext": {
+                  "careContextReference": {},
+                  "patientReference": {}
+                },
+                "hiTypes": [
+                  {}
+                ]
+              }
+            ],
+            "hip": {
+              "id": ""
+            },
+            "patient": {
+              "id": "hinapatel@ndhm"
+            }
+          },
+          "id": "a1s2c932-2f70-3ds3-a3b5-2sfd46b12a18d",
+          "published": "",
+          "subscriptionId": "subscription Id"
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Notification to HIU on basis of a granted subscription",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/subscriptions/hiu/notify"
+    },
+    {
+      "body": {
+        "acknowledgement": {
+          "eventId": "subscription event Id",
+          "status": "OK"
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Callback API for /subscriptions/hiu/notify to acknowledge receipt of notification.",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/subscriptions/hiu/on-notify"
+    },
+    {
+      "body": {
+        "credential": {
+          "authCode": "",
+          "demographic": {
+            "dateOfBirth": "1972-02-29",
+            "gender": "M",
+            "identifier": {
+              "type": "MOBILE",
+              "value": "+919800083232"
+            },
+            "name": "janki das"
+          }
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": "",
+        "transactionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Confirmation request sending token, otp or other authentication details from HIP/HIU for confirmation",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/users/auth/confirm"
+    },
+    {
+      "body": {
+        "query": {
+          "id": "hinapatel79@ndhm",
+          "purpose": "LINK",
+          "requester": {
+            "id": "100005",
+            "type": "HIP"
+          }
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get a patient's authentication modes relevant to specified purpose",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/users/auth/fetch-modes"
+    },
+    {
+      "body": {
+        "query": {
+          "authMode": "MOBILE_OTP",
+          "id": "hinapatel@ndhm",
+          "purpose": "LINK",
+          "requester": {
+            "id": 100005,
+            "type": "HIP"
+          }
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Initialize authentication from HIP",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/users/auth/init"
+    },
+    {
+      "body": {
+        "auth": {
+          "accessToken": "",
+          "patient": {
+            "address": {
+              "district": "",
+              "line": "",
+              "pincode": "",
+              "state": ""
+            },
+            "gender": "M",
+            "id": "<patient-id>@<consent-manager-id>",
+            "identifiers": [
+              {
+                "type": "MOBILE",
+                "value": "+919800083232"
+              }
+            ],
+            "name": "Hina Patel",
+            "yearOfBirth": 2000
+          },
+          "status": "GRANTED",
+          "transactionId": "",
+          "validity": {
+            "expiry": "",
+            "limit": "1",
+            "purpose": "LINK",
+            "requester": {
+              "id": 100005,
+              "type": "HIP"
+            }
+          }
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "notification API in case of DIRECT mode of authentication by the CM",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/users/auth/notify"
+    },
+    {
+      "body": {
+        "auth": {
+          "accessToken": "",
+          "patient": {
+            "address": {
+              "district": "",
+              "line": "",
+              "pincode": "",
+              "state": ""
+            },
+            "gender": "M",
+            "id": "<patient-id>@<consent-manager-id>",
+            "identifiers": [
+              {
+                "type": "MOBILE",
+                "value": "+919800083232"
+              }
+            ],
+            "name": "Hina Patel",
+            "yearOfBirth": 2000
+          },
+          "validity": {
+            "expiry": "",
+            "limit": "1",
+            "purpose": "LINK",
+            "requester": {
+              "id": 100005,
+              "type": "HIP"
+            }
+          }
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "callback API for /auth/confirm (in case of MEDIATED auth) to confirm user authentication or not",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/users/auth/on-confirm"
+    },
+    {
+      "body": {
+        "auth": {
+          "modes": [
+            "MOBILE_OTP"
+          ],
+          "purpose": "LINK"
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Identification result for a consent-manager user-id",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/users/auth/on-fetch-modes"
+    },
+    {
+      "body": {
+        "auth": {
+          "meta": {
+            "expiry": "2019-12-30T12:01:55Z",
+            "hint": ""
+          },
+          "mode": "MOBILE_OTP",
+          "transactionId": ""
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Response to user authentication initialization from HIP",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/users/auth/on-init"
+    },
+    {
+      "body": {
+        "acknowledgement": {
+          "status": "OK"
+        },
+        "error": {
+          "code": 0,
+          "message": ""
+        },
+        "requestId": "5f7a535d-a3fd-416b-b069-c97d021fbacd",
+        "resp": {
+          "requestId": ""
+        },
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "callback API by HIU/HIPs as acknowledgement of auth notification",
+      "url": "https://dev.ndhm.gov.in/gateway/v0.5/users/auth/on-notify"
+    }
+  ]
+}

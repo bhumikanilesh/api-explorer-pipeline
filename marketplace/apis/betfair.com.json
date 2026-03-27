@@ -1,0 +1,98 @@
+{
+  "id": "betfair.com",
+  "info": {
+    "base_url": "http://stream-api.betfair.com:443/api",
+    "description": "This is a socket protocol delimited by CRLF (not http)",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Betfair: Exchange Streaming API",
+    "version": "1.0.1423"
+  },
+  "requests": [
+    {
+      "body": {
+        "authentication": {
+          "appKey": "",
+          "id": 0,
+          "op": "",
+          "session": ""
+        },
+        "heartbeat": {
+          "id": 0,
+          "op": ""
+        },
+        "marketSubscription": {
+          "clk": "",
+          "conflateMs": 0,
+          "heartbeatMs": 0,
+          "id": 0,
+          "initialClk": "",
+          "marketDataFilter": {
+            "fields": [
+              "EX_BEST_OFFERS_DISP"
+            ],
+            "ladderLevels": 0
+          },
+          "marketFilter": {
+            "bettingTypes": [
+              "ODDS"
+            ],
+            "bspMarket": false,
+            "countryCodes": [
+              ""
+            ],
+            "eventIds": [
+              ""
+            ],
+            "eventTypeIds": [
+              ""
+            ],
+            "marketIds": [
+              ""
+            ],
+            "marketTypes": [
+              ""
+            ],
+            "raceTypes": [
+              ""
+            ],
+            "turnInPlayEnabled": false,
+            "venues": [
+              ""
+            ]
+          },
+          "op": "",
+          "segmentationEnabled": false
+        },
+        "opTypes": "heartbeat",
+        "orderSubscriptionMessage": {
+          "clk": "",
+          "conflateMs": 0,
+          "heartbeatMs": 0,
+          "id": 0,
+          "initialClk": "",
+          "op": "",
+          "orderFilter": {
+            "accountIds": [
+              0
+            ],
+            "customerStrategyRefs": [
+              ""
+            ],
+            "includeOverallPosition": false,
+            "partitionMatchedByStrategyRef": false
+          },
+          "segmentationEnabled": false
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /request",
+      "url": "http://stream-api.betfair.com:443/api/request"
+    }
+  ]
+}

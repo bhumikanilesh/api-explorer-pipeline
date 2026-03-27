@@ -1,0 +1,85 @@
+{
+  "id": "azure.com_resources-links",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Gets a list of resource links at and below the specified source scope.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "ManagementLinkClient",
+    "version": "2016-09-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLINKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Resources/operations",
+      "note": "Replace {{MANAGEMENTLINKCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLINKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Resources/links",
+      "note": "Replace {{MANAGEMENTLINKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/links"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLINKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /{linkId}",
+      "note": "Replace {{MANAGEMENTLINKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{LINK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLINKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{linkId}",
+      "note": "Replace {{MANAGEMENTLINKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{LINK_ID}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "notes": "",
+          "sourceId": "",
+          "targetId": ""
+        },
+        "type": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLINKCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /{linkId}",
+      "note": "Replace {{MANAGEMENTLINKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{LINK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLINKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{scope}/providers/Microsoft.Resources/links",
+      "note": "Replace {{MANAGEMENTLINKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.Resources/links"
+    }
+  ]
+}

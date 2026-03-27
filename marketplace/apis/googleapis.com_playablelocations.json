@@ -1,0 +1,103 @@
+{
+  "id": "googleapis.com_playablelocations",
+  "info": {
+    "base_url": "https://playablelocations.googleapis.com/",
+    "description": "Returns a set of playable locations that lie within a specified area, that satisfy optional filter criteria. Note: Identical `SamplePlayableLocations` requests can return different results as the...",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "Playable Locations API",
+    "version": "v3"
+  },
+  "requests": [
+    {
+      "body": {
+        "clientInfo": {
+          "apiClient": "",
+          "applicationId": "",
+          "applicationVersion": "",
+          "deviceModel": "",
+          "languageCode": "",
+          "operatingSystem": "",
+          "operatingSystemBuild": "",
+          "platform": "PLATFORM_UNSPECIFIED"
+        },
+        "impressions": [
+          {
+            "gameObjectType": 0,
+            "impressionType": "IMPRESSION_TYPE_UNSPECIFIED",
+            "locationName": ""
+          }
+        ],
+        "requestId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3:logImpressions",
+      "url": "https://playablelocations.googleapis.com//v3:logImpressions"
+    },
+    {
+      "body": {
+        "clientInfo": {
+          "apiClient": "",
+          "applicationId": "",
+          "applicationVersion": "",
+          "deviceModel": "",
+          "languageCode": "",
+          "operatingSystem": "",
+          "operatingSystemBuild": "",
+          "platform": "PLATFORM_UNSPECIFIED"
+        },
+        "playerReports": [
+          {
+            "languageCode": "",
+            "locationName": "",
+            "reasonDetails": "",
+            "reasons": [
+              "BAD_LOCATION_REASON_UNSPECIFIED"
+            ]
+          }
+        ],
+        "requestId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3:logPlayerReports",
+      "url": "https://playablelocations.googleapis.com//v3:logPlayerReports"
+    },
+    {
+      "body": {
+        "areaFilter": {
+          "s2CellId": ""
+        },
+        "criteria": [
+          {
+            "fieldsToReturn": "",
+            "filter": {
+              "includedTypes": [
+                ""
+              ],
+              "maxLocationCount": 0,
+              "spacing": {
+                "minSpacingMeters": 0.0,
+                "pointType": "POINT_TYPE_UNSPECIFIED"
+              }
+            },
+            "gameObjectType": 0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3:samplePlayableLocations",
+      "url": "https://playablelocations.googleapis.com//v3:samplePlayableLocations"
+    }
+  ]
+}

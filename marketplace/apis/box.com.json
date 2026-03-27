@@ -1,0 +1,661 @@
+{
+  "id": "box.com",
+  "info": {
+    "base_url": "https://api.box.com/2.0",
+    "description": "Returns the contents of a file in binary format.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Box Platform API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Authorize user",
+      "url": "https://api.box.com/2.0/authorize"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List allowed collaboration domains",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/collaboration_whitelist_entries"
+    },
+    {
+      "body": {
+        "direction": "inbound",
+        "domain": "example.com"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add domain to list of allowed collaboration domains",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/collaboration_whitelist_entries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove domain from list of allowed collaboration domains",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/collaboration_whitelist_entries/{{COLLABORATION_WHITELIST_ENTRY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get allowed collaboration domain",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/collaboration_whitelist_entries/{{COLLABORATION_WHITELIST_ENTRY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List users exempt from collaboration domain restrictions",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/collaboration_whitelist_exempt_targets"
+    },
+    {
+      "body": {
+        "user": {
+          "id": "23522323"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create user exemption from collaboration domain restrictions",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/collaboration_whitelist_exempt_targets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove user from list of users exempt from domain restrictions",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/collaboration_whitelist_exempt_targets/{{COLLABORATION_WHITELIST_EXEMPT_TARGET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get user exempt from collaboration domain restrictions",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/collaboration_whitelist_exempt_targets/{{COLLABORATION_WHITELIST_EXEMPT_TARGET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List pending collaborations",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/collaborations"
+    },
+    {
+      "body": {
+        "accessible_by": {
+          "id": "23522323",
+          "login": "john@example.com",
+          "type": "user"
+        },
+        "can_view_path": true,
+        "expires_at": "2019-08-29T23:59:00-07:00",
+        "item": {
+          "id": "11446498",
+          "type": "file"
+        },
+        "role": "editor"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create collaboration",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/collaborations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove collaboration",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/collaborations/{{COLLABORATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get collaboration",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/collaborations/{{COLLABORATION_ID}}"
+    },
+    {
+      "body": {
+        "can_view_path": true,
+        "expires_at": "2019-08-29T23:59:00-07:00",
+        "role": "editor",
+        "status": "accepted"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update collaboration",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/collaborations/{{COLLABORATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List all collections",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/collections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List collection items",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/collections/{{COLLECTION_ID}}/items"
+    },
+    {
+      "body": {
+        "item": {
+          "id": "11446498",
+          "type": "file"
+        },
+        "message": "Review completed!",
+        "tagged_message": "@[1234:John] Review completed!"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create comment",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/comments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove comment",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/comments/{{COMMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get comment",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/comments/{{COMMENT_ID}}"
+    },
+    {
+      "body": {
+        "message": "Review completed!"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update comment",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/comments/{{COMMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove device pin",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/device_pinners/{{DEVICE_PINNER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get device pin",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/device_pinners/{{DEVICE_PINNER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List enterprise device pins",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/enterprises/{{ENTERPRISE_ID}}/device_pinners"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List user and enterprise events",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key",
+      "url": "https://api.box.com/2.0/events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete file request",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/file_requests/{{FILE_REQUEST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get file request",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/file_requests/{{FILE_REQUEST_ID}}"
+    },
+    {
+      "body": {
+        "description": "Please upload required documents",
+        "expires_at": "2020-09-28T10:53:43-08:00",
+        "is_description_required": true,
+        "is_email_required": true,
+        "status": "active",
+        "title": "Please upload required documents"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update file request",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/file_requests/{{FILE_REQUEST_ID}}"
+    },
+    {
+      "body": {
+        "description": "Please upload required documents",
+        "expires_at": "2020-09-28T10:53:43-08:00",
+        "folder": {
+          "id": "42037322",
+          "type": "folder"
+        },
+        "is_description_required": true,
+        "is_email_required": true,
+        "status": "active",
+        "title": "Please upload required documents"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Copy file request",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/file_requests/{{FILE_REQUEST_ID}}/copy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List file version legal holds",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.box.com/2.0/file_version_legal_holds"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get file version legal hold",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/file_version_legal_holds/{{FILE_VERSION_LEGAL_HOLD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List file version retentions",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.box.com/2.0/file_version_retentions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get retention on file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/file_version_retentions/{{FILE_VERSION_RETENTION_ID}}"
+    },
+    {
+      "body": {
+        "attributes": {
+          "content_created_at": "2012-12-12T10:53:43-08:00",
+          "content_modified_at": "2012-12-12T10:53:43-08:00",
+          "name": "Photo.png",
+          "parent": {
+            "id": "124132"
+          }
+        },
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.box.com/2.0/files/content"
+    },
+    {
+      "body": {
+        "file_name": "Project.mov",
+        "file_size": 104857600,
+        "folder_id": "0"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create upload session",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.box.com/2.0/files/upload_sessions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove upload session",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/upload_sessions/{{UPLOAD_SESSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get upload session",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/upload_sessions/{{UPLOAD_SESSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Upload part of file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/upload_sessions/{{UPLOAD_SESSION_ID}}"
+    },
+    {
+      "body": {
+        "parts": [
+          {
+            "offset": 16777216,
+            "part_id": "6F2D3486",
+            "sha1": "134b65991ed521fcfe4724b7d814ab8ded5185dc",
+            "size": 3222784
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Commit upload session",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/upload_sessions/{{UPLOAD_SESSION_ID}}/commit"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List parts",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/upload_sessions/{{UPLOAD_SESSION_ID}}/parts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get file information",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}"
+    },
+    {
+      "body": {
+        "name": "Restored.docx",
+        "parent": {
+          "id": "123"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Restore file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}"
+    },
+    {
+      "body": {
+        "description": "The latest reports. Automatically updated",
+        "disposition_at": "2012-12-12T10:53:43-08:00",
+        "lock": {
+          "access": "lock",
+          "expires_at": "2012-12-12T10:53:43-08:00",
+          "is_download_prevented": true
+        },
+        "name": "NewFile.txt",
+        "parent": {
+          "id": "123"
+        },
+        "permissions": {
+          "can_download": "open"
+        },
+        "shared_link": {
+          "access": "open",
+          "password": "do-not-use-this-password",
+          "permissions": {
+            "can_download": true
+          },
+          "unshared_at": "2012-12-12T10:53:43-08:00",
+          "vanity_name": "my-shared-link"
+        },
+        "tags": [
+          "approved"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}"
+    },
+    {
+      "body": {
+        "shared_link": {
+          "access": "open",
+          "password": "do-not-use-this-password",
+          "permissions": {
+            "can_download": true,
+            "can_edit": true,
+            "can_preview": true
+          },
+          "unshared_at": "2012-12-12T10:53:43-08:00",
+          "vanity_name": "my-shared-link"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Add shared link to file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}#add_shared_link"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get shared link for file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}#get_shared_link"
+    },
+    {
+      "body": {
+        "shared_link": null
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Remove shared link from file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}#remove_shared_link"
+    },
+    {
+      "body": {
+        "shared_link": {
+          "access": "open",
+          "password": "do-not-use-this-password",
+          "permissions": {
+            "can_download": true,
+            "can_edit": true,
+            "can_preview": true
+          },
+          "unshared_at": "2012-12-12T10:53:43-08:00",
+          "vanity_name": "my-shared-link"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update shared link on file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}#update_shared_link"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List file collaborations",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}/collaborations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List file comments",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}/comments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BOX_PLATFORM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Download file",
+      "note": "Replace {{BOX_PLATFORM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.box.com/2.0/files/{{FILE_ID}}/content"
+    }
+  ]
+}

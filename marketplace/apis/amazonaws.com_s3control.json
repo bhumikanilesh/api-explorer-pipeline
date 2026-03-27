@@ -1,0 +1,791 @@
+{
+  "id": "amazonaws.com_s3control",
+  "info": {
+    "base_url": "http://s3-control.{region}.amazonaws.com",
+    "description": "This operation returns the versioning state for S3 on Outposts buckets only. To return the versioning state for an S3 bucket, see GetBucketVersioning in the Amazon S3 API Reference.   Returns the...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation"
+    ],
+    "title": "AWS S3 Control",
+    "version": "2018-08-20"
+  },
+  "requests": [
+    {
+      "body": {
+        "Bucket": "",
+        "BucketAccountId": "",
+        "PublicAccessBlockConfiguration": {
+          "BlockPublicAcls": {},
+          "BlockPublicPolicy": {},
+          "IgnorePublicAcls": {},
+          "RestrictPublicBuckets": {}
+        },
+        "VpcConfiguration": {
+          "VpcId": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/accesspoint/{name}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspoint/{{NAME}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/accesspoint/{name}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspoint/{{NAME}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/accesspoint/{name}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspoint/{{NAME}}#x-amz-account-id"
+    },
+    {
+      "body": {
+        "Configuration": {
+          "AllowedFeatures": {},
+          "CloudWatchMetricsEnabled": {},
+          "SupportingAccessPoint": {},
+          "TransformationConfigurations": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/accesspointforobjectlambda/{name}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/accesspointforobjectlambda/{name}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/accesspointforobjectlambda/{name}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}#x-amz-account-id"
+    },
+    {
+      "body": {
+        "CreateBucketConfiguration": {
+          "LocationConstraint": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/bucket/{name}",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "ConfirmationRequired": false,
+        "Description": "",
+        "Manifest": {
+          "Location": {
+            "ETag": {},
+            "ObjectArn": {},
+            "ObjectVersionId": {}
+          },
+          "Spec": {
+            "Fields": {},
+            "Format": {}
+          }
+        },
+        "ManifestGenerator": {
+          "S3JobManifestGenerator": {
+            "EnableManifestOutput": {},
+            "ExpectedBucketOwner": {},
+            "Filter": {
+              "CreatedAfter": {},
+              "CreatedBefore": {},
+              "EligibleForReplication": {},
+              "ObjectReplicationStatuses": {}
+            },
+            "ManifestOutputLocation": {
+              "Bucket": {},
+              "ExpectedManifestBucketOwner": {},
+              "ManifestEncryption": {},
+              "ManifestFormat": {},
+              "ManifestPrefix": {}
+            },
+            "SourceBucket": {}
+          }
+        },
+        "Operation": {
+          "LambdaInvoke": {
+            "FunctionArn": {}
+          },
+          "S3DeleteObjectTagging": {},
+          "S3InitiateRestoreObject": {
+            "ExpirationInDays": {},
+            "GlacierJobTier": {}
+          },
+          "S3PutObjectAcl": {
+            "AccessControlPolicy": {
+              "AccessControlList": {},
+              "CannedAccessControlList": {}
+            }
+          },
+          "S3PutObjectCopy": {
+            "AccessControlGrants": {},
+            "BucketKeyEnabled": {},
+            "CannedAccessControlList": {},
+            "ChecksumAlgorithm": {},
+            "MetadataDirective": {},
+            "ModifiedSinceConstraint": {},
+            "NewObjectMetadata": {
+              "CacheControl": {},
+              "ContentDisposition": {},
+              "ContentEncoding": {},
+              "ContentLanguage": {},
+              "ContentLength": {},
+              "ContentMD5": {},
+              "ContentType": {},
+              "HttpExpiresDate": {},
+              "RequesterCharged": {},
+              "SSEAlgorithm": {},
+              "UserMetadata": {}
+            },
+            "NewObjectTagging": {},
+            "ObjectLockLegalHoldStatus": {},
+            "ObjectLockMode": {},
+            "ObjectLockRetainUntilDate": {},
+            "RedirectLocation": {},
+            "RequesterPays": {},
+            "SSEAwsKmsKeyId": {},
+            "StorageClass": {},
+            "TargetKeyPrefix": {},
+            "TargetResource": {},
+            "UnModifiedSinceConstraint": {}
+          },
+          "S3PutObjectLegalHold": {
+            "LegalHold": {
+              "Status": {}
+            }
+          },
+          "S3PutObjectRetention": {
+            "BypassGovernanceRetention": {},
+            "Retention": {
+              "Mode": {},
+              "RetainUntilDate": {}
+            }
+          },
+          "S3PutObjectTagging": {
+            "TagSet": {}
+          },
+          "S3ReplicateObject": {}
+        },
+        "Priority": 0,
+        "Report": {
+          "Bucket": {},
+          "Enabled": {},
+          "Format": {},
+          "Prefix": {},
+          "ReportScope": {}
+        },
+        "RoleArn": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v20180820/jobs#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/jobs#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/jobs#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/jobs#x-amz-account-id"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Details": {
+          "Name": {},
+          "PublicAccessBlock": {
+            "BlockPublicAcls": {},
+            "BlockPublicPolicy": {},
+            "IgnorePublicAcls": {},
+            "RestrictPublicBuckets": {}
+          },
+          "Regions": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v20180820/async-requests/mrap/create#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/async-requests/mrap/create#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/accesspoint/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspoint/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/accesspoint/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspoint/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {
+        "Policy": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/accesspoint/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspoint/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/accesspointforobjectlambda/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/accesspointforobjectlambda/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {
+        "Policy": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/accesspointforobjectlambda/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/bucket/{name}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/bucket/{name}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/bucket/{name}/lifecycleconfiguration#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/lifecycleconfiguration#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/bucket/{name}/lifecycleconfiguration#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/lifecycleconfiguration#x-amz-account-id"
+    },
+    {
+      "body": {
+        "LifecycleConfiguration": {
+          "Rules": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/bucket/{name}/lifecycleconfiguration#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/lifecycleconfiguration#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/bucket/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/bucket/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {
+        "Policy": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/bucket/{name}/policy#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/policy#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/bucket/{name}/replication#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/replication#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/bucket/{name}/replication#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/replication#x-amz-account-id"
+    },
+    {
+      "body": {
+        "ReplicationConfiguration": {
+          "Role": {},
+          "Rules": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/bucket/{name}/replication#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/replication#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/bucket/{name}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/bucket/{name}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {
+        "Tagging": {
+          "TagSet": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/bucket/{name}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/jobs/{id}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/jobs/{{ID}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/jobs/{id}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/jobs/{{ID}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/jobs/{id}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/jobs/{{ID}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Details": {
+          "Name": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v20180820/async-requests/mrap/delete#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/async-requests/mrap/delete#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/configuration/publicAccessBlock#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/configuration/publicAccessBlock#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/configuration/publicAccessBlock#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/configuration/publicAccessBlock#x-amz-account-id"
+    },
+    {
+      "body": {
+        "PublicAccessBlockConfiguration": {
+          "BlockPublicAcls": {},
+          "BlockPublicPolicy": {},
+          "IgnorePublicAcls": {},
+          "RestrictPublicBuckets": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/configuration/publicAccessBlock#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/configuration/publicAccessBlock#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/storagelens/{storagelensid}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/storagelens/{{STORAGELENSID}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/storagelens/{storagelensid}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/storagelens/{{STORAGELENSID}}#x-amz-account-id"
+    },
+    {
+      "body": {
+        "StorageLensConfiguration": {
+          "AccountLevel": {
+            "ActivityMetrics": {
+              "IsEnabled": {}
+            },
+            "AdvancedCostOptimizationMetrics": {
+              "IsEnabled": {}
+            },
+            "AdvancedDataProtectionMetrics": {
+              "IsEnabled": {}
+            },
+            "BucketLevel": {
+              "ActivityMetrics": {},
+              "AdvancedCostOptimizationMetrics": {},
+              "AdvancedDataProtectionMetrics": {},
+              "DetailedStatusCodesMetrics": {},
+              "PrefixLevel": {}
+            },
+            "DetailedStatusCodesMetrics": {
+              "IsEnabled": {}
+            }
+          },
+          "AwsOrg": {
+            "Arn": {}
+          },
+          "DataExport": {
+            "CloudWatchMetrics": {
+              "IsEnabled": {}
+            },
+            "S3BucketDestination": {
+              "AccountId": {},
+              "Arn": {},
+              "Encryption": {},
+              "Format": {},
+              "OutputSchemaVersion": {},
+              "Prefix": {}
+            }
+          },
+          "Exclude": {
+            "Buckets": {},
+            "Regions": {}
+          },
+          "Id": {},
+          "Include": {
+            "Buckets": {},
+            "Regions": {}
+          },
+          "IsEnabled": {},
+          "StorageLensArn": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/storagelens/{storagelensid}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/storagelens/{{STORAGELENSID}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20180820/storagelens/{storagelensid}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/storagelens/{{STORAGELENSID}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/storagelens/{storagelensid}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/storagelens/{{STORAGELENSID}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/storagelens/{storagelensid}/tagging#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/storagelens/{{STORAGELENSID}}/tagging#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/jobs/{id}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/jobs/{{ID}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/async-requests/mrap/{request_token}#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/async-requests/mrap/{{REQUEST_TOKEN}}#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/accesspointforobjectlambda/{name}/configuration#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}/configuration#x-amz-account-id"
+    },
+    {
+      "body": {
+        "Configuration": {
+          "AllowedFeatures": {},
+          "CloudWatchMetricsEnabled": {},
+          "SupportingAccessPoint": {},
+          "TransformationConfigurations": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20180820/accesspointforobjectlambda/{name}/configuration#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}/configuration#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/accesspoint/{name}/policyStatus#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspoint/{{NAME}}/policyStatus#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/accesspointforobjectlambda/{name}/policyStatus#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/accesspointforobjectlambda/{{NAME}}/policyStatus#x-amz-account-id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_S3_CONTROL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20180820/bucket/{name}/versioning#x-amz-account-id",
+      "note": "Replace {{AWS_S3_CONTROL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-control.{{REGION}}.amazonaws.com/v20180820/bucket/{{NAME}}/versioning#x-amz-account-id"
+    }
+  ]
+}

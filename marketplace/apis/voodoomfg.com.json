@@ -1,0 +1,179 @@
+{
+  "id": "voodoomfg.com",
+  "info": {
+    "base_url": "/api/2",
+    "description": "In cases where you're ordering models you've created previously, you can fetch a specific model by its id.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Voodoo Manufacturing 3D Print API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Voodoo Manufacturing offers printing in a number of different materials, with different color options for each. Your organization can expose as many or as few material options as you want to your end-customer.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/materials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the models you've created.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/model"
+    },
+    {
+      "body": {
+        "file_url": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Models represent 3D design files that you'd like to produce. Creating models is generally the first step in creating an order.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/model"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a quote a given model id.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/model/quote"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a quote for a model with the given attributes.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/model/quote_attrs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a previously created model by its id.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/2/model/{{MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Lists all orders.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/order"
+    },
+    {
+      "body": {
+        "quote_id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Confirms an order from a quote_id and submits it to the Voodoo factory.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/order/confirm"
+    },
+    {
+      "body": {
+        "models": [
+          {
+            "material_id": 0,
+            "model_id": 0,
+            "options": {
+              "orientation": false
+            },
+            "quantity": 0,
+            "units": ""
+          }
+        ],
+        "notes": "",
+        "shipping_address": {
+          "city": "",
+          "country": "",
+          "email": "",
+          "name": "",
+          "state": "",
+          "street1": "",
+          "street2": "",
+          "zip": ""
+        },
+        "shipping_service": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Quotes an order and returns a quote_id that is used to confirm the order.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/order/create"
+    },
+    {
+      "body": {
+        "models": [
+          {
+            "material_id": 0,
+            "model_id": 0,
+            "options": {
+              "orientation": false
+            },
+            "quantity": 0,
+            "units": ""
+          }
+        ],
+        "shipping_address": {
+          "city": "",
+          "country": "",
+          "email": "",
+          "name": "",
+          "state": "",
+          "street1": "",
+          "street2": "",
+          "zip": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "List shipping options and prices for a given shipment.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key",
+      "url": "/api/2/order/shipping"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a previously created model by its id.\n",
+      "note": "Replace {{VOODOO_MANUFACTURING_3D_PRINT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/2/order/{{ORDER_ID}}"
+    }
+  ]
+}

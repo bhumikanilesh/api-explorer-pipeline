@@ -1,0 +1,868 @@
+{
+  "id": "amazonaws.com_forecast",
+  "info": {
+    "base_url": "http://forecast.{region}.amazonaws.com",
+    "description": "Returns a list of forecasts created using the CreateForecast operation. For each forecast, this operation returns a summary of its properties, including its Amazon Resource Name (ARN). To retrieve...",
+    "source": "apis.guru",
+    "tags": [
+      "weather"
+    ],
+    "title": "Amazon Forecast Service",
+    "version": "2018-06-26"
+  },
+  "requests": [
+    {
+      "body": {
+        "DataConfig": {
+          "AdditionalDatasets": {},
+          "AttributeConfigs": {},
+          "DatasetGroupArn": {}
+        },
+        "EncryptionConfig": {
+          "KMSKeyArn": {},
+          "RoleArn": {}
+        },
+        "ExplainPredictor": {},
+        "ForecastDimensions": {},
+        "ForecastFrequency": {},
+        "ForecastHorizon": {},
+        "ForecastTypes": {},
+        "MonitorConfig": {
+          "MonitorName": {}
+        },
+        "OptimizationMetric": {},
+        "PredictorName": {},
+        "ReferencePredictorArn": {},
+        "Tags": {},
+        "TimeAlignmentBoundary": {
+          "DayOfMonth": {},
+          "DayOfWeek": {},
+          "Hour": {},
+          "Month": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateAutoPredictor",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateAutoPredictor"
+    },
+    {
+      "body": {
+        "DataFrequency": {},
+        "DatasetName": {},
+        "DatasetType": {},
+        "Domain": {},
+        "EncryptionConfig": {
+          "KMSKeyArn": {},
+          "RoleArn": {}
+        },
+        "Schema": {
+          "Attributes": {}
+        },
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateDataset",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateDataset"
+    },
+    {
+      "body": {
+        "DatasetArns": {},
+        "DatasetGroupName": {},
+        "Domain": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateDatasetGroup",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateDatasetGroup"
+    },
+    {
+      "body": {
+        "DataSource": {
+          "S3Config": {
+            "KMSKeyArn": {},
+            "Path": {},
+            "RoleArn": {}
+          }
+        },
+        "DatasetArn": {},
+        "DatasetImportJobName": {},
+        "Format": {},
+        "GeolocationFormat": {},
+        "ImportMode": {},
+        "Tags": {},
+        "TimeZone": {},
+        "TimestampFormat": {},
+        "UseGeolocationForTimeZone": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateDatasetImportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateDatasetImportJob"
+    },
+    {
+      "body": {
+        "DataSource": {
+          "S3Config": {
+            "KMSKeyArn": {},
+            "Path": {},
+            "RoleArn": {}
+          }
+        },
+        "EnableVisualization": {},
+        "EndDateTime": {},
+        "ExplainabilityConfig": {
+          "TimePointGranularity": {},
+          "TimeSeriesGranularity": {}
+        },
+        "ExplainabilityName": {},
+        "ResourceArn": {},
+        "Schema": {
+          "Attributes": {}
+        },
+        "StartDateTime": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateExplainability",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateExplainability"
+    },
+    {
+      "body": {
+        "Destination": {
+          "S3Config": {
+            "KMSKeyArn": {},
+            "Path": {},
+            "RoleArn": {}
+          }
+        },
+        "ExplainabilityArn": {},
+        "ExplainabilityExportName": {},
+        "Format": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateExplainabilityExport",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateExplainabilityExport"
+    },
+    {
+      "body": {
+        "ForecastName": {},
+        "ForecastTypes": {},
+        "PredictorArn": {},
+        "Tags": {},
+        "TimeSeriesSelector": {
+          "TimeSeriesIdentifiers": {
+            "DataSource": {
+              "S3Config": {}
+            },
+            "Format": {},
+            "Schema": {
+              "Attributes": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateForecast",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateForecast"
+    },
+    {
+      "body": {
+        "Destination": {
+          "S3Config": {
+            "KMSKeyArn": {},
+            "Path": {},
+            "RoleArn": {}
+          }
+        },
+        "ForecastArn": {},
+        "ForecastExportJobName": {},
+        "Format": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateForecastExportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateForecastExportJob"
+    },
+    {
+      "body": {
+        "MonitorName": {},
+        "ResourceArn": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateMonitor",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateMonitor"
+    },
+    {
+      "body": {
+        "AlgorithmArn": {},
+        "AutoMLOverrideStrategy": {},
+        "EncryptionConfig": {
+          "KMSKeyArn": {},
+          "RoleArn": {}
+        },
+        "EvaluationParameters": {
+          "BackTestWindowOffset": {},
+          "NumberOfBacktestWindows": {}
+        },
+        "FeaturizationConfig": {
+          "Featurizations": {},
+          "ForecastDimensions": {},
+          "ForecastFrequency": {}
+        },
+        "ForecastHorizon": {},
+        "ForecastTypes": {},
+        "HPOConfig": {
+          "ParameterRanges": {
+            "CategoricalParameterRanges": {},
+            "ContinuousParameterRanges": {},
+            "IntegerParameterRanges": {}
+          }
+        },
+        "InputDataConfig": {
+          "DatasetGroupArn": {},
+          "SupplementaryFeatures": {}
+        },
+        "OptimizationMetric": {},
+        "PerformAutoML": {},
+        "PerformHPO": {},
+        "PredictorName": {},
+        "Tags": {},
+        "TrainingParameters": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreatePredictor",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreatePredictor"
+    },
+    {
+      "body": {
+        "Destination": {
+          "S3Config": {
+            "KMSKeyArn": {},
+            "Path": {},
+            "RoleArn": {}
+          }
+        },
+        "Format": {},
+        "PredictorArn": {},
+        "PredictorBacktestExportJobName": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreatePredictorBacktestExportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreatePredictorBacktestExportJob"
+    },
+    {
+      "body": {
+        "ForecastArn": {},
+        "Tags": {},
+        "TimeSeriesSelector": {
+          "TimeSeriesIdentifiers": {
+            "DataSource": {
+              "S3Config": {}
+            },
+            "Format": {},
+            "Schema": {
+              "Attributes": {}
+            }
+          }
+        },
+        "WhatIfAnalysisName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateWhatIfAnalysis",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateWhatIfAnalysis"
+    },
+    {
+      "body": {
+        "Tags": {},
+        "TimeSeriesReplacementsDataSource": {
+          "Format": {},
+          "S3Config": {
+            "KMSKeyArn": {},
+            "Path": {},
+            "RoleArn": {}
+          },
+          "Schema": {
+            "Attributes": {}
+          },
+          "TimestampFormat": {}
+        },
+        "TimeSeriesTransformations": {},
+        "WhatIfAnalysisArn": {},
+        "WhatIfForecastName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateWhatIfForecast",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateWhatIfForecast"
+    },
+    {
+      "body": {
+        "Destination": {
+          "S3Config": {
+            "KMSKeyArn": {},
+            "Path": {},
+            "RoleArn": {}
+          }
+        },
+        "Format": {},
+        "Tags": {},
+        "WhatIfForecastArns": {},
+        "WhatIfForecastExportName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.CreateWhatIfForecastExport",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.CreateWhatIfForecastExport"
+    },
+    {
+      "body": {
+        "DatasetArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteDataset",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteDataset"
+    },
+    {
+      "body": {
+        "DatasetGroupArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteDatasetGroup",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteDatasetGroup"
+    },
+    {
+      "body": {
+        "DatasetImportJobArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteDatasetImportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteDatasetImportJob"
+    },
+    {
+      "body": {
+        "ExplainabilityArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteExplainability",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteExplainability"
+    },
+    {
+      "body": {
+        "ExplainabilityExportArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteExplainabilityExport",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteExplainabilityExport"
+    },
+    {
+      "body": {
+        "ForecastArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteForecast",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteForecast"
+    },
+    {
+      "body": {
+        "ForecastExportJobArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteForecastExportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteForecastExportJob"
+    },
+    {
+      "body": {
+        "MonitorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteMonitor",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteMonitor"
+    },
+    {
+      "body": {
+        "PredictorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeletePredictor",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeletePredictor"
+    },
+    {
+      "body": {
+        "PredictorBacktestExportJobArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeletePredictorBacktestExportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeletePredictorBacktestExportJob"
+    },
+    {
+      "body": {
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteResourceTree",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteResourceTree"
+    },
+    {
+      "body": {
+        "WhatIfAnalysisArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteWhatIfAnalysis",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteWhatIfAnalysis"
+    },
+    {
+      "body": {
+        "WhatIfForecastArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteWhatIfForecast",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteWhatIfForecast"
+    },
+    {
+      "body": {
+        "WhatIfForecastExportArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DeleteWhatIfForecastExport",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DeleteWhatIfForecastExport"
+    },
+    {
+      "body": {
+        "PredictorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeAutoPredictor",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeAutoPredictor"
+    },
+    {
+      "body": {
+        "DatasetArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeDataset",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeDataset"
+    },
+    {
+      "body": {
+        "DatasetGroupArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeDatasetGroup",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeDatasetGroup"
+    },
+    {
+      "body": {
+        "DatasetImportJobArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeDatasetImportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeDatasetImportJob"
+    },
+    {
+      "body": {
+        "ExplainabilityArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeExplainability",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeExplainability"
+    },
+    {
+      "body": {
+        "ExplainabilityExportArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeExplainabilityExport",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeExplainabilityExport"
+    },
+    {
+      "body": {
+        "ForecastArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeForecast",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeForecast"
+    },
+    {
+      "body": {
+        "ForecastExportJobArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeForecastExportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeForecastExportJob"
+    },
+    {
+      "body": {
+        "MonitorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeMonitor",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeMonitor"
+    },
+    {
+      "body": {
+        "PredictorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribePredictor",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribePredictor"
+    },
+    {
+      "body": {
+        "PredictorBacktestExportJobArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribePredictorBacktestExportJob",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribePredictorBacktestExportJob"
+    },
+    {
+      "body": {
+        "WhatIfAnalysisArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeWhatIfAnalysis",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeWhatIfAnalysis"
+    },
+    {
+      "body": {
+        "WhatIfForecastArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeWhatIfForecast",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeWhatIfForecast"
+    },
+    {
+      "body": {
+        "WhatIfForecastExportArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.DescribeWhatIfForecastExport",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.DescribeWhatIfForecastExport"
+    },
+    {
+      "body": {
+        "PredictorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.GetAccuracyMetrics",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.GetAccuracyMetrics"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.ListDatasetGroups",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.ListDatasetGroups"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.ListDatasetImportJobs",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.ListDatasetImportJobs"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.ListDatasets",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.ListDatasets"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.ListExplainabilities",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.ListExplainabilities"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.ListExplainabilityExports",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.ListExplainabilityExports"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.ListForecastExportJobs",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.ListForecastExportJobs"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecast.ListForecasts",
+      "note": "Replace {{AMAZON_FORECAST_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecast.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecast.ListForecasts"
+    }
+  ]
+}

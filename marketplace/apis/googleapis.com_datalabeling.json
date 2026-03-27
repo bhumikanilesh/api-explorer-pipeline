@@ -1,0 +1,677 @@
+{
+  "id": "googleapis.com_datalabeling",
+  "info": {
+    "base_url": "https://datalabeling.googleapis.com/",
+    "description": "Starts a labeling task for video. The type of video labeling task is configured by feature in the request.",
+    "source": "apis.guru",
+    "tags": [
+      "video"
+    ],
+    "title": "Data Labeling API",
+    "version": "v1beta1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta1/{name}",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {
+        "annotationSpecSet": "",
+        "attempts": [
+          {
+            "attemptTime": "",
+            "partialFailures": [
+              {
+                "code": 0,
+                "details": [
+                  {}
+                ],
+                "message": ""
+              }
+            ]
+          }
+        ],
+        "createTime": "",
+        "description": "",
+        "evaluationJobConfig": {
+          "bigqueryImportKeys": {},
+          "boundingPolyConfig": {
+            "annotationSpecSet": "",
+            "instructionMessage": ""
+          },
+          "evaluationConfig": {
+            "boundingBoxEvaluationOptions": {
+              "iouThreshold": 0.0
+            }
+          },
+          "evaluationJobAlertConfig": {
+            "email": "",
+            "minAcceptableMeanAveragePrecision": 0.0
+          },
+          "exampleCount": 0,
+          "exampleSamplePercentage": 0.0,
+          "humanAnnotationConfig": {
+            "annotatedDatasetDescription": "",
+            "annotatedDatasetDisplayName": "",
+            "contributorEmails": [
+              ""
+            ],
+            "instruction": "",
+            "labelGroup": "",
+            "languageCode": "",
+            "questionDuration": "",
+            "replicaCount": 0,
+            "userEmailAddress": ""
+          },
+          "imageClassificationConfig": {
+            "allowMultiLabel": false,
+            "annotationSpecSet": "",
+            "answerAggregationType": "STRING_AGGREGATION_TYPE_UNSPECIFIED"
+          },
+          "inputConfig": {
+            "annotationType": "ANNOTATION_TYPE_UNSPECIFIED",
+            "bigquerySource": {
+              "inputUri": ""
+            },
+            "classificationMetadata": {
+              "isMultiLabel": false
+            },
+            "dataType": "DATA_TYPE_UNSPECIFIED",
+            "gcsSource": {
+              "inputUri": "",
+              "mimeType": ""
+            },
+            "textMetadata": {
+              "languageCode": ""
+            }
+          },
+          "textClassificationConfig": {
+            "allowMultiLabel": false,
+            "annotationSpecSet": "",
+            "sentimentConfig": {
+              "enableLabelSentimentSelection": false
+            }
+          }
+        },
+        "labelMissingGroundTruth": false,
+        "modelVersion": "",
+        "name": "",
+        "schedule": "",
+        "state": "STATE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1beta1/{name}",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}/operations",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}:cancel",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}:cancel"
+    },
+    {
+      "body": {
+        "annotatedDataset": "",
+        "filter": "",
+        "outputConfig": {
+          "gcsDestination": {
+            "mimeType": "",
+            "outputUri": ""
+          },
+          "gcsFolderDestination": {
+            "outputFolderUri": ""
+          }
+        },
+        "userEmailAddress": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:exportData",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}:exportData"
+    },
+    {
+      "body": {
+        "inputConfig": {
+          "annotationType": "ANNOTATION_TYPE_UNSPECIFIED",
+          "bigquerySource": {
+            "inputUri": ""
+          },
+          "classificationMetadata": {
+            "isMultiLabel": false
+          },
+          "dataType": "DATA_TYPE_UNSPECIFIED",
+          "gcsSource": {
+            "inputUri": "",
+            "mimeType": ""
+          },
+          "textMetadata": {
+            "languageCode": ""
+          }
+        },
+        "userEmailAddress": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:importData",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}:importData"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:pause",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}:pause"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:resume",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{NAME}}:resume"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/annotatedDatasets",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/annotatedDatasets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/annotationSpecSets",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/annotationSpecSets"
+    },
+    {
+      "body": {
+        "annotationSpecSet": {
+          "annotationSpecs": [
+            {
+              "description": "",
+              "displayName": "",
+              "index": 0
+            }
+          ],
+          "blockingResources": [
+            ""
+          ],
+          "description": "",
+          "displayName": "",
+          "name": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/annotationSpecSets",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/annotationSpecSets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/dataItems",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/dataItems"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/datasets",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/datasets"
+    },
+    {
+      "body": {
+        "dataset": {
+          "blockingResources": [
+            ""
+          ],
+          "createTime": "",
+          "dataItemCount": "",
+          "description": "",
+          "displayName": "",
+          "inputConfigs": [
+            {
+              "annotationType": "ANNOTATION_TYPE_UNSPECIFIED",
+              "bigquerySource": {
+                "inputUri": ""
+              },
+              "classificationMetadata": {
+                "isMultiLabel": false
+              },
+              "dataType": "DATA_TYPE_UNSPECIFIED",
+              "gcsSource": {
+                "inputUri": "",
+                "mimeType": ""
+              },
+              "textMetadata": {
+                "languageCode": ""
+              }
+            }
+          ],
+          "lastMigrateTime": "",
+          "name": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/datasets",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/datasets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/evaluationJobs",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/evaluationJobs"
+    },
+    {
+      "body": {
+        "job": {
+          "annotationSpecSet": "",
+          "attempts": [
+            {
+              "attemptTime": "",
+              "partialFailures": [
+                {
+                  "code": {},
+                  "details": {},
+                  "message": {}
+                }
+              ]
+            }
+          ],
+          "createTime": "",
+          "description": "",
+          "evaluationJobConfig": {
+            "bigqueryImportKeys": {},
+            "boundingPolyConfig": {
+              "annotationSpecSet": "",
+              "instructionMessage": ""
+            },
+            "evaluationConfig": {
+              "boundingBoxEvaluationOptions": {
+                "iouThreshold": 0.0
+              }
+            },
+            "evaluationJobAlertConfig": {
+              "email": "",
+              "minAcceptableMeanAveragePrecision": 0.0
+            },
+            "exampleCount": 0,
+            "exampleSamplePercentage": 0.0,
+            "humanAnnotationConfig": {
+              "annotatedDatasetDescription": "",
+              "annotatedDatasetDisplayName": "",
+              "contributorEmails": [
+                ""
+              ],
+              "instruction": "",
+              "labelGroup": "",
+              "languageCode": "",
+              "questionDuration": "",
+              "replicaCount": 0,
+              "userEmailAddress": ""
+            },
+            "imageClassificationConfig": {
+              "allowMultiLabel": false,
+              "annotationSpecSet": "",
+              "answerAggregationType": "STRING_AGGREGATION_TYPE_UNSPECIFIED"
+            },
+            "inputConfig": {
+              "annotationType": "ANNOTATION_TYPE_UNSPECIFIED",
+              "bigquerySource": {
+                "inputUri": ""
+              },
+              "classificationMetadata": {
+                "isMultiLabel": false
+              },
+              "dataType": "DATA_TYPE_UNSPECIFIED",
+              "gcsSource": {
+                "inputUri": "",
+                "mimeType": ""
+              },
+              "textMetadata": {
+                "languageCode": ""
+              }
+            },
+            "textClassificationConfig": {
+              "allowMultiLabel": false,
+              "annotationSpecSet": "",
+              "sentimentConfig": {
+                "enableLabelSentimentSelection": false
+              }
+            }
+          },
+          "labelMissingGroundTruth": false,
+          "modelVersion": "",
+          "name": "",
+          "schedule": "",
+          "state": "STATE_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/evaluationJobs",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/evaluationJobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/evaluations:search",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/evaluations:search"
+    },
+    {
+      "body": {
+        "pageSize": 0,
+        "pageToken": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/exampleComparisons:search",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/exampleComparisons:search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/examples",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/examples"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/feedbackMessages",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/feedbackMessages"
+    },
+    {
+      "body": {
+        "body": "",
+        "createTime": "",
+        "image": "",
+        "name": "",
+        "operatorFeedbackMetadata": {},
+        "requesterFeedbackMetadata": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/feedbackMessages",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/feedbackMessages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/feedbackThreads",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/feedbackThreads"
+    },
+    {
+      "body": {
+        "basicConfig": {
+          "annotatedDatasetDescription": "",
+          "annotatedDatasetDisplayName": "",
+          "contributorEmails": [
+            ""
+          ],
+          "instruction": "",
+          "labelGroup": "",
+          "languageCode": "",
+          "questionDuration": "",
+          "replicaCount": 0,
+          "userEmailAddress": ""
+        },
+        "boundingPolyConfig": {
+          "annotationSpecSet": "",
+          "instructionMessage": ""
+        },
+        "feature": "FEATURE_UNSPECIFIED",
+        "imageClassificationConfig": {
+          "allowMultiLabel": false,
+          "annotationSpecSet": "",
+          "answerAggregationType": "STRING_AGGREGATION_TYPE_UNSPECIFIED"
+        },
+        "polylineConfig": {
+          "annotationSpecSet": "",
+          "instructionMessage": ""
+        },
+        "segmentationConfig": {
+          "annotationSpecSet": "",
+          "instructionMessage": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/image:label",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/image:label"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/instructions",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/instructions"
+    },
+    {
+      "body": {
+        "instruction": {
+          "blockingResources": [
+            ""
+          ],
+          "createTime": "",
+          "csvInstruction": {
+            "gcsFileUri": ""
+          },
+          "dataType": "DATA_TYPE_UNSPECIFIED",
+          "description": "",
+          "displayName": "",
+          "name": "",
+          "pdfInstruction": {
+            "gcsFileUri": ""
+          },
+          "updateTime": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/instructions",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/instructions"
+    },
+    {
+      "body": {
+        "basicConfig": {
+          "annotatedDatasetDescription": "",
+          "annotatedDatasetDisplayName": "",
+          "contributorEmails": [
+            ""
+          ],
+          "instruction": "",
+          "labelGroup": "",
+          "languageCode": "",
+          "questionDuration": "",
+          "replicaCount": 0,
+          "userEmailAddress": ""
+        },
+        "feature": "FEATURE_UNSPECIFIED",
+        "textClassificationConfig": {
+          "allowMultiLabel": false,
+          "annotationSpecSet": "",
+          "sentimentConfig": {
+            "enableLabelSentimentSelection": false
+          }
+        },
+        "textEntityExtractionConfig": {
+          "annotationSpecSet": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/text:label",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/text:label"
+    },
+    {
+      "body": {
+        "basicConfig": {
+          "annotatedDatasetDescription": "",
+          "annotatedDatasetDisplayName": "",
+          "contributorEmails": [
+            ""
+          ],
+          "instruction": "",
+          "labelGroup": "",
+          "languageCode": "",
+          "questionDuration": "",
+          "replicaCount": 0,
+          "userEmailAddress": ""
+        },
+        "eventConfig": {
+          "annotationSpecSets": [
+            ""
+          ],
+          "clipLength": 0,
+          "overlapLength": 0
+        },
+        "feature": "FEATURE_UNSPECIFIED",
+        "objectDetectionConfig": {
+          "annotationSpecSet": "",
+          "extractionFrameRate": 0.0
+        },
+        "objectTrackingConfig": {
+          "annotationSpecSet": "",
+          "clipLength": 0,
+          "overlapLength": 0
+        },
+        "videoClassificationConfig": {
+          "annotationSpecSetConfigs": [
+            {
+              "allowMultiLabel": false,
+              "annotationSpecSet": ""
+            }
+          ],
+          "applyShotDetection": false
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATA_LABELING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/video:label",
+      "note": "Replace {{DATA_LABELING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datalabeling.googleapis.com//v1beta1/{{PARENT}}/video:label"
+    }
+  ]
+}

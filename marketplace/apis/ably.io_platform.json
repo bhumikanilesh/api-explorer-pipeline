@@ -1,0 +1,390 @@
+{
+  "id": "ably.io_platform",
+  "info": {
+    "base_url": "https://rest.ably.io",
+    "description": "This returns the service time in milliseconds since the epoch.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Platform API",
+    "version": "1.1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Enumerate all active channels of the application",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get metadata of a channel",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get message history for a channel",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/channels/{{CHANNEL_ID}}/messages"
+    },
+    {
+      "body": {
+        "clientId": "",
+        "connectionId": "",
+        "data": "",
+        "encoding": "",
+        "extras": {
+          "push": {
+            "apns": {
+              "notification": {
+                "body": "",
+                "collapseKey": "",
+                "icon": "",
+                "sound": "",
+                "title": ""
+              }
+            },
+            "data": "",
+            "fcm": {
+              "notification": {
+                "body": "",
+                "collapseKey": "",
+                "icon": "",
+                "sound": "",
+                "title": ""
+              }
+            },
+            "notification": {
+              "body": "",
+              "collapseKey": "",
+              "icon": "",
+              "sound": "",
+              "title": ""
+            },
+            "web": {
+              "notification": {
+                "body": "",
+                "collapseKey": "",
+                "icon": "",
+                "sound": "",
+                "title": ""
+              }
+            }
+          }
+        },
+        "id": "",
+        "name": "",
+        "timestamp": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Publish a message to a channel",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/channels/{{CHANNEL_ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get presence of a channel",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/channels/{{CHANNEL_ID}}/presence"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get presence history of a channel",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/channels/{{CHANNEL_ID}}/presence/history"
+    },
+    {
+      "body": {
+        "capability": {
+          "channel1": [
+            "publish",
+            "subscribe"
+          ]
+        },
+        "clientId": "",
+        "keyName": "xVLyHw.LMJZxw",
+        "nonce": "",
+        "timestamp": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request an access token",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/keys/{{KEY_NAME}}/requestToken"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a registered device's update token",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/push/channelSubscriptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List channel subscriptions",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/push/channelSubscriptions"
+    },
+    {
+      "body": {
+        "channel": "",
+        "deviceId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Subscribe a device to a channel",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/push/channelSubscriptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all channels with at least one subscribed device",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/push/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Unregister matching devices for push notifications",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/push/deviceRegistrations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List devices registered for receiving push notifications",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/push/deviceRegistrations"
+    },
+    {
+      "body": {
+        "clientId": "",
+        "deviceSecret": "",
+        "formFactor": "phone",
+        "id": "",
+        "metadata": {},
+        "platform": "ios",
+        "push.recipient": {
+          "clientId": "",
+          "deviceId": "",
+          "deviceToken": "",
+          "registrationToken": "",
+          "transportType": "apns"
+        },
+        "push.state": "Active"
+      },
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register a device for receiving push notifications",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/push/deviceRegistrations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Unregister a single device for push notifications",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/push/deviceRegistrations/{{DEVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a device registration",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/push/deviceRegistrations/{{DEVICE_ID}}"
+    },
+    {
+      "body": {
+        "clientId": "",
+        "deviceSecret": "",
+        "formFactor": "phone",
+        "id": "",
+        "metadata": {},
+        "platform": "ios",
+        "push.recipient": {
+          "clientId": "",
+          "deviceId": "",
+          "deviceToken": "",
+          "registrationToken": "",
+          "transportType": "apns"
+        },
+        "push.state": "Active"
+      },
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a device registration",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/push/deviceRegistrations/{{DEVICE_ID}}"
+    },
+    {
+      "body": {
+        "clientId": "",
+        "deviceSecret": "",
+        "formFactor": "phone",
+        "id": "",
+        "metadata": {},
+        "platform": "ios",
+        "push.recipient": {
+          "clientId": "",
+          "deviceId": "",
+          "deviceToken": "",
+          "registrationToken": "",
+          "transportType": "apns"
+        },
+        "push.state": "Active"
+      },
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a device registration",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/push/deviceRegistrations/{{DEVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Reset a registered device's update token",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.ably.io/push/deviceRegistrations/{{DEVICE_ID}}/resetUpdateToken"
+    },
+    {
+      "body": {
+        "push": {
+          "apns": {
+            "notification": {
+              "body": "",
+              "collapseKey": "",
+              "icon": "",
+              "sound": "",
+              "title": ""
+            }
+          },
+          "data": "",
+          "fcm": {
+            "notification": {
+              "body": "",
+              "collapseKey": "",
+              "icon": "",
+              "sound": "",
+              "title": ""
+            }
+          },
+          "notification": {
+            "body": "",
+            "collapseKey": "",
+            "icon": "",
+            "sound": "",
+            "title": ""
+          },
+          "web": {
+            "notification": {
+              "body": "",
+              "collapseKey": "",
+              "icon": "",
+              "sound": "",
+              "title": ""
+            }
+          }
+        },
+        "recipient": {
+          "clientId": "",
+          "deviceId": "",
+          "deviceToken": "",
+          "registrationToken": "",
+          "transportType": "apns"
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Publish a push notification to device(s)",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/push/publish"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{PLATFORM_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Retrieve usage statistics for an application",
+      "note": "Replace {{PLATFORM_API_KEY}} with your API key",
+      "url": "https://rest.ably.io/stats"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the service time",
+      "url": "https://rest.ably.io/time"
+    }
+  ]
+}

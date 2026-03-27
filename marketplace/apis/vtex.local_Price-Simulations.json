@@ -1,0 +1,98 @@
+{
+  "id": "vtex.local_Price-Simulations",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "Updates the Order Configuration. You should use this route every time you edit a configuration value",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Price Simulations API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "email": {},
+        "orderType": "",
+        "pricetable": "",
+        "state": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create price association",
+      "url": "https://vtex.local/_v/custom-prices/rules"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Disassociate price association by ID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/_v/custom-prices/rules/{{PRICE_ASSOCIATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get price association by ID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/_v/custom-prices/rules/{{PRICE_ASSOCIATION_ID}}"
+    },
+    {
+      "body": {
+        "orderType": "orderType",
+        "pricetable": "pricetable1",
+        "state": "RR"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update price association by ID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/_v/custom-prices/rules/{{PRICE_ASSOCIATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get custom prices schema",
+      "url": "https://vtex.local/_v/custom-prices/session/schema"
+    },
+    {
+      "body": {
+        "fields": [
+          {
+            "name": "orderType",
+            "type": "string"
+          }
+        ],
+        "useEmail": true
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create or Update custom prices schema",
+      "url": "https://vtex.local/_v/custom-prices/session/schema"
+    },
+    {
+      "body": {
+        "public": {
+          "customSessionKeys": {
+            "value": ""
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update Order Configuration",
+      "url": "https://vtex.local/sessions/"
+    }
+  ]
+}

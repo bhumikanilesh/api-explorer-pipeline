@@ -1,0 +1,634 @@
+{
+  "id": "illumidesk.com",
+  "info": {
+    "base_url": "https://api.illumidesk.com",
+    "description": "IllumiDesk provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "IllumiDesk",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create JSON Web Token (JWT)",
+      "url": "https://api.illumidesk.com/auth/jwt-token-auth/"
+    },
+    {
+      "body": {
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Refresh a JSON Web Token (JWT)",
+      "url": "https://api.illumidesk.com/auth/jwt-token-refresh/"
+    },
+    {
+      "body": {
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Validate JSON Web Token (JWT)",
+      "url": "https://api.illumidesk.com/auth/jwt-token-verify/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /auth/login/{provider}/",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/auth/login/{{PROVIDER}}/"
+    },
+    {
+      "body": {
+        "email": "",
+        "first_name": "",
+        "last_name": "",
+        "password": "",
+        "profile": {
+          "avatar": "",
+          "bio": "",
+          "company": "",
+          "location": "",
+          "timezone": "",
+          "url": ""
+        },
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register a user",
+      "url": "https://api.illumidesk.com/auth/register/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "A convenience endpoint that is equivalent to GET /v1/users/profiles/<my user id>/",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key",
+      "url": "https://api.illumidesk.com/v1/me"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve available server sizes",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key",
+      "url": "https://api.illumidesk.com/v1/servers/options/server-size/"
+    },
+    {
+      "body": {
+        "active": false,
+        "cpu": 0,
+        "memory": 0,
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a new server size item",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key",
+      "url": "https://api.illumidesk.com/v1/servers/options/server-size/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a server size by id",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/servers/options/server-size/{{SIZE}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a server size by id",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/servers/options/server-size/{{SIZE}}/"
+    },
+    {
+      "body": {
+        "active": false,
+        "cpu": 0,
+        "memory": 0,
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a server size by id",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/servers/options/server-size/{{SIZE}}/"
+    },
+    {
+      "body": {
+        "active": false,
+        "cpu": 0,
+        "memory": 0,
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Replace a server size by id",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/servers/options/server-size/{{SIZE}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get teams",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key",
+      "url": "https://api.illumidesk.com/v1/teams/"
+    },
+    {
+      "body": {
+        "avatar": "",
+        "avatar_url": "",
+        "description": "",
+        "location": "",
+        "name": "",
+        "website": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a new team",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key",
+      "url": "https://api.illumidesk.com/v1/teams/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a team",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a team",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/"
+    },
+    {
+      "body": {
+        "avatar": "",
+        "avatar_url": "",
+        "description": "",
+        "location": "",
+        "name": "",
+        "website": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a team",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/"
+    },
+    {
+      "body": {
+        "avatar": "",
+        "avatar_url": "",
+        "description": "",
+        "location": "",
+        "name": "",
+        "website": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Replace a team",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get team invoices",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/billing/invoices/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get an invoice",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/billing/invoices/{{ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get team invoice items for a given invoice.",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/billing/invoices/{{INVOICE_ID}}/invoice-items/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a specific team InvoiceItem.",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/billing/invoices/{{INVOICE_ID}}/invoice-items/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get active team subscriptons",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/billing/subscriptions/"
+    },
+    {
+      "body": {
+        "plan": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a new team subscription",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/billing/subscriptions/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a subscription",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/billing/subscriptions/{{ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get team subscriptions",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/billing/subscriptions/{{ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get team groups",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/groups/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete team group",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/groups/{{GROUP}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get team group",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/groups/{{GROUP}}/"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "parent": "",
+        "private": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Patch team group",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/groups/{{GROUP}}/"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "parent": "",
+        "private": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Patch team group",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/groups/{{GROUP}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add user to group",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/groups/{{GROUP}}/add/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "User removed from group",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/teams/{{TEAM}}/groups/{{GROUP}}/remove/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get user list",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.illumidesk.com/v1/users/profiles/"
+    },
+    {
+      "body": {
+        "email": "",
+        "first_name": "",
+        "last_name": "",
+        "password": "",
+        "profile": {
+          "avatar": "",
+          "bio": "",
+          "company": "",
+          "location": "",
+          "timezone": "",
+          "url": ""
+        },
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create new user",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.illumidesk.com/v1/users/profiles/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a user",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/profiles/{{USER}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a user",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/profiles/{{USER}}/"
+    },
+    {
+      "body": {
+        "email": "",
+        "first_name": "",
+        "last_name": "",
+        "password": "",
+        "profile": {
+          "avatar": "",
+          "bio": "",
+          "company": "",
+          "location": "",
+          "timezone": "",
+          "url": ""
+        },
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a user",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/profiles/{{USER}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve account's API key",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/api-key/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete avatar",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/avatar/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve user's avatar",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/avatar/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a project file",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/avatar/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add user avatar",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/avatar/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve account email addresses",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/emails/"
+    },
+    {
+      "body": {
+        "address": "",
+        "public": false,
+        "unsubscribed": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create an email address",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/emails/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an email address",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/emails/{{EMAIL_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a user's email addresses",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/emails/{{EMAIL_ID}}/"
+    },
+    {
+      "body": {
+        "address": "",
+        "public": false,
+        "unsubscribed": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update an email address",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/emails/{{EMAIL_ID}}/"
+    },
+    {
+      "body": {
+        "address": "",
+        "public": false,
+        "unsubscribed": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Replace an email address",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/emails/{{EMAIL_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ILLUMIDESK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an SSH key",
+      "note": "Replace {{ILLUMIDESK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.illumidesk.com/v1/users/{{USER}}/ssh-key/"
+    }
+  ]
+}

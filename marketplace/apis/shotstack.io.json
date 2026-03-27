@@ -1,0 +1,131 @@
+{
+  "id": "shotstack.io",
+  "info": {
+    "base_url": "https://api.shotstack.io/{version}",
+    "description": "Get the rendering status, temporary asset url and details of a render by ID.\n\n**base URL:** https://api.shotstack.io/{version}",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Shotstack",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SHOTSTACK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Asset by Render ID",
+      "note": "Replace {{SHOTSTACK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.shotstack.io/{{VERSION}}/assets/render/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SHOTSTACK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Asset",
+      "note": "Replace {{SHOTSTACK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.shotstack.io/{{VERSION}}/assets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SHOTSTACK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Asset",
+      "note": "Replace {{SHOTSTACK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.shotstack.io/{{VERSION}}/assets/{{ID}}"
+    },
+    {
+      "body": {
+        "callback": "https://my-server.com/callback.php",
+        "disk": "local",
+        "output": {
+          "aspectRatio": "16:9",
+          "destinations": [
+            {
+              "exclude": false,
+              "provider": "shotstack"
+            }
+          ],
+          "format": "mp4",
+          "fps": 25,
+          "poster": {
+            "capture": 1
+          },
+          "quality": "medium",
+          "range": {
+            "length": 6,
+            "start": 3
+          },
+          "resolution": "sd",
+          "scaleTo": "preview",
+          "size": {
+            "height": 800,
+            "width": 1200
+          },
+          "thumbnail": {
+            "capture": 1,
+            "scale": 0.3
+          }
+        },
+        "timeline": {
+          "background": "#000000",
+          "cache": true,
+          "fonts": [
+            {
+              "src": "https://s3-ap-northeast-1.amazonaws.com/my-bucket/open-sans.ttf"
+            }
+          ],
+          "soundtrack": {
+            "effect": "fadeIn",
+            "src": "https://s3-ap-northeast-1.amazonaws.com/my-bucket/music.mp3",
+            "volume": 1
+          },
+          "tracks": [
+            {
+              "clips": [
+                {
+                  "asset": {},
+                  "effect": {},
+                  "filter": {},
+                  "fit": {},
+                  "length": {},
+                  "offset": {},
+                  "opacity": {},
+                  "position": {},
+                  "scale": {},
+                  "start": {},
+                  "transition": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SHOTSTACK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Render Asset",
+      "note": "Replace {{SHOTSTACK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.shotstack.io/{{VERSION}}/render"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SHOTSTACK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Render Status",
+      "note": "Replace {{SHOTSTACK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.shotstack.io/{{VERSION}}/render/{{ID}}"
+    }
+  ]
+}

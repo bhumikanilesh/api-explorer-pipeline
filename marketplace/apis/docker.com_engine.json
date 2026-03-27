@@ -1,0 +1,659 @@
+{
+  "id": "docker.com_engine",
+  "info": {
+    "base_url": "/v1.33",
+    "description": "Return low-level information about an image.",
+    "source": "apis.guru",
+    "tags": [
+      "image-generation"
+    ],
+    "title": "Docker Engine API",
+    "version": "1.33"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Ping",
+      "url": "/v1.33/_ping"
+    },
+    {
+      "body": {
+        "password": "xxxx",
+        "serveraddress": "https://index.docker.io/v1/",
+        "username": "hannibal"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check auth configuration",
+      "url": "/v1.33/auth"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Build an image",
+      "url": "/v1.33/build"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Delete builder cache",
+      "url": "/v1.33/build/prune"
+    },
+    {
+      "body": {
+        "ArgsEscaped": false,
+        "AttachStderr": true,
+        "AttachStdin": false,
+        "AttachStdout": true,
+        "Cmd": [
+          {}
+        ],
+        "Domainname": "",
+        "Entrypoint": [
+          {}
+        ],
+        "Env": [
+          ""
+        ],
+        "ExposedPorts": {},
+        "Healthcheck": {
+          "Interval": 0,
+          "Retries": 0,
+          "StartPeriod": 0,
+          "Test": [
+            ""
+          ],
+          "Timeout": 0
+        },
+        "Hostname": "",
+        "Image": "",
+        "Labels": {},
+        "MacAddress": "",
+        "NetworkDisabled": false,
+        "OnBuild": [
+          ""
+        ],
+        "OpenStdin": false,
+        "Shell": [
+          ""
+        ],
+        "StdinOnce": false,
+        "StopSignal": "SIGTERM",
+        "StopTimeout": 10,
+        "Tty": false,
+        "User": "",
+        "Volumes": {
+          "additionalProperties": {}
+        },
+        "WorkingDir": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new image from a container",
+      "url": "/v1.33/commit"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List configs",
+      "url": "/v1.33/configs"
+    },
+    {
+      "body": {
+        "Data": "VEhJUyBJUyBOT1QgQSBSRUFMIENFUlRJRklDQVRFCg==",
+        "Labels": {
+          "foo": "bar"
+        },
+        "Name": "server.conf"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a config",
+      "url": "/v1.33/configs/create"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a config",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/configs/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Inspect a config",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/configs/{{ID}}"
+    },
+    {
+      "body": {
+        "Data": "",
+        "Labels": {},
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update a Config",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/configs/{{ID}}/update"
+    },
+    {
+      "body": {
+        "AttachStderr": true,
+        "AttachStdin": false,
+        "AttachStdout": true,
+        "Cmd": [
+          "date"
+        ],
+        "Domainname": "",
+        "Entrypoint": "",
+        "Env": [
+          "FOO=bar",
+          "BAZ=quux"
+        ],
+        "ExposedPorts": {
+          "22/tcp": {}
+        },
+        "HostConfig": {
+          "AutoRemove": true,
+          "Binds": [
+            "/tmp:/tmp"
+          ],
+          "BlkioDeviceReadBps": [
+            {}
+          ],
+          "BlkioDeviceReadIOps": [
+            {}
+          ],
+          "BlkioDeviceWriteBps": [
+            {}
+          ],
+          "BlkioDeviceWriteIOps": [
+            {}
+          ],
+          "BlkioWeight": 300,
+          "BlkioWeightDevice": [
+            {}
+          ],
+          "CapAdd": [
+            "NET_ADMIN"
+          ],
+          "CapDrop": [
+            "MKNOD"
+          ],
+          "CgroupParent": "",
+          "CpuPercent": 80,
+          "CpuPeriod": 100000,
+          "CpuQuota": 50000,
+          "CpuRealtimePeriod": 1000000,
+          "CpuRealtimeRuntime": 10000,
+          "CpuShares": 512,
+          "CpusetCpus": "0,1",
+          "CpusetMems": "0,1",
+          "Devices": [],
+          "Dns": [
+            "8.8.8.8"
+          ],
+          "DnsOptions": [
+            ""
+          ],
+          "DnsSearch": [
+            ""
+          ],
+          "GroupAdd": [
+            "newgroup"
+          ],
+          "KernelMemory": 0,
+          "Links": [
+            "redis3:redis"
+          ],
+          "LogConfig": {
+            "Config": {},
+            "Type": "json-file"
+          },
+          "MaximumIOBps": 0,
+          "MaximumIOps": 0,
+          "Memory": 0,
+          "MemoryReservation": 0,
+          "MemorySwap": 0,
+          "MemorySwappiness": 60,
+          "NanoCPUs": 500000,
+          "NetworkMode": "bridge",
+          "OomKillDisable": false,
+          "OomScoreAdj": 500,
+          "PidMode": "",
+          "PidsLimit": -1,
+          "PortBindings": {
+            "22/tcp": [
+              {
+                "HostPort": "11022"
+              }
+            ]
+          },
+          "Privileged": false,
+          "PublishAllPorts": false,
+          "ReadonlyRootfs": false,
+          "RestartPolicy": {
+            "MaximumRetryCount": 0,
+            "Name": ""
+          },
+          "SecurityOpt": [],
+          "ShmSize": 67108864,
+          "StorageOpt": {},
+          "Ulimits": [
+            {}
+          ],
+          "VolumeDriver": "",
+          "VolumesFrom": [
+            "parent",
+            "other:ro"
+          ]
+        },
+        "Hostname": "",
+        "Image": "ubuntu",
+        "Labels": {
+          "com.example.license": "GPL",
+          "com.example.vendor": "Acme",
+          "com.example.version": "1.0"
+        },
+        "MacAddress": "12:34:56:78:9a:bc",
+        "NetworkDisabled": false,
+        "NetworkingConfig": {
+          "EndpointsConfig": {
+            "isolated_nw": {
+              "Aliases": [
+                "server_x",
+                "server_y"
+              ],
+              "IPAMConfig": {
+                "IPv4Address": "172.20.30.33",
+                "IPv6Address": "2001:db8:abcd::3033",
+                "LinkLocalIPs": [
+                  "169.254.34.68",
+                  "fe80::3468"
+                ]
+              },
+              "Links": [
+                "container_1",
+                "container_2"
+              ]
+            }
+          }
+        },
+        "OpenStdin": false,
+        "StdinOnce": false,
+        "StopSignal": "SIGTERM",
+        "StopTimeout": 10,
+        "Tty": false,
+        "User": "",
+        "Volumes": {
+          "/volumes/data": {}
+        },
+        "WorkingDir": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a container",
+      "url": "/v1.33/containers/create"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List containers",
+      "url": "/v1.33/containers/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Delete stopped containers",
+      "url": "/v1.33/containers/prune"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an archive of a filesystem resource in a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/archive"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Extract an archive of files or folders to a directory in a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/archive"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Attach to a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/attach"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Attach to a container via a websocket",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/attach/ws"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get changes on a container’s filesystem",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/changes"
+    },
+    {
+      "body": {
+        "AttachStderr": true,
+        "AttachStdin": false,
+        "AttachStdout": true,
+        "Cmd": [
+          "date"
+        ],
+        "DetachKeys": "ctrl-p,ctrl-q",
+        "Env": [
+          "FOO=bar",
+          "BAZ=quux"
+        ],
+        "Tty": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an exec instance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/exec"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Export a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/export"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Inspect a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Kill a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/kill"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get container logs",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/logs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Pause a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/pause"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Rename a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/rename"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Resize a container TTY",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/resize"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Restart a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/restart"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Start a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/start"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get container stats based on resource usage",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/stats"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Stop a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/stop"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List processes running inside a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/top"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Unpause a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/unpause"
+    },
+    {
+      "body": {
+        "BlkioWeight": 300,
+        "CpuPeriod": 100000,
+        "CpuQuota": 50000,
+        "CpuRealtimePeriod": 1000000,
+        "CpuRealtimeRuntime": 10000,
+        "CpuShares": 512,
+        "CpusetCpus": "0,1",
+        "CpusetMems": "0",
+        "KernelMemory": 52428800,
+        "Memory": 314572800,
+        "MemoryReservation": 209715200,
+        "MemorySwap": 514288000,
+        "RestartPolicy": {
+          "MaximumRetryCount": 4,
+          "Name": "on-failure"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/update"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Wait for a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/containers/{{ID}}/wait"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get image information from the registry",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/distribution/{{NAME}}/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Monitor events",
+      "url": "/v1.33/events"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Inspect an exec instance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/exec/{{ID}}/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Resize an exec instance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/exec/{{ID}}/resize"
+    },
+    {
+      "body": {
+        "Detach": false,
+        "Tty": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start an exec instance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/exec/{{ID}}/start"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Create an image",
+      "url": "/v1.33/images/create"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Export several images",
+      "url": "/v1.33/images/get"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Images",
+      "url": "/v1.33/images/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Import images",
+      "url": "/v1.33/images/load"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Delete unused images",
+      "url": "/v1.33/images/prune"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Search images",
+      "url": "/v1.33/images/search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove an image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/images/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Export an image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/images/{{NAME}}/get"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the history of an image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/images/{{NAME}}/history"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Inspect an image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1.33/images/{{NAME}}/json"
+    }
+  ]
+}

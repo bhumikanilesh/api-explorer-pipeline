@@ -1,0 +1,69 @@
+{
+  "id": "facecheck.id",
+  "info": {
+    "base_url": "",
+    "description": "Facial Recognition Reverse Image Face Search API provides Embeddings & Search and Image Generation capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding",
+      "image-generation"
+    ],
+    "title": "Facial Recognition Reverse Image Face Search API",
+    "version": "v1.02"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FACIAL_RECOGNITION_REVERSE_IMAGE_FACE_SEARCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Remove an image from a search request",
+      "note": "Replace {{FACIAL_RECOGNITION_REVERSE_IMAGE_FACE_SEARCH_API_KEY}} with your API key",
+      "url": "/api/delete_pic"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FACIAL_RECOGNITION_REVERSE_IMAGE_FACE_SEARCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Returns remaining search credits, search engine online status, and number of indexed faces",
+      "note": "Replace {{FACIAL_RECOGNITION_REVERSE_IMAGE_FACE_SEARCH_API_KEY}} with your API key",
+      "url": "/api/info"
+    },
+    {
+      "body": {
+        "demo": false,
+        "id_captcha": null,
+        "id_search": "3vdi8t-s_8DAAA7D5E784616",
+        "status_only": false,
+        "with_progress": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FACIAL_RECOGNITION_REVERSE_IMAGE_FACE_SEARCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Submit a search request to the search engine and get back search results that contain URLs and all images in base64/webp format",
+      "note": "Replace {{FACIAL_RECOGNITION_REVERSE_IMAGE_FACE_SEARCH_API_KEY}} with your API key",
+      "url": "/api/search"
+    },
+    {
+      "body": {
+        "id_search": "",
+        "images": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{FACIAL_RECOGNITION_REVERSE_IMAGE_FACE_SEARCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upload 1 to 3 images as multipart/form-data, and get back a search request that contains id_search and 1 to 3 preview thumbnails",
+      "note": "Replace {{FACIAL_RECOGNITION_REVERSE_IMAGE_FACE_SEARCH_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "/api/upload_pic"
+    }
+  ]
+}

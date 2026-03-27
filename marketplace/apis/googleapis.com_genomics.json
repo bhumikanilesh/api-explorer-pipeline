@@ -1,0 +1,222 @@
+{
+  "id": "googleapis.com_genomics",
+  "info": {
+    "base_url": "https://genomics.googleapis.com/",
+    "description": "Starts asynchronous cancellation on a long-running operation. The server makes a best effort to cancel the operation, but success is not guaranteed. Clients may use Operations.GetOperation or...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Genomics API",
+    "version": "v2alpha1"
+  },
+  "requests": [
+    {
+      "body": {
+        "labels": {},
+        "pipeline": {
+          "actions": [
+            {
+              "commands": [
+                ""
+              ],
+              "credentials": {
+                "cipherText": "",
+                "keyName": ""
+              },
+              "encryptedEnvironment": {
+                "cipherText": "",
+                "keyName": ""
+              },
+              "entrypoint": "",
+              "environment": {},
+              "flags": [
+                "FLAG_UNSPECIFIED"
+              ],
+              "imageUri": "",
+              "labels": {},
+              "mounts": [
+                {
+                  "disk": {},
+                  "path": {},
+                  "readOnly": {}
+                }
+              ],
+              "name": "",
+              "pidNamespace": "",
+              "portMappings": {},
+              "timeout": ""
+            }
+          ],
+          "encryptedEnvironment": {
+            "cipherText": "",
+            "keyName": ""
+          },
+          "environment": {},
+          "resources": {
+            "projectId": "",
+            "regions": [
+              ""
+            ],
+            "virtualMachine": {
+              "accelerators": [
+                {
+                  "count": {},
+                  "type": {}
+                }
+              ],
+              "bootDiskSizeGb": 0,
+              "bootImage": "",
+              "cpuPlatform": "",
+              "disks": [
+                {
+                  "name": {},
+                  "sizeGb": {},
+                  "sourceImage": {},
+                  "type": {}
+                }
+              ],
+              "dockerCacheImages": [
+                ""
+              ],
+              "enableStackdriverMonitoring": false,
+              "labels": {},
+              "machineType": "",
+              "network": {
+                "name": "",
+                "subnetwork": "",
+                "usePrivateAddress": false
+              },
+              "nvidiaDriverVersion": "",
+              "preemptible": false,
+              "reservation": "",
+              "serviceAccount": {
+                "email": "",
+                "scopes": [
+                  {}
+                ]
+              },
+              "volumes": [
+                {
+                  "existingDisk": {},
+                  "nfsMount": {},
+                  "persistentDisk": {},
+                  "volume": {}
+                }
+              ]
+            },
+            "zones": [
+              ""
+            ]
+          },
+          "timeout": ""
+        },
+        "pubSubTopic": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GENOMICS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2alpha1/pipelines:run",
+      "note": "Replace {{GENOMICS_API_KEY}} with your API key",
+      "url": "https://genomics.googleapis.com//v2alpha1/pipelines:run"
+    },
+    {
+      "body": {
+        "deadlineExpired": {},
+        "event": {},
+        "events": [
+          {
+            "data": {},
+            "timestamp": ""
+          }
+        ],
+        "result": {
+          "code": 0,
+          "details": [
+            {}
+          ],
+          "message": ""
+        },
+        "sosReport": "",
+        "workerStatus": {
+          "attachedDisks": {},
+          "bootDisk": {
+            "freeSpaceBytes": "",
+            "totalSpaceBytes": ""
+          },
+          "freeRamBytes": "",
+          "totalRamBytes": "",
+          "uptimeSeconds": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GENOMICS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2alpha1/workers/{id}:checkIn",
+      "note": "Replace {{GENOMICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://genomics.googleapis.com//v2alpha1/workers/{{ID}}:checkIn"
+    },
+    {
+      "body": {
+        "deadlineExpired": {},
+        "event": {},
+        "events": [
+          {
+            "data": {},
+            "timestamp": ""
+          }
+        ],
+        "result": {
+          "code": 0,
+          "details": [
+            {}
+          ],
+          "message": ""
+        },
+        "sosReport": "",
+        "workerStatus": {
+          "attachedDisks": {},
+          "bootDisk": {
+            "freeSpaceBytes": "",
+            "totalSpaceBytes": ""
+          },
+          "freeRamBytes": "",
+          "totalRamBytes": "",
+          "uptimeSeconds": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GENOMICS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2alpha1/{id}:checkIn",
+      "note": "Replace {{GENOMICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://genomics.googleapis.com//v2alpha1/{{ID}}:checkIn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GENOMICS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2alpha1/{name}",
+      "note": "Replace {{GENOMICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://genomics.googleapis.com//v2alpha1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GENOMICS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v2alpha1/{name}:cancel",
+      "note": "Replace {{GENOMICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://genomics.googleapis.com//v2alpha1/{{NAME}}:cancel"
+    }
+  ]
+}

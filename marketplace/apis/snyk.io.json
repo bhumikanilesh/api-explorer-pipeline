@@ -1,0 +1,669 @@
+{
+  "id": "snyk.io",
+  "info": {
+    "base_url": "https://api.snyk.io/api/v1",
+    "description": "Snyk API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Snyk API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "filters": {
+          "event": "api.access",
+          "excludeEvent": "api.access"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get group level audit logs",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/audit"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all members in a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/members"
+    },
+    {
+      "body": {
+        "role": "",
+        "userId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a member to an organization within a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/org/{{ORG_ID}}/members"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all organizations in a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/orgs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all roles in a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/roles"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "View group settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Update group settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all tags in a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/tags"
+    },
+    {
+      "body": {
+        "force": false,
+        "key": "",
+        "value": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete tag from group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/group/{{GROUP_ID}}/tags/delete"
+    },
+    {
+      "body": {
+        "depGraph": {
+          "graph": {
+            "nodes": [
+              {
+                "deps": [
+                  {
+                    "nodeId": "ch.qos.logback:logback-core@1.0.13"
+                  }
+                ],
+                "nodeId": "root-node",
+                "pkgId": "my-maven-app@1.0.0"
+              },
+              {
+                "deps": [],
+                "nodeId": "ch.qos.logback:logback-core@1.0.13",
+                "pkgId": "ch.qos.logback:logback-core@1.0.13"
+              }
+            ],
+            "rootNodeId": "root-node"
+          },
+          "pkgManager": {
+            "name": "maven"
+          },
+          "pkgs": [
+            {
+              "id": "my-maven-app@1.0.0",
+              "info": {
+                "name": "my-maven-app",
+                "version": "1.0.0"
+              }
+            },
+            {
+              "id": "ch.qos.logback:logback-core@1.0.13",
+              "info": {
+                "name": "ch.qos.logback:logback-core",
+                "version": "1.0.13"
+              }
+            }
+          ],
+          "schemaVersion": "1.2.0"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Monitor Dep Graph",
+      "url": "https://api.snyk.io/api/v1/monitor/dep-graph"
+    },
+    {
+      "body": {
+        "groupId": "4a18d42f-0706-4ad0-b127-24078731fbed",
+        "name": "new-org",
+        "sourceOrgId": "6b4a3261-b68f-43a0-9218-1f082e77f879"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new organization",
+      "url": "https://api.snyk.io/api/v1/org"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove organization",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}"
+    },
+    {
+      "body": {
+        "filters": {
+          "event": "api.access",
+          "excludeEvent": "api.access"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get organization level audit logs",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/audit"
+    },
+    {
+      "body": {
+        "filters": {
+          "depStatus": "",
+          "dependencies": [],
+          "languages": [
+            "cpp",
+            "dockerfile",
+            "dotnet",
+            "elixir",
+            "golang",
+            "helm",
+            "java",
+            "javascript",
+            "kubernetes",
+            "linux",
+            "php",
+            "python",
+            "ruby",
+            "scala",
+            "swift",
+            "terraform"
+          ],
+          "licenses": [],
+          "projects": [],
+          "severity": [
+            "critical",
+            "high",
+            "medium",
+            "low"
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List all dependencies",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/dependencies"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an organization's entitlement value",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/entitlement/{{ENTITLEMENT_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all entitlements",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/entitlements"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations"
+    },
+    {
+      "body": {
+        "credentials": {
+          "token": "GITHUB_TOKEN"
+        },
+        "type": "github"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add new integration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations"
+    },
+    {
+      "body": {
+        "broker": {
+          "enabled": true
+        },
+        "type": "github"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update existing integration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete credentials",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}/authentication"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Provision new broker token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}/authentication/provision-token"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Switch between broker tokens",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}/authentication/switch-token"
+    },
+    {
+      "body": {
+        "destinationOrgPublicId": "9a3e5d90-b782-468a-a042-9a2073736f0b1"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Clone an integration (with settings and credentials)",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}/clone"
+    },
+    {
+      "body": {
+        "files": [
+          {
+            "path": "example/package.json"
+          }
+        ],
+        "target": {
+          "branch": "main",
+          "name": "goof",
+          "owner": "org-security"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Import targets",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}/import"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get import job details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}/import/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}/settings"
+    },
+    {
+      "body": {
+        "autoDepUpgradeEnabled": false,
+        "autoDepUpgradeIgnoredDependencies": [],
+        "autoDepUpgradeLimit": 2,
+        "autoDepUpgradeMinAge": 21,
+        "autoRemediationPrs": {
+          "backlogPrsEnabled": false,
+          "freshPrsEnabled": true,
+          "usePatchRemediation": false
+        },
+        "dockerfileSCMEnabled": true,
+        "manualRemediationPrs": {
+          "useManualPatchRemediation": false
+        },
+        "pullRequestAssignment": {
+          "assignees": [
+            "username"
+          ],
+          "enabled": true,
+          "type": "manual"
+        },
+        "pullRequestFailOnAnyVulns": false,
+        "pullRequestFailOnlyForHighSeverity": true,
+        "pullRequestTestEnabled": true
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{INTEGRATION_ID}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get existing integration by type",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/integrations/{{TYPE}}"
+    },
+    {
+      "body": {
+        "email": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Invite users",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/invite"
+    },
+    {
+      "body": {
+        "filters": {
+          "dependencies": [],
+          "languages": [
+            "node",
+            "ruby",
+            "java"
+          ],
+          "licenses": [],
+          "projects": [],
+          "severity": [
+            "none",
+            "high",
+            "medium",
+            "low"
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List all licenses",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/licenses"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Members",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/members"
+    },
+    {
+      "body": {
+        "rolePublicId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a member's role in the organization",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/members/update/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove a member from the organization",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/members/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "role": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a member in the organization",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/members/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get organization notification settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/notification-settings"
+    },
+    {
+      "body": {
+        "new-issues-remediations": {
+          "enabled": true,
+          "issueSeverity": "high",
+          "issueType": "vuln"
+        },
+        "project-imported": {
+          "enabled": true
+        },
+        "test-limit": {
+          "enabled": true
+        },
+        "weekly-report": {
+          "enabled": true
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Set notification settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/notification-settings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a single project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}"
+    },
+    {
+      "body": {
+        "branch": "main",
+        "owner": {
+          "id": "1acd4d09-5602-4d04-9640-045fe928aaea"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Activate",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/activate"
+    },
+    {
+      "body": {
+        "includeDescription": false,
+        "includeIntroducedThrough": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List all Aggregated issues",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/aggregated-issues"
+    },
+    {
+      "body": {
+        "criticality": [
+          "high"
+        ],
+        "environment": [
+          "backend"
+        ],
+        "lifecycle": [
+          "development"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Applying attributes",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/attributes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Deactivate",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/deactivate"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Project dependency graph",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/dep-graph"
+    },
+    {
+      "body": {
+        "filters": {
+          "imageId": "sha256:a368cbcfa6789bc347345f6d78902afe138b62ff5373d2aa5f37120277c90a67"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List all project snapshots",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/history"
+    },
+    {
+      "body": {
+        "includeDescription": false,
+        "includeIntroducedThrough": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List all project snapshot aggregated issues",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/history/{{SNAPSHOT_ID}}/aggregated-issues"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all project snapshot issue paths",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/history/{{SNAPSHOT_ID}}/issue/{{ISSUE_ID}}/paths"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete ignores",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/ignore/{{ISSUE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve ignore",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/ignore/{{ISSUE_ID}}"
+    },
+    {
+      "body": {
+        "disregardIfFixable": false,
+        "expires": "",
+        "ignorePath": "",
+        "reason": "",
+        "reasonType": "not-vulnerable"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add ignore",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.snyk.io/api/v1/org/{{ORG_ID}}/project/{{PROJECT_ID}}/ignore/{{ISSUE_ID}}"
+    }
+  ]
+}

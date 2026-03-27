@@ -1,0 +1,778 @@
+{
+  "id": "amazonaws.com_location",
+  "info": {
+    "base_url": "http://geo.{region}.amazonaws.com",
+    "description": "Lists route calculator resources in your Amazon Web Services account.",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "Amazon Location Service",
+    "version": "2020-11-19"
+  },
+  "requests": [
+    {
+      "body": {
+        "ConsumerArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tracking/v0/trackers/{TrackerName}/consumers",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}/consumers"
+    },
+    {
+      "body": {
+        "DeviceIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tracking/v0/trackers/{TrackerName}/delete-positions",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}/delete-positions"
+    },
+    {
+      "body": {
+        "GeofenceIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /geofencing/v0/collections/{CollectionName}/delete-geofences",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}/delete-geofences"
+    },
+    {
+      "body": {
+        "DevicePositionUpdates": [
+          {
+            "Accuracy": {
+              "Horizontal": {}
+            },
+            "DeviceId": {},
+            "Position": {},
+            "PositionProperties": {},
+            "SampleTime": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /geofencing/v0/collections/{CollectionName}/positions",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}/positions"
+    },
+    {
+      "body": {
+        "DeviceIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tracking/v0/trackers/{TrackerName}/get-positions",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}/get-positions"
+    },
+    {
+      "body": {
+        "Entries": [
+          {
+            "GeofenceId": {},
+            "Geometry": {
+              "Circle": {},
+              "Polygon": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /geofencing/v0/collections/{CollectionName}/put-geofences",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}/put-geofences"
+    },
+    {
+      "body": {
+        "Updates": [
+          {
+            "Accuracy": {
+              "Horizontal": {}
+            },
+            "DeviceId": {},
+            "Position": {},
+            "PositionProperties": {},
+            "SampleTime": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tracking/v0/trackers/{TrackerName}/positions",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}/positions"
+    },
+    {
+      "body": {
+        "CarModeOptions": {
+          "AvoidFerries": {},
+          "AvoidTolls": {}
+        },
+        "DepartNow": false,
+        "DeparturePosition": [
+          0.0
+        ],
+        "DepartureTime": "",
+        "DestinationPosition": [
+          0.0
+        ],
+        "DistanceUnit": "Kilometers",
+        "IncludeLegGeometry": false,
+        "TravelMode": "Car",
+        "TruckModeOptions": {
+          "AvoidFerries": {},
+          "AvoidTolls": {},
+          "Dimensions": {
+            "Height": {},
+            "Length": {},
+            "Unit": {},
+            "Width": {}
+          },
+          "Weight": {
+            "Total": {},
+            "Unit": {}
+          }
+        },
+        "WaypointPositions": [
+          [
+            0.0
+          ]
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /routes/v0/calculators/{CalculatorName}/calculate/route",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/routes/v0/calculators/{{CALCULATOR_NAME}}/calculate/route"
+    },
+    {
+      "body": {
+        "CarModeOptions": {
+          "AvoidFerries": {},
+          "AvoidTolls": {}
+        },
+        "DepartNow": false,
+        "DeparturePositions": [
+          [
+            0.0
+          ]
+        ],
+        "DepartureTime": "",
+        "DestinationPositions": [
+          [
+            0.0
+          ]
+        ],
+        "DistanceUnit": "Kilometers",
+        "TravelMode": "Car",
+        "TruckModeOptions": {
+          "AvoidFerries": {},
+          "AvoidTolls": {},
+          "Dimensions": {
+            "Height": {},
+            "Length": {},
+            "Unit": {},
+            "Width": {}
+          },
+          "Weight": {
+            "Total": {},
+            "Unit": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /routes/v0/calculators/{CalculatorName}/calculate/route-matrix",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/routes/v0/calculators/{{CALCULATOR_NAME}}/calculate/route-matrix"
+    },
+    {
+      "body": {
+        "CollectionName": "",
+        "Description": "",
+        "KmsKeyId": "",
+        "PricingPlan": "RequestBasedUsage",
+        "PricingPlanDataSource": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /geofencing/v0/collections",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections"
+    },
+    {
+      "body": {
+        "Description": "",
+        "ExpireTime": "",
+        "KeyName": "",
+        "NoExpiry": false,
+        "Restrictions": {
+          "AllowActions": {},
+          "AllowReferers": {},
+          "AllowResources": {}
+        },
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /metadata/v0/keys",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/metadata/v0/keys"
+    },
+    {
+      "body": {
+        "Configuration": {
+          "Style": {}
+        },
+        "Description": "",
+        "MapName": "",
+        "PricingPlan": "RequestBasedUsage",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /maps/v0/maps",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/maps"
+    },
+    {
+      "body": {
+        "DataSource": "",
+        "DataSourceConfiguration": {
+          "IntendedUse": {}
+        },
+        "Description": "",
+        "IndexName": "",
+        "PricingPlan": "RequestBasedUsage",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /places/v0/indexes",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/places/v0/indexes"
+    },
+    {
+      "body": {
+        "CalculatorName": "",
+        "DataSource": "",
+        "Description": "",
+        "PricingPlan": "RequestBasedUsage",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /routes/v0/calculators",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/routes/v0/calculators"
+    },
+    {
+      "body": {
+        "Description": "",
+        "KmsKeyId": "",
+        "PositionFiltering": "TimeBased",
+        "PricingPlan": "RequestBasedUsage",
+        "PricingPlanDataSource": "",
+        "Tags": {},
+        "TrackerName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tracking/v0/trackers",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /geofencing/v0/collections/{CollectionName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /geofencing/v0/collections/{CollectionName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "PricingPlan": "RequestBasedUsage",
+        "PricingPlanDataSource": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /geofencing/v0/collections/{CollectionName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /metadata/v0/keys/{KeyName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/metadata/v0/keys/{{KEY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /metadata/v0/keys/{KeyName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/metadata/v0/keys/{{KEY_NAME}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "ExpireTime": "",
+        "ForceUpdate": false,
+        "NoExpiry": false,
+        "Restrictions": {
+          "AllowActions": {},
+          "AllowReferers": {},
+          "AllowResources": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /metadata/v0/keys/{KeyName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/metadata/v0/keys/{{KEY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /maps/v0/maps/{MapName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/maps/{{MAP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /maps/v0/maps/{MapName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/maps/{{MAP_NAME}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "PricingPlan": "RequestBasedUsage"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /maps/v0/maps/{MapName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/maps/{{MAP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /places/v0/indexes/{IndexName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/places/v0/indexes/{{INDEX_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /places/v0/indexes/{IndexName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/places/v0/indexes/{{INDEX_NAME}}"
+    },
+    {
+      "body": {
+        "DataSourceConfiguration": {
+          "IntendedUse": {}
+        },
+        "Description": "",
+        "PricingPlan": "RequestBasedUsage"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /places/v0/indexes/{IndexName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/places/v0/indexes/{{INDEX_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /routes/v0/calculators/{CalculatorName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/routes/v0/calculators/{{CALCULATOR_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /routes/v0/calculators/{CalculatorName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/routes/v0/calculators/{{CALCULATOR_NAME}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "PricingPlan": "RequestBasedUsage"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /routes/v0/calculators/{CalculatorName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/routes/v0/calculators/{{CALCULATOR_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tracking/v0/trackers/{TrackerName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tracking/v0/trackers/{TrackerName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "PositionFiltering": "TimeBased",
+        "PricingPlan": "RequestBasedUsage",
+        "PricingPlanDataSource": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /tracking/v0/trackers/{TrackerName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tracking/v0/trackers/{TrackerName}/consumers/{ConsumerArn}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}/consumers/{{CONSUMER_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tracking/v0/trackers/{TrackerName}/devices/{DeviceId}/positions/latest",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}/devices/{{DEVICE_ID}}/positions/latest"
+    },
+    {
+      "body": {
+        "EndTimeExclusive": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "StartTimeInclusive": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tracking/v0/trackers/{TrackerName}/devices/{DeviceId}/list-positions",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}/devices/{{DEVICE_ID}}/list-positions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /geofencing/v0/collections/{CollectionName}/geofences/{GeofenceId}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}/geofences/{{GEOFENCE_ID}}"
+    },
+    {
+      "body": {
+        "Geometry": {
+          "Circle": {
+            "Center": {},
+            "Radius": {}
+          },
+          "Polygon": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /geofencing/v0/collections/{CollectionName}/geofences/{GeofenceId}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}/geofences/{{GEOFENCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /maps/v0/maps/{MapName}/glyphs/{FontStack}/{FontUnicodeRange}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/maps/{{MAP_NAME}}/glyphs/{{FONT_STACK}}/{{FONT_UNICODE_RANGE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /maps/v0/maps/{MapName}/sprites/{FileName}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/maps/{{MAP_NAME}}/sprites/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /maps/v0/maps/{MapName}/style-descriptor",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/maps/{{MAP_NAME}}/style-descriptor"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /maps/v0/maps/{MapName}/tiles/{Z}/{X}/{Y}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/maps/{{MAP_NAME}}/tiles/{{Z}}/{{X}}/{{Y}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /places/v0/indexes/{IndexName}/places/{PlaceId}",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/places/v0/indexes/{{INDEX_NAME}}/places/{{PLACE_ID}}"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tracking/v0/trackers/{TrackerName}/list-positions",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/tracking/v0/trackers/{{TRACKER_NAME}}/list-positions"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /geofencing/v0/list-collections",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/list-collections"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /geofencing/v0/collections/{CollectionName}/list-geofences",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/geofencing/v0/collections/{{COLLECTION_NAME}}/list-geofences"
+    },
+    {
+      "body": {
+        "Filter": {
+          "KeyStatus": {}
+        },
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /metadata/v0/list-keys",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/metadata/v0/list-keys"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /maps/v0/list-maps",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/maps/v0/list-maps"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /places/v0/list-indexes",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/places/v0/list-indexes"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOCATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /routes/v0/list-calculators",
+      "note": "Replace {{AMAZON_LOCATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://geo.{{REGION}}.amazonaws.com/routes/v0/list-calculators"
+    }
+  ]
+}

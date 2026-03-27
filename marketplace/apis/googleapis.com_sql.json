@@ -1,0 +1,1441 @@
+{
+  "id": "googleapis.com_sql",
+  "info": {
+    "base_url": "https://sqladmin.googleapis.com/",
+    "description": "Generates a short-lived X509 certificate containing the provided public key and signed by a private key specific to the target instance. Users may use the certificate to authenticate as themselves...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "text-generation"
+    ],
+    "title": "Cloud SQL Admin API",
+    "version": "v1beta4"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/flags",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/flags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances"
+    },
+    {
+      "body": {
+        "availableMaintenanceVersions": [
+          ""
+        ],
+        "backendType": "SQL_BACKEND_TYPE_UNSPECIFIED",
+        "connectionName": "",
+        "createTime": "",
+        "currentDiskSize": "",
+        "databaseInstalledVersion": "",
+        "databaseVersion": "SQL_DATABASE_VERSION_UNSPECIFIED",
+        "diskEncryptionConfiguration": {
+          "kind": "",
+          "kmsKeyName": ""
+        },
+        "diskEncryptionStatus": {
+          "kind": "",
+          "kmsKeyVersionName": ""
+        },
+        "etag": "",
+        "failoverReplica": {
+          "available": false,
+          "name": ""
+        },
+        "gceZone": "",
+        "instanceType": "SQL_INSTANCE_TYPE_UNSPECIFIED",
+        "ipAddresses": [
+          {
+            "ipAddress": "",
+            "timeToRetire": "",
+            "type": "SQL_IP_ADDRESS_TYPE_UNSPECIFIED"
+          }
+        ],
+        "ipv6Address": "",
+        "kind": "",
+        "maintenanceVersion": "",
+        "masterInstanceName": "",
+        "maxDiskSize": "",
+        "name": "",
+        "onPremisesConfiguration": {
+          "caCertificate": "",
+          "clientCertificate": "",
+          "clientKey": "",
+          "dumpFilePath": "",
+          "hostPort": "",
+          "kind": "",
+          "password": "",
+          "sourceInstance": {
+            "name": "",
+            "project": "",
+            "region": ""
+          },
+          "username": ""
+        },
+        "outOfDiskReport": {
+          "sqlMinRecommendedIncreaseSizeGb": 0,
+          "sqlOutOfDiskState": "SQL_OUT_OF_DISK_STATE_UNSPECIFIED"
+        },
+        "project": "",
+        "region": "",
+        "replicaConfiguration": {
+          "failoverTarget": false,
+          "kind": "",
+          "mysqlReplicaConfiguration": {
+            "caCertificate": "",
+            "clientCertificate": "",
+            "clientKey": "",
+            "connectRetryInterval": 0,
+            "dumpFilePath": "",
+            "kind": "",
+            "masterHeartbeatPeriod": "",
+            "password": "",
+            "sslCipher": "",
+            "username": "",
+            "verifyServerCertificate": false
+          }
+        },
+        "replicaNames": [
+          ""
+        ],
+        "rootPassword": "",
+        "satisfiesPzs": false,
+        "scheduledMaintenance": {
+          "canDefer": false,
+          "canReschedule": false,
+          "scheduleDeadlineTime": "",
+          "startTime": ""
+        },
+        "secondaryGceZone": "",
+        "selfLink": "",
+        "serverCaCert": {
+          "cert": "",
+          "certSerialNumber": "",
+          "commonName": "",
+          "createTime": "",
+          "expirationTime": "",
+          "instance": "",
+          "kind": "",
+          "selfLink": "",
+          "sha1Fingerprint": ""
+        },
+        "serviceAccountEmailAddress": "",
+        "settings": {
+          "activationPolicy": "SQL_ACTIVATION_POLICY_UNSPECIFIED",
+          "activeDirectoryConfig": {
+            "domain": "",
+            "kind": ""
+          },
+          "advancedMachineFeatures": {
+            "threadsPerCore": 0
+          },
+          "authorizedGaeApplications": [
+            ""
+          ],
+          "availabilityType": "SQL_AVAILABILITY_TYPE_UNSPECIFIED",
+          "backupConfiguration": {
+            "backupRetentionSettings": {
+              "retainedBackups": 0,
+              "retentionUnit": "RETENTION_UNIT_UNSPECIFIED"
+            },
+            "binaryLogEnabled": false,
+            "enabled": false,
+            "kind": "",
+            "location": "",
+            "pointInTimeRecoveryEnabled": false,
+            "replicationLogArchivingEnabled": false,
+            "startTime": "",
+            "transactionLogRetentionDays": 0
+          },
+          "collation": "",
+          "connectorEnforcement": "CONNECTOR_ENFORCEMENT_UNSPECIFIED",
+          "crashSafeReplicationEnabled": false,
+          "dataDiskSizeGb": "",
+          "dataDiskType": "SQL_DATA_DISK_TYPE_UNSPECIFIED",
+          "databaseFlags": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "databaseReplicationEnabled": false,
+          "deletionProtectionEnabled": false,
+          "denyMaintenancePeriods": [
+            {
+              "endDate": "",
+              "startDate": "",
+              "time": ""
+            }
+          ],
+          "insightsConfig": {
+            "queryInsightsEnabled": false,
+            "queryPlansPerMinute": 0,
+            "queryStringLength": 0,
+            "recordApplicationTags": false,
+            "recordClientAddress": false
+          },
+          "ipConfiguration": {
+            "allocatedIpRange": "",
+            "authorizedNetworks": [
+              {
+                "expirationTime": "",
+                "kind": "",
+                "name": "",
+                "value": ""
+              }
+            ],
+            "enablePrivatePathForGoogleCloudServices": false,
+            "ipv4Enabled": false,
+            "privateNetwork": "",
+            "requireSsl": false
+          },
+          "kind": "",
+          "locationPreference": {
+            "followGaeApplication": "",
+            "kind": "",
+            "secondaryZone": "",
+            "zone": ""
+          },
+          "maintenanceWindow": {
+            "day": 0,
+            "hour": 0,
+            "kind": "",
+            "updateTrack": "SQL_UPDATE_TRACK_UNSPECIFIED"
+          },
+          "passwordValidationPolicy": {
+            "complexity": "COMPLEXITY_UNSPECIFIED",
+            "disallowUsernameSubstring": false,
+            "enablePasswordPolicy": false,
+            "minLength": 0,
+            "passwordChangeInterval": "",
+            "reuseInterval": 0
+          },
+          "pricingPlan": "SQL_PRICING_PLAN_UNSPECIFIED",
+          "replicationType": "SQL_REPLICATION_TYPE_UNSPECIFIED",
+          "settingsVersion": "",
+          "sqlServerAuditConfig": {
+            "bucket": "",
+            "kind": "",
+            "retentionInterval": "",
+            "uploadInterval": ""
+          },
+          "storageAutoResize": false,
+          "storageAutoResizeLimit": "",
+          "tier": "",
+          "timeZone": "",
+          "userLabels": {}
+        },
+        "state": "SQL_INSTANCE_STATE_UNSPECIFIED",
+        "suspensionReason": [
+          "SQL_SUSPENSION_REASON_UNSPECIFIED"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /sql/v1beta4/projects/{project}/instances/{instance}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}"
+    },
+    {
+      "body": {
+        "availableMaintenanceVersions": [
+          ""
+        ],
+        "backendType": "SQL_BACKEND_TYPE_UNSPECIFIED",
+        "connectionName": "",
+        "createTime": "",
+        "currentDiskSize": "",
+        "databaseInstalledVersion": "",
+        "databaseVersion": "SQL_DATABASE_VERSION_UNSPECIFIED",
+        "diskEncryptionConfiguration": {
+          "kind": "",
+          "kmsKeyName": ""
+        },
+        "diskEncryptionStatus": {
+          "kind": "",
+          "kmsKeyVersionName": ""
+        },
+        "etag": "",
+        "failoverReplica": {
+          "available": false,
+          "name": ""
+        },
+        "gceZone": "",
+        "instanceType": "SQL_INSTANCE_TYPE_UNSPECIFIED",
+        "ipAddresses": [
+          {
+            "ipAddress": "",
+            "timeToRetire": "",
+            "type": "SQL_IP_ADDRESS_TYPE_UNSPECIFIED"
+          }
+        ],
+        "ipv6Address": "",
+        "kind": "",
+        "maintenanceVersion": "",
+        "masterInstanceName": "",
+        "maxDiskSize": "",
+        "name": "",
+        "onPremisesConfiguration": {
+          "caCertificate": "",
+          "clientCertificate": "",
+          "clientKey": "",
+          "dumpFilePath": "",
+          "hostPort": "",
+          "kind": "",
+          "password": "",
+          "sourceInstance": {
+            "name": "",
+            "project": "",
+            "region": ""
+          },
+          "username": ""
+        },
+        "outOfDiskReport": {
+          "sqlMinRecommendedIncreaseSizeGb": 0,
+          "sqlOutOfDiskState": "SQL_OUT_OF_DISK_STATE_UNSPECIFIED"
+        },
+        "project": "",
+        "region": "",
+        "replicaConfiguration": {
+          "failoverTarget": false,
+          "kind": "",
+          "mysqlReplicaConfiguration": {
+            "caCertificate": "",
+            "clientCertificate": "",
+            "clientKey": "",
+            "connectRetryInterval": 0,
+            "dumpFilePath": "",
+            "kind": "",
+            "masterHeartbeatPeriod": "",
+            "password": "",
+            "sslCipher": "",
+            "username": "",
+            "verifyServerCertificate": false
+          }
+        },
+        "replicaNames": [
+          ""
+        ],
+        "rootPassword": "",
+        "satisfiesPzs": false,
+        "scheduledMaintenance": {
+          "canDefer": false,
+          "canReschedule": false,
+          "scheduleDeadlineTime": "",
+          "startTime": ""
+        },
+        "secondaryGceZone": "",
+        "selfLink": "",
+        "serverCaCert": {
+          "cert": "",
+          "certSerialNumber": "",
+          "commonName": "",
+          "createTime": "",
+          "expirationTime": "",
+          "instance": "",
+          "kind": "",
+          "selfLink": "",
+          "sha1Fingerprint": ""
+        },
+        "serviceAccountEmailAddress": "",
+        "settings": {
+          "activationPolicy": "SQL_ACTIVATION_POLICY_UNSPECIFIED",
+          "activeDirectoryConfig": {
+            "domain": "",
+            "kind": ""
+          },
+          "advancedMachineFeatures": {
+            "threadsPerCore": 0
+          },
+          "authorizedGaeApplications": [
+            ""
+          ],
+          "availabilityType": "SQL_AVAILABILITY_TYPE_UNSPECIFIED",
+          "backupConfiguration": {
+            "backupRetentionSettings": {
+              "retainedBackups": 0,
+              "retentionUnit": "RETENTION_UNIT_UNSPECIFIED"
+            },
+            "binaryLogEnabled": false,
+            "enabled": false,
+            "kind": "",
+            "location": "",
+            "pointInTimeRecoveryEnabled": false,
+            "replicationLogArchivingEnabled": false,
+            "startTime": "",
+            "transactionLogRetentionDays": 0
+          },
+          "collation": "",
+          "connectorEnforcement": "CONNECTOR_ENFORCEMENT_UNSPECIFIED",
+          "crashSafeReplicationEnabled": false,
+          "dataDiskSizeGb": "",
+          "dataDiskType": "SQL_DATA_DISK_TYPE_UNSPECIFIED",
+          "databaseFlags": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "databaseReplicationEnabled": false,
+          "deletionProtectionEnabled": false,
+          "denyMaintenancePeriods": [
+            {
+              "endDate": "",
+              "startDate": "",
+              "time": ""
+            }
+          ],
+          "insightsConfig": {
+            "queryInsightsEnabled": false,
+            "queryPlansPerMinute": 0,
+            "queryStringLength": 0,
+            "recordApplicationTags": false,
+            "recordClientAddress": false
+          },
+          "ipConfiguration": {
+            "allocatedIpRange": "",
+            "authorizedNetworks": [
+              {
+                "expirationTime": "",
+                "kind": "",
+                "name": "",
+                "value": ""
+              }
+            ],
+            "enablePrivatePathForGoogleCloudServices": false,
+            "ipv4Enabled": false,
+            "privateNetwork": "",
+            "requireSsl": false
+          },
+          "kind": "",
+          "locationPreference": {
+            "followGaeApplication": "",
+            "kind": "",
+            "secondaryZone": "",
+            "zone": ""
+          },
+          "maintenanceWindow": {
+            "day": 0,
+            "hour": 0,
+            "kind": "",
+            "updateTrack": "SQL_UPDATE_TRACK_UNSPECIFIED"
+          },
+          "passwordValidationPolicy": {
+            "complexity": "COMPLEXITY_UNSPECIFIED",
+            "disallowUsernameSubstring": false,
+            "enablePasswordPolicy": false,
+            "minLength": 0,
+            "passwordChangeInterval": "",
+            "reuseInterval": 0
+          },
+          "pricingPlan": "SQL_PRICING_PLAN_UNSPECIFIED",
+          "replicationType": "SQL_REPLICATION_TYPE_UNSPECIFIED",
+          "settingsVersion": "",
+          "sqlServerAuditConfig": {
+            "bucket": "",
+            "kind": "",
+            "retentionInterval": "",
+            "uploadInterval": ""
+          },
+          "storageAutoResize": false,
+          "storageAutoResizeLimit": "",
+          "tier": "",
+          "timeZone": "",
+          "userLabels": {}
+        },
+        "state": "SQL_INSTANCE_STATE_UNSPECIFIED",
+        "suspensionReason": [
+          "SQL_SUSPENSION_REASON_UNSPECIFIED"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /sql/v1beta4/projects/{project}/instances/{instance}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}"
+    },
+    {
+      "body": {
+        "availableMaintenanceVersions": [
+          ""
+        ],
+        "backendType": "SQL_BACKEND_TYPE_UNSPECIFIED",
+        "connectionName": "",
+        "createTime": "",
+        "currentDiskSize": "",
+        "databaseInstalledVersion": "",
+        "databaseVersion": "SQL_DATABASE_VERSION_UNSPECIFIED",
+        "diskEncryptionConfiguration": {
+          "kind": "",
+          "kmsKeyName": ""
+        },
+        "diskEncryptionStatus": {
+          "kind": "",
+          "kmsKeyVersionName": ""
+        },
+        "etag": "",
+        "failoverReplica": {
+          "available": false,
+          "name": ""
+        },
+        "gceZone": "",
+        "instanceType": "SQL_INSTANCE_TYPE_UNSPECIFIED",
+        "ipAddresses": [
+          {
+            "ipAddress": "",
+            "timeToRetire": "",
+            "type": "SQL_IP_ADDRESS_TYPE_UNSPECIFIED"
+          }
+        ],
+        "ipv6Address": "",
+        "kind": "",
+        "maintenanceVersion": "",
+        "masterInstanceName": "",
+        "maxDiskSize": "",
+        "name": "",
+        "onPremisesConfiguration": {
+          "caCertificate": "",
+          "clientCertificate": "",
+          "clientKey": "",
+          "dumpFilePath": "",
+          "hostPort": "",
+          "kind": "",
+          "password": "",
+          "sourceInstance": {
+            "name": "",
+            "project": "",
+            "region": ""
+          },
+          "username": ""
+        },
+        "outOfDiskReport": {
+          "sqlMinRecommendedIncreaseSizeGb": 0,
+          "sqlOutOfDiskState": "SQL_OUT_OF_DISK_STATE_UNSPECIFIED"
+        },
+        "project": "",
+        "region": "",
+        "replicaConfiguration": {
+          "failoverTarget": false,
+          "kind": "",
+          "mysqlReplicaConfiguration": {
+            "caCertificate": "",
+            "clientCertificate": "",
+            "clientKey": "",
+            "connectRetryInterval": 0,
+            "dumpFilePath": "",
+            "kind": "",
+            "masterHeartbeatPeriod": "",
+            "password": "",
+            "sslCipher": "",
+            "username": "",
+            "verifyServerCertificate": false
+          }
+        },
+        "replicaNames": [
+          ""
+        ],
+        "rootPassword": "",
+        "satisfiesPzs": false,
+        "scheduledMaintenance": {
+          "canDefer": false,
+          "canReschedule": false,
+          "scheduleDeadlineTime": "",
+          "startTime": ""
+        },
+        "secondaryGceZone": "",
+        "selfLink": "",
+        "serverCaCert": {
+          "cert": "",
+          "certSerialNumber": "",
+          "commonName": "",
+          "createTime": "",
+          "expirationTime": "",
+          "instance": "",
+          "kind": "",
+          "selfLink": "",
+          "sha1Fingerprint": ""
+        },
+        "serviceAccountEmailAddress": "",
+        "settings": {
+          "activationPolicy": "SQL_ACTIVATION_POLICY_UNSPECIFIED",
+          "activeDirectoryConfig": {
+            "domain": "",
+            "kind": ""
+          },
+          "advancedMachineFeatures": {
+            "threadsPerCore": 0
+          },
+          "authorizedGaeApplications": [
+            ""
+          ],
+          "availabilityType": "SQL_AVAILABILITY_TYPE_UNSPECIFIED",
+          "backupConfiguration": {
+            "backupRetentionSettings": {
+              "retainedBackups": 0,
+              "retentionUnit": "RETENTION_UNIT_UNSPECIFIED"
+            },
+            "binaryLogEnabled": false,
+            "enabled": false,
+            "kind": "",
+            "location": "",
+            "pointInTimeRecoveryEnabled": false,
+            "replicationLogArchivingEnabled": false,
+            "startTime": "",
+            "transactionLogRetentionDays": 0
+          },
+          "collation": "",
+          "connectorEnforcement": "CONNECTOR_ENFORCEMENT_UNSPECIFIED",
+          "crashSafeReplicationEnabled": false,
+          "dataDiskSizeGb": "",
+          "dataDiskType": "SQL_DATA_DISK_TYPE_UNSPECIFIED",
+          "databaseFlags": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "databaseReplicationEnabled": false,
+          "deletionProtectionEnabled": false,
+          "denyMaintenancePeriods": [
+            {
+              "endDate": "",
+              "startDate": "",
+              "time": ""
+            }
+          ],
+          "insightsConfig": {
+            "queryInsightsEnabled": false,
+            "queryPlansPerMinute": 0,
+            "queryStringLength": 0,
+            "recordApplicationTags": false,
+            "recordClientAddress": false
+          },
+          "ipConfiguration": {
+            "allocatedIpRange": "",
+            "authorizedNetworks": [
+              {
+                "expirationTime": "",
+                "kind": "",
+                "name": "",
+                "value": ""
+              }
+            ],
+            "enablePrivatePathForGoogleCloudServices": false,
+            "ipv4Enabled": false,
+            "privateNetwork": "",
+            "requireSsl": false
+          },
+          "kind": "",
+          "locationPreference": {
+            "followGaeApplication": "",
+            "kind": "",
+            "secondaryZone": "",
+            "zone": ""
+          },
+          "maintenanceWindow": {
+            "day": 0,
+            "hour": 0,
+            "kind": "",
+            "updateTrack": "SQL_UPDATE_TRACK_UNSPECIFIED"
+          },
+          "passwordValidationPolicy": {
+            "complexity": "COMPLEXITY_UNSPECIFIED",
+            "disallowUsernameSubstring": false,
+            "enablePasswordPolicy": false,
+            "minLength": 0,
+            "passwordChangeInterval": "",
+            "reuseInterval": 0
+          },
+          "pricingPlan": "SQL_PRICING_PLAN_UNSPECIFIED",
+          "replicationType": "SQL_REPLICATION_TYPE_UNSPECIFIED",
+          "settingsVersion": "",
+          "sqlServerAuditConfig": {
+            "bucket": "",
+            "kind": "",
+            "retentionInterval": "",
+            "uploadInterval": ""
+          },
+          "storageAutoResize": false,
+          "storageAutoResizeLimit": "",
+          "tier": "",
+          "timeZone": "",
+          "userLabels": {}
+        },
+        "state": "SQL_INSTANCE_STATE_UNSPECIFIED",
+        "suspensionReason": [
+          "SQL_SUSPENSION_REASON_UNSPECIFIED"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /sql/v1beta4/projects/{project}/instances/{instance}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/addServerCa",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/addServerCa"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/backupRuns",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/backupRuns"
+    },
+    {
+      "body": {
+        "backupKind": "SQL_BACKUP_KIND_UNSPECIFIED",
+        "description": "",
+        "diskEncryptionConfiguration": {
+          "kind": "",
+          "kmsKeyName": ""
+        },
+        "diskEncryptionStatus": {
+          "kind": "",
+          "kmsKeyVersionName": ""
+        },
+        "endTime": "",
+        "enqueuedTime": "",
+        "error": {
+          "code": "",
+          "kind": "",
+          "message": ""
+        },
+        "id": "",
+        "instance": "",
+        "kind": "",
+        "location": "",
+        "selfLink": "",
+        "startTime": "",
+        "status": "SQL_BACKUP_RUN_STATUS_UNSPECIFIED",
+        "timeZone": "",
+        "type": "SQL_BACKUP_RUN_TYPE_UNSPECIFIED",
+        "windowStartTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/backupRuns",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/backupRuns"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /sql/v1beta4/projects/{project}/instances/{instance}/backupRuns/{id}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/backupRuns/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/backupRuns/{id}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/backupRuns/{{ID}}"
+    },
+    {
+      "body": {
+        "cloneContext": {
+          "allocatedIpRange": "",
+          "binLogCoordinates": {
+            "binLogFileName": "",
+            "binLogPosition": "",
+            "kind": ""
+          },
+          "databaseNames": [
+            ""
+          ],
+          "destinationInstanceName": "",
+          "kind": "",
+          "pitrTimestampMs": "",
+          "pointInTime": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/clone",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/clone"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/connectSettings",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/connectSettings"
+    },
+    {
+      "body": {
+        "access_token": "",
+        "public_key": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/createEphemeral",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/createEphemeral"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/databases",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/databases"
+    },
+    {
+      "body": {
+        "charset": "",
+        "collation": "",
+        "etag": "",
+        "instance": "",
+        "kind": "",
+        "name": "",
+        "project": "",
+        "selfLink": "",
+        "sqlserverDatabaseDetails": {
+          "compatibilityLevel": 0,
+          "recoveryModel": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/databases",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/databases"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /sql/v1beta4/projects/{project}/instances/{instance}/databases/{database}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/databases/{{DATABASE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/databases/{database}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/databases/{{DATABASE}}"
+    },
+    {
+      "body": {
+        "charset": "",
+        "collation": "",
+        "etag": "",
+        "instance": "",
+        "kind": "",
+        "name": "",
+        "project": "",
+        "selfLink": "",
+        "sqlserverDatabaseDetails": {
+          "compatibilityLevel": 0,
+          "recoveryModel": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /sql/v1beta4/projects/{project}/instances/{instance}/databases/{database}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/databases/{{DATABASE}}"
+    },
+    {
+      "body": {
+        "charset": "",
+        "collation": "",
+        "etag": "",
+        "instance": "",
+        "kind": "",
+        "name": "",
+        "project": "",
+        "selfLink": "",
+        "sqlserverDatabaseDetails": {
+          "compatibilityLevel": 0,
+          "recoveryModel": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /sql/v1beta4/projects/{project}/instances/{instance}/databases/{database}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/databases/{{DATABASE}}"
+    },
+    {
+      "body": {
+        "demoteMasterContext": {
+          "kind": "",
+          "masterInstanceName": "",
+          "replicaConfiguration": {
+            "kind": "",
+            "mysqlReplicaConfiguration": {
+              "caCertificate": "",
+              "clientCertificate": "",
+              "clientKey": "",
+              "kind": "",
+              "password": "",
+              "username": ""
+            }
+          },
+          "skipReplicationSetup": false,
+          "verifyGtidConsistency": false
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/demoteMaster",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/demoteMaster"
+    },
+    {
+      "body": {
+        "exportContext": {
+          "bakExportOptions": {
+            "stripeCount": 0,
+            "striped": false
+          },
+          "csvExportOptions": {
+            "escapeCharacter": "",
+            "fieldsTerminatedBy": "",
+            "linesTerminatedBy": "",
+            "quoteCharacter": "",
+            "selectQuery": ""
+          },
+          "databases": [
+            ""
+          ],
+          "fileType": "SQL_FILE_TYPE_UNSPECIFIED",
+          "kind": "",
+          "offload": false,
+          "sqlExportOptions": {
+            "mysqlExportOptions": {
+              "masterData": 0
+            },
+            "schemaOnly": false,
+            "tables": [
+              ""
+            ]
+          },
+          "uri": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/export",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/export"
+    },
+    {
+      "body": {
+        "failoverContext": {
+          "kind": "",
+          "settingsVersion": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/failover",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/failover"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/getDiskShrinkConfig",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/getDiskShrinkConfig"
+    },
+    {
+      "body": {
+        "importContext": {
+          "bakImportOptions": {
+            "encryptionOptions": {
+              "certPath": "",
+              "pvkPassword": "",
+              "pvkPath": ""
+            },
+            "striped": false
+          },
+          "csvImportOptions": {
+            "columns": [
+              ""
+            ],
+            "escapeCharacter": "",
+            "fieldsTerminatedBy": "",
+            "linesTerminatedBy": "",
+            "quoteCharacter": "",
+            "table": ""
+          },
+          "database": "",
+          "fileType": "SQL_FILE_TYPE_UNSPECIFIED",
+          "importUser": "",
+          "kind": "",
+          "uri": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/import",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/import"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/listServerCas",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/listServerCas"
+    },
+    {
+      "body": {
+        "targetSizeGb": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/performDiskShrink",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/performDiskShrink"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/promoteReplica",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/promoteReplica"
+    },
+    {
+      "body": {
+        "reschedule": {
+          "rescheduleType": "RESCHEDULE_TYPE_UNSPECIFIED",
+          "scheduleTime": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/rescheduleMaintenance",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/rescheduleMaintenance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/resetReplicaSize",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/resetReplicaSize"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/resetSslConfig",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/resetSslConfig"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/restart",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/restart"
+    },
+    {
+      "body": {
+        "restoreBackupContext": {
+          "backupRunId": "",
+          "instanceId": "",
+          "kind": "",
+          "project": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/restoreBackup",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/restoreBackup"
+    },
+    {
+      "body": {
+        "rotateServerCaContext": {
+          "kind": "",
+          "nextVersion": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/rotateServerCa",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/rotateServerCa"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/sslCerts",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/sslCerts"
+    },
+    {
+      "body": {
+        "commonName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/sslCerts",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/sslCerts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /sql/v1beta4/projects/{project}/instances/{instance}/sslCerts/{sha1Fingerprint}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/sslCerts/{{SHA1_FINGERPRINT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/sslCerts/{sha1Fingerprint}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/sslCerts/{{SHA1_FINGERPRINT}}"
+    },
+    {
+      "body": {
+        "mysqlSyncConfig": {
+          "initialSyncFlags": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ]
+        },
+        "skipVerification": false,
+        "syncMode": "EXTERNAL_SYNC_MODE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/startExternalSync",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/startExternalSync"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/startReplica",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/startReplica"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/stopReplica",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/stopReplica"
+    },
+    {
+      "body": {
+        "truncateLogContext": {
+          "kind": "",
+          "logType": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/truncateLog",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/truncateLog"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /sql/v1beta4/projects/{project}/instances/{instance}/users",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/users",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/users"
+    },
+    {
+      "body": {
+        "dualPasswordType": "DUAL_PASSWORD_TYPE_UNSPECIFIED",
+        "etag": "",
+        "host": "",
+        "instance": "",
+        "kind": "",
+        "name": "",
+        "password": "",
+        "passwordPolicy": {
+          "allowedFailedAttempts": 0,
+          "enableFailedAttemptsCheck": false,
+          "enablePasswordVerification": false,
+          "passwordExpirationDuration": "",
+          "status": {
+            "locked": false,
+            "passwordExpirationTime": ""
+          }
+        },
+        "project": "",
+        "sqlserverUserDetails": {
+          "disabled": false,
+          "serverRoles": [
+            ""
+          ]
+        },
+        "type": "BUILT_IN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/users",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/users"
+    },
+    {
+      "body": {
+        "dualPasswordType": "DUAL_PASSWORD_TYPE_UNSPECIFIED",
+        "etag": "",
+        "host": "",
+        "instance": "",
+        "kind": "",
+        "name": "",
+        "password": "",
+        "passwordPolicy": {
+          "allowedFailedAttempts": 0,
+          "enableFailedAttemptsCheck": false,
+          "enablePasswordVerification": false,
+          "passwordExpirationDuration": "",
+          "status": {
+            "locked": false,
+            "passwordExpirationTime": ""
+          }
+        },
+        "project": "",
+        "sqlserverUserDetails": {
+          "disabled": false,
+          "serverRoles": [
+            ""
+          ]
+        },
+        "type": "BUILT_IN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /sql/v1beta4/projects/{project}/instances/{instance}/users",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /sql/v1beta4/projects/{project}/instances/{instance}/users/{name}",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/users/{{NAME}}"
+    },
+    {
+      "body": {
+        "mysqlSyncConfig": {
+          "initialSyncFlags": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ]
+        },
+        "syncMode": "EXTERNAL_SYNC_MODE_UNSPECIFIED",
+        "verifyConnectionOnly": false,
+        "verifyReplicationOnly": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}/verifyExternalSyncSettings",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}/verifyExternalSyncSettings"
+    },
+    {
+      "body": {
+        "access_token": "",
+        "public_key": "",
+        "readTime": "",
+        "validDuration": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_SQL_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /sql/v1beta4/projects/{project}/instances/{instance}:generateEphemeralCert",
+      "note": "Replace {{CLOUD_SQL_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sqladmin.googleapis.com//sql/v1beta4/projects/{{PROJECT}}/instances/{{INSTANCE}}:generateEphemeralCert"
+    }
+  ]
+}

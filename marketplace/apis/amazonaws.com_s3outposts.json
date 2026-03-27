@@ -1,0 +1,72 @@
+{
+  "id": "amazonaws.com_s3outposts",
+  "info": {
+    "base_url": "http://s3-outposts.{region}.amazonaws.com",
+    "description": "Lists all endpoints associated with an Outpost that has been shared by Amazon Web Services Resource Access Manager (RAM). Related actions include:    CreateEndpoint     DeleteEndpoint",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Amazon S3 on Outposts",
+    "version": "2017-07-25"
+  },
+  "requests": [
+    {
+      "body": {
+        "AccessType": "Private",
+        "CustomerOwnedIpv4Pool": "",
+        "OutpostId": "",
+        "SecurityGroupId": "",
+        "SubnetId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_S3_ON_OUTPOSTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /S3Outposts/CreateEndpoint",
+      "note": "Replace {{AMAZON_S3_ON_OUTPOSTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-outposts.{{REGION}}.amazonaws.com/S3Outposts/CreateEndpoint"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_S3_ON_OUTPOSTS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /S3Outposts/DeleteEndpoint#endpointId&outpostId",
+      "note": "Replace {{AMAZON_S3_ON_OUTPOSTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-outposts.{{REGION}}.amazonaws.com/S3Outposts/DeleteEndpoint#endpointId&outpostId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_S3_ON_OUTPOSTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /S3Outposts/ListEndpoints",
+      "note": "Replace {{AMAZON_S3_ON_OUTPOSTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-outposts.{{REGION}}.amazonaws.com/S3Outposts/ListEndpoints"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_S3_ON_OUTPOSTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /S3Outposts/ListOutpostsWithS3",
+      "note": "Replace {{AMAZON_S3_ON_OUTPOSTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-outposts.{{REGION}}.amazonaws.com/S3Outposts/ListOutpostsWithS3"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_S3_ON_OUTPOSTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /S3Outposts/ListSharedEndpoints#outpostId",
+      "note": "Replace {{AMAZON_S3_ON_OUTPOSTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://s3-outposts.{{REGION}}.amazonaws.com/S3Outposts/ListSharedEndpoints#outpostId"
+    }
+  ]
+}

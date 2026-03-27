@@ -1,0 +1,433 @@
+{
+  "id": "googleapis.com_recaptchaenterprise",
+  "info": {
+    "base_url": "https://recaptchaenterprise.googleapis.com/",
+    "description": "Search group memberships related to a given account.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "reCAPTCHA Enterprise API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{key}:retrieveLegacySecretKey",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{KEY}}:retrieveLegacySecretKey"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "androidSettings": {
+          "allowAllPackageNames": false,
+          "allowedPackageNames": [
+            ""
+          ],
+          "supportNonGoogleAppStoreDistribution": false
+        },
+        "createTime": "",
+        "displayName": "",
+        "iosSettings": {
+          "allowAllBundleIds": false,
+          "allowedBundleIds": [
+            ""
+          ]
+        },
+        "labels": {},
+        "name": "",
+        "testingOptions": {
+          "testingChallenge": "TESTING_CHALLENGE_UNSPECIFIED",
+          "testingScore": 0.0
+        },
+        "wafSettings": {
+          "wafFeature": "WAF_FEATURE_UNSPECIFIED",
+          "wafService": "WAF_SERVICE_UNSPECIFIED"
+        },
+        "webSettings": {
+          "allowAllDomains": false,
+          "allowAmpTraffic": false,
+          "allowedDomains": [
+            ""
+          ],
+          "challengeSecurityPreference": "CHALLENGE_SECURITY_PREFERENCE_UNSPECIFIED",
+          "integrationType": "INTEGRATION_TYPE_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/{name}",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "annotation": "ANNOTATION_UNSPECIFIED",
+        "hashedAccountId": "",
+        "reasons": [
+          "REASON_UNSPECIFIED"
+        ],
+        "transactionEvent": {
+          "eventTime": "",
+          "eventType": "TRANSACTION_EVENT_TYPE_UNSPECIFIED",
+          "reason": "",
+          "value": 0.0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:annotate",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{NAME}}:annotate"
+    },
+    {
+      "body": {
+        "skipBillingCheck": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:migrate",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{NAME}}:migrate"
+    },
+    {
+      "body": {
+        "accountDefenderAssessment": {
+          "labels": [
+            "ACCOUNT_DEFENDER_LABEL_UNSPECIFIED"
+          ]
+        },
+        "accountVerification": {
+          "endpoints": [
+            {
+              "emailAddress": "",
+              "lastVerificationTime": "",
+              "phoneNumber": "",
+              "requestToken": ""
+            }
+          ],
+          "languageCode": "",
+          "latestVerificationResult": "RESULT_UNSPECIFIED",
+          "username": ""
+        },
+        "event": {
+          "expectedAction": "",
+          "express": false,
+          "firewallPolicyEvaluation": false,
+          "hashedAccountId": "",
+          "headers": [
+            ""
+          ],
+          "ja3": "",
+          "requestedUri": "",
+          "siteKey": "",
+          "token": "",
+          "transactionData": {
+            "billingAddress": {
+              "address": [
+                ""
+              ],
+              "administrativeArea": "",
+              "locality": "",
+              "postalCode": "",
+              "recipient": "",
+              "regionCode": ""
+            },
+            "cardBin": "",
+            "cardLastFour": "",
+            "currencyCode": "",
+            "gatewayInfo": {
+              "avsResponseCode": "",
+              "cvvResponseCode": "",
+              "gatewayResponseCode": "",
+              "name": ""
+            },
+            "items": [
+              {
+                "merchantAccountId": "",
+                "name": "",
+                "quantity": "",
+                "value": 0.0
+              }
+            ],
+            "merchants": [
+              {
+                "accountId": "",
+                "creationMs": "",
+                "email": "",
+                "emailVerified": false,
+                "phoneNumber": "",
+                "phoneVerified": false
+              }
+            ],
+            "paymentMethod": "",
+            "shippingAddress": {
+              "address": [
+                ""
+              ],
+              "administrativeArea": "",
+              "locality": "",
+              "postalCode": "",
+              "recipient": "",
+              "regionCode": ""
+            },
+            "shippingValue": 0.0,
+            "transactionId": "",
+            "user": {
+              "accountId": "",
+              "creationMs": "",
+              "email": "",
+              "emailVerified": false,
+              "phoneNumber": "",
+              "phoneVerified": false
+            },
+            "value": 0.0
+          },
+          "userAgent": "",
+          "userIpAddress": "",
+          "wafTokenAssessment": false
+        },
+        "firewallPolicyAssessment": {
+          "error": {
+            "code": 0,
+            "details": [
+              {}
+            ],
+            "message": ""
+          },
+          "firewallPolicy": {
+            "actions": [
+              {
+                "allow": {},
+                "block": {},
+                "redirect": {},
+                "setHeader": {
+                  "key": {},
+                  "value": {}
+                },
+                "substitute": {
+                  "path": {}
+                }
+              }
+            ],
+            "condition": "",
+            "description": "",
+            "name": "",
+            "path": ""
+          }
+        },
+        "fraudPreventionAssessment": {
+          "behavioralTrustVerdict": {
+            "trust": 0.0
+          },
+          "cardTestingVerdict": {
+            "risk": 0.0
+          },
+          "stolenInstrumentVerdict": {
+            "risk": 0.0
+          },
+          "transactionRisk": 0.0
+        },
+        "name": "",
+        "privatePasswordLeakVerification": {
+          "encryptedLeakMatchPrefixes": [
+            ""
+          ],
+          "encryptedUserCredentialsHash": "",
+          "lookupHashPrefix": "",
+          "reencryptedUserCredentialsHash": ""
+        },
+        "riskAnalysis": {
+          "extendedVerdictReasons": [
+            ""
+          ],
+          "reasons": [
+            "CLASSIFICATION_REASON_UNSPECIFIED"
+          ],
+          "score": 0.0
+        },
+        "tokenProperties": {
+          "action": "",
+          "androidPackageName": "",
+          "createTime": "",
+          "hostname": "",
+          "invalidReason": "INVALID_REASON_UNSPECIFIED",
+          "iosBundleId": "",
+          "valid": false
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/assessments",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{PARENT}}/assessments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/firewallpolicies",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{PARENT}}/firewallpolicies"
+    },
+    {
+      "body": {
+        "actions": [
+          {
+            "allow": {},
+            "block": {},
+            "redirect": {},
+            "setHeader": {
+              "key": "",
+              "value": ""
+            },
+            "substitute": {
+              "path": ""
+            }
+          }
+        ],
+        "condition": "",
+        "description": "",
+        "name": "",
+        "path": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/firewallpolicies",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{PARENT}}/firewallpolicies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/keys",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{PARENT}}/keys"
+    },
+    {
+      "body": {
+        "androidSettings": {
+          "allowAllPackageNames": false,
+          "allowedPackageNames": [
+            ""
+          ],
+          "supportNonGoogleAppStoreDistribution": false
+        },
+        "createTime": "",
+        "displayName": "",
+        "iosSettings": {
+          "allowAllBundleIds": false,
+          "allowedBundleIds": [
+            ""
+          ]
+        },
+        "labels": {},
+        "name": "",
+        "testingOptions": {
+          "testingChallenge": "TESTING_CHALLENGE_UNSPECIFIED",
+          "testingScore": 0.0
+        },
+        "wafSettings": {
+          "wafFeature": "WAF_FEATURE_UNSPECIFIED",
+          "wafService": "WAF_SERVICE_UNSPECIFIED"
+        },
+        "webSettings": {
+          "allowAllDomains": false,
+          "allowAmpTraffic": false,
+          "allowedDomains": [
+            ""
+          ],
+          "challengeSecurityPreference": "CHALLENGE_SECURITY_PREFERENCE_UNSPECIFIED",
+          "integrationType": "INTEGRATION_TYPE_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/keys",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{PARENT}}/keys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/memberships",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{PARENT}}/memberships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/relatedaccountgroups",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{PARENT}}/relatedaccountgroups"
+    },
+    {
+      "body": {
+        "hashedAccountId": "",
+        "pageSize": 0,
+        "pageToken": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RECAPTCHA_ENTERPRISE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{project}/relatedaccountgroupmemberships:search",
+      "note": "Replace {{RECAPTCHA_ENTERPRISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://recaptchaenterprise.googleapis.com//v1/{{PROJECT}}/relatedaccountgroupmemberships:search"
+    }
+  ]
+}

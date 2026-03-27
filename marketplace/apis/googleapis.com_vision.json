@@ -1,0 +1,614 @@
+{
+  "id": "googleapis.com_vision",
+  "info": {
+    "base_url": "https://vision.googleapis.com/",
+    "description": "Run asynchronous image detection and annotation for a list of images. Progress and results can be retrieved through the `google.longrunning.Operations` interface. `Operation.metadata` contains...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "image-generation"
+    ],
+    "title": "Cloud Vision API",
+    "version": "v1p2beta1"
+  },
+  "requests": [
+    {
+      "body": {
+        "parent": "",
+        "requests": [
+          {
+            "features": [
+              {
+                "maxResults": 0,
+                "model": "",
+                "type": "TYPE_UNSPECIFIED"
+              }
+            ],
+            "imageContext": {
+              "cropHintsParams": {
+                "aspectRatios": [
+                  {}
+                ]
+              },
+              "languageHints": [
+                ""
+              ],
+              "latLongRect": {
+                "maxLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "minLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                }
+              },
+              "productSearchParams": {
+                "boundingPoly": {
+                  "normalizedVertices": {},
+                  "vertices": {}
+                },
+                "filter": "",
+                "productCategories": [
+                  {}
+                ],
+                "productSet": ""
+              },
+              "textDetectionParams": {
+                "advancedOcrOptions": [
+                  {}
+                ],
+                "enableTextDetectionConfidenceScore": false
+              },
+              "webDetectionParams": {
+                "includeGeoResults": false
+              }
+            },
+            "inputConfig": {
+              "content": "",
+              "gcsSource": {
+                "uri": ""
+              },
+              "mimeType": ""
+            },
+            "pages": [
+              0
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VISION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1p2beta1/files:annotate",
+      "note": "Replace {{CLOUD_VISION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://vision.googleapis.com//v1p2beta1/files:annotate"
+    },
+    {
+      "body": {
+        "parent": "",
+        "requests": [
+          {
+            "features": [
+              {
+                "maxResults": 0,
+                "model": "",
+                "type": "TYPE_UNSPECIFIED"
+              }
+            ],
+            "imageContext": {
+              "cropHintsParams": {
+                "aspectRatios": [
+                  {}
+                ]
+              },
+              "languageHints": [
+                ""
+              ],
+              "latLongRect": {
+                "maxLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "minLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                }
+              },
+              "productSearchParams": {
+                "boundingPoly": {
+                  "normalizedVertices": {},
+                  "vertices": {}
+                },
+                "filter": "",
+                "productCategories": [
+                  {}
+                ],
+                "productSet": ""
+              },
+              "textDetectionParams": {
+                "advancedOcrOptions": [
+                  {}
+                ],
+                "enableTextDetectionConfidenceScore": false
+              },
+              "webDetectionParams": {
+                "includeGeoResults": false
+              }
+            },
+            "inputConfig": {
+              "content": "",
+              "gcsSource": {
+                "uri": ""
+              },
+              "mimeType": ""
+            },
+            "outputConfig": {
+              "batchSize": 0,
+              "gcsDestination": {
+                "uri": ""
+              }
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VISION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1p2beta1/files:asyncBatchAnnotate",
+      "note": "Replace {{CLOUD_VISION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://vision.googleapis.com//v1p2beta1/files:asyncBatchAnnotate"
+    },
+    {
+      "body": {
+        "parent": "",
+        "requests": [
+          {
+            "features": [
+              {
+                "maxResults": 0,
+                "model": "",
+                "type": "TYPE_UNSPECIFIED"
+              }
+            ],
+            "image": {
+              "content": "",
+              "source": {
+                "gcsImageUri": "",
+                "imageUri": ""
+              }
+            },
+            "imageContext": {
+              "cropHintsParams": {
+                "aspectRatios": [
+                  {}
+                ]
+              },
+              "languageHints": [
+                ""
+              ],
+              "latLongRect": {
+                "maxLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "minLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                }
+              },
+              "productSearchParams": {
+                "boundingPoly": {
+                  "normalizedVertices": {},
+                  "vertices": {}
+                },
+                "filter": "",
+                "productCategories": [
+                  {}
+                ],
+                "productSet": ""
+              },
+              "textDetectionParams": {
+                "advancedOcrOptions": [
+                  {}
+                ],
+                "enableTextDetectionConfidenceScore": false
+              },
+              "webDetectionParams": {
+                "includeGeoResults": false
+              }
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VISION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1p2beta1/images:annotate",
+      "note": "Replace {{CLOUD_VISION_API_KEY}} with your API key",
+      "url": "https://vision.googleapis.com//v1p2beta1/images:annotate"
+    },
+    {
+      "body": {
+        "outputConfig": {
+          "batchSize": 0,
+          "gcsDestination": {
+            "uri": ""
+          }
+        },
+        "parent": "",
+        "requests": [
+          {
+            "features": [
+              {
+                "maxResults": 0,
+                "model": "",
+                "type": "TYPE_UNSPECIFIED"
+              }
+            ],
+            "image": {
+              "content": "",
+              "source": {
+                "gcsImageUri": "",
+                "imageUri": ""
+              }
+            },
+            "imageContext": {
+              "cropHintsParams": {
+                "aspectRatios": [
+                  {}
+                ]
+              },
+              "languageHints": [
+                ""
+              ],
+              "latLongRect": {
+                "maxLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "minLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                }
+              },
+              "productSearchParams": {
+                "boundingPoly": {
+                  "normalizedVertices": {},
+                  "vertices": {}
+                },
+                "filter": "",
+                "productCategories": [
+                  {}
+                ],
+                "productSet": ""
+              },
+              "textDetectionParams": {
+                "advancedOcrOptions": [
+                  {}
+                ],
+                "enableTextDetectionConfidenceScore": false
+              },
+              "webDetectionParams": {
+                "includeGeoResults": false
+              }
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VISION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1p2beta1/images:asyncBatchAnnotate",
+      "note": "Replace {{CLOUD_VISION_API_KEY}} with your API key",
+      "url": "https://vision.googleapis.com//v1p2beta1/images:asyncBatchAnnotate"
+    },
+    {
+      "body": {
+        "parent": "",
+        "requests": [
+          {
+            "features": [
+              {
+                "maxResults": 0,
+                "model": "",
+                "type": "TYPE_UNSPECIFIED"
+              }
+            ],
+            "imageContext": {
+              "cropHintsParams": {
+                "aspectRatios": [
+                  {}
+                ]
+              },
+              "languageHints": [
+                ""
+              ],
+              "latLongRect": {
+                "maxLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "minLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                }
+              },
+              "productSearchParams": {
+                "boundingPoly": {
+                  "normalizedVertices": {},
+                  "vertices": {}
+                },
+                "filter": "",
+                "productCategories": [
+                  {}
+                ],
+                "productSet": ""
+              },
+              "textDetectionParams": {
+                "advancedOcrOptions": [
+                  {}
+                ],
+                "enableTextDetectionConfidenceScore": false
+              },
+              "webDetectionParams": {
+                "includeGeoResults": false
+              }
+            },
+            "inputConfig": {
+              "content": "",
+              "gcsSource": {
+                "uri": ""
+              },
+              "mimeType": ""
+            },
+            "pages": [
+              0
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VISION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1p2beta1/{parent}/files:annotate",
+      "note": "Replace {{CLOUD_VISION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vision.googleapis.com//v1p2beta1/{{PARENT}}/files:annotate"
+    },
+    {
+      "body": {
+        "parent": "",
+        "requests": [
+          {
+            "features": [
+              {
+                "maxResults": 0,
+                "model": "",
+                "type": "TYPE_UNSPECIFIED"
+              }
+            ],
+            "imageContext": {
+              "cropHintsParams": {
+                "aspectRatios": [
+                  {}
+                ]
+              },
+              "languageHints": [
+                ""
+              ],
+              "latLongRect": {
+                "maxLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "minLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                }
+              },
+              "productSearchParams": {
+                "boundingPoly": {
+                  "normalizedVertices": {},
+                  "vertices": {}
+                },
+                "filter": "",
+                "productCategories": [
+                  {}
+                ],
+                "productSet": ""
+              },
+              "textDetectionParams": {
+                "advancedOcrOptions": [
+                  {}
+                ],
+                "enableTextDetectionConfidenceScore": false
+              },
+              "webDetectionParams": {
+                "includeGeoResults": false
+              }
+            },
+            "inputConfig": {
+              "content": "",
+              "gcsSource": {
+                "uri": ""
+              },
+              "mimeType": ""
+            },
+            "outputConfig": {
+              "batchSize": 0,
+              "gcsDestination": {
+                "uri": ""
+              }
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VISION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1p2beta1/{parent}/files:asyncBatchAnnotate",
+      "note": "Replace {{CLOUD_VISION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vision.googleapis.com//v1p2beta1/{{PARENT}}/files:asyncBatchAnnotate"
+    },
+    {
+      "body": {
+        "parent": "",
+        "requests": [
+          {
+            "features": [
+              {
+                "maxResults": 0,
+                "model": "",
+                "type": "TYPE_UNSPECIFIED"
+              }
+            ],
+            "image": {
+              "content": "",
+              "source": {
+                "gcsImageUri": "",
+                "imageUri": ""
+              }
+            },
+            "imageContext": {
+              "cropHintsParams": {
+                "aspectRatios": [
+                  {}
+                ]
+              },
+              "languageHints": [
+                ""
+              ],
+              "latLongRect": {
+                "maxLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "minLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                }
+              },
+              "productSearchParams": {
+                "boundingPoly": {
+                  "normalizedVertices": {},
+                  "vertices": {}
+                },
+                "filter": "",
+                "productCategories": [
+                  {}
+                ],
+                "productSet": ""
+              },
+              "textDetectionParams": {
+                "advancedOcrOptions": [
+                  {}
+                ],
+                "enableTextDetectionConfidenceScore": false
+              },
+              "webDetectionParams": {
+                "includeGeoResults": false
+              }
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VISION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1p2beta1/{parent}/images:annotate",
+      "note": "Replace {{CLOUD_VISION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vision.googleapis.com//v1p2beta1/{{PARENT}}/images:annotate"
+    },
+    {
+      "body": {
+        "outputConfig": {
+          "batchSize": 0,
+          "gcsDestination": {
+            "uri": ""
+          }
+        },
+        "parent": "",
+        "requests": [
+          {
+            "features": [
+              {
+                "maxResults": 0,
+                "model": "",
+                "type": "TYPE_UNSPECIFIED"
+              }
+            ],
+            "image": {
+              "content": "",
+              "source": {
+                "gcsImageUri": "",
+                "imageUri": ""
+              }
+            },
+            "imageContext": {
+              "cropHintsParams": {
+                "aspectRatios": [
+                  {}
+                ]
+              },
+              "languageHints": [
+                ""
+              ],
+              "latLongRect": {
+                "maxLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "minLatLng": {
+                  "latitude": {},
+                  "longitude": {}
+                }
+              },
+              "productSearchParams": {
+                "boundingPoly": {
+                  "normalizedVertices": {},
+                  "vertices": {}
+                },
+                "filter": "",
+                "productCategories": [
+                  {}
+                ],
+                "productSet": ""
+              },
+              "textDetectionParams": {
+                "advancedOcrOptions": [
+                  {}
+                ],
+                "enableTextDetectionConfidenceScore": false
+              },
+              "webDetectionParams": {
+                "includeGeoResults": false
+              }
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VISION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1p2beta1/{parent}/images:asyncBatchAnnotate",
+      "note": "Replace {{CLOUD_VISION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vision.googleapis.com//v1p2beta1/{{PARENT}}/images:asyncBatchAnnotate"
+    }
+  ]
+}

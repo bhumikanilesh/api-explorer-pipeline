@@ -1,0 +1,115 @@
+{
+  "id": "tomtom.com_routing",
+  "info": {
+    "base_url": "https://api.tomtom.com",
+    "description": "Calculates a route between an origin and a destination. POST method handles additionally parameters: supportingPoints, allowVignette, avoidVignette, avoidAreas.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Routing",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ROUTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Reachable Range",
+      "note": "Replace {{ROUTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/routing/{{VERSION_NUMBER}}/calculateReachableRange/{{ORIGIN}}/{{CONTENT_TYPE}}"
+    },
+    {
+      "body": {
+        "avoidAreas": {
+          "rectangles": [
+            {
+              "northEastCorner": {
+                "latitude": 48.90309,
+                "longitude": 2.41115
+              },
+              "southWestCorner": {
+                "latitude": 48.81851,
+                "longitude": 2.26593
+              }
+            }
+          ]
+        },
+        "avoidVignette": [
+          "AUS",
+          "CHE"
+        ],
+        "supportingPoints": [
+          {
+            "latitude": 52.5093,
+            "longitude": 13.42936
+          },
+          {
+            "latitude": 52.50844,
+            "longitude": 13.42859
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ROUTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reachable Range",
+      "note": "Replace {{ROUTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/routing/{{VERSION_NUMBER}}/calculateReachableRange/{{ORIGIN}}/{{CONTENT_TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ROUTING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Calculate Route",
+      "note": "Replace {{ROUTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/routing/{{VERSION_NUMBER}}/calculateRoute/{{LOCATIONS}}/{{CONTENT_TYPE}}"
+    },
+    {
+      "body": {
+        "avoidAreas": {
+          "rectangles": [
+            {
+              "northEastCorner": {
+                "latitude": 48.90309,
+                "longitude": 2.41115
+              },
+              "southWestCorner": {
+                "latitude": 48.81851,
+                "longitude": 2.26593
+              }
+            }
+          ]
+        },
+        "avoidVignette": [
+          "AUS",
+          "CHE"
+        ],
+        "supportingPoints": [
+          {
+            "latitude": 52.5093,
+            "longitude": 13.42936
+          },
+          {
+            "latitude": 52.50844,
+            "longitude": 13.42859
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ROUTING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Calculate Route",
+      "note": "Replace {{ROUTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/routing/{{VERSION_NUMBER}}/calculateRoute/{{LOCATIONS}}/{{CONTENT_TYPE}}"
+    }
+  ]
+}

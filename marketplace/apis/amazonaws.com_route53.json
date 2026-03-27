@@ -1,0 +1,680 @@
+{
+  "id": "amazonaws.com_route53",
+  "info": {
+    "base_url": "https://route53.amazonaws.com",
+    "description": "Returns information about DNSSEC for a specific hosted zone, including the key-signing keys (KSKs) in the hosted zone.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Amazon Route 53",
+    "version": "2013-04-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/keysigningkey/{HostedZoneId}/{Name}/activate",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/keysigningkey/{{HOSTED_ZONE_ID}}/{{NAME}}/activate"
+    },
+    {
+      "body": {
+        "Comment": "",
+        "VPC": {
+          "VPCId": "",
+          "VPCRegion": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone/{Id}/associatevpc",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/associatevpc"
+    },
+    {
+      "body": {
+        "Changes": [
+          {
+            "Action": {},
+            "CidrList": {},
+            "LocationName": {}
+          }
+        ],
+        "CollectionVersion": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/cidrcollection/{CidrCollectionId}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/cidrcollection/{{CIDR_COLLECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2013-04-01/cidrcollection/{CidrCollectionId}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/cidrcollection/{{CIDR_COLLECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/cidrcollection/{CidrCollectionId}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/cidrcollection/{{CIDR_COLLECTION_ID}}"
+    },
+    {
+      "body": {
+        "ChangeBatch": {
+          "Changes": {},
+          "Comment": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone/{Id}/rrset/",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/rrset/"
+    },
+    {
+      "body": {
+        "AddTags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "RemoveTagKeys": [
+          {}
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/tags/{ResourceType}/{ResourceId}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/tags/{{RESOURCE_TYPE}}/{{RESOURCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/tags/{ResourceType}/{ResourceId}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/tags/{{RESOURCE_TYPE}}/{{RESOURCE_ID}}"
+    },
+    {
+      "body": {
+        "CallerReference": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/cidrcollection",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/cidrcollection"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/cidrcollection",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/cidrcollection"
+    },
+    {
+      "body": {
+        "CallerReference": "",
+        "HealthCheckConfig": {
+          "AlarmIdentifier": {
+            "Name": {},
+            "Region": {}
+          },
+          "ChildHealthChecks": {},
+          "Disabled": {},
+          "EnableSNI": {},
+          "FailureThreshold": {},
+          "FullyQualifiedDomainName": {},
+          "HealthThreshold": {},
+          "IPAddress": {},
+          "InsufficientDataHealthStatus": {},
+          "Inverted": {},
+          "MeasureLatency": {},
+          "Port": {},
+          "Regions": {},
+          "RequestInterval": {},
+          "ResourcePath": {},
+          "RoutingControlArn": {},
+          "SearchString": {},
+          "Type": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/healthcheck",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/healthcheck"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/healthcheck",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/healthcheck"
+    },
+    {
+      "body": {
+        "CallerReference": "",
+        "DelegationSetId": "",
+        "HostedZoneConfig": {
+          "Comment": {},
+          "PrivateZone": {}
+        },
+        "Name": "",
+        "VPC": {
+          "VPCId": "",
+          "VPCRegion": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/hostedzone",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone"
+    },
+    {
+      "body": {
+        "CallerReference": "",
+        "HostedZoneId": "",
+        "KeyManagementServiceArn": "",
+        "Name": "",
+        "Status": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/keysigningkey",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/keysigningkey"
+    },
+    {
+      "body": {
+        "CloudWatchLogsLogGroupArn": "",
+        "HostedZoneId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/queryloggingconfig",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/queryloggingconfig"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/queryloggingconfig",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/queryloggingconfig"
+    },
+    {
+      "body": {
+        "CallerReference": "",
+        "HostedZoneId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/delegationset",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/delegationset"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/delegationset",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/delegationset"
+    },
+    {
+      "body": {
+        "Comment": "",
+        "Document": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/trafficpolicy",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicy"
+    },
+    {
+      "body": {
+        "HostedZoneId": "",
+        "Name": "",
+        "TTL": 0,
+        "TrafficPolicyId": "",
+        "TrafficPolicyVersion": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/trafficpolicyinstance",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicyinstance"
+    },
+    {
+      "body": {
+        "Comment": "",
+        "Document": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/trafficpolicy/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicy/{{ID}}"
+    },
+    {
+      "body": {
+        "VPC": {
+          "VPCId": "",
+          "VPCRegion": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone/{Id}/authorizevpcassociation",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/authorizevpcassociation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/hostedzone/{Id}/authorizevpcassociation",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/authorizevpcassociation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/keysigningkey/{HostedZoneId}/{Name}/deactivate",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/keysigningkey/{{HOSTED_ZONE_ID}}/{{NAME}}/deactivate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2013-04-01/healthcheck/{HealthCheckId}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/healthcheck/{{HEALTH_CHECK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/healthcheck/{HealthCheckId}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/healthcheck/{{HEALTH_CHECK_ID}}"
+    },
+    {
+      "body": {
+        "AlarmIdentifier": {
+          "Name": {},
+          "Region": {}
+        },
+        "ChildHealthChecks": [
+          {}
+        ],
+        "Disabled": false,
+        "EnableSNI": false,
+        "FailureThreshold": 0,
+        "FullyQualifiedDomainName": "",
+        "HealthCheckVersion": 0,
+        "HealthThreshold": 0,
+        "IPAddress": "",
+        "InsufficientDataHealthStatus": "Healthy",
+        "Inverted": false,
+        "Port": 0,
+        "Regions": [
+          {}
+        ],
+        "ResetElements": [
+          {}
+        ],
+        "ResourcePath": "",
+        "SearchString": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/healthcheck/{HealthCheckId}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/healthcheck/{{HEALTH_CHECK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2013-04-01/hostedzone/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/hostedzone/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}"
+    },
+    {
+      "body": {
+        "Comment": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2013-04-01/keysigningkey/{HostedZoneId}/{Name}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/keysigningkey/{{HOSTED_ZONE_ID}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2013-04-01/queryloggingconfig/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/queryloggingconfig/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/queryloggingconfig/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/queryloggingconfig/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2013-04-01/delegationset/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/delegationset/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/delegationset/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/delegationset/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2013-04-01/trafficpolicy/{Id}/{Version}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicy/{{ID}}/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/trafficpolicy/{Id}/{Version}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicy/{{ID}}/{{VERSION}}"
+    },
+    {
+      "body": {
+        "Comment": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/trafficpolicy/{Id}/{Version}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicy/{{ID}}/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2013-04-01/trafficpolicyinstance/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicyinstance/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/trafficpolicyinstance/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicyinstance/{{ID}}"
+    },
+    {
+      "body": {
+        "TTL": 0,
+        "TrafficPolicyId": "",
+        "TrafficPolicyVersion": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/trafficpolicyinstance/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/trafficpolicyinstance/{{ID}}"
+    },
+    {
+      "body": {
+        "VPC": {
+          "VPCId": "",
+          "VPCRegion": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone/{Id}/deauthorizevpcassociation",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/deauthorizevpcassociation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone/{Id}/disable-dnssec",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/disable-dnssec"
+    },
+    {
+      "body": {
+        "Comment": "",
+        "VPC": {
+          "VPCId": "",
+          "VPCRegion": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone/{Id}/disassociatevpc",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/disassociatevpc"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2013-04-01/hostedzone/{Id}/enable-dnssec",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/enable-dnssec"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/accountlimit/{Type}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/accountlimit/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/change/{Id}",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/change/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/checkeripranges",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key",
+      "url": "https://route53.amazonaws.com/2013-04-01/checkeripranges"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ROUTE_53_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2013-04-01/hostedzone/{Id}/dnssec",
+      "note": "Replace {{AMAZON_ROUTE_53_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://route53.amazonaws.com/2013-04-01/hostedzone/{{ID}}/dnssec"
+    }
+  ]
+}

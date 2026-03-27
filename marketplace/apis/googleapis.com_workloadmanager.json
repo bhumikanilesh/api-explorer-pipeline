@@ -1,0 +1,249 @@
+{
+  "id": "googleapis.com_workloadmanager",
+  "info": {
+    "base_url": "https://workloadmanager.googleapis.com/",
+    "description": "List all scanned resources for a single Execution.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Workload Manager API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "insight": {
+          "sapDiscovery": {
+            "applicationLayer": {
+              "applicationType": "",
+              "databaseType": "",
+              "hostProject": "",
+              "resources": [
+                {
+                  "relatedResources": {},
+                  "resourceKind": {},
+                  "resourceState": {},
+                  "resourceType": {},
+                  "resourceUri": {},
+                  "updateTime": {}
+                }
+              ],
+              "sid": ""
+            },
+            "databaseLayer": {
+              "applicationType": "",
+              "databaseType": "",
+              "hostProject": "",
+              "resources": [
+                {
+                  "relatedResources": {},
+                  "resourceKind": {},
+                  "resourceState": {},
+                  "resourceType": {},
+                  "resourceUri": {},
+                  "updateTime": {}
+                }
+              ],
+              "sid": ""
+            },
+            "metadata": {
+              "customerRegion": "",
+              "definedSystem": "",
+              "environmentType": "",
+              "sapProduct": ""
+            },
+            "systemId": "",
+            "updateTime": ""
+          },
+          "sapValidation": {
+            "validationDetails": [
+              {
+                "details": {},
+                "sapValidationType": "SAP_VALIDATION_TYPE_UNSPECIFIED"
+              }
+            ]
+          },
+          "sentTime": ""
+        },
+        "requestId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{location}/insights:writeInsight",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{LOCATION}}/insights:writeInsight"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "execution": {
+          "endTime": "",
+          "evaluationId": "",
+          "inventoryTime": "",
+          "labels": {},
+          "name": "",
+          "runType": "TYPE_UNSPECIFIED",
+          "startTime": "",
+          "state": "STATE_UNSPECIFIED"
+        },
+        "executionId": "",
+        "requestId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}/executions:run",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{NAME}}/executions:run"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}/locations",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{NAME}}/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}/operations",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{NAME}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:cancel",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{NAME}}:cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/evaluations",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{PARENT}}/evaluations"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "description": "",
+        "labels": {},
+        "name": "",
+        "resourceFilter": {
+          "gceInstanceFilter": {
+            "serviceAccounts": [
+              ""
+            ]
+          },
+          "inclusionLabels": {},
+          "resourceIdPatterns": [
+            ""
+          ],
+          "scopes": [
+            ""
+          ]
+        },
+        "resourceStatus": {
+          "rulesNewerVersions": [
+            ""
+          ],
+          "state": "STATE_UNSPECIFIED"
+        },
+        "ruleNames": [
+          ""
+        ],
+        "ruleVersions": [
+          ""
+        ],
+        "schedule": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/evaluations",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{PARENT}}/evaluations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/executions",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{PARENT}}/executions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/results",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{PARENT}}/results"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/rules",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{PARENT}}/rules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WORKLOAD_MANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/scannedResources",
+      "note": "Replace {{WORKLOAD_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://workloadmanager.googleapis.com//v1/{{PARENT}}/scannedResources"
+    }
+  ]
+}

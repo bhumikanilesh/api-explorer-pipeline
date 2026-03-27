@@ -1,0 +1,180 @@
+{
+  "id": "etsi.local_MEC010-2_AppPkgMgmt",
+  "info": {
+    "base_url": "http://etsi.local",
+    "description": "Registers a notification endpoint to notify application package operations",
+    "source": "apis.guru",
+    "tags": [
+      "communication"
+    ],
+    "title": "ETSI GS MEC 010-2 - Part 2: Application lifecycle, rules and requirements management",
+    "version": "2.1.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Queries information relating to on-boarded application packages in the MEO",
+      "url": "http://etsi.local/app_packages"
+    },
+    {
+      "body": {
+        "appPkgName": "",
+        "appPkgPath": "",
+        "appPkgVersion": "",
+        "appProvider": "",
+        "checksum": {
+          "algorithm": "",
+          "hash": ""
+        },
+        "userDefinedData": {}
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a resource for on-boarding an application package to a MEO",
+      "url": "http://etsi.local/app_packages"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Deletes an individual application package resources",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/app_packages/{{APP_PKG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Queries the information related to individual application package resources",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/app_packages/{{APP_PKG_ID}}"
+    },
+    {
+      "body": {
+        "operationState": "DISABLED"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates the operational state of an individual application package resource",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/app_packages/{{APP_PKG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Reads the content of the AppD of on-boarded individual application package resources.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/app_packages/{{APP_PKG_ID}}/appd"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Fetch the onboarded application package content identified by appPkgId or appDId.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/app_packages/{{APP_PKG_ID}}/package_content"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Uploads the content of application package.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/app_packages/{{APP_PKG_ID}}/package_content"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Reads the content of the AppD of on-boarded individual application package resources.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/onboarded_app_packages/{{APP_D_ID}}/appd"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Fetch the onboarded application package content identified by appPkgId or appDId.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/onboarded_app_packages/{{APP_D_ID}}/package_content"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Uploads the content of application package.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/onboarded_app_packages/{{APP_D_ID}}/package_content"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "used to retrieve the information of subscriptions to individual application package resource in MEO",
+      "url": "http://etsi.local/subscriptions"
+    },
+    {
+      "body": {
+        "appPkgFilter": [
+          ""
+        ],
+        "callbackUri": "",
+        "subsctiptionType": "AppPackageOnBoarding"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Subscribe to notifications about on-boarding an application package",
+      "url": "http://etsi.local/subscriptions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Deletes the individual subscription to notifications about application package changes in MEO.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/subscriptions/{{SUBSCRIPTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Used to represent an individual subscription to notifications about application package changes.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://etsi.local/subscriptions/{{SUBSCRIPTION_ID}}"
+    },
+    {
+      "body": {
+        "_links": {
+          "subscription": {
+            "href": ""
+          }
+        },
+        "appDId": "",
+        "appPkgId": "",
+        "id": "",
+        "notificationType": "AppPackageOnBoarded",
+        "operationalState": "DISABLED",
+        "subscriptionId": "",
+        "timeStamp": {
+          "nanoSeconds": 0,
+          "seconds": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Registers a notification endpoint to notify application package operations",
+      "url": "http://etsi.local/user_defined_notification"
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "id": "nebl.io",
+  "info": {
+    "base_url": "https://ntp1node.nebl.io/",
+    "description": "Returns detailed information regarding an NTP1 transaction.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Neblio REST API Suite",
+    "version": "1.3.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "id": "neblio-apis",
+        "jsonrpc": "1.0",
+        "method": "getstakinginfo",
+        "params": []
+      },
+      "headers": {
+        "Authorization": "Basic {{NEBLIO_REST_API_SUITE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send a JSON-RPC call to a localhost neblio-Qt or nebliod node",
+      "note": "Replace {{NEBLIO_REST_API_SUITE_API_KEY}} with your API key",
+      "url": "https://ntp1node.nebl.io//"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns address object",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/addr/{{ADDRESS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns address balance in sats",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/addr/{{ADDRESS}}/balance"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns total received by address in sats",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/addr/{{ADDRESS}}/totalReceived"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns total sent by address in sats",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/addr/{{ADDRESS}}/totalSent"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns address unconfirmed balance in sats",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/addr/{{ADDRESS}}/unconfirmedBalance"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns all UTXOs at a given address",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/addr/{{ADDRESS}}/utxo"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns block hash of block",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/block-index/{{BLOCKINDEX}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns information regarding a Neblio block",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/block/{{BLOCKHASH}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns raw transaction hex",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/rawtx/{{TXID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Utility API for calling several blockchain node functions",
+      "url": "https://ntp1node.nebl.io//ins/status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get node sync status",
+      "url": "https://ntp1node.nebl.io//ins/sync"
+    },
+    {
+      "body": {
+        "rawtx": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Broadcasts a signed raw transaction to the network (not NTP1 specific)",
+      "url": "https://ntp1node.nebl.io//ins/tx/send"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns transaction object",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ins/tx/{{TXID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get transactions by block or address",
+      "url": "https://ntp1node.nebl.io//ins/txs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Information On a Neblio Address",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ntp1/addressinfo/{{ADDRESS}}"
+    },
+    {
+      "body": {
+        "txHex": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Broadcasts a signed raw transaction to the network",
+      "url": "https://ntp1node.nebl.io//ntp1/broadcast"
+    },
+    {
+      "body": {
+        "burn": [
+          {
+            "amount": 0.0,
+            "tokenId": ""
+          }
+        ],
+        "fee": 0.0,
+        "from": [
+          ""
+        ],
+        "transfer": [
+          {
+            "address": "",
+            "amount": 0.0,
+            "tokenId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Builds a transaction that burns an NTP1 Token",
+      "url": "https://ntp1node.nebl.io//ntp1/burntoken"
+    },
+    {
+      "body": {
+        "amount": 0.0,
+        "divisibility": 0.0,
+        "fee": 0.0,
+        "flags": {
+          "splitChange": false
+        },
+        "issueAddress": "",
+        "metadata": {
+          "description": "",
+          "encryptions": [
+            {
+              "format": "",
+              "key": "",
+              "pubkey": "",
+              "type": ""
+            }
+          ],
+          "issuer": "",
+          "rules": {
+            "expiration": {
+              "locked": false,
+              "validUntil": 0.0
+            },
+            "fees": {
+              "items": [
+                {
+                  "address": {},
+                  "tokenId": {},
+                  "value": {}
+                }
+              ],
+              "locked": false
+            },
+            "holders": [
+              {
+                "address": "",
+                "locked": false
+              }
+            ]
+          },
+          "tokenName": "",
+          "urls": [
+            {
+              "dataHash": "",
+              "mimeType": "",
+              "name": "",
+              "url": ""
+            }
+          ],
+          "userData": {
+            "meta": [
+              {
+                "key": "",
+                "value": ""
+              }
+            ]
+          }
+        },
+        "reissuable": false,
+        "transfer": [
+          {
+            "address": "",
+            "amount": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Builds a transaction that issues a new NTP1 Token",
+      "url": "https://ntp1node.nebl.io//ntp1/issue"
+    },
+    {
+      "body": {
+        "fee": 0.0,
+        "flags": {
+          "splitChange": false
+        },
+        "from": [
+          ""
+        ],
+        "metadata": {
+          "description": "",
+          "encryptions": [
+            {
+              "format": "",
+              "key": "",
+              "pubkey": "",
+              "type": ""
+            }
+          ],
+          "issuer": "",
+          "rules": {
+            "expiration": {
+              "locked": false,
+              "validUntil": 0.0
+            },
+            "fees": {
+              "items": [
+                {
+                  "address": {},
+                  "tokenId": {},
+                  "value": {}
+                }
+              ],
+              "locked": false
+            },
+            "holders": [
+              {
+                "address": "",
+                "locked": false
+              }
+            ]
+          },
+          "tokenName": "",
+          "urls": [
+            {
+              "dataHash": "",
+              "mimeType": "",
+              "name": "",
+              "url": ""
+            }
+          ],
+          "userData": {
+            "meta": [
+              {
+                "key": "",
+                "value": ""
+              }
+            ]
+          }
+        },
+        "sendutxo": [
+          ""
+        ],
+        "to": [
+          {
+            "address": "",
+            "amount": 0.0,
+            "tokenId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Builds a transaction that sends an NTP1 Token",
+      "url": "https://ntp1node.nebl.io//ntp1/sendtoken"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Addresses Holding a Token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ntp1/stakeholders/{{TOKENID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns the tokenId representing a token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ntp1/tokenid/{{TOKENSYMBOL}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Metadata of Token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ntp1/tokenmetadata/{{TOKENID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get UTXO Metadata of Token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ntp1/tokenmetadata/{{TOKENID}}/{{UTXO}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Information On an NTP1 Transaction",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//ntp1/transactioninfo/{{TXID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Withdraws testnet NEBL to the specified address",
+      "url": "https://ntp1node.nebl.io//testnet/faucet"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns address object",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/addr/{{ADDRESS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns address balance in sats",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/addr/{{ADDRESS}}/balance"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns total received by address in sats",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/addr/{{ADDRESS}}/totalReceived"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns total sent by address in sats",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/addr/{{ADDRESS}}/totalSent"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns address unconfirmed balance in sats",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/addr/{{ADDRESS}}/unconfirmedBalance"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns all UTXOs at a given address",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/addr/{{ADDRESS}}/utxo"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns block hash of block",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/block-index/{{BLOCKINDEX}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns information regarding a Neblio block",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/block/{{BLOCKHASH}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns raw transaction hex",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/rawtx/{{TXID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Utility API for calling several blockchain node functions",
+      "url": "https://ntp1node.nebl.io//testnet/ins/status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get node sync status",
+      "url": "https://ntp1node.nebl.io//testnet/ins/sync"
+    },
+    {
+      "body": {
+        "rawtx": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Broadcasts a signed raw transaction to the network (not NTP1 specific)",
+      "url": "https://ntp1node.nebl.io//testnet/ins/tx/send"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns transaction object",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ins/tx/{{TXID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get transactions by block or address",
+      "url": "https://ntp1node.nebl.io//testnet/ins/txs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Information On a Neblio Address",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/addressinfo/{{ADDRESS}}"
+    },
+    {
+      "body": {
+        "txHex": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Broadcasts a signed raw transaction to the network",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/broadcast"
+    },
+    {
+      "body": {
+        "burn": [
+          {
+            "amount": 0.0,
+            "tokenId": ""
+          }
+        ],
+        "fee": 0.0,
+        "from": [
+          ""
+        ],
+        "transfer": [
+          {
+            "address": "",
+            "amount": 0.0,
+            "tokenId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Builds a transaction that burns an NTP1 Token",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/burntoken"
+    },
+    {
+      "body": {
+        "amount": 0.0,
+        "divisibility": 0.0,
+        "fee": 0.0,
+        "flags": {
+          "splitChange": false
+        },
+        "issueAddress": "",
+        "metadata": {
+          "description": "",
+          "encryptions": [
+            {
+              "format": "",
+              "key": "",
+              "pubkey": "",
+              "type": ""
+            }
+          ],
+          "issuer": "",
+          "rules": {
+            "expiration": {
+              "locked": false,
+              "validUntil": 0.0
+            },
+            "fees": {
+              "items": [
+                {
+                  "address": {},
+                  "tokenId": {},
+                  "value": {}
+                }
+              ],
+              "locked": false
+            },
+            "holders": [
+              {
+                "address": "",
+                "locked": false
+              }
+            ]
+          },
+          "tokenName": "",
+          "urls": [
+            {
+              "dataHash": "",
+              "mimeType": "",
+              "name": "",
+              "url": ""
+            }
+          ],
+          "userData": {
+            "meta": [
+              {
+                "key": "",
+                "value": ""
+              }
+            ]
+          }
+        },
+        "reissuable": false,
+        "transfer": [
+          {
+            "address": "",
+            "amount": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Builds a transaction that issues a new NTP1 Token",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/issue"
+    },
+    {
+      "body": {
+        "fee": 0.0,
+        "flags": {
+          "splitChange": false
+        },
+        "from": [
+          ""
+        ],
+        "metadata": {
+          "description": "",
+          "encryptions": [
+            {
+              "format": "",
+              "key": "",
+              "pubkey": "",
+              "type": ""
+            }
+          ],
+          "issuer": "",
+          "rules": {
+            "expiration": {
+              "locked": false,
+              "validUntil": 0.0
+            },
+            "fees": {
+              "items": [
+                {
+                  "address": {},
+                  "tokenId": {},
+                  "value": {}
+                }
+              ],
+              "locked": false
+            },
+            "holders": [
+              {
+                "address": "",
+                "locked": false
+              }
+            ]
+          },
+          "tokenName": "",
+          "urls": [
+            {
+              "dataHash": "",
+              "mimeType": "",
+              "name": "",
+              "url": ""
+            }
+          ],
+          "userData": {
+            "meta": [
+              {
+                "key": "",
+                "value": ""
+              }
+            ]
+          }
+        },
+        "sendutxo": [
+          ""
+        ],
+        "to": [
+          {
+            "address": "",
+            "amount": 0.0,
+            "tokenId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Builds a transaction that sends an NTP1 Token",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/sendtoken"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Addresses Holding a Token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/stakeholders/{{TOKENID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns the tokenId representing a token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/tokenid/{{TOKENSYMBOL}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Metadata of Token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/tokenmetadata/{{TOKENID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get UTXO Metadata of Token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/tokenmetadata/{{TOKENID}}/{{UTXO}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Information On an NTP1 Transaction",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ntp1node.nebl.io//testnet/ntp1/transactioninfo/{{TXID}}"
+    }
+  ]
+}

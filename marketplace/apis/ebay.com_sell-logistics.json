@@ -1,0 +1,158 @@
+{
+  "id": "ebay.com_sell-logistics",
+  "info": {
+    "base_url": "https://api.ebay.com{basePath}",
+    "description": "This method retrieves the complete details of the shipping quote associated with the specified shippingQuoteId value.  A \"shipping quote\" pertains to a single specific package and contains a set of...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Logistics API",
+    "version": "v1_beta.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "additionalOptions": [
+          {
+            "additionalCost": {
+              "currency": "",
+              "value": ""
+            },
+            "optionType": ""
+          }
+        ],
+        "labelCustomMessage": "",
+        "labelSize": "",
+        "rateId": "",
+        "returnTo": {
+          "companyName": "",
+          "contactAddress": {
+            "addressLine1": "",
+            "addressLine2": "",
+            "city": "",
+            "countryCode": "",
+            "county": "",
+            "postalCode": "",
+            "stateOrProvince": ""
+          },
+          "fullName": "",
+          "primaryPhone": {
+            "phoneNumber": ""
+          }
+        },
+        "shippingQuoteId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{LOGISTICS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /shipment/create_from_shipping_quote",
+      "note": "Replace {{LOGISTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com{{BASE_PATH}}/shipment/create_from_shipping_quote"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LOGISTICS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /shipment/{shipmentId}",
+      "note": "Replace {{LOGISTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com{{BASE_PATH}}/shipment/{{SHIPMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LOGISTICS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /shipment/{shipmentId}/cancel",
+      "note": "Replace {{LOGISTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com{{BASE_PATH}}/shipment/{{SHIPMENT_ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LOGISTICS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /shipment/{shipmentId}/download_label_file",
+      "note": "Replace {{LOGISTICS_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com{{BASE_PATH}}/shipment/{{SHIPMENT_ID}}/download_label_file"
+    },
+    {
+      "body": {
+        "orders": [
+          {
+            "channel": "",
+            "orderId": ""
+          }
+        ],
+        "packageSpecification": {
+          "dimensions": {
+            "height": "",
+            "length": "",
+            "unit": "",
+            "width": ""
+          },
+          "weight": {
+            "unit": "",
+            "value": ""
+          }
+        },
+        "shipFrom": {
+          "companyName": "",
+          "contactAddress": {
+            "addressLine1": "",
+            "addressLine2": "",
+            "city": "",
+            "countryCode": "",
+            "county": "",
+            "postalCode": "",
+            "stateOrProvince": ""
+          },
+          "fullName": "",
+          "primaryPhone": {
+            "phoneNumber": ""
+          }
+        },
+        "shipTo": {
+          "companyName": "",
+          "contactAddress": {
+            "addressLine1": "",
+            "addressLine2": "",
+            "city": "",
+            "countryCode": "",
+            "county": "",
+            "postalCode": "",
+            "stateOrProvince": ""
+          },
+          "fullName": "",
+          "primaryPhone": {
+            "phoneNumber": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{LOGISTICS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /shipping_quote",
+      "note": "Replace {{LOGISTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com{{BASE_PATH}}/shipping_quote"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LOGISTICS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /shipping_quote/{shippingQuoteId}",
+      "note": "Replace {{LOGISTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com{{BASE_PATH}}/shipping_quote/{{SHIPPING_QUOTE_ID}}"
+    }
+  ]
+}

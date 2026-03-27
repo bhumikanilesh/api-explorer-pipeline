@@ -1,0 +1,679 @@
+{
+  "id": "microsoft.com_cognitiveservices-Training",
+  "info": {
+    "base_url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training",
+    "description": "Custom Vision Training Client provides AI & Machine Learning and Image Generation capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "image-generation"
+    ],
+    "title": "Custom Vision Training Client",
+    "version": "3.2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of the available domains.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get information about a specific domain.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/domains/{{DOMAIN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get your projects.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Imports a project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/import"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a specific project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a specific project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {
+        "created": "",
+        "description": "",
+        "drModeEnabled": false,
+        "id": "",
+        "lastModified": "",
+        "name": "",
+        "settings": {
+          "classificationType": "Multiclass",
+          "detectionParameters": "",
+          "domainId": "",
+          "imageProcessingSettings": {
+            "augmentationMethods": {}
+          },
+          "targetExportPlatforms": [
+            "CoreML"
+          ],
+          "useNegativeSet": false
+        },
+        "status": "Succeeded",
+        "thumbnailUri": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a specific project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Exports a project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/export"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete images from the set of training images.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images"
+    },
+    {
+      "body": {
+        "imageData": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add the provided images to the set of training images.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images"
+    },
+    {
+      "body": {
+        "images": [
+          {
+            "contents": "",
+            "name": "",
+            "regions": [
+              {
+                "height": 0.0,
+                "left": 0.0,
+                "tagId": "",
+                "top": 0.0,
+                "width": 0.0
+              }
+            ],
+            "tagIds": [
+              ""
+            ]
+          }
+        ],
+        "tagIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add the provided batch of images to the set of training images.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/files"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get images by id for a given project iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/id"
+    },
+    {
+      "body": {
+        "images": [
+          {
+            "id": "",
+            "regions": [
+              {
+                "height": 0.0,
+                "left": 0.0,
+                "tagId": "",
+                "top": 0.0,
+                "width": 0.0
+              }
+            ],
+            "tagIds": [
+              ""
+            ]
+          }
+        ],
+        "tagIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add the specified predicted images to the set of training images.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/predictions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a set of image regions.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/regions"
+    },
+    {
+      "body": {
+        "regions": [
+          {
+            "height": 0.0,
+            "imageId": "",
+            "left": 0.0,
+            "tagId": "",
+            "top": 0.0,
+            "width": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a set of image regions.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/regions"
+    },
+    {
+      "body": {
+        "continuation": "",
+        "maxCount": 0,
+        "session": "",
+        "sortBy": "UncertaintyAscending",
+        "tagIds": [
+          ""
+        ],
+        "threshold": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get untagged images whose suggested tags match given tags. Returns empty array if no images are found.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/suggested"
+    },
+    {
+      "body": {
+        "tagIds": [
+          ""
+        ],
+        "threshold": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get count of images whose suggested tags match given tags and their probabilities are greater than or equal to the given threshold. Returns count as 0 if none found.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/suggested/count"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get tagged images for a given project iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/tagged"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Gets the number of images tagged with the provided {tagIds}.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/tagged/count"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a set of tags from a set of images.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/tags"
+    },
+    {
+      "body": {
+        "tags": [
+          {
+            "imageId": "",
+            "tagId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Associate a set of images with a set of tags.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get untagged images for a given project iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/untagged"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Gets the number of untagged images.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/untagged/count"
+    },
+    {
+      "body": {
+        "images": [
+          {
+            "regions": [
+              {
+                "height": 0.0,
+                "left": 0.0,
+                "tagId": "",
+                "top": 0.0,
+                "width": 0.0
+              }
+            ],
+            "tagIds": [
+              ""
+            ],
+            "url": ""
+          }
+        ],
+        "tagIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add the provided images urls to the set of training images.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/urls"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get region proposals for an image. Returns empty array if no proposals are found.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/images/{{IMAGE_ID}}/regionproposals"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get iterations for the project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a specific iteration of a project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a specific iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}"
+    },
+    {
+      "body": {
+        "classificationType": "Multiclass",
+        "created": "",
+        "domainId": "",
+        "exportable": false,
+        "exportableTo": [
+          "CoreML"
+        ],
+        "id": "",
+        "lastModified": "",
+        "name": "",
+        "originalPublishResourceId": "",
+        "projectId": "",
+        "publishName": "",
+        "reservedBudgetInHours": 0,
+        "status": "",
+        "trainedAt": "",
+        "trainingTimeInMinutes": 0,
+        "trainingType": "Regular"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a specific iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get the list of exports for a specific iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}/export"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Export a trained iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}/export"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get detailed performance information about an iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}/performance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get image with its prediction for a given project iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}/performance/images"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Gets the number of images tagged with the provided {tagIds} that have prediction results from\r\ntraining for the provided iteration {iterationId}.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}/performance/images/count"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Unpublish a specific iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}/publish"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Publish a specific iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/iterations/{{ITERATION_ID}}/publish"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a set of predicted images and their associated prediction results.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/predictions"
+    },
+    {
+      "body": {
+        "application": "",
+        "continuation": "",
+        "endTime": "",
+        "iterationId": "",
+        "maxCount": 0,
+        "orderBy": "Newest",
+        "session": "",
+        "startTime": "",
+        "tags": [
+          {
+            "id": "",
+            "maxThreshold": 0.0,
+            "minThreshold": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get images that were sent to your prediction endpoint.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/predictions/query"
+    },
+    {
+      "body": {
+        "imageData": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Quick test an image.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/quicktest/image"
+    },
+    {
+      "body": {
+        "url": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Quick test an image url.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/quicktest/url"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get the tags for a given project and iteration.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a tag for the project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a tag from the project.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/tags/{{TAG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get information about a specific tag.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/tags/{{TAG_ID}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "id": "",
+        "imageCount": 0,
+        "name": "",
+        "type": "Regular"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a tag.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/tags/{{TAG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Suggest tags and regions for an array/batch of untagged images. Returns empty array if no tags are found.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/tagsandregions/suggestions"
+    },
+    {
+      "body": {
+        "selectedTags": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Queues project for training.",
+      "note": "Replace {{CUSTOM_VISION_TRAINING_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://southcentralus.api.cognitive.microsoft.com/customvision/v3.2/training/projects/{{PROJECT_ID}}/train"
+    }
+  ]
+}

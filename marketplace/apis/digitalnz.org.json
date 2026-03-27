@@ -1,0 +1,45 @@
+{
+  "id": "digitalnz.org",
+  "info": {
+    "base_url": "https://api.digitalnz.org",
+    "description": "This feature returns a set of search results that are similar (ie have similar metadata) to a specific record.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "DigitalNZ API",
+    "version": "3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{DIGITALNZ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Run queries against DigitalNZ metadata search service.",
+      "note": "Replace {{DIGITALNZ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digitalnz.org/records.{{FORMAT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{DIGITALNZ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "View metadata associated with a single record.",
+      "note": "Replace {{DIGITALNZ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digitalnz.org/records/{{RECORD_ID}}.{{FORMAT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{DIGITALNZ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "The \"More Like This\" call returns similar records to the specified ID.\n",
+      "note": "Replace {{DIGITALNZ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digitalnz.org/records/{{RECORD_ID}}/more_like_this.{{FORMAT}}"
+    }
+  ]
+}

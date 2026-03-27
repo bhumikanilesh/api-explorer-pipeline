@@ -1,0 +1,172 @@
+{
+  "id": "adyen.com_FundService",
+  "info": {
+    "base_url": "https://cal-test.adyen.com/cal/services/Fund/v6",
+    "description": "Transfers funds from one account to another account. Both accounts must be in the same platform, but can have different account holders. The transfer must include a transfer code, which should be...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Fund API",
+    "version": "6"
+  },
+  "requests": [
+    {
+      "body": {
+        "accountHolderCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{FUND_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get the balances of an account holder",
+      "note": "Replace {{FUND_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Fund/v6/accountHolderBalance"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "transactionListsPerAccount": [
+          {
+            "accountCode": "",
+            "page": 0
+          }
+        ],
+        "transactionStatuses": [
+          "BalanceNotPaidOutTransfer"
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{FUND_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get a list of transactions",
+      "note": "Replace {{FUND_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Fund/v6/accountHolderTransactionList"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "bankAccountUUID": "",
+        "description": "",
+        "merchantAccount": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{FUND_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send a direct debit request",
+      "note": "Replace {{FUND_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Fund/v6/debitAccountHolder"
+    },
+    {
+      "body": {
+        "accountCode": "",
+        "accountHolderCode": "",
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "bankAccountUUID": "",
+        "description": "",
+        "merchantReference": "",
+        "payoutMethodCode": "",
+        "payoutSpeed": "INSTANT"
+      },
+      "headers": {
+        "Authorization": "Basic {{FUND_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Pay out from an account to the account holder",
+      "note": "Replace {{FUND_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Fund/v6/payoutAccountHolder"
+    },
+    {
+      "body": {
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "merchantReference": "",
+        "originalReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{FUND_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Refund a funds transfer",
+      "note": "Replace {{FUND_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Fund/v6/refundFundsTransfer"
+    },
+    {
+      "body": {
+        "accountCode": "",
+        "accountHolderCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{FUND_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Refund all transactions of an account since the most recent payout",
+      "note": "Replace {{FUND_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Fund/v6/refundNotPaidOutTransfers"
+    },
+    {
+      "body": {
+        "destinationAccountCode": "",
+        "merchantReference": "",
+        "sourceAccountCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{FUND_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Designate a beneficiary account and transfer the benefactor's current balance",
+      "note": "Replace {{FUND_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Fund/v6/setupBeneficiary"
+    },
+    {
+      "body": {
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "destinationAccountCode": "",
+        "merchantReference": "",
+        "sourceAccountCode": "",
+        "transferCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{FUND_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Transfer funds between platform accounts",
+      "note": "Replace {{FUND_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Fund/v6/transferFunds"
+    }
+  ]
+}

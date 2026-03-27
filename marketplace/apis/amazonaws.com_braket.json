@@ -1,0 +1,239 @@
+{
+  "id": "amazonaws.com_braket",
+  "info": {
+    "base_url": "http://braket.{region}.amazonaws.com",
+    "description": "Remove tags from a resource.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Braket",
+    "version": "2019-09-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /job/{jobArn}/cancel",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/job/{{JOB_ARN}}/cancel"
+    },
+    {
+      "body": {
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /quantum-task/{quantumTaskArn}/cancel",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/quantum-task/{{QUANTUM_TASK_ARN}}/cancel"
+    },
+    {
+      "body": {
+        "algorithmSpecification": {
+          "containerImage": {
+            "uri": {}
+          },
+          "scriptModeConfig": {
+            "compressionType": {},
+            "entryPoint": {},
+            "s3Uri": {}
+          }
+        },
+        "checkpointConfig": {
+          "localPath": {},
+          "s3Uri": {}
+        },
+        "clientToken": "",
+        "deviceConfig": {
+          "device": {}
+        },
+        "hyperParameters": {},
+        "inputDataConfig": [
+          {
+            "channelName": {},
+            "contentType": {},
+            "dataSource": {
+              "s3DataSource": {}
+            }
+          }
+        ],
+        "instanceConfig": {
+          "instanceCount": {},
+          "instanceType": {},
+          "volumeSizeInGb": {}
+        },
+        "jobName": "",
+        "outputDataConfig": {
+          "kmsKeyId": {},
+          "s3Path": {}
+        },
+        "roleArn": "",
+        "stoppingCondition": {
+          "maxRuntimeInSeconds": {}
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /job",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/job"
+    },
+    {
+      "body": {
+        "action": "",
+        "clientToken": "",
+        "deviceArn": "",
+        "deviceParameters": "",
+        "jobToken": "",
+        "outputS3Bucket": "",
+        "outputS3KeyPrefix": "",
+        "shots": 0,
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /quantum-task",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/quantum-task"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /device/{deviceArn}",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/device/{{DEVICE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /job/{jobArn}",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/job/{{JOB_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /quantum-task/{quantumTaskArn}",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/quantum-task/{{QUANTUM_TASK_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /devices",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/devices"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "operator": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /jobs",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/jobs"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "operator": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /quantum-tasks",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/quantum-tasks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BRAKET_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{BRAKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://braket.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    }
+  ]
+}

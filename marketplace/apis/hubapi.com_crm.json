@@ -1,0 +1,126 @@
+{
+  "id": "hubapi.com_crm",
+  "info": {
+    "base_url": "https://api.hubapi.com/",
+    "description": "Update a card definition with new details.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "CRM cards",
+    "version": "v3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get sample card detail response",
+      "url": "https://api.hubapi.com//crm/v3/extensions/cards/sample-response"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CRM_CARDS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all cards",
+      "note": "Replace {{CRM_CARDS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//crm/v3/extensions/cards/{{APP_ID}}"
+    },
+    {
+      "body": {
+        "actions": {
+          "baseUrls": [
+            "https://www.example.com/hubspot"
+          ]
+        },
+        "display": {
+          "properties": {
+            "dataType": "STRING",
+            "label": "Pets Name",
+            "name": "pet_name"
+          }
+        },
+        "fetch": {
+          "objectTypes": [
+            {
+              "name": "contacts",
+              "propertiesToSend": [
+                "email",
+                "firstname"
+              ]
+            }
+          ],
+          "targetUrl": "https://www.example.com/hubspot/target"
+        },
+        "title": "PetSpot"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CRM_CARDS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a new card",
+      "note": "Replace {{CRM_CARDS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//crm/v3/extensions/cards/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CRM_CARDS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a card",
+      "note": "Replace {{CRM_CARDS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//crm/v3/extensions/cards/{{APP_ID}}/{{CARD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CRM_CARDS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a card.",
+      "note": "Replace {{CRM_CARDS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//crm/v3/extensions/cards/{{APP_ID}}/{{CARD_ID}}"
+    },
+    {
+      "body": {
+        "actions": {
+          "baseUrls": [
+            "https://www.example.com/hubspot"
+          ]
+        },
+        "display": {
+          "properties": {
+            "dataType": "STRING",
+            "label": "Pets Name",
+            "name": "pet_name"
+          }
+        },
+        "fetch": {
+          "objectTypes": [
+            {
+              "name": "contacts",
+              "propertiesToSend": [
+                "email",
+                "firstname"
+              ]
+            }
+          ],
+          "targetUrl": "https://www.example.com/hubspot/target"
+        },
+        "title": "PetSpot"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CRM_CARDS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a card",
+      "note": "Replace {{CRM_CARDS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//crm/v3/extensions/cards/{{APP_ID}}/{{CARD_ID}}"
+    }
+  ]
+}

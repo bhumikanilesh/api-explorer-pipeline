@@ -1,0 +1,149 @@
+{
+  "id": "googleapis.com_keep",
+  "info": {
+    "base_url": "https://keep.googleapis.com/",
+    "description": "Deletes one or more permissions on the note. The specified entities will immediately lose access. A permission with the `OWNER` role can't be removed. If removing a permission fails, then the entire...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Google Keep API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_KEEP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/notes",
+      "note": "Replace {{GOOGLE_KEEP_API_KEY}} with your API key",
+      "url": "https://keep.googleapis.com//v1/notes"
+    },
+    {
+      "body": {
+        "attachments": [
+          {
+            "mimeType": [
+              ""
+            ],
+            "name": ""
+          }
+        ],
+        "body": {
+          "list": {
+            "listItems": [
+              {
+                "checked": false,
+                "childListItems": [
+                  {}
+                ],
+                "text": {
+                  "text": {}
+                }
+              }
+            ]
+          },
+          "text": {
+            "text": ""
+          }
+        },
+        "createTime": "",
+        "name": "",
+        "permissions": [
+          {
+            "deleted": false,
+            "email": "",
+            "family": {},
+            "group": {
+              "email": ""
+            },
+            "name": "",
+            "role": "ROLE_UNSPECIFIED",
+            "user": {
+              "email": ""
+            }
+          }
+        ],
+        "title": "",
+        "trashTime": "",
+        "trashed": false,
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_KEEP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/notes",
+      "note": "Replace {{GOOGLE_KEEP_API_KEY}} with your API key",
+      "url": "https://keep.googleapis.com//v1/notes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_KEEP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace {{GOOGLE_KEEP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://keep.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_KEEP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{GOOGLE_KEEP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://keep.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "requests": [
+          {
+            "parent": "",
+            "permission": {
+              "deleted": false,
+              "email": "",
+              "family": {},
+              "group": {
+                "email": ""
+              },
+              "name": "",
+              "role": "ROLE_UNSPECIFIED",
+              "user": {
+                "email": ""
+              }
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_KEEP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/permissions:batchCreate",
+      "note": "Replace {{GOOGLE_KEEP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://keep.googleapis.com//v1/{{PARENT}}/permissions:batchCreate"
+    },
+    {
+      "body": {
+        "names": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_KEEP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/permissions:batchDelete",
+      "note": "Replace {{GOOGLE_KEEP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://keep.googleapis.com//v1/{{PARENT}}/permissions:batchDelete"
+    }
+  ]
+}

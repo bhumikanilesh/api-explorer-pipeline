@@ -1,0 +1,214 @@
+{
+  "id": "amazonaws.com_codeguru-reviewer",
+  "info": {
+    "base_url": "http://codeguru-reviewer.{region}.amazonaws.com",
+    "description": "Removes a tag from an associated repository.",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Amazon CodeGuru Reviewer",
+    "version": "2019-09-19"
+  },
+  "requests": [
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "KMSKeyDetails": {
+          "EncryptionOption": {},
+          "KMSKeyId": {}
+        },
+        "Repository": {
+          "Bitbucket": {
+            "ConnectionArn": {},
+            "Name": {},
+            "Owner": {}
+          },
+          "CodeCommit": {
+            "Name": {}
+          },
+          "GitHubEnterpriseServer": {
+            "ConnectionArn": {},
+            "Name": {},
+            "Owner": {}
+          },
+          "S3Bucket": {
+            "BucketName": {},
+            "Name": {}
+          }
+        },
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /associations",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/associations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /associations",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/associations"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "Name": "",
+        "RepositoryAssociationArn": "",
+        "Type": {
+          "AnalysisTypes": {},
+          "RepositoryAnalysis": {
+            "RepositoryHead": {
+              "BranchName": {}
+            },
+            "SourceCodeType": {
+              "BranchDiff": {},
+              "CommitDiff": {},
+              "RepositoryHead": {
+                "BranchName": {}
+              },
+              "RequestMetadata": {},
+              "S3BucketRepository": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /codereviews",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/codereviews"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /codereviews/{CodeReviewArn}",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/codereviews/{{CODE_REVIEW_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /feedback/{CodeReviewArn}#RecommendationId",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/feedback/{{CODE_REVIEW_ARN}}#RecommendationId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /associations/{AssociationArn}",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/associations/{{ASSOCIATION_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /associations/{AssociationArn}",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/associations/{{ASSOCIATION_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /codereviews#Type",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/codereviews#Type"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /feedback/{CodeReviewArn}/RecommendationFeedback",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/feedback/{{CODE_REVIEW_ARN}}/RecommendationFeedback"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /codereviews/{CodeReviewArn}/Recommendations",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/codereviews/{{CODE_REVIEW_ARN}}/Recommendations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "CodeReviewArn": "",
+        "Reactions": [
+          "ThumbsUp"
+        ],
+        "RecommendationId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /feedback",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/feedback"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CODEGURU_REVIEWER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AMAZON_CODEGURU_REVIEWER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://codeguru-reviewer.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    }
+  ]
+}

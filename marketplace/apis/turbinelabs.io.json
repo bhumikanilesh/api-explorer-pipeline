@@ -1,0 +1,1150 @@
+{
+  "id": "turbinelabs.io",
+  "info": {
+    "base_url": "https://api.turbinelabs.io/v1.0",
+    "description": "Get details for a single zone",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Turbine Labs API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the user object for the account authorized and making this request.",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/admin/user/self"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the specified access token.",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/admin/user/self/access_token/{{ACCESS-TOKEN-KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Lists Access Tokens that are configured for the authenticated user.",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/admin/user/self/access_tokens"
+    },
+    {
+      "body": {
+        "description": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Creates a new Access Token and associates it with the authenticated user.",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/admin/user/self/access_tokens"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Allows an arbitrary filter to be specified and applied to the org\\'s change log.",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/changelog/adhoc"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get changes related to the indicated cluster",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/changelog/cluster-graph/{{CLUSTER_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get changes related to the indicated domain",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/changelog/domain-graph/{{DOMAIN_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get changes related to the indicated route",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/changelog/route-graph/{{ROUTE_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get changes related to the indicated SharedRules",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/changelog/shared-rules-graph/{{SHARED_RULES_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get changes in a specified zone",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/changelog/zone/{{ZONE_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get clusters",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/cluster"
+    },
+    {
+      "body": {
+        "circuit_breakers": {
+          "max_connections": 0,
+          "max_pending_requests": 0,
+          "max_requests": 0,
+          "max_retries": 0
+        },
+        "health_checks": [
+          {
+            "health_checker": {
+              "http_health_check": {
+                "host": "",
+                "path": "",
+                "request_headers_to_add": {},
+                "service_name": ""
+              },
+              "tcp_health_check": {
+                "receive": [
+                  {}
+                ],
+                "send": ""
+              }
+            },
+            "healthy_edge_interval_msec": 0,
+            "healthy_threshold": 0,
+            "interval_jitter_msec": 0,
+            "interval_msec": 0,
+            "no_traffic_interval_msec": 0,
+            "reuse_connection": false,
+            "timeout_msec": 0,
+            "unhealthy_edge_interval_msec": 0,
+            "unhealthy_interval_msec": 0,
+            "unhealthy_threshold": 0
+          }
+        ],
+        "instances": [
+          {
+            "host": "",
+            "metadata": [
+              {
+                "key": "",
+                "value": ""
+              }
+            ],
+            "port": 0
+          }
+        ],
+        "name": "",
+        "outlier_detection": {
+          "base_ejection_time_msec": 0,
+          "consecutive_5xx": 0,
+          "consecutive_gateway_failure": 0,
+          "enforcing_consecutive_5xx": 0,
+          "enforcing_consecutive_gateway_failure": 0,
+          "enforcing_success_rate": 0,
+          "interval_msec": 0,
+          "max_ejection_percent": 0,
+          "success_rate_minimum_hosts": 0,
+          "success_rate_request_volume": 0,
+          "success_rate_stdev_factor": 0
+        },
+        "require_tls": false,
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "create cluster",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/cluster"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "delete cluster",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/cluster/{{CLUSTER_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get cluster",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/cluster/{{CLUSTER_KEY}}"
+    },
+    {
+      "body": {
+        "checksum": "",
+        "circuit_breakers": {
+          "max_connections": 0,
+          "max_pending_requests": 0,
+          "max_requests": 0,
+          "max_retries": 0
+        },
+        "cluster_key": "",
+        "health_checks": [
+          {
+            "health_checker": {
+              "http_health_check": {
+                "host": {},
+                "path": {},
+                "request_headers_to_add": {},
+                "service_name": {}
+              },
+              "tcp_health_check": {
+                "receive": {},
+                "send": {}
+              }
+            },
+            "healthy_edge_interval_msec": 0,
+            "healthy_threshold": 0,
+            "interval_jitter_msec": 0,
+            "interval_msec": 0,
+            "no_traffic_interval_msec": 0,
+            "reuse_connection": false,
+            "timeout_msec": 0,
+            "unhealthy_edge_interval_msec": 0,
+            "unhealthy_interval_msec": 0,
+            "unhealthy_threshold": 0
+          }
+        ],
+        "instances": [
+          {
+            "host": "",
+            "metadata": [
+              {
+                "key": {},
+                "value": {}
+              }
+            ],
+            "port": 0
+          }
+        ],
+        "name": "",
+        "outlier_detection": {
+          "base_ejection_time_msec": 0,
+          "consecutive_5xx": 0,
+          "consecutive_gateway_failure": 0,
+          "enforcing_consecutive_5xx": 0,
+          "enforcing_consecutive_gateway_failure": 0,
+          "enforcing_success_rate": 0,
+          "interval_msec": 0,
+          "max_ejection_percent": 0,
+          "success_rate_minimum_hosts": 0,
+          "success_rate_request_volume": 0,
+          "success_rate_stdev_factor": 0
+        },
+        "require_tls": false,
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "modify cluster",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/cluster/{{CLUSTER_KEY}}"
+    },
+    {
+      "body": {
+        "host": "",
+        "metadata": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ],
+        "port": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "add instance",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/cluster/{{CLUSTER_KEY}}/instances"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "remove instance",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/cluster/{{CLUSTER_KEY}}/instances/{{INSTANCE_IDENTIFIER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get domains",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/domain"
+    },
+    {
+      "body": {
+        "aliases": [
+          ""
+        ],
+        "checksum": "",
+        "cors_config": {
+          "allow_credentials": false,
+          "allowed_headers": [
+            ""
+          ],
+          "allowed_methods": [
+            ""
+          ],
+          "allowed_origins": [
+            ""
+          ],
+          "exposed_headers": [
+            ""
+          ],
+          "max_age": 0
+        },
+        "domain_key": "",
+        "force_https": false,
+        "gzip_enabled": false,
+        "name": "",
+        "port": 0,
+        "redirects": [
+          {
+            "from": "",
+            "header_constraints": [
+              {
+                "case_sensitive": false,
+                "invert": false,
+                "name": "",
+                "value": ""
+              }
+            ],
+            "name": "",
+            "redirect_type": "permanent",
+            "to": ""
+          }
+        ],
+        "ssl_config": {
+          "cert_key_pairs": [
+            {
+              "certificate_path": "",
+              "key_path": ""
+            }
+          ],
+          "cipher_filter": "",
+          "protocols": [
+            ""
+          ]
+        },
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "create domain",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/domain"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "delete domain",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/domain/{{DOMAIN_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get domain",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/domain/{{DOMAIN_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "list listeners",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/listener"
+    },
+    {
+      "body": {
+        "domain_keys": [
+          ""
+        ],
+        "ip": "",
+        "name": "",
+        "port": 0,
+        "protocol": "http",
+        "tracing_config": {
+          "ingress": false,
+          "request_headers_for_tags": [
+            ""
+          ]
+        },
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "create listener",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/listener"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "delete listener",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/listener/{{LISTENER_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get listener",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/listener/{{LISTENER_KEY}}"
+    },
+    {
+      "body": {
+        "checksum": "",
+        "domain_keys": [
+          ""
+        ],
+        "ip": "",
+        "listener_key": "",
+        "name": "",
+        "port": 0,
+        "protocol": "http",
+        "tracing_config": {
+          "ingress": false,
+          "request_headers_for_tags": [
+            ""
+          ]
+        },
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "modify listener",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/listener/{{LISTENER_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "list proxies",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/proxy"
+    },
+    {
+      "body": {
+        "domain_keys": [
+          ""
+        ],
+        "listener_keys": [
+          ""
+        ],
+        "name": "",
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "create proxy",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/proxy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "delete proxy",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/proxy/{{PROXY_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get proxy",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/proxy/{{PROXY_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get routes",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/route"
+    },
+    {
+      "body": {
+        "checksum": "",
+        "cohort_seed": {
+          "name": "",
+          "type": "header",
+          "use_zero_value_seed": false
+        },
+        "domain_key": "",
+        "path": "",
+        "response_data": {
+          "cookies": [
+            {
+              "domain": "",
+              "expires_in_sec": 0,
+              "http_only": false,
+              "name": "",
+              "path": "",
+              "same_site": "Strict",
+              "secure": false,
+              "value": "",
+              "value_is_literal": false
+            }
+          ],
+          "headers": [
+            {
+              "name": "",
+              "value": "",
+              "value_is_literal": false
+            }
+          ]
+        },
+        "retry_policy": {
+          "num_retries": 0,
+          "per_try_timeout_msec": 0,
+          "timeout_msec": 0
+        },
+        "route_key": "",
+        "rules": [
+          {
+            "cohort_seed": {
+              "name": "",
+              "type": "header",
+              "use_zero_value_seed": false
+            },
+            "constraints": {
+              "dark": [
+                {
+                  "cluster_key": {},
+                  "constraint_key": {},
+                  "metadata": {},
+                  "properties": {},
+                  "response_data": {},
+                  "weight": {}
+                }
+              ],
+              "light": [
+                {
+                  "cluster_key": {},
+                  "constraint_key": {},
+                  "metadata": {},
+                  "properties": {},
+                  "response_data": {},
+                  "weight": {}
+                }
+              ],
+              "tap": [
+                {
+                  "cluster_key": {},
+                  "constraint_key": {},
+                  "metadata": {},
+                  "properties": {},
+                  "response_data": {},
+                  "weight": {}
+                }
+              ]
+            },
+            "matches": [
+              {
+                "behavior": "",
+                "from": {},
+                "kind": "",
+                "to": {}
+              }
+            ],
+            "methods": [
+              ""
+            ],
+            "rule_key": ""
+          }
+        ],
+        "shared_rules_key": "",
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "create route",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/route"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "delete route",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/route/{{ROUTE_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get route",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/route/{{ROUTE_KEY}}"
+    },
+    {
+      "body": {
+        "checksum": "",
+        "cohort_seed": {
+          "name": "",
+          "type": "header",
+          "use_zero_value_seed": false
+        },
+        "domain_key": "",
+        "path": "",
+        "response_data": {
+          "cookies": [
+            {
+              "domain": {},
+              "expires_in_sec": {},
+              "http_only": {},
+              "name": {},
+              "path": {},
+              "same_site": {},
+              "secure": {},
+              "value": {},
+              "value_is_literal": {}
+            }
+          ],
+          "headers": [
+            {
+              "name": {},
+              "value": {},
+              "value_is_literal": {}
+            }
+          ]
+        },
+        "retry_policy": {
+          "num_retries": 0,
+          "per_try_timeout_msec": 0,
+          "timeout_msec": 0
+        },
+        "route_key": "",
+        "rules": [
+          {
+            "cohort_seed": {
+              "name": "",
+              "type": "header",
+              "use_zero_value_seed": false
+            },
+            "constraints": {
+              "dark": [
+                {}
+              ],
+              "light": [
+                {}
+              ],
+              "tap": [
+                {}
+              ]
+            },
+            "matches": [
+              {
+                "behavior": {},
+                "from": {},
+                "kind": {},
+                "to": {}
+              }
+            ],
+            "methods": [
+              ""
+            ],
+            "rule_key": ""
+          }
+        ],
+        "shared_rules_key": "",
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "modify route",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/route/{{ROUTE_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get shared_rules",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/shared_rules"
+    },
+    {
+      "body": {
+        "checksum": "",
+        "cohort_seed": {
+          "name": "",
+          "type": "header",
+          "use_zero_value_seed": false
+        },
+        "default": {
+          "dark": [
+            {
+              "cluster_key": "",
+              "constraint_key": "",
+              "metadata": [
+                {
+                  "key": {},
+                  "value": {}
+                }
+              ],
+              "properties": [
+                {
+                  "key": {},
+                  "value": {}
+                }
+              ],
+              "response_data": {
+                "cookies": {},
+                "headers": {}
+              },
+              "weight": 0
+            }
+          ],
+          "light": [
+            {
+              "cluster_key": "",
+              "constraint_key": "",
+              "metadata": [
+                {
+                  "key": {},
+                  "value": {}
+                }
+              ],
+              "properties": [
+                {
+                  "key": {},
+                  "value": {}
+                }
+              ],
+              "response_data": {
+                "cookies": {},
+                "headers": {}
+              },
+              "weight": 0
+            }
+          ],
+          "tap": [
+            {
+              "cluster_key": "",
+              "constraint_key": "",
+              "metadata": [
+                {
+                  "key": {},
+                  "value": {}
+                }
+              ],
+              "properties": [
+                {
+                  "key": {},
+                  "value": {}
+                }
+              ],
+              "response_data": {
+                "cookies": {},
+                "headers": {}
+              },
+              "weight": 0
+            }
+          ]
+        },
+        "properties": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ],
+        "response_data": {
+          "cookies": [
+            {
+              "domain": "",
+              "expires_in_sec": 0,
+              "http_only": false,
+              "name": "",
+              "path": "",
+              "same_site": "Strict",
+              "secure": false,
+              "value": "",
+              "value_is_literal": false
+            }
+          ],
+          "headers": [
+            {
+              "name": "",
+              "value": "",
+              "value_is_literal": false
+            }
+          ]
+        },
+        "retry_policy": {
+          "num_retries": 0,
+          "per_try_timeout_msec": 0,
+          "timeout_msec": 0
+        },
+        "rules": [
+          {
+            "cohort_seed": {
+              "name": "",
+              "type": "header",
+              "use_zero_value_seed": false
+            },
+            "constraints": {
+              "dark": [
+                {
+                  "cluster_key": {},
+                  "constraint_key": {},
+                  "metadata": {},
+                  "properties": {},
+                  "response_data": {},
+                  "weight": {}
+                }
+              ],
+              "light": [
+                {
+                  "cluster_key": {},
+                  "constraint_key": {},
+                  "metadata": {},
+                  "properties": {},
+                  "response_data": {},
+                  "weight": {}
+                }
+              ],
+              "tap": [
+                {
+                  "cluster_key": {},
+                  "constraint_key": {},
+                  "metadata": {},
+                  "properties": {},
+                  "response_data": {},
+                  "weight": {}
+                }
+              ]
+            },
+            "matches": [
+              {
+                "behavior": "",
+                "from": {},
+                "kind": "",
+                "to": {}
+              }
+            ],
+            "methods": [
+              ""
+            ],
+            "rule_key": ""
+          }
+        ],
+        "shared_rules_key": "",
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "create shared_rules",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/shared_rules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "delete shared_rules object",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/shared_rules/{{SHARED_RULES_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get shared_rules object",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/shared_rules/{{SHARED_RULES_KEY}}"
+    },
+    {
+      "body": {
+        "checksum": "",
+        "cohort_seed": {
+          "name": "",
+          "type": "header",
+          "use_zero_value_seed": false
+        },
+        "default": {
+          "dark": [
+            {
+              "cluster_key": "",
+              "constraint_key": "",
+              "metadata": [
+                {}
+              ],
+              "properties": [
+                {}
+              ],
+              "response_data": {},
+              "weight": 0
+            }
+          ],
+          "light": [
+            {
+              "cluster_key": "",
+              "constraint_key": "",
+              "metadata": [
+                {}
+              ],
+              "properties": [
+                {}
+              ],
+              "response_data": {},
+              "weight": 0
+            }
+          ],
+          "tap": [
+            {
+              "cluster_key": "",
+              "constraint_key": "",
+              "metadata": [
+                {}
+              ],
+              "properties": [
+                {}
+              ],
+              "response_data": {},
+              "weight": 0
+            }
+          ]
+        },
+        "properties": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ],
+        "response_data": {
+          "cookies": [
+            {
+              "domain": {},
+              "expires_in_sec": {},
+              "http_only": {},
+              "name": {},
+              "path": {},
+              "same_site": {},
+              "secure": {},
+              "value": {},
+              "value_is_literal": {}
+            }
+          ],
+          "headers": [
+            {
+              "name": {},
+              "value": {},
+              "value_is_literal": {}
+            }
+          ]
+        },
+        "retry_policy": {
+          "num_retries": 0,
+          "per_try_timeout_msec": 0,
+          "timeout_msec": 0
+        },
+        "rules": [
+          {
+            "cohort_seed": {
+              "name": "",
+              "type": "header",
+              "use_zero_value_seed": false
+            },
+            "constraints": {
+              "dark": [
+                {}
+              ],
+              "light": [
+                {}
+              ],
+              "tap": [
+                {}
+              ]
+            },
+            "matches": [
+              {
+                "behavior": {},
+                "from": {},
+                "kind": {},
+                "to": {}
+              }
+            ],
+            "methods": [
+              ""
+            ],
+            "rule_key": ""
+          }
+        ],
+        "shared_rules_key": "",
+        "zone_key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "modify shared_rules object",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/shared_rules/{{SHARED_RULES_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get a list of zones",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/zone"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "create zone",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key",
+      "url": "https://api.turbinelabs.io/v1.0/zone"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "delete zone",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/zone/{{ZONE_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TURBINE_LABS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "get zone",
+      "note": "Replace {{TURBINE_LABS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.turbinelabs.io/v1.0/zone/{{ZONE_KEY}}"
+    }
+  ]
+}

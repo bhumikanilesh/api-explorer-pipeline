@@ -1,0 +1,866 @@
+{
+  "id": "amazonaws.com_connect",
+  "info": {
+    "base_url": "http://connect.{region}.amazonaws.com",
+    "description": "Deletes a rule for the specified Amazon Connect instance.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Amazon Connect Service",
+    "version": "2017-08-08"
+  },
+  "requests": [
+    {
+      "body": {
+        "Origin": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/approved-origin",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/approved-origin"
+    },
+    {
+      "body": {
+        "LexBot": {
+          "LexRegion": {},
+          "Name": {}
+        },
+        "LexV2Bot": {
+          "AliasArn": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/bot",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/bot"
+    },
+    {
+      "body": {
+        "LexBot": {
+          "LexRegion": {},
+          "Name": {}
+        },
+        "LexV2Bot": {
+          "AliasArn": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /instance/{InstanceId}/bot",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/bot"
+    },
+    {
+      "body": {
+        "VocabularyId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /default-vocabulary/{InstanceId}/{LanguageCode}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/default-vocabulary/{{INSTANCE_ID}}/{{LANGUAGE_CODE}}"
+    },
+    {
+      "body": {
+        "ResourceType": "CHAT_TRANSCRIPTS",
+        "StorageConfig": {
+          "AssociationId": {},
+          "KinesisFirehoseConfig": {
+            "FirehoseArn": {}
+          },
+          "KinesisStreamConfig": {
+            "StreamArn": {}
+          },
+          "KinesisVideoStreamConfig": {
+            "EncryptionConfig": {
+              "EncryptionType": {},
+              "KeyId": {}
+            },
+            "Prefix": {},
+            "RetentionPeriodHours": {}
+          },
+          "S3Config": {
+            "BucketName": {},
+            "BucketPrefix": {},
+            "EncryptionConfig": {
+              "EncryptionType": {},
+              "KeyId": {}
+            }
+          },
+          "StorageType": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/storage-config",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/storage-config"
+    },
+    {
+      "body": {
+        "FunctionArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/lambda-function",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/lambda-function"
+    },
+    {
+      "body": {
+        "LexBot": {
+          "LexRegion": {},
+          "Name": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/lex-bot",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/lex-bot"
+    },
+    {
+      "body": {
+        "ContactFlowId": "",
+        "InstanceId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /phone-number/{PhoneNumberId}/contact-flow",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/phone-number/{{PHONE_NUMBER_ID}}/contact-flow"
+    },
+    {
+      "body": {
+        "QuickConnectIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /queues/{InstanceId}/{QueueId}/associate-quick-connects",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/queues/{{INSTANCE_ID}}/{{QUEUE_ID}}/associate-quick-connects"
+    },
+    {
+      "body": {
+        "QueueConfigs": [
+          {
+            "Delay": {},
+            "Priority": {},
+            "QueueReference": {
+              "Channel": {},
+              "QueueId": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /routing-profiles/{InstanceId}/{RoutingProfileId}/associate-queues",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/routing-profiles/{{INSTANCE_ID}}/{{ROUTING_PROFILE_ID}}/associate-queues"
+    },
+    {
+      "body": {
+        "Key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/security-key",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/security-key"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "PhoneNumber": "",
+        "PhoneNumberDescription": "",
+        "Tags": {},
+        "TargetArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /phone-number/claim",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/phone-number/claim"
+    },
+    {
+      "body": {
+        "Description": "",
+        "DisplayOrder": 0,
+        "Name": "",
+        "State": "ENABLED",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /agent-status/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/agent-status/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /agent-status/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/agent-status/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "Content": "",
+        "Description": "",
+        "Name": "",
+        "Tags": {},
+        "Type": "CONTACT_FLOW"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /contact-flows/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/contact-flows/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Content": "",
+        "Description": "",
+        "Name": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /contact-flow-modules/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/contact-flow-modules/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "Config": [
+          {
+            "Day": {},
+            "EndTime": {
+              "Hours": {},
+              "Minutes": {}
+            },
+            "StartTime": {
+              "Hours": {},
+              "Minutes": {}
+            }
+          }
+        ],
+        "Description": "",
+        "Name": "",
+        "Tags": {},
+        "TimeZone": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /hours-of-operations/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/hours-of-operations/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "DirectoryId": "",
+        "IdentityManagementType": "SAML",
+        "InboundCallsEnabled": false,
+        "InstanceAlias": "",
+        "OutboundCallsEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /instance",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance"
+    },
+    {
+      "body": {
+        "IntegrationArn": "",
+        "IntegrationType": "EVENT",
+        "SourceApplicationName": "",
+        "SourceApplicationUrl": "",
+        "SourceType": "SALESFORCE",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/integration-associations",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/integration-associations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /instance/{InstanceId}/integration-associations",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/integration-associations"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "ContactId": "",
+        "InstanceId": "",
+        "ParticipantDetails": {
+          "DisplayName": {},
+          "ParticipantRole": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /contact/create-participant",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/contact/create-participant"
+    },
+    {
+      "body": {
+        "Description": "",
+        "HoursOfOperationId": "",
+        "MaxContacts": 0,
+        "Name": "",
+        "OutboundCallerConfig": {
+          "OutboundCallerIdName": {},
+          "OutboundCallerIdNumberId": {},
+          "OutboundFlowId": {}
+        },
+        "QuickConnectIds": [
+          ""
+        ],
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /queues/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/queues/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Name": "",
+        "QuickConnectConfig": {
+          "PhoneConfig": {
+            "PhoneNumber": {}
+          },
+          "QueueConfig": {
+            "ContactFlowId": {},
+            "QueueId": {}
+          },
+          "QuickConnectType": {},
+          "UserConfig": {
+            "ContactFlowId": {},
+            "UserId": {}
+          }
+        },
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /quick-connects/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/quick-connects/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /quick-connects/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/quick-connects/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "DefaultOutboundQueueId": "",
+        "Description": "",
+        "MediaConcurrencies": [
+          {
+            "Channel": {},
+            "Concurrency": {},
+            "CrossChannelBehavior": {
+              "BehaviorType": {}
+            }
+          }
+        ],
+        "Name": "",
+        "QueueConfigs": [
+          {
+            "Delay": {},
+            "Priority": {},
+            "QueueReference": {
+              "Channel": {},
+              "QueueId": {}
+            }
+          }
+        ],
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /routing-profiles/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/routing-profiles/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "Actions": [
+          {
+            "ActionType": {},
+            "AssignContactCategoryAction": {},
+            "EventBridgeAction": {
+              "Name": {}
+            },
+            "SendNotificationAction": {
+              "Content": {},
+              "ContentType": {},
+              "DeliveryMethod": {},
+              "Recipient": {},
+              "Subject": {}
+            },
+            "TaskAction": {
+              "ContactFlowId": {},
+              "Description": {},
+              "Name": {},
+              "References": {}
+            }
+          }
+        ],
+        "ClientToken": "",
+        "Function": "",
+        "Name": "",
+        "PublishStatus": "DRAFT",
+        "TriggerEventSource": {
+          "EventSourceName": {},
+          "IntegrationAssociationId": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /rules/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/rules/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /rules/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/rules/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "AllowedAccessControlTags": {},
+        "Description": "",
+        "Permissions": [
+          ""
+        ],
+        "SecurityProfileName": "",
+        "TagRestrictedResources": [
+          ""
+        ],
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /security-profiles/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/security-profiles/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Constraints": {
+          "InvisibleFields": {},
+          "ReadOnlyFields": {},
+          "RequiredFields": {}
+        },
+        "ContactFlowId": "",
+        "Defaults": {
+          "DefaultFieldValues": {}
+        },
+        "Description": "",
+        "Fields": [
+          {
+            "Description": {},
+            "Id": {
+              "Name": {}
+            },
+            "SingleSelectOptions": {},
+            "Type": {}
+          }
+        ],
+        "Name": "",
+        "Status": "ACTIVE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/task/template",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/task/template"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /instance/{InstanceId}/task/template",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/task/template"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Description": "",
+        "InstanceId": "",
+        "Name": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /traffic-distribution-group",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/traffic-distribution-group"
+    },
+    {
+      "body": {
+        "Tags": {},
+        "UseCaseType": "RULES_EVALUATION"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /instance/{InstanceId}/integration-associations/{IntegrationAssociationId}/use-cases",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/integration-associations/{{INTEGRATION_ASSOCIATION_ID}}/use-cases"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /instance/{InstanceId}/integration-associations/{IntegrationAssociationId}/use-cases",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/integration-associations/{{INTEGRATION_ASSOCIATION_ID}}/use-cases"
+    },
+    {
+      "body": {
+        "DirectoryUserId": "",
+        "HierarchyGroupId": "",
+        "IdentityInfo": {
+          "Email": {},
+          "FirstName": {},
+          "LastName": {},
+          "Mobile": {},
+          "SecondaryEmail": {}
+        },
+        "Password": "",
+        "PhoneConfig": {
+          "AfterContactWorkTimeLimit": {},
+          "AutoAccept": {},
+          "DeskPhoneNumber": {},
+          "PhoneType": {}
+        },
+        "RoutingProfileId": "",
+        "SecurityProfileIds": [
+          ""
+        ],
+        "Tags": {},
+        "Username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /users/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/users/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "Name": "",
+        "ParentGroupId": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /user-hierarchy-groups/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/user-hierarchy-groups/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Content": "",
+        "LanguageCode": "ar-AE",
+        "Tags": {},
+        "VocabularyName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /vocabulary/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/vocabulary/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /contact-flows/{InstanceId}/{ContactFlowId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/contact-flows/{{INSTANCE_ID}}/{{CONTACT_FLOW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /contact-flows/{InstanceId}/{ContactFlowId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/contact-flows/{{INSTANCE_ID}}/{{CONTACT_FLOW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /contact-flow-modules/{InstanceId}/{ContactFlowModuleId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/contact-flow-modules/{{INSTANCE_ID}}/{{CONTACT_FLOW_MODULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /contact-flow-modules/{InstanceId}/{ContactFlowModuleId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/contact-flow-modules/{{INSTANCE_ID}}/{{CONTACT_FLOW_MODULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /hours-of-operations/{InstanceId}/{HoursOfOperationId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/hours-of-operations/{{INSTANCE_ID}}/{{HOURS_OF_OPERATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /hours-of-operations/{InstanceId}/{HoursOfOperationId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/hours-of-operations/{{INSTANCE_ID}}/{{HOURS_OF_OPERATION_ID}}"
+    },
+    {
+      "body": {
+        "Config": [
+          {
+            "Day": {},
+            "EndTime": {
+              "Hours": {},
+              "Minutes": {}
+            },
+            "StartTime": {
+              "Hours": {},
+              "Minutes": {}
+            }
+          }
+        ],
+        "Description": "",
+        "Name": "",
+        "TimeZone": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /hours-of-operations/{InstanceId}/{HoursOfOperationId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/hours-of-operations/{{INSTANCE_ID}}/{{HOURS_OF_OPERATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /instance/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /instance/{InstanceId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /instance/{InstanceId}/integration-associations/{IntegrationAssociationId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/instance/{{INSTANCE_ID}}/integration-associations/{{INTEGRATION_ASSOCIATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /quick-connects/{InstanceId}/{QuickConnectId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/quick-connects/{{INSTANCE_ID}}/{{QUICK_CONNECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /quick-connects/{InstanceId}/{QuickConnectId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/quick-connects/{{INSTANCE_ID}}/{{QUICK_CONNECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /rules/{InstanceId}/{RuleId}",
+      "note": "Replace {{AMAZON_CONNECT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://connect.{{REGION}}.amazonaws.com/rules/{{INSTANCE_ID}}/{{RULE_ID}}"
+    }
+  ]
+}

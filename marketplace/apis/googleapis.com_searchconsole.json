@@ -1,0 +1,158 @@
+{
+  "id": "googleapis.com_searchconsole",
+  "info": {
+    "base_url": "https://searchconsole.googleapis.com/",
+    "description": "Submits a sitemap for a site.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding",
+      "maps"
+    ],
+    "title": "Google Search Console API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "inspectionUrl": "",
+        "languageCode": "",
+        "siteUrl": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/urlInspection/index:inspect",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key",
+      "url": "https://searchconsole.googleapis.com//v1/urlInspection/index:inspect"
+    },
+    {
+      "body": {
+        "requestScreenshot": false,
+        "url": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/urlTestingTools/mobileFriendlyTest:run",
+      "url": "https://searchconsole.googleapis.com//v1/urlTestingTools/mobileFriendlyTest:run"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /webmasters/v3/sites",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /webmasters/v3/sites/{siteUrl}",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites/{{SITE_URL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /webmasters/v3/sites/{siteUrl}",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites/{{SITE_URL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "PUT /webmasters/v3/sites/{siteUrl}",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites/{{SITE_URL}}"
+    },
+    {
+      "body": {
+        "aggregationType": "AUTO",
+        "dataState": "DATA_STATE_UNSPECIFIED",
+        "dimensionFilterGroups": [
+          {
+            "filters": [
+              {
+                "dimension": "QUERY",
+                "expression": "",
+                "operator": "EQUALS"
+              }
+            ],
+            "groupType": "AND"
+          }
+        ],
+        "dimensions": [
+          "DATE"
+        ],
+        "endDate": "",
+        "rowLimit": 0,
+        "searchType": "WEB",
+        "startDate": "",
+        "startRow": 0,
+        "type": "WEB"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /webmasters/v3/sites/{siteUrl}/searchAnalytics/query",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites/{{SITE_URL}}/searchAnalytics/query"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /webmasters/v3/sites/{siteUrl}/sitemaps",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites/{{SITE_URL}}/sitemaps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /webmasters/v3/sites/{siteUrl}/sitemaps/{feedpath}",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites/{{SITE_URL}}/sitemaps/{{FEEDPATH}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /webmasters/v3/sites/{siteUrl}/sitemaps/{feedpath}",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites/{{SITE_URL}}/sitemaps/{{FEEDPATH}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_SEARCH_CONSOLE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "PUT /webmasters/v3/sites/{siteUrl}/sitemaps/{feedpath}",
+      "note": "Replace {{GOOGLE_SEARCH_CONSOLE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://searchconsole.googleapis.com//webmasters/v3/sites/{{SITE_URL}}/sitemaps/{{FEEDPATH}}"
+    }
+  ]
+}

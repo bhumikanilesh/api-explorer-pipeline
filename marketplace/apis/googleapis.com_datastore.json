@@ -1,0 +1,432 @@
+{
+  "id": "googleapis.com_datastore",
+  "info": {
+    "base_url": "https://datastore.googleapis.com/",
+    "description": "Queries for entities.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Cloud Datastore API",
+    "version": "v1beta3"
+  },
+  "requests": [
+    {
+      "body": {
+        "keys": [
+          {
+            "partitionId": {
+              "namespaceId": "",
+              "projectId": ""
+            },
+            "path": [
+              {
+                "id": "",
+                "kind": "",
+                "name": ""
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_DATASTORE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta3/projects/{projectId}:allocateIds",
+      "note": "Replace {{CLOUD_DATASTORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datastore.googleapis.com//v1beta3/projects/{{PROJECT_ID}}:allocateIds"
+    },
+    {
+      "body": {
+        "transactionOptions": {
+          "readOnly": {
+            "readTime": ""
+          },
+          "readWrite": {
+            "previousTransaction": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_DATASTORE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta3/projects/{projectId}:beginTransaction",
+      "note": "Replace {{CLOUD_DATASTORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datastore.googleapis.com//v1beta3/projects/{{PROJECT_ID}}:beginTransaction"
+    },
+    {
+      "body": {
+        "mode": "MODE_UNSPECIFIED",
+        "mutations": [
+          {
+            "baseVersion": "",
+            "delete": {
+              "partitionId": {
+                "namespaceId": "",
+                "projectId": ""
+              },
+              "path": [
+                {
+                  "id": {},
+                  "kind": {},
+                  "name": {}
+                }
+              ]
+            },
+            "insert": {
+              "key": {
+                "partitionId": {
+                  "namespaceId": {},
+                  "projectId": {}
+                },
+                "path": [
+                  {}
+                ]
+              },
+              "properties": {}
+            },
+            "update": {
+              "key": {
+                "partitionId": {
+                  "namespaceId": {},
+                  "projectId": {}
+                },
+                "path": [
+                  {}
+                ]
+              },
+              "properties": {}
+            },
+            "updateTime": "",
+            "upsert": {
+              "key": {
+                "partitionId": {
+                  "namespaceId": {},
+                  "projectId": {}
+                },
+                "path": [
+                  {}
+                ]
+              },
+              "properties": {}
+            }
+          }
+        ],
+        "transaction": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_DATASTORE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta3/projects/{projectId}:commit",
+      "note": "Replace {{CLOUD_DATASTORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datastore.googleapis.com//v1beta3/projects/{{PROJECT_ID}}:commit"
+    },
+    {
+      "body": {
+        "keys": [
+          {
+            "partitionId": {
+              "namespaceId": "",
+              "projectId": ""
+            },
+            "path": [
+              {
+                "id": "",
+                "kind": "",
+                "name": ""
+              }
+            ]
+          }
+        ],
+        "readOptions": {
+          "readConsistency": "READ_CONSISTENCY_UNSPECIFIED",
+          "readTime": "",
+          "transaction": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_DATASTORE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta3/projects/{projectId}:lookup",
+      "note": "Replace {{CLOUD_DATASTORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datastore.googleapis.com//v1beta3/projects/{{PROJECT_ID}}:lookup"
+    },
+    {
+      "body": {
+        "databaseId": "",
+        "keys": [
+          {
+            "partitionId": {
+              "namespaceId": "",
+              "projectId": ""
+            },
+            "path": [
+              {
+                "id": "",
+                "kind": "",
+                "name": ""
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_DATASTORE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta3/projects/{projectId}:reserveIds",
+      "note": "Replace {{CLOUD_DATASTORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datastore.googleapis.com//v1beta3/projects/{{PROJECT_ID}}:reserveIds"
+    },
+    {
+      "body": {
+        "transaction": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_DATASTORE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta3/projects/{projectId}:rollback",
+      "note": "Replace {{CLOUD_DATASTORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datastore.googleapis.com//v1beta3/projects/{{PROJECT_ID}}:rollback"
+    },
+    {
+      "body": {
+        "aggregationQuery": {
+          "aggregations": [
+            {
+              "alias": "",
+              "count": {
+                "upTo": ""
+              }
+            }
+          ],
+          "nestedQuery": {
+            "distinctOn": [
+              {
+                "name": ""
+              }
+            ],
+            "endCursor": "",
+            "filter": {
+              "compositeFilter": {
+                "filters": [
+                  {}
+                ],
+                "op": "OPERATOR_UNSPECIFIED"
+              },
+              "propertyFilter": {
+                "op": "OPERATOR_UNSPECIFIED",
+                "property": {},
+                "value": {}
+              }
+            },
+            "kind": [
+              {
+                "name": ""
+              }
+            ],
+            "limit": 0,
+            "offset": 0,
+            "order": [
+              {
+                "direction": "DIRECTION_UNSPECIFIED",
+                "property": {
+                  "name": {}
+                }
+              }
+            ],
+            "projection": [
+              {
+                "property": {
+                  "name": {}
+                }
+              }
+            ],
+            "startCursor": ""
+          }
+        },
+        "gqlQuery": {
+          "allowLiterals": false,
+          "namedBindings": {},
+          "positionalBindings": [
+            {
+              "cursor": "",
+              "value": {
+                "arrayValue": {
+                  "values": {}
+                },
+                "blobValue": "",
+                "booleanValue": false,
+                "doubleValue": 0.0,
+                "entityValue": {
+                  "key": {},
+                  "properties": {}
+                },
+                "excludeFromIndexes": false,
+                "geoPointValue": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "integerValue": "",
+                "keyValue": {
+                  "partitionId": {},
+                  "path": {}
+                },
+                "meaning": 0,
+                "nullValue": "NULL_VALUE",
+                "stringValue": "",
+                "timestampValue": ""
+              }
+            }
+          ],
+          "queryString": ""
+        },
+        "partitionId": {
+          "namespaceId": "",
+          "projectId": ""
+        },
+        "readOptions": {
+          "readConsistency": "READ_CONSISTENCY_UNSPECIFIED",
+          "readTime": "",
+          "transaction": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_DATASTORE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta3/projects/{projectId}:runAggregationQuery",
+      "note": "Replace {{CLOUD_DATASTORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datastore.googleapis.com//v1beta3/projects/{{PROJECT_ID}}:runAggregationQuery"
+    },
+    {
+      "body": {
+        "gqlQuery": {
+          "allowLiterals": false,
+          "namedBindings": {},
+          "positionalBindings": [
+            {
+              "cursor": "",
+              "value": {
+                "arrayValue": {
+                  "values": {}
+                },
+                "blobValue": "",
+                "booleanValue": false,
+                "doubleValue": 0.0,
+                "entityValue": {
+                  "key": {},
+                  "properties": {}
+                },
+                "excludeFromIndexes": false,
+                "geoPointValue": {
+                  "latitude": {},
+                  "longitude": {}
+                },
+                "integerValue": "",
+                "keyValue": {
+                  "partitionId": {},
+                  "path": {}
+                },
+                "meaning": 0,
+                "nullValue": "NULL_VALUE",
+                "stringValue": "",
+                "timestampValue": ""
+              }
+            }
+          ],
+          "queryString": ""
+        },
+        "partitionId": {
+          "namespaceId": "",
+          "projectId": ""
+        },
+        "query": {
+          "distinctOn": [
+            {
+              "name": ""
+            }
+          ],
+          "endCursor": "",
+          "filter": {
+            "compositeFilter": {
+              "filters": [
+                {}
+              ],
+              "op": "OPERATOR_UNSPECIFIED"
+            },
+            "propertyFilter": {
+              "op": "OPERATOR_UNSPECIFIED",
+              "property": {
+                "name": ""
+              },
+              "value": {
+                "arrayValue": {},
+                "blobValue": "",
+                "booleanValue": false,
+                "doubleValue": 0.0,
+                "entityValue": {},
+                "excludeFromIndexes": false,
+                "geoPointValue": {},
+                "integerValue": "",
+                "keyValue": {},
+                "meaning": 0,
+                "nullValue": "NULL_VALUE",
+                "stringValue": "",
+                "timestampValue": ""
+              }
+            }
+          },
+          "kind": [
+            {
+              "name": ""
+            }
+          ],
+          "limit": 0,
+          "offset": 0,
+          "order": [
+            {
+              "direction": "DIRECTION_UNSPECIFIED",
+              "property": {
+                "name": ""
+              }
+            }
+          ],
+          "projection": [
+            {
+              "property": {
+                "name": ""
+              }
+            }
+          ],
+          "startCursor": ""
+        },
+        "readOptions": {
+          "readConsistency": "READ_CONSISTENCY_UNSPECIFIED",
+          "readTime": "",
+          "transaction": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_DATASTORE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta3/projects/{projectId}:runQuery",
+      "note": "Replace {{CLOUD_DATASTORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datastore.googleapis.com//v1beta3/projects/{{PROJECT_ID}}:runQuery"
+    }
+  ]
+}

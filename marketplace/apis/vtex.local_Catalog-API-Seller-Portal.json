@@ -1,0 +1,418 @@
+{
+  "id": "vtex.local_Catalog-API-Seller-Portal",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": ">📘 This API is part of the [Seller Portal Catalog](https://help.vtex.com/en/tutorial/how-the-seller-portal-catalog-works--7pMB6YOt6YQDQQbzFB4Pxp). This functionality is in the Beta stage and can be...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Catalog API - Seller Portal",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get List of Brands",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/catalog-seller-portal/brands"
+    },
+    {
+      "body": {
+        "isActive": true,
+        "name": "Zwilling"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Brand",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/catalog-seller-portal/brands"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Brand by ID",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/catalog-seller-portal/brands/{{BRAND_ID}}"
+    },
+    {
+      "body": {
+        "id": "20",
+        "isActive": true,
+        "name": "Zwilling"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Brand",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/catalog-seller-portal/brands/{{BRAND_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Category Tree",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/catalog-seller-portal/category-tree"
+    },
+    {
+      "body": {
+        "roots": [
+          {
+            "children": [
+              {
+                "value": {
+                  "id": "2",
+                  "isActive": false,
+                  "name": "Perfumes"
+                }
+              }
+            ],
+            "value": {
+              "id": "1",
+              "isActive": false,
+              "name": "sandboxintegracao"
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Category Tree",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/catalog-seller-portal/category-tree"
+    },
+    {
+      "body": {
+        "Name": "Beauty",
+        "parentId": "567"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Category",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/catalog-seller-portal/category-tree/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Category by ID",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/catalog-seller-portal/category-tree/categories/{{CATEGORY_ID}}"
+    },
+    {
+      "body": {
+        "attributes": [
+          {
+            "name": "Fabric",
+            "value": "Cotton"
+          },
+          {
+            "name": "Gender",
+            "value": "Feminine"
+          }
+        ],
+        "brandId": "1",
+        "categoryIds": [
+          "732"
+        ],
+        "description": "Descrição camiseta VTEX",
+        "externalId": "sandboxintegracao-310117347",
+        "images": [
+          {
+            "alt": "imagem",
+            "id": "vtex_logo.jpg",
+            "url": "https://vtxleo7778.vtexassets.com/assets/vtex.catalog-images/products/vtex_logo.jpg"
+          }
+        ],
+        "name": "VTEX Shirt",
+        "origin": "vtxleo7778",
+        "skus": [
+          {
+            "dimensions": {
+              "height": 2.1,
+              "length": 1.6,
+              "width": 1.5
+            },
+            "ean": "978-1909621862",
+            "externalId": "1909621862",
+            "images": [
+              "https://mystore.vtexassets.com/assets/vtex.catalog-images/products/vtex_logo.jpg"
+            ],
+            "isActive": true,
+            "manufacturerCode": "1234567",
+            "name": "VTEX Shirt Black Size S",
+            "specs": [
+              {
+                "name": "Color",
+                "value": "Black"
+              },
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ],
+            "weight": 300
+          },
+          {
+            "dimensions": {
+              "height": 2.1,
+              "length": 1.6,
+              "width": 1.5
+            },
+            "ean": "978-1909621862",
+            "externalId": "1909621862",
+            "images": [
+              "vtex_logo.jpg"
+            ],
+            "isActive": true,
+            "manufacturerCode": "1234568",
+            "name": "VTEX Shirt White Size L",
+            "specs": [
+              {
+                "name": "Color",
+                "value": "White"
+              },
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ],
+            "weight": 300
+          }
+        ],
+        "slug": "/vtex-shirt",
+        "specs": [
+          {
+            "name": "Color",
+            "values": [
+              "Black",
+              "White"
+            ]
+          },
+          {
+            "name": "Size",
+            "values": [
+              "S",
+              "M",
+              "L"
+            ]
+          }
+        ],
+        "status": "active",
+        "taxCode": "123",
+        "transportModal": "1"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Product",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/catalog-seller-portal/products"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Product by external ID,  SKU ID, SKU external ID or slug",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/catalog-seller-portal/products/{{PARAM}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Product by ID",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/catalog-seller-portal/products/{{PRODUCT_ID}}"
+    },
+    {
+      "body": {
+        "attributes": [
+          {
+            "name": "Fabric",
+            "value": "Cotton"
+          },
+          {
+            "name": "Gender",
+            "value": "Feminine"
+          }
+        ],
+        "brandId": "1",
+        "categoryIds": [
+          "732"
+        ],
+        "externalId": "sandboxintegracao-310117347",
+        "id": "189371",
+        "images": [
+          {
+            "alt": "imagem",
+            "id": "vtex_logo.jpg",
+            "url": "https://vtxleo7778.vtexassets.com/assets/vtex.catalog-images/products/vtex_logo.jpg"
+          }
+        ],
+        "name": "Camiseta VTEX 10",
+        "origin": "vtxleo7778",
+        "skus": [
+          {
+            "dimensions": {
+              "height": 2.1,
+              "length": 1.6,
+              "width": 1.5
+            },
+            "ean": "978-1909621862",
+            "externalId": "1909621862",
+            "id": "182907",
+            "images": [
+              "vtex_logo.jpg"
+            ],
+            "isActive": true,
+            "manufacturerCode": "1234567",
+            "name": "VTEX Shirt Black Size S",
+            "specs": [
+              {
+                "name": "Color",
+                "value": "Black"
+              },
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ],
+            "weight": 300
+          },
+          {
+            "dimensions": {
+              "height": 2.1,
+              "length": 1.6,
+              "width": 1.5
+            },
+            "ean": "978-1909621862",
+            "externalId": "1909621862",
+            "id": "182908",
+            "images": [
+              "vtex_logo.jpg"
+            ],
+            "isActive": true,
+            "manufacturerCode": "1234568",
+            "name": "VTEX Shirt White Size L",
+            "specs": [
+              {
+                "name": "Color",
+                "value": "White"
+              },
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ],
+            "weight": 300
+          }
+        ],
+        "slug": "/vtex-shirt",
+        "specs": [
+          {
+            "name": "Color",
+            "values": [
+              "Black",
+              "White"
+            ]
+          },
+          {
+            "name": "Size",
+            "values": [
+              "S",
+              "M",
+              "L"
+            ]
+          }
+        ],
+        "status": "active",
+        "taxCode": "123",
+        "transportModal": "1"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Product",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/catalog-seller-portal/products/{{PRODUCT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Product Description by Product ID",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/catalog-seller-portal/products/{{PRODUCT_ID}}/description"
+    },
+    {
+      "body": {
+        "description": "White shirt.",
+        "productId": "71"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Product Description by Product ID",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/catalog-seller-portal/products/{{PRODUCT_ID}}/description"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Search for SKU",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/catalog-seller-portal/skus/_search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CATALOG_API_SELLER_PORTAL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get List of SKUs",
+      "note": "Replace {{CATALOG_API__SELLER_PORTAL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/catalog-seller-portal/skus/ids"
+    }
+  ]
+}

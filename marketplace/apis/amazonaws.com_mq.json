@@ -1,0 +1,355 @@
+{
+  "id": "amazonaws.com_mq",
+  "info": {
+    "base_url": "http://mq.{region}.amazonaws.com",
+    "description": "Reboots a broker. Note: This API is asynchronous.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AmazonMQ",
+    "version": "2017-11-27"
+  },
+  "requests": [
+    {
+      "body": {
+        "authenticationStrategy": "SIMPLE",
+        "autoMinorVersionUpgrade": false,
+        "brokerName": "",
+        "configuration": {
+          "Id": {},
+          "Revision": {}
+        },
+        "creatorRequestId": "",
+        "deploymentMode": "SINGLE_INSTANCE",
+        "encryptionOptions": {
+          "KmsKeyId": {},
+          "UseAwsOwnedKey": {}
+        },
+        "engineType": "ACTIVEMQ",
+        "engineVersion": "",
+        "hostInstanceType": "",
+        "ldapServerMetadata": {
+          "Hosts": {},
+          "RoleBase": {},
+          "RoleName": {},
+          "RoleSearchMatching": {},
+          "RoleSearchSubtree": {},
+          "ServiceAccountPassword": {},
+          "ServiceAccountUsername": {},
+          "UserBase": {},
+          "UserRoleName": {},
+          "UserSearchMatching": {},
+          "UserSearchSubtree": {}
+        },
+        "logs": {
+          "Audit": {},
+          "General": {}
+        },
+        "maintenanceWindowStartTime": {
+          "DayOfWeek": {},
+          "TimeOfDay": {},
+          "TimeZone": {}
+        },
+        "publiclyAccessible": false,
+        "securityGroups": [
+          ""
+        ],
+        "storageType": "EBS",
+        "subnetIds": [
+          ""
+        ],
+        "tags": {},
+        "users": [
+          {
+            "ConsoleAccess": {},
+            "Groups": {},
+            "Password": {},
+            "Username": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/brokers",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/brokers",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers"
+    },
+    {
+      "body": {
+        "authenticationStrategy": "SIMPLE",
+        "engineType": "ACTIVEMQ",
+        "engineVersion": "",
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/configurations",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/configurations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/configurations"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/tags/{resource-arn}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE-ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/tags/{resource-arn}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE-ARN}}"
+    },
+    {
+      "body": {
+        "consoleAccess": false,
+        "groups": [
+          ""
+        ],
+        "password": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/brokers/{broker-id}/users/{username}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}/users/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/brokers/{broker-id}/users/{username}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}/users/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/brokers/{broker-id}/users/{username}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}/users/{{USERNAME}}"
+    },
+    {
+      "body": {
+        "consoleAccess": false,
+        "groups": [
+          ""
+        ],
+        "password": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/brokers/{broker-id}/users/{username}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}/users/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/brokers/{broker-id}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/brokers/{broker-id}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}"
+    },
+    {
+      "body": {
+        "authenticationStrategy": "SIMPLE",
+        "autoMinorVersionUpgrade": false,
+        "configuration": {
+          "Id": {},
+          "Revision": {}
+        },
+        "engineVersion": "",
+        "hostInstanceType": "",
+        "ldapServerMetadata": {
+          "Hosts": {},
+          "RoleBase": {},
+          "RoleName": {},
+          "RoleSearchMatching": {},
+          "RoleSearchSubtree": {},
+          "ServiceAccountPassword": {},
+          "ServiceAccountUsername": {},
+          "UserBase": {},
+          "UserRoleName": {},
+          "UserSearchMatching": {},
+          "UserSearchSubtree": {}
+        },
+        "logs": {
+          "Audit": {},
+          "General": {}
+        },
+        "maintenanceWindowStartTime": {
+          "DayOfWeek": {},
+          "TimeOfDay": {},
+          "TimeZone": {}
+        },
+        "securityGroups": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/brokers/{broker-id}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/tags/{resource-arn}#tagKeys",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE-ARN}}#tagKeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/broker-engine-types",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/broker-engine-types"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/broker-instance-options",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/broker-instance-options"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations/{configuration-id}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/configurations/{{CONFIGURATION-ID}}"
+    },
+    {
+      "body": {
+        "data": "",
+        "description": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/configurations/{configuration-id}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/configurations/{{CONFIGURATION-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations/{configuration-id}/revisions/{configuration-revision}",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/configurations/{{CONFIGURATION-ID}}/revisions/{{CONFIGURATION-REVISION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations/{configuration-id}/revisions",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/configurations/{{CONFIGURATION-ID}}/revisions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/brokers/{broker-id}/users",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZONMQ_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/brokers/{broker-id}/reboot",
+      "note": "Replace {{AMAZONMQ_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mq.{{REGION}}.amazonaws.com/v1/brokers/{{BROKER-ID}}/reboot"
+    }
+  ]
+}

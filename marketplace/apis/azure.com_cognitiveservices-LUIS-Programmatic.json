@@ -1,0 +1,1180 @@
+{
+  "id": "azure.com_cognitiveservices-LUIS-Programmatic",
+  "info": {
+    "base_url": "https://azure.local/luis/api/v2.0",
+    "description": "Adds a custom prebuilt intent model to the application.",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation"
+    ],
+    "title": "LUIS Programmatic",
+    "version": "v2.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/"
+    },
+    {
+      "body": {
+        "culture": "en-us",
+        "description": "This is my first dummy application.",
+        "domain": "Comics",
+        "initialVersionId": "1.0",
+        "name": "MyFirstDummyApp",
+        "usageScenario": "IoT"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/assistants",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/assistants"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/cultures",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/cultures"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/customprebuiltdomains",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/customprebuiltdomains"
+    },
+    {
+      "body": {
+        "culture": "en-US",
+        "domainName": "Web"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/customprebuiltdomains",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/customprebuiltdomains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/customprebuiltdomains/{culture}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/customprebuiltdomains/{{CULTURE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/domains",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/domains"
+    },
+    {
+      "body": {
+        "bing_entities": [
+          "datetimeV2",
+          "geography"
+        ],
+        "closedLists": [],
+        "composites": [],
+        "culture": "en-us",
+        "desc": "",
+        "entities": [
+          {
+            "name": "AirportCode"
+          },
+          {
+            "name": "Hotel"
+          }
+        ],
+        "intents": [
+          {
+            "name": "dateintent"
+          },
+          {
+            "name": "Help"
+          },
+          {
+            "name": "None"
+          },
+          {
+            "name": "SearchHotels"
+          },
+          {
+            "name": "ShowHotelsReviews"
+          }
+        ],
+        "luis_schema_version": "2.1.0",
+        "model_features": [
+          {
+            "activated": true,
+            "mode": true,
+            "name": "Near",
+            "words": "near,around,close,nearby"
+          },
+          {
+            "activated": true,
+            "mode": true,
+            "name": "Show",
+            "words": "show,find,look,search"
+          }
+        ],
+        "name": "LuisBot",
+        "regex_features": [
+          {
+            "activated": true,
+            "name": "AirportCodeRegex",
+            "pattern": "[a-z]{3}"
+          }
+        ],
+        "utterances": [
+          {
+            "entities": [],
+            "intent": "Help",
+            "text": "i need help"
+          },
+          {
+            "entities": [],
+            "intent": "Help",
+            "text": "help me"
+          },
+          {
+            "entities": [],
+            "intent": "dateintent",
+            "text": "tomorrow"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "search for hotels in seattle"
+          },
+          {
+            "entities": [],
+            "intent": "Help",
+            "text": "what can i do?"
+          },
+          {
+            "entities": [],
+            "intent": "dateintent",
+            "text": "next monday"
+          },
+          {
+            "entities": [],
+            "intent": "dateintent",
+            "text": "next year"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "look for hotels in miami"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "show me hotels in california"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 44,
+                "entity": "Hotel",
+                "startPos": 23
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "show me the reviews of the amazing bot resort"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 42,
+                "entity": "Hotel",
+                "startPos": 25
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "can i see the reviews of extended bot hotel?"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 23,
+                "entity": "Hotel",
+                "startPos": 16
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "find reviews of hotelxya"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 35,
+                "entity": "Hotel",
+                "startPos": 19
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "show me reviews of the amazing hotel"
+          },
+          {
+            "entities": [],
+            "intent": "Help",
+            "text": "what are the available options?"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "best hotels in seattle"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "hotels in los angeles"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "can you show me hotels from los angeles?"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 56,
+                "entity": "Hotel",
+                "startPos": 31
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "can you show me the reviews of the amazing resort & hotel"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 46,
+                "entity": "Hotel",
+                "startPos": 24
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "what are the reviews of the hotel bot framework?"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 19,
+                "entity": "AirportCode",
+                "startPos": 17
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "find hotels near eze"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 24,
+                "entity": "AirportCode",
+                "startPos": 22
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "where can i stay near nnn?"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 19,
+                "entity": "AirportCode",
+                "startPos": 17
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "show hotels near att airport"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 19,
+                "entity": "AirportCode",
+                "startPos": 17
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "find hotels near agl"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 21,
+                "entity": "AirportCode",
+                "startPos": 19
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "find hotels around eze airport"
+          },
+          {
+            "entities": [],
+            "intent": "dateintent",
+            "text": "01/7"
+          }
+        ],
+        "versionId": "0.1"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/import",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/import"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/usagescenarios",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key",
+      "url": "https://azure.local/luis/api/v2.0/apps/usagescenarios"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /apps/{appId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}"
+    },
+    {
+      "body": {
+        "description": "This is my first modified dummy description.",
+        "name": "MyFirstRenamedDummyAp"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /apps/{appId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/endpoints",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/endpoints"
+    },
+    {
+      "body": {
+        "email": ""
+      },
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /apps/{appId}/permissions",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/permissions",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/permissions"
+    },
+    {
+      "body": {
+        "email": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/permissions",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/permissions"
+    },
+    {
+      "body": {
+        "emails": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /apps/{appId}/permissions",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/permissions"
+    },
+    {
+      "body": {
+        "isStaging": false,
+        "region": "westus",
+        "versionId": "0.1"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/publish",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/publish"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/querylogs",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/querylogs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/settings",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/settings"
+    },
+    {
+      "body": {
+        "public": true
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /apps/{appId}/settings",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/versions",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions"
+    },
+    {
+      "body": {
+        "bing_entities": [
+          "datetimeV2",
+          "geography"
+        ],
+        "closedLists": [],
+        "composites": [],
+        "culture": "en-us",
+        "desc": "",
+        "entities": [
+          {
+            "name": "AirportCode"
+          },
+          {
+            "name": "Hotel"
+          }
+        ],
+        "intents": [
+          {
+            "name": "dateintent"
+          },
+          {
+            "name": "Help"
+          },
+          {
+            "name": "None"
+          },
+          {
+            "name": "SearchHotels"
+          },
+          {
+            "name": "ShowHotelsReviews"
+          }
+        ],
+        "luis_schema_version": "2.1.0",
+        "model_features": [
+          {
+            "activated": true,
+            "mode": true,
+            "name": "Near",
+            "words": "near,around,close,nearby"
+          },
+          {
+            "activated": true,
+            "mode": true,
+            "name": "Show",
+            "words": "show,find,look,search"
+          }
+        ],
+        "name": "LuisBot",
+        "regex_features": [
+          {
+            "activated": true,
+            "name": "AirportCodeRegex",
+            "pattern": "[a-z]{3}"
+          }
+        ],
+        "utterances": [
+          {
+            "entities": [],
+            "intent": "Help",
+            "text": "i need help"
+          },
+          {
+            "entities": [],
+            "intent": "Help",
+            "text": "help me"
+          },
+          {
+            "entities": [],
+            "intent": "dateintent",
+            "text": "tomorrow"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "search for hotels in seattle"
+          },
+          {
+            "entities": [],
+            "intent": "Help",
+            "text": "what can i do?"
+          },
+          {
+            "entities": [],
+            "intent": "dateintent",
+            "text": "next monday"
+          },
+          {
+            "entities": [],
+            "intent": "dateintent",
+            "text": "next year"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "look for hotels in miami"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "show me hotels in california"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 44,
+                "entity": "Hotel",
+                "startPos": 23
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "show me the reviews of the amazing bot resort"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 42,
+                "entity": "Hotel",
+                "startPos": 25
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "can i see the reviews of extended bot hotel?"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 23,
+                "entity": "Hotel",
+                "startPos": 16
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "find reviews of hotelxya"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 35,
+                "entity": "Hotel",
+                "startPos": 19
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "show me reviews of the amazing hotel"
+          },
+          {
+            "entities": [],
+            "intent": "Help",
+            "text": "what are the available options?"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "best hotels in seattle"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "hotels in los angeles"
+          },
+          {
+            "entities": [],
+            "intent": "SearchHotels",
+            "text": "can you show me hotels from los angeles?"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 56,
+                "entity": "Hotel",
+                "startPos": 31
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "can you show me the reviews of the amazing resort & hotel"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 46,
+                "entity": "Hotel",
+                "startPos": 24
+              }
+            ],
+            "intent": "ShowHotelsReviews",
+            "text": "what are the reviews of the hotel bot framework?"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 19,
+                "entity": "AirportCode",
+                "startPos": 17
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "find hotels near eze"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 24,
+                "entity": "AirportCode",
+                "startPos": 22
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "where can i stay near nnn?"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 19,
+                "entity": "AirportCode",
+                "startPos": 17
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "show hotels near att airport"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 19,
+                "entity": "AirportCode",
+                "startPos": 17
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "find hotels near agl"
+          },
+          {
+            "entities": [
+              {
+                "endPos": 21,
+                "entity": "AirportCode",
+                "startPos": 19
+              }
+            ],
+            "intent": "SearchHotels",
+            "text": "find hotels around eze airport"
+          },
+          {
+            "entities": [],
+            "intent": "dateintent",
+            "text": "01/7"
+          }
+        ],
+        "versionId": "0.1"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/import",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/import"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /apps/{appId}/versions/{versionId}/",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/versions/{versionId}/",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/"
+    },
+    {
+      "body": {
+        "version": "1.0"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /apps/{appId}/versions/{versionId}/",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/"
+    },
+    {
+      "body": {
+        "version": "1.0"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/{versionId}/clone",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/clone"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/versions/{versionId}/closedlists",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists"
+    },
+    {
+      "body": {
+        "name": "States",
+        "subLists": [
+          {
+            "canonicalForm": "New York",
+            "list": [
+              "NY",
+              "New York"
+            ]
+          },
+          {
+            "canonicalForm": "Washington",
+            "list": [
+              "Washington",
+              "WA"
+            ]
+          },
+          {
+            "canonicalForm": "California",
+            "list": [
+              "California",
+              "CA",
+              "Calif.",
+              "Cal."
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/{versionId}/closedlists",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /apps/{appId}/versions/{versionId}/closedlists/{clEntityId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists/{{CL_ENTITY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/versions/{versionId}/closedlists/{clEntityId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists/{{CL_ENTITY_ID}}"
+    },
+    {
+      "body": {
+        "subLists": [
+          {
+            "canonicalForm": "Ohio",
+            "list": [
+              "Ohio",
+              "OH"
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /apps/{appId}/versions/{versionId}/closedlists/{clEntityId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists/{{CL_ENTITY_ID}}"
+    },
+    {
+      "body": {
+        "name": "States",
+        "subLists": [
+          {
+            "canonicalForm": "new york",
+            "list": [
+              "ny",
+              "new york"
+            ]
+          },
+          {
+            "canonicalForm": "washington",
+            "list": [
+              "washington",
+              "wa"
+            ]
+          },
+          {
+            "canonicalForm": "california",
+            "list": [
+              "california",
+              "ca",
+              "calif.",
+              "cal."
+            ]
+          },
+          {
+            "canonicalForm": "Texas",
+            "list": [
+              "Texas",
+              "TX"
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /apps/{appId}/versions/{versionId}/closedlists/{clEntityId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists/{{CL_ENTITY_ID}}"
+    },
+    {
+      "body": {
+        "canonicalForm": "California",
+        "list": [
+          "California",
+          "CA",
+          "Calif.",
+          "Cal."
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/{versionId}/closedlists/{clEntityId}/sublists",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists/{{CL_ENTITY_ID}}/sublists"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /apps/{appId}/versions/{versionId}/closedlists/{clEntityId}/sublists/{subListId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists/{{CL_ENTITY_ID}}/sublists/{{SUB_LIST_ID}}"
+    },
+    {
+      "body": {
+        "canonicalForm": "California",
+        "list": [
+          "California",
+          "CA",
+          "Calif.",
+          "Cal."
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /apps/{appId}/versions/{versionId}/closedlists/{clEntityId}/sublists/{subListId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/closedlists/{{CL_ENTITY_ID}}/sublists/{{SUB_LIST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/versions/{versionId}/compositeentities",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/compositeentities"
+    },
+    {
+      "body": {
+        "children": [
+          "Class",
+          "Location"
+        ],
+        "name": "Reservation"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/{versionId}/compositeentities",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/compositeentities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /apps/{appId}/versions/{versionId}/compositeentities/{cEntityId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/compositeentities/{{C_ENTITY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/versions/{versionId}/compositeentities/{cEntityId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/compositeentities/{{C_ENTITY_ID}}"
+    },
+    {
+      "body": {
+        "children": [
+          "Class",
+          "Location"
+        ],
+        "name": "Reservation"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /apps/{appId}/versions/{versionId}/compositeentities/{cEntityId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/compositeentities/{{C_ENTITY_ID}}"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/{versionId}/compositeentities/{cEntityId}/children",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/compositeentities/{{C_ENTITY_ID}}/children"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /apps/{appId}/versions/{versionId}/compositeentities/{cEntityId}/children/{cChildId}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/compositeentities/{{C_ENTITY_ID}}/children/{{C_CHILD_ID}}"
+    },
+    {
+      "body": {
+        "domainName": "Camera"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/{versionId}/customprebuiltdomains",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/customprebuiltdomains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /apps/{appId}/versions/{versionId}/customprebuiltdomains/{domainName}",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/customprebuiltdomains/{{DOMAIN_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/versions/{versionId}/customprebuiltentities",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/customprebuiltentities"
+    },
+    {
+      "body": {
+        "domainName": "Camera",
+        "modelName": "AppName"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/{versionId}/customprebuiltentities",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/customprebuiltentities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{appId}/versions/{versionId}/customprebuiltintents",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/customprebuiltintents"
+    },
+    {
+      "body": {
+        "domainName": "Camera",
+        "modelName": "AppName"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LUIS_PROGRAMMATIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /apps/{appId}/versions/{versionId}/customprebuiltintents",
+      "note": "Replace {{LUIS_PROGRAMMATIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/luis/api/v2.0/apps/{{APP_ID}}/versions/{{VERSION_ID}}/customprebuiltintents"
+    }
+  ]
+}

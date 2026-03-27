@@ -1,0 +1,609 @@
+{
+  "id": "salesforce.local_einstein",
+  "info": {
+    "base_url": "http://salesforce.local",
+    "description": "Returns the status of a model's training process. Use the progress field to determine how far the training has progressed. When training completes successfully, the status is SUCCEEDED and the...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "image-generation",
+      "text-generation",
+      "translation"
+    ],
+    "title": "Einstein Vision and Einstein Language",
+    "version": "2.0.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get API Isage",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/apiusage"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get All Datasets",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/language/datasets"
+    },
+    {
+      "body": {
+        "data": "",
+        "name": "weather",
+        "path": "",
+        "type": "text-intent"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a Dataset From a File Asynchronously",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "http://salesforce.local/v2/language/datasets/upload"
+    },
+    {
+      "body": {
+        "data": "",
+        "name": "weather",
+        "path": "",
+        "type": "text-intent"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a Dataset From a File Synchronously",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "http://salesforce.local/v2/language/datasets/upload/sync"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/datasets/{{DATASET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/datasets/{{DATASET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get All Examples",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/datasets/{{DATASET_ID}}/examples"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get All Models",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/datasets/{{DATASET_ID}}/models"
+    },
+    {
+      "body": {
+        "data": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Create Examples From a File",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/datasets/{{DATASET_ID}}/upload"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Deletion Status",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/deletion/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get All Examples for Label",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/language/examples"
+    },
+    {
+      "body": {
+        "document": "",
+        "expectedLabel": "",
+        "modelId": "",
+        "name": "feedback-2"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Feedback Example",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/language/feedback"
+    },
+    {
+      "body": {
+        "document": "I can't tell you how much fun it was",
+        "modelId": "WJH4YCA7YX4PCWVNCYNWYHBMY4",
+        "numResults": 3,
+        "sampleId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Prediction for Intent",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/language/intent"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Model",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/models/{{MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Model Metrics",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/models/{{MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Model Learning Curve",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/models/{{MODEL_ID}}/lc"
+    },
+    {
+      "body": {
+        "algorithm": "intent",
+        "epochs": 20,
+        "learningRate": 0.0001,
+        "modelId": "7JXCXTRXTMNLJCEF2DR5CJ46QU",
+        "trainParams": {
+          "trainSplitRatio": 0.9,
+          "withFeedback": false,
+          "withGlobalDatasetId": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Retrain a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/language/retrain"
+    },
+    {
+      "body": {
+        "document": "I can't tell you how much fun it was",
+        "modelId": "WJH4YCA7YX4PCWVNCYNWYHBMY4",
+        "numResults": 3,
+        "sampleId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Prediction for Sentiment",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/language/sentiment"
+    },
+    {
+      "body": {
+        "algorithm": "intent",
+        "datasetId": 57,
+        "epochs": 20,
+        "learningRate": 0.0,
+        "name": "",
+        "trainParams": {
+          "trainSplitRatio": 0.9,
+          "withFeedback": false,
+          "withGlobalDatasetId": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Train a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/language/train"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Training Status",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/language/train/{{MODEL_ID}}"
+    },
+    {
+      "body": {
+        "assertion": "SOME_ASSERTION_STRING",
+        "grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer",
+        "refresh_token": "SomeRefreshToken",
+        "scope": "offline",
+        "valid_for": 120
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Generate an OAuth Token",
+      "url": "http://salesforce.local/v2/oauth2/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Refresh Token",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/oauth2/tokens/{{TOKEN}}"
+    },
+    {
+      "body": {
+        "data": "",
+        "modelId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create Feedback Examples From a Zip File",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/bulkfeedback"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get All Datasets",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/datasets"
+    },
+    {
+      "body": {
+        "labels": "beach,mountain",
+        "name": "Beach and Mountain",
+        "type": "image"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/datasets"
+    },
+    {
+      "body": {
+        "data": "",
+        "name": "mountainvsbeach",
+        "path": "",
+        "type": "image"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a Dataset From a Zip File Asynchronously",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "http://salesforce.local/v2/vision/datasets/upload"
+    },
+    {
+      "body": {
+        "data": "",
+        "name": "mountainvsbeach",
+        "path": "",
+        "type": "image"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a Dataset From a Zip File Synchronously",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "http://salesforce.local/v2/vision/datasets/upload/sync"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/datasets/{{DATASET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/datasets/{{DATASET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get All Examples",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/datasets/{{DATASET_ID}}/examples"
+    },
+    {
+      "body": {
+        "data": "",
+        "labelId": 42,
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an Example",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/datasets/{{DATASET_ID}}/examples"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get All Models",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/datasets/{{DATASET_ID}}/models"
+    },
+    {
+      "body": {
+        "data": "",
+        "path": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Create Examples From a Zip File",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/datasets/{{DATASET_ID}}/upload"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Deletion Status",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/deletion/{{ID}}"
+    },
+    {
+      "body": {
+        "modelId": "YCQ4ZACEPJFGXZNRA6ERF3GL5E",
+        "sampleBase64Content": "SomeBase64EncodedImage",
+        "sampleId": "",
+        "sampleLocation": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Detection with Image File",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/detect"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get All Examples for Label",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/examples"
+    },
+    {
+      "body": {
+        "data": "",
+        "expectedLabel": "",
+        "modelId": "",
+        "name": "feedback-1"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Feedback Example",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/feedback"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Model",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/models/{{MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Model Metrics",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/models/{{MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Model Learning Curve",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/models/{{MODEL_ID}}/lc"
+    },
+    {
+      "body": {
+        "modelId": "WJH4YCA7YX4PCWVNCYNWYHBMY4",
+        "sampleContent": "",
+        "sampleId": "",
+        "sampleLocation": "",
+        "task": "table"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Detect Text",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/ocr"
+    },
+    {
+      "body": {
+        "modelId": "WJH4YCA7YX4PCWVNCYNWYHBMY4",
+        "numResults": 3,
+        "sampleBase64Content": "SomeBase64EncodedImage",
+        "sampleId": "",
+        "sampleLocation": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Make Prediction",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/predict"
+    },
+    {
+      "body": {
+        "algorithm": "object-detection",
+        "epochs": 20,
+        "learningRate": 0.0001,
+        "modelId": "7JXCXTRXTMNLJCEF2DR5CJ46QU",
+        "trainParams": {
+          "trainSplitRatio": 0.9,
+          "withFeedback": false,
+          "withGlobalDatasetId": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Retrain a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/retrain"
+    },
+    {
+      "body": {
+        "algorithm": "object-detection",
+        "datasetId": 57,
+        "epochs": 20,
+        "learningRate": 0.0001,
+        "name": "",
+        "trainParams": {
+          "trainSplitRatio": 0.9,
+          "withFeedback": false,
+          "withGlobalDatasetId": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Train a Dataset",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key",
+      "url": "http://salesforce.local/v2/vision/train"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Training Status",
+      "note": "Replace {{EINSTEIN_VISION_AND_EINSTEIN_LANGUAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://salesforce.local/v2/vision/train/{{MODEL_ID}}"
+    }
+  ]
+}

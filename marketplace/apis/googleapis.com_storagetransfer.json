@@ -1,0 +1,472 @@
+{
+  "id": "googleapis.com_storagetransfer",
+  "info": {
+    "base_url": "https://storagetransfer.googleapis.com/",
+    "description": "Resumes a transfer operation that is paused.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Storage Transfer API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/googleServiceAccounts/{projectId}",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/googleServiceAccounts/{{PROJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/projects/{projectId}/agentPools",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/projects/{{PROJECT_ID}}/agentPools"
+    },
+    {
+      "body": {
+        "bandwidthLimit": {
+          "limitMbps": ""
+        },
+        "displayName": "",
+        "name": "",
+        "state": "STATE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/projects/{projectId}/agentPools",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/projects/{{PROJECT_ID}}/agentPools"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/transferJobs",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key",
+      "url": "https://storagetransfer.googleapis.com//v1/transferJobs"
+    },
+    {
+      "body": {
+        "creationTime": "",
+        "deletionTime": "",
+        "description": "",
+        "eventStream": {
+          "eventStreamExpirationTime": "",
+          "eventStreamStartTime": "",
+          "name": ""
+        },
+        "lastModificationTime": "",
+        "latestOperationName": "",
+        "loggingConfig": {
+          "enableOnpremGcsTransferLogs": false,
+          "logActionStates": [
+            "LOGGABLE_ACTION_STATE_UNSPECIFIED"
+          ],
+          "logActions": [
+            "LOGGABLE_ACTION_UNSPECIFIED"
+          ]
+        },
+        "name": "",
+        "notificationConfig": {
+          "eventTypes": [
+            "EVENT_TYPE_UNSPECIFIED"
+          ],
+          "payloadFormat": "PAYLOAD_FORMAT_UNSPECIFIED",
+          "pubsubTopic": ""
+        },
+        "projectId": "",
+        "schedule": {
+          "endTimeOfDay": {
+            "hours": 0,
+            "minutes": 0,
+            "nanos": 0,
+            "seconds": 0
+          },
+          "repeatInterval": "",
+          "scheduleEndDate": {
+            "day": 0,
+            "month": 0,
+            "year": 0
+          },
+          "scheduleStartDate": {
+            "day": 0,
+            "month": 0,
+            "year": 0
+          },
+          "startTimeOfDay": {
+            "hours": 0,
+            "minutes": 0,
+            "nanos": 0,
+            "seconds": 0
+          }
+        },
+        "status": "STATUS_UNSPECIFIED",
+        "transferSpec": {
+          "awsS3CompatibleDataSource": {
+            "bucketName": "",
+            "endpoint": "",
+            "path": "",
+            "region": "",
+            "s3Metadata": {
+              "authMethod": "AUTH_METHOD_UNSPECIFIED",
+              "listApi": "LIST_API_UNSPECIFIED",
+              "protocol": "NETWORK_PROTOCOL_UNSPECIFIED",
+              "requestModel": "REQUEST_MODEL_UNSPECIFIED"
+            }
+          },
+          "awsS3DataSource": {
+            "awsAccessKey": {
+              "accessKeyId": "",
+              "secretAccessKey": ""
+            },
+            "bucketName": "",
+            "path": "",
+            "roleArn": ""
+          },
+          "azureBlobStorageDataSource": {
+            "azureCredentials": {
+              "sasToken": ""
+            },
+            "container": "",
+            "path": "",
+            "storageAccount": ""
+          },
+          "gcsDataSink": {
+            "bucketName": "",
+            "path": ""
+          },
+          "gcsDataSource": {
+            "bucketName": "",
+            "path": ""
+          },
+          "gcsIntermediateDataLocation": {
+            "bucketName": "",
+            "path": ""
+          },
+          "httpDataSource": {
+            "listUrl": ""
+          },
+          "objectConditions": {
+            "excludePrefixes": [
+              ""
+            ],
+            "includePrefixes": [
+              ""
+            ],
+            "lastModifiedBefore": "",
+            "lastModifiedSince": "",
+            "maxTimeElapsedSinceLastModification": "",
+            "minTimeElapsedSinceLastModification": ""
+          },
+          "posixDataSink": {
+            "rootDirectory": ""
+          },
+          "posixDataSource": {
+            "rootDirectory": ""
+          },
+          "sinkAgentPoolName": "",
+          "sourceAgentPoolName": "",
+          "transferManifest": {
+            "location": ""
+          },
+          "transferOptions": {
+            "deleteObjectsFromSourceAfterTransfer": false,
+            "deleteObjectsUniqueInSink": false,
+            "metadataOptions": {
+              "acl": "ACL_UNSPECIFIED",
+              "gid": "GID_UNSPECIFIED",
+              "kmsKey": "KMS_KEY_UNSPECIFIED",
+              "mode": "MODE_UNSPECIFIED",
+              "storageClass": "STORAGE_CLASS_UNSPECIFIED",
+              "symlink": "SYMLINK_UNSPECIFIED",
+              "temporaryHold": "TEMPORARY_HOLD_UNSPECIFIED",
+              "timeCreated": "TIME_CREATED_UNSPECIFIED",
+              "uid": "UID_UNSPECIFIED"
+            },
+            "overwriteObjectsAlreadyExistingInSink": false,
+            "overwriteWhen": "OVERWRITE_WHEN_UNSPECIFIED"
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/transferJobs",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key",
+      "url": "https://storagetransfer.googleapis.com//v1/transferJobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{jobName}",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{JOB_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{jobName}",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{JOB_NAME}}"
+    },
+    {
+      "body": {
+        "projectId": "",
+        "transferJob": {
+          "creationTime": "",
+          "deletionTime": "",
+          "description": "",
+          "eventStream": {
+            "eventStreamExpirationTime": "",
+            "eventStreamStartTime": "",
+            "name": ""
+          },
+          "lastModificationTime": "",
+          "latestOperationName": "",
+          "loggingConfig": {
+            "enableOnpremGcsTransferLogs": false,
+            "logActionStates": [
+              "LOGGABLE_ACTION_STATE_UNSPECIFIED"
+            ],
+            "logActions": [
+              "LOGGABLE_ACTION_UNSPECIFIED"
+            ]
+          },
+          "name": "",
+          "notificationConfig": {
+            "eventTypes": [
+              "EVENT_TYPE_UNSPECIFIED"
+            ],
+            "payloadFormat": "PAYLOAD_FORMAT_UNSPECIFIED",
+            "pubsubTopic": ""
+          },
+          "projectId": "",
+          "schedule": {
+            "endTimeOfDay": {
+              "hours": 0,
+              "minutes": 0,
+              "nanos": 0,
+              "seconds": 0
+            },
+            "repeatInterval": "",
+            "scheduleEndDate": {
+              "day": 0,
+              "month": 0,
+              "year": 0
+            },
+            "scheduleStartDate": {
+              "day": 0,
+              "month": 0,
+              "year": 0
+            },
+            "startTimeOfDay": {
+              "hours": 0,
+              "minutes": 0,
+              "nanos": 0,
+              "seconds": 0
+            }
+          },
+          "status": "STATUS_UNSPECIFIED",
+          "transferSpec": {
+            "awsS3CompatibleDataSource": {
+              "bucketName": "",
+              "endpoint": "",
+              "path": "",
+              "region": "",
+              "s3Metadata": {
+                "authMethod": "AUTH_METHOD_UNSPECIFIED",
+                "listApi": "LIST_API_UNSPECIFIED",
+                "protocol": "NETWORK_PROTOCOL_UNSPECIFIED",
+                "requestModel": "REQUEST_MODEL_UNSPECIFIED"
+              }
+            },
+            "awsS3DataSource": {
+              "awsAccessKey": {
+                "accessKeyId": "",
+                "secretAccessKey": ""
+              },
+              "bucketName": "",
+              "path": "",
+              "roleArn": ""
+            },
+            "azureBlobStorageDataSource": {
+              "azureCredentials": {
+                "sasToken": ""
+              },
+              "container": "",
+              "path": "",
+              "storageAccount": ""
+            },
+            "gcsDataSink": {
+              "bucketName": "",
+              "path": ""
+            },
+            "gcsDataSource": {
+              "bucketName": "",
+              "path": ""
+            },
+            "gcsIntermediateDataLocation": {
+              "bucketName": "",
+              "path": ""
+            },
+            "httpDataSource": {
+              "listUrl": ""
+            },
+            "objectConditions": {
+              "excludePrefixes": [
+                ""
+              ],
+              "includePrefixes": [
+                ""
+              ],
+              "lastModifiedBefore": "",
+              "lastModifiedSince": "",
+              "maxTimeElapsedSinceLastModification": "",
+              "minTimeElapsedSinceLastModification": ""
+            },
+            "posixDataSink": {
+              "rootDirectory": ""
+            },
+            "posixDataSource": {
+              "rootDirectory": ""
+            },
+            "sinkAgentPoolName": "",
+            "sourceAgentPoolName": "",
+            "transferManifest": {
+              "location": ""
+            },
+            "transferOptions": {
+              "deleteObjectsFromSourceAfterTransfer": false,
+              "deleteObjectsUniqueInSink": false,
+              "metadataOptions": {
+                "acl": "ACL_UNSPECIFIED",
+                "gid": "GID_UNSPECIFIED",
+                "kmsKey": "KMS_KEY_UNSPECIFIED",
+                "mode": "MODE_UNSPECIFIED",
+                "storageClass": "STORAGE_CLASS_UNSPECIFIED",
+                "symlink": "SYMLINK_UNSPECIFIED",
+                "temporaryHold": "TEMPORARY_HOLD_UNSPECIFIED",
+                "timeCreated": "TIME_CREATED_UNSPECIFIED",
+                "uid": "UID_UNSPECIFIED"
+              },
+              "overwriteObjectsAlreadyExistingInSink": false,
+              "overwriteWhen": "OVERWRITE_WHEN_UNSPECIFIED"
+            }
+          }
+        },
+        "updateTransferJobFieldMask": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/{jobName}",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{JOB_NAME}}"
+    },
+    {
+      "body": {
+        "projectId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{jobName}:run",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{JOB_NAME}}:run"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "bandwidthLimit": {
+          "limitMbps": ""
+        },
+        "displayName": "",
+        "name": "",
+        "state": "STATE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/{name}",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:cancel",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{NAME}}:cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:pause",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{NAME}}:pause"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGE_TRANSFER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:resume",
+      "note": "Replace {{STORAGE_TRANSFER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://storagetransfer.googleapis.com//v1/{{NAME}}:resume"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "amazonaws.com_connectparticipant",
+  "info": {
+    "base_url": "http://participant.connect.{region}.amazonaws.com",
+    "description": "Provides a pre-signed Amazon S3 URL in response for uploading the file directly to S3.   ConnectionToken is used for invoking this API instead of ParticipantToken.  The Amazon Connect Participant...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Amazon Connect Participant Service",
+    "version": "2018-09-07"
+  },
+  "requests": [
+    {
+      "body": {
+        "AttachmentIds": [
+          ""
+        ],
+        "ClientToken": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_CONNECT_PARTICIPANT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /participant/complete-attachment-upload#X-Amz-Bearer",
+      "note": "Replace {{AMAZON_CONNECT_PARTICIPANT_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://participant.connect.{{REGION}}.amazonaws.com/participant/complete-attachment-upload#X-Amz-Bearer"
+    },
+    {
+      "body": {
+        "ConnectParticipant": false,
+        "Type": [
+          "WEBSOCKET"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_PARTICIPANT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /participant/connection#X-Amz-Bearer",
+      "note": "Replace {{AMAZON_CONNECT_PARTICIPANT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://participant.connect.{{REGION}}.amazonaws.com/participant/connection#X-Amz-Bearer"
+    },
+    {
+      "body": {
+        "ClientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_PARTICIPANT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /participant/disconnect#X-Amz-Bearer",
+      "note": "Replace {{AMAZON_CONNECT_PARTICIPANT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://participant.connect.{{REGION}}.amazonaws.com/participant/disconnect#X-Amz-Bearer"
+    },
+    {
+      "body": {
+        "AttachmentId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_PARTICIPANT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /participant/attachment#X-Amz-Bearer",
+      "note": "Replace {{AMAZON_CONNECT_PARTICIPANT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://participant.connect.{{REGION}}.amazonaws.com/participant/attachment#X-Amz-Bearer"
+    },
+    {
+      "body": {
+        "ContactId": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "ScanDirection": "FORWARD",
+        "SortOrder": "DESCENDING",
+        "StartPosition": {
+          "AbsoluteTime": {},
+          "Id": {},
+          "MostRecent": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_PARTICIPANT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /participant/transcript#X-Amz-Bearer",
+      "note": "Replace {{AMAZON_CONNECT_PARTICIPANT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://participant.connect.{{REGION}}.amazonaws.com/participant/transcript#X-Amz-Bearer"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Content": "",
+        "ContentType": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_PARTICIPANT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /participant/event#X-Amz-Bearer",
+      "note": "Replace {{AMAZON_CONNECT_PARTICIPANT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://participant.connect.{{REGION}}.amazonaws.com/participant/event#X-Amz-Bearer"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Content": "",
+        "ContentType": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CONNECT_PARTICIPANT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /participant/message#X-Amz-Bearer",
+      "note": "Replace {{AMAZON_CONNECT_PARTICIPANT_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://participant.connect.{{REGION}}.amazonaws.com/participant/message#X-Amz-Bearer"
+    },
+    {
+      "body": {
+        "AttachmentName": "",
+        "AttachmentSizeInBytes": 0,
+        "ClientToken": "",
+        "ContentType": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_CONNECT_PARTICIPANT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /participant/start-attachment-upload#X-Amz-Bearer",
+      "note": "Replace {{AMAZON_CONNECT_PARTICIPANT_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://participant.connect.{{REGION}}.amazonaws.com/participant/start-attachment-upload#X-Amz-Bearer"
+    }
+  ]
+}

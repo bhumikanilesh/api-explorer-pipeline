@@ -1,0 +1,609 @@
+{
+  "id": "amazonaws.com_apprunner",
+  "info": {
+    "base_url": "http://apprunner.{region}.amazonaws.com",
+    "description": "Update an existing App Runner VPC Ingress Connection resource. The VPC Ingress Connection must be in one of the following states to be updated:    AVAILABLE     FAILED_CREATION     FAILED_UPDATE",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "AWS App Runner",
+    "version": "2020-05-15"
+  },
+  "requests": [
+    {
+      "body": {
+        "DomainName": {},
+        "EnableWWWSubdomain": {},
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.AssociateCustomDomain",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.AssociateCustomDomain"
+    },
+    {
+      "body": {
+        "AutoScalingConfigurationName": {},
+        "MaxConcurrency": {},
+        "MaxSize": {},
+        "MinSize": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.CreateAutoScalingConfiguration",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.CreateAutoScalingConfiguration"
+    },
+    {
+      "body": {
+        "ConnectionName": {},
+        "ProviderType": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.CreateConnection",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.CreateConnection"
+    },
+    {
+      "body": {
+        "ObservabilityConfigurationName": {},
+        "Tags": {},
+        "TraceConfiguration": {
+          "Vendor": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.CreateObservabilityConfiguration",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.CreateObservabilityConfiguration"
+    },
+    {
+      "body": {
+        "AutoScalingConfigurationArn": {},
+        "EncryptionConfiguration": {
+          "KmsKey": {}
+        },
+        "HealthCheckConfiguration": {
+          "HealthyThreshold": {},
+          "Interval": {},
+          "Path": {},
+          "Protocol": {},
+          "Timeout": {},
+          "UnhealthyThreshold": {}
+        },
+        "InstanceConfiguration": {
+          "Cpu": {},
+          "InstanceRoleArn": {},
+          "Memory": {}
+        },
+        "NetworkConfiguration": {
+          "EgressConfiguration": {
+            "EgressType": {},
+            "VpcConnectorArn": {}
+          },
+          "IngressConfiguration": {
+            "IsPubliclyAccessible": {}
+          }
+        },
+        "ObservabilityConfiguration": {
+          "ObservabilityConfigurationArn": {},
+          "ObservabilityEnabled": {}
+        },
+        "ServiceName": {},
+        "SourceConfiguration": {
+          "AuthenticationConfiguration": {
+            "AccessRoleArn": {},
+            "ConnectionArn": {}
+          },
+          "AutoDeploymentsEnabled": {},
+          "CodeRepository": {
+            "CodeConfiguration": {},
+            "RepositoryUrl": {},
+            "SourceCodeVersion": {}
+          },
+          "ImageRepository": {
+            "ImageConfiguration": {},
+            "ImageIdentifier": {},
+            "ImageRepositoryType": {}
+          }
+        },
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.CreateService",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.CreateService"
+    },
+    {
+      "body": {
+        "SecurityGroups": {},
+        "Subnets": {},
+        "Tags": {},
+        "VpcConnectorName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.CreateVpcConnector",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.CreateVpcConnector"
+    },
+    {
+      "body": {
+        "IngressVpcConfiguration": {
+          "VpcEndpointId": {},
+          "VpcId": {}
+        },
+        "ServiceArn": {},
+        "Tags": {},
+        "VpcIngressConnectionName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.CreateVpcIngressConnection",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.CreateVpcIngressConnection"
+    },
+    {
+      "body": {
+        "AutoScalingConfigurationArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DeleteAutoScalingConfiguration",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DeleteAutoScalingConfiguration"
+    },
+    {
+      "body": {
+        "ConnectionArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DeleteConnection",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DeleteConnection"
+    },
+    {
+      "body": {
+        "ObservabilityConfigurationArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DeleteObservabilityConfiguration",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DeleteObservabilityConfiguration"
+    },
+    {
+      "body": {
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DeleteService",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DeleteService"
+    },
+    {
+      "body": {
+        "VpcConnectorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DeleteVpcConnector",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DeleteVpcConnector"
+    },
+    {
+      "body": {
+        "VpcIngressConnectionArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DeleteVpcIngressConnection",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DeleteVpcIngressConnection"
+    },
+    {
+      "body": {
+        "AutoScalingConfigurationArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DescribeAutoScalingConfiguration",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DescribeAutoScalingConfiguration"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {},
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DescribeCustomDomains",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DescribeCustomDomains"
+    },
+    {
+      "body": {
+        "ObservabilityConfigurationArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DescribeObservabilityConfiguration",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DescribeObservabilityConfiguration"
+    },
+    {
+      "body": {
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DescribeService",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DescribeService"
+    },
+    {
+      "body": {
+        "VpcConnectorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DescribeVpcConnector",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DescribeVpcConnector"
+    },
+    {
+      "body": {
+        "VpcIngressConnectionArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DescribeVpcIngressConnection",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DescribeVpcIngressConnection"
+    },
+    {
+      "body": {
+        "DomainName": {},
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.DisassociateCustomDomain",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.DisassociateCustomDomain"
+    },
+    {
+      "body": {
+        "AutoScalingConfigurationName": {},
+        "LatestOnly": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ListAutoScalingConfigurations",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ListAutoScalingConfigurations"
+    },
+    {
+      "body": {
+        "ConnectionName": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ListConnections",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ListConnections"
+    },
+    {
+      "body": {
+        "LatestOnly": {},
+        "MaxResults": {},
+        "NextToken": {},
+        "ObservabilityConfigurationName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ListObservabilityConfigurations",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ListObservabilityConfigurations"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {},
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ListOperations",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ListOperations"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ListServices",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ListServices"
+    },
+    {
+      "body": {
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ListTagsForResource",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ListTagsForResource"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ListVpcConnectors",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ListVpcConnectors"
+    },
+    {
+      "body": {
+        "Filter": {
+          "ServiceArn": {},
+          "VpcEndpointId": {}
+        },
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ListVpcIngressConnections",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ListVpcIngressConnections"
+    },
+    {
+      "body": {
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.PauseService",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.PauseService"
+    },
+    {
+      "body": {
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.ResumeService",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.ResumeService"
+    },
+    {
+      "body": {
+        "ServiceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.StartDeployment",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.StartDeployment"
+    },
+    {
+      "body": {
+        "ResourceArn": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.TagResource",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.TagResource"
+    },
+    {
+      "body": {
+        "ResourceArn": {},
+        "TagKeys": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.UntagResource",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.UntagResource"
+    },
+    {
+      "body": {
+        "AutoScalingConfigurationArn": {},
+        "HealthCheckConfiguration": {
+          "HealthyThreshold": {},
+          "Interval": {},
+          "Path": {},
+          "Protocol": {},
+          "Timeout": {},
+          "UnhealthyThreshold": {}
+        },
+        "InstanceConfiguration": {
+          "Cpu": {},
+          "InstanceRoleArn": {},
+          "Memory": {}
+        },
+        "NetworkConfiguration": {
+          "EgressConfiguration": {
+            "EgressType": {},
+            "VpcConnectorArn": {}
+          },
+          "IngressConfiguration": {
+            "IsPubliclyAccessible": {}
+          }
+        },
+        "ObservabilityConfiguration": {
+          "ObservabilityConfigurationArn": {},
+          "ObservabilityEnabled": {}
+        },
+        "ServiceArn": {},
+        "SourceConfiguration": {
+          "AuthenticationConfiguration": {
+            "AccessRoleArn": {},
+            "ConnectionArn": {}
+          },
+          "AutoDeploymentsEnabled": {},
+          "CodeRepository": {
+            "CodeConfiguration": {},
+            "RepositoryUrl": {},
+            "SourceCodeVersion": {}
+          },
+          "ImageRepository": {
+            "ImageConfiguration": {},
+            "ImageIdentifier": {},
+            "ImageRepositoryType": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.UpdateService",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.UpdateService"
+    },
+    {
+      "body": {
+        "IngressVpcConfiguration": {
+          "VpcEndpointId": {},
+          "VpcId": {}
+        },
+        "VpcIngressConnectionArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_RUNNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AppRunner.UpdateVpcIngressConnection",
+      "note": "Replace {{AWS_APP_RUNNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apprunner.{{REGION}}.amazonaws.com/#X-Amz-Target=AppRunner.UpdateVpcIngressConnection"
+    }
+  ]
+}

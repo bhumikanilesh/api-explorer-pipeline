@@ -1,0 +1,580 @@
+{
+  "id": "clearblade.com",
+  "info": {
+    "base_url": "https://platform.clearblade.com/",
+    "description": "## Description:\nUpdates email communication settings. This endpoint is Admin only.\n   \n## Setting options\n    \n|Settings|Types|\n|--------|-----|\n|encryption_type|STARTTLS, TLS, NONE|\n|port|25, 465,...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "communication"
+    ],
+    "title": "ClearBlade API",
+    "version": "3.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get platform assets",
+      "url": "https://platform.clearblade.com//admin/allapps"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get collections",
+      "url": "https://platform.clearblade.com//admin/allcollections"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get systems",
+      "url": "https://platform.clearblade.com//admin/allsystems"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "AUDIT  - Get Audit Info",
+      "url": "https://platform.clearblade.com//admin/audit"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Audit - Get counts",
+      "url": "https://platform.clearblade.com//admin/audit/count"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "AUDIT  - Get Audit Info",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/audit/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "AUDIT - Get counts",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/audit/{{SYSTEM_KEY}}/count"
+    },
+    {
+      "body": {
+        "email": "cbman@clearblade.com",
+        "password": "cl34rbl4d3"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "DEVELOPER - Authenticate dev",
+      "url": "https://platform.clearblade.com//admin/auth"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "DEVELOPER - Verifies access to the system",
+      "url": "https://platform.clearblade.com//admin/checkauth"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "DEVELOPER - Delete collection",
+      "url": "https://platform.clearblade.com//admin/collectionmanagement"
+    },
+    {
+      "body": {
+        "appID": "c0f8e2c50bbeeaf87f5efa2eee301",
+        "collectionID": "c0f8e2c50bbeeafb87f5efa2eee301",
+        "name": "newCollection"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "DEVELOPER - Create collection",
+      "url": "https://platform.clearblade.com//admin/collectionmanagement"
+    },
+    {
+      "body": {
+        "addColumn": {
+          "id": "c0f8e2c50bbeeafb87f5efa2eee301",
+          "name": "Sensor_Location",
+          "type": "string"
+        },
+        "id": "c0f8e2c50bbeeafb87f5efa2eee301"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "DEVELOPER - Update collection",
+      "url": "https://platform.clearblade.com//admin/collectionmanagement"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "ADMIN - Get number of admin developers",
+      "url": "https://platform.clearblade.com//admin/count/developers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "ADMIN - Get number of systems available",
+      "url": "https://platform.clearblade.com//admin/count/systems"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DATABASES - Retrieves all internal and external database statuses",
+      "url": "https://platform.clearblade.com//admin/database/status"
+    },
+    {
+      "body": {
+        "change": {},
+        "owner": "owner@clearblade.com"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "ADMIN - Add/Remove/Change owner",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/developers/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "DEVELOPER - Delete rotating keys for a device",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/keys/{{SYSTEM_KEY}}/{{DEVICE_NAME}}"
+    },
+    {
+      "body": {
+        "count": 1
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "DEVICE -Creates rotating keys for a device.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/keys/{{SYSTEM_KEY}}/{{DEVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "DEVELOPER - Delete devices using a query",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get devices with or without a query",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {
+        "$set": {
+          "[columnName]": "[newValue]"
+        },
+        "query": [
+          {
+            "EQ": [
+              {
+                "[columnName]": ""
+              }
+            ],
+            "GT": [
+              {
+                "[columnName]": ""
+              }
+            ],
+            "GTE": [
+              {
+                "[columnName]": ""
+              }
+            ],
+            "LT": [
+              {
+                "[columnName]": ""
+              }
+            ],
+            "LTE": [
+              {
+                "[columnName]": ""
+              }
+            ],
+            "NEQ": [
+              {
+                "[columnName]": ""
+              }
+            ],
+            "RE": [
+              {
+                "[columnName]": ""
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "DEVELOPER - Update devices using a query",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "DEVELOPER - Delete device",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/{{SYSTEM_KEY}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get device",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/{{SYSTEM_KEY}}/{{NAME}}"
+    },
+    {
+      "body": {
+        "active_key": "",
+        "allow_certificate_auth": false,
+        "allow_key_auth": false,
+        "certificate": "",
+        "custom": "",
+        "description": "",
+        "enabled": false,
+        "keys": "",
+        "name": "",
+        "state": "",
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "DEVELOPER - Create device",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/{{SYSTEM_KEY}}/{{NAME}}"
+    },
+    {
+      "body": {
+        "active_key": "",
+        "allow_certificate_auth": false,
+        "allow_key_auth": false,
+        "certificate": "",
+        "custom": "",
+        "description": "",
+        "enabled": false,
+        "keys": "",
+        "state": "",
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "DEVELOPER - Update device",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/devices/{{SYSTEM_KEY}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get edge template",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/edges/template/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {
+        "def_module": {
+          "module": "trigger"
+        },
+        "def_name": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "DEVELOPER - Update edge template",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/edges/template/{{SYSTEM_KEY}}/{{EDGE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get edges",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/edges/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get edges for the adapter",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/edges/{{SYSTEM_KEY}}/control"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "DEVELOPER - Delete edge",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/edges/{{SYSTEM_KEY}}/{{EDGE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Get edge",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/edges/{{SYSTEM_KEY}}/{{EDGE_NAME}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "local_addr": "",
+        "local_port": "",
+        "location": "",
+        "mac_address": "",
+        "public_addr": "",
+        "public_port": "",
+        "system_key": "",
+        "system_secret": "",
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "DEVELOPER - Create edge",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/edges/{{SYSTEM_KEY}}/{{EDGE_NAME}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "local_addr": "",
+        "local_port": "",
+        "location": "",
+        "mac_address": "",
+        "public_addr": "",
+        "public_port": "",
+        "system_key": "",
+        "system_secret": "",
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "DEVELOPER - Update edge",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/edges/{{SYSTEM_KEY}}/{{EDGE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "DEVELOPER - Log out dev",
+      "url": "https://platform.clearblade.com//admin/logout"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "ADMIN - Get platform license key.",
+      "url": "https://platform.clearblade.com//admin/pkey"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "ADMIN - Get developer",
+      "url": "https://platform.clearblade.com//admin/platform/developer"
+    },
+    {
+      "body": {
+        "admin": false,
+        "disabled": false,
+        "email": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "DEVELOPER - Disable developer",
+      "url": "https://platform.clearblade.com//admin/platform/developer"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "ADMIN - Get developers",
+      "url": "https://platform.clearblade.com//admin/platform/developers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "AUDIT - Get list of systems that have been updated",
+      "url": "https://platform.clearblade.com//admin/platform/systems"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "AUDIT - Get list of systems that have been updated",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/platform/systems/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "ADMIN - Get system status",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/platform/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEVELOPER - Gets the information for a portal",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.clearblade.com//admin/portals/{{SYSTEM_KEY}}"
+    },
+    {
+      "body": {
+        "new_password": "bieberluver",
+        "old_password": "bieberboy"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "DEVELOPER - Change dev password",
+      "url": "https://platform.clearblade.com//admin/putpass"
+    },
+    {
+      "body": {
+        "email": "martin@clearblade.com",
+        "fname": "Martin",
+        "lname": "theMachine",
+        "org": "ClearBlade",
+        "password": "bieberboy"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "DEVELOPER - Register new dev",
+      "url": "https://platform.clearblade.com//admin/reg"
+    },
+    {
+      "body": {
+        "id": "[systemID]"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "DEVELOPER - Regen secret",
+      "url": "https://platform.clearblade.com//admin/regensystemsecret"
+    },
+    {
+      "body": {
+        "email": "example@clearblade.com",
+        "new_password": "password"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "ADMIN - Change dev password (Admin)",
+      "url": "https://platform.clearblade.com//admin/resetpassword"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "2FA - Delete email settings",
+      "url": "https://platform.clearblade.com//admin/settings/email-service"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "2FA - Get Email Settings",
+      "url": "https://platform.clearblade.com//admin/settings/email-service"
+    },
+    {
+      "body": {
+        "encryption_type": "STARTTLS",
+        "from": "example@gmail.com",
+        "host": "smtp.gmail.com",
+        "password": "test",
+        "port": "587",
+        "protocol": "SMTP",
+        "two_factor_message": "Please use the code to log in: $CODE",
+        "two_factor_subject": "Login code",
+        "username": "example@gmail.com",
+        "validation_message": "Please validate your email here: $LINK",
+        "validation_subject": "Email validation"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "2FA - Create Email Communication",
+      "url": "https://platform.clearblade.com//admin/settings/email-service"
+    },
+    {
+      "body": {
+        "encryption_type": "STARTTLS",
+        "from": "example@gmail.com",
+        "host": "smtp.gmail.com",
+        "password": "test",
+        "port": "587",
+        "protocol": "SMTP",
+        "two_factor_message": "Please use the code to log in: $CODE",
+        "two_factor_subject": "Login code",
+        "username": "example@gmail.com",
+        "validation_message": "Please validate your email here: $LINK",
+        "validation_subject": "Email validation"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PUT",
+      "name": "2FA - Update Email Settings",
+      "url": "https://platform.clearblade.com//admin/settings/email-service"
+    }
+  ]
+}

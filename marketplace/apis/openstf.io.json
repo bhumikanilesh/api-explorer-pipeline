@@ -1,0 +1,119 @@
+{
+  "id": "openstf.io",
+  "info": {
+    "base_url": "http://openstf.local/api/v1",
+    "description": "The device connect endpoint will request stf server to connect remotely",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Smartphone Test Farm",
+    "version": "2.3.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Device List",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key",
+      "url": "http://openstf.local/api/v1/devices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Device Information",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://openstf.local/api/v1/devices/{{SERIAL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "User Profile",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key",
+      "url": "http://openstf.local/api/v1/user"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Access Tokens",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key",
+      "url": "http://openstf.local/api/v1/user/accessTokens"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "User Devices",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key",
+      "url": "http://openstf.local/api/v1/user/devices"
+    },
+    {
+      "body": {
+        "serial": "",
+        "timeout": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add a device to a user",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key",
+      "url": "http://openstf.local/api/v1/user/devices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete User Device",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://openstf.local/api/v1/user/devices/{{SERIAL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "User Device",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://openstf.local/api/v1/user/devices/{{SERIAL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remote Disconnect",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://openstf.local/api/v1/user/devices/{{SERIAL}}/remoteConnect"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SMARTPHONE_TEST_FARM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Remote Connect",
+      "note": "Replace {{SMARTPHONE_TEST_FARM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://openstf.local/api/v1/user/devices/{{SERIAL}}/remoteConnect"
+    }
+  ]
+}

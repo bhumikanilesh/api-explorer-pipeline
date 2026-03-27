@@ -1,0 +1,54 @@
+{
+  "id": "ebay.com_sell-negotiation",
+  "info": {
+    "base_url": "https://api.ebay.com{basePath}",
+    "description": "This method sends eligible buyers offers to purchase items in a listing at a discount. When a buyer has shown interest in a listing, they become &quot;eligible&quot; to receive a seller-initiated...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Negotiation API",
+    "version": "v1.1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{NEGOTIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /find_eligible_items",
+      "note": "Replace {{NEGOTIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com{{BASE_PATH}}/find_eligible_items"
+    },
+    {
+      "body": {
+        "allowCounterOffer": false,
+        "message": "",
+        "offerDuration": {
+          "unit": "",
+          "value": 0
+        },
+        "offeredItems": [
+          {
+            "discountPercentage": "",
+            "listingId": "",
+            "price": {
+              "currency": "",
+              "value": ""
+            },
+            "quantity": 0
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{NEGOTIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /send_offer_to_interested_buyers",
+      "note": "Replace {{NEGOTIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com{{BASE_PATH}}/send_offer_to_interested_buyers"
+    }
+  ]
+}

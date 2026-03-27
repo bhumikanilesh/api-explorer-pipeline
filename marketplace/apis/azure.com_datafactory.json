@@ -1,0 +1,665 @@
+{
+  "id": "azure.com_datafactory",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Creates or updates a linked service.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "DataFactoryManagementClient",
+    "version": "2018-06-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.DataFactory/operations",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.DataFactory/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.DataFactory/factories",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataFactory/factories"
+    },
+    {
+      "body": {
+        "factoryResourceId": "",
+        "repoConfiguration": {
+          "accountName": "",
+          "collaborationBranch": "",
+          "lastCommitId": "",
+          "repositoryName": "",
+          "rootFolder": "",
+          "type": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.DataFactory/locations/{locationId}/configureFactoryRepo",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataFactory/locations/{{LOCATION_ID}}/configureFactoryRepo"
+    },
+    {
+      "body": {
+        "featureName": "",
+        "featureType": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.DataFactory/locations/{locationId}/getFeatureValue",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataFactory/locations/{{LOCATION_ID}}/getFeatureValue"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}"
+    },
+    {
+      "body": {
+        "identity": {
+          "principalId": "",
+          "tenantId": "",
+          "type": "SystemAssigned"
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}"
+    },
+    {
+      "body": {
+        "eTag": "",
+        "id": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}"
+    },
+    {
+      "body": {
+        "dataFlow": {
+          "name": ""
+        },
+        "datasets": [
+          {
+            "name": ""
+          }
+        ],
+        "debugSettings": {
+          "datasetParameters": {},
+          "parameters": {},
+          "sourceSettings": [
+            {
+              "rowLimit": 0,
+              "sourceName": ""
+            }
+          ]
+        },
+        "linkedServices": [
+          {
+            "name": ""
+          }
+        ],
+        "sessionId": "",
+        "staging": {
+          "folderPath": "",
+          "linkedService": {
+            "parameters": {},
+            "referenceName": "",
+            "type": "LinkedServiceReference"
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/addDataFlowToDebugSession",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/addDataFlowToDebugSession"
+    },
+    {
+      "body": {
+        "computeType": "",
+        "coreCount": 0,
+        "integrationRuntime": {
+          "name": ""
+        },
+        "timeToLive": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/createDataFlowDebugSession",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/createDataFlowDebugSession"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/dataflows",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/dataflows"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/dataflows/{dataFlowName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/dataflows/{{DATA_FLOW_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/dataflows/{dataFlowName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/dataflows/{{DATA_FLOW_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/dataflows/{dataFlowName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/dataflows/{{DATA_FLOW_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/datasets",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/datasets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/datasets/{datasetName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/datasets/{{DATASET_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/datasets/{datasetName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/datasets/{{DATASET_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/datasets/{datasetName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/datasets/{{DATASET_NAME}}"
+    },
+    {
+      "body": {
+        "sessionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/deleteDataFlowDebugSession",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/deleteDataFlowDebugSession"
+    },
+    {
+      "body": {
+        "command": "executePreviewQuery",
+        "commandPayload": {
+          "columns": [
+            ""
+          ],
+          "expression": "",
+          "rowLimits": 0,
+          "streamName": ""
+        },
+        "sessionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/executeDataFlowDebugCommand",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/executeDataFlowDebugCommand"
+    },
+    {
+      "body": {
+        "accessResourcePath": "",
+        "expireTime": "",
+        "permissions": "",
+        "profileName": "",
+        "startTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/getDataPlaneAccess",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/getDataPlaneAccess"
+    },
+    {
+      "body": {
+        "featureName": "",
+        "featureType": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/getFeatureValue",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/getFeatureValue"
+    },
+    {
+      "body": {
+        "gitHubAccessCode": "",
+        "gitHubAccessTokenBaseUrl": "",
+        "gitHubClientId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/getGitHubAccessToken",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/getGitHubAccessToken"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}"
+    },
+    {
+      "body": {
+        "autoUpdate": "On",
+        "updateDelayOffset": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/getConnectionInfo",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/getConnectionInfo"
+    },
+    {
+      "body": {
+        "metadataPath": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/getObjectMetadata",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/getObjectMetadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/getStatus",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/getStatus"
+    },
+    {
+      "body": {
+        "dataFactoryLocation": "",
+        "dataFactoryName": "",
+        "name": "",
+        "subscriptionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/linkedIntegrationRuntime",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/linkedIntegrationRuntime"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/listAuthKeys",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/listAuthKeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/monitoringData",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/monitoringData"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/nodes/{nodeName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/nodes/{{NODE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/nodes/{nodeName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/nodes/{{NODE_NAME}}"
+    },
+    {
+      "body": {
+        "concurrentJobsLimit": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/nodes/{nodeName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/nodes/{{NODE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/nodes/{nodeName}/ipAddress",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/nodes/{{NODE_NAME}}/ipAddress"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/refreshObjectMetadata",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/refreshObjectMetadata"
+    },
+    {
+      "body": {
+        "keyName": "authKey1"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/regenerateAuthKey",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/regenerateAuthKey"
+    },
+    {
+      "body": {
+        "factoryName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/removeLinks",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/removeLinks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/start",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/start"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/stop",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/stop"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/syncCredentials",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/syncCredentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/upgrade",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/integrationRuntimes/{{INTEGRATION_RUNTIME_NAME}}/upgrade"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/linkedservices",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/linkedservices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/linkedservices/{linkedServiceName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/linkedservices/{{LINKED_SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/linkedservices/{linkedServiceName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/linkedservices/{{LINKED_SERVICE_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATAFACTORYMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/linkedservices/{linkedServiceName}",
+      "note": "Replace {{DATAFACTORYMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataFactory/factories/{{FACTORY_NAME}}/linkedservices/{{LINKED_SERVICE_NAME}}"
+    }
+  ]
+}

@@ -1,0 +1,947 @@
+{
+  "id": "googleapis.com_ml",
+  "info": {
+    "base_url": "https://ml.googleapis.com/",
+    "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "AI Platform Training & Prediction API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "acceleratorConfig": {
+          "count": "",
+          "type": "ACCELERATOR_TYPE_UNSPECIFIED"
+        },
+        "autoScaling": {
+          "maxNodes": 0,
+          "metrics": [
+            {
+              "name": "METRIC_NAME_UNSPECIFIED",
+              "target": 0
+            }
+          ],
+          "minNodes": 0
+        },
+        "container": {
+          "args": [
+            ""
+          ],
+          "command": [
+            ""
+          ],
+          "env": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "image": "",
+          "ports": [
+            {
+              "containerPort": 0
+            }
+          ]
+        },
+        "createTime": "",
+        "deploymentUri": "",
+        "description": "",
+        "errorMessage": "",
+        "etag": "",
+        "explanationConfig": {
+          "integratedGradientsAttribution": {
+            "numIntegralSteps": 0
+          },
+          "sampledShapleyAttribution": {
+            "numPaths": 0
+          },
+          "xraiAttribution": {
+            "numIntegralSteps": 0
+          }
+        },
+        "framework": "FRAMEWORK_UNSPECIFIED",
+        "isDefault": false,
+        "labels": {},
+        "lastMigrationModelId": "",
+        "lastMigrationTime": "",
+        "lastUseTime": "",
+        "machineType": "",
+        "manualScaling": {
+          "nodes": 0
+        },
+        "name": "",
+        "packageUris": [
+          ""
+        ],
+        "predictionClass": "",
+        "pythonVersion": "",
+        "requestLoggingConfig": {
+          "bigqueryTableName": "",
+          "samplingPercentage": 0.0
+        },
+        "routes": {
+          "health": "",
+          "predict": ""
+        },
+        "runtimeVersion": "",
+        "serviceAccount": "",
+        "state": "UNKNOWN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/{name}",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}/operations",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}/operations"
+    },
+    {
+      "body": {
+        "measurement": {
+          "elapsedTime": "",
+          "metrics": [
+            {
+              "metric": "",
+              "value": 0.0
+            }
+          ],
+          "stepCount": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:addMeasurement",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:addMeasurement"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:cancel",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:checkEarlyStoppingState",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:checkEarlyStoppingState"
+    },
+    {
+      "body": {
+        "finalMeasurement": {
+          "elapsedTime": "",
+          "metrics": [
+            {
+              "metric": "",
+              "value": 0.0
+            }
+          ],
+          "stepCount": ""
+        },
+        "infeasibleReason": "",
+        "trialInfeasible": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:complete",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:complete"
+    },
+    {
+      "body": {
+        "httpBody": {
+          "contentType": "",
+          "data": "",
+          "extensions": [
+            {}
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:explain",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:explain"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}:getConfig",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:getConfig"
+    },
+    {
+      "body": {
+        "httpBody": {
+          "contentType": "",
+          "data": "",
+          "extensions": [
+            {}
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:predict",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:predict"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:setDefault",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:setDefault"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:stop",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{NAME}}:stop"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/jobs",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/jobs"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "endTime": "",
+        "errorMessage": "",
+        "etag": "",
+        "jobId": "",
+        "jobPosition": "",
+        "labels": {},
+        "predictionInput": {
+          "batchSize": "",
+          "dataFormat": "DATA_FORMAT_UNSPECIFIED",
+          "inputPaths": [
+            ""
+          ],
+          "maxWorkerCount": "",
+          "modelName": "",
+          "outputDataFormat": "DATA_FORMAT_UNSPECIFIED",
+          "outputPath": "",
+          "region": "",
+          "runtimeVersion": "",
+          "signatureName": "",
+          "uri": "",
+          "versionName": ""
+        },
+        "predictionOutput": {
+          "errorCount": "",
+          "nodeHours": 0.0,
+          "outputPath": "",
+          "predictionCount": ""
+        },
+        "startTime": "",
+        "state": "STATE_UNSPECIFIED",
+        "trainingInput": {
+          "args": [
+            ""
+          ],
+          "enableWebAccess": false,
+          "encryptionConfig": {
+            "kmsKeyName": ""
+          },
+          "evaluatorConfig": {
+            "acceleratorConfig": {
+              "count": "",
+              "type": "ACCELERATOR_TYPE_UNSPECIFIED"
+            },
+            "containerArgs": [
+              ""
+            ],
+            "containerCommand": [
+              ""
+            ],
+            "diskConfig": {
+              "bootDiskSizeGb": 0,
+              "bootDiskType": ""
+            },
+            "imageUri": "",
+            "tpuTfVersion": ""
+          },
+          "evaluatorCount": "",
+          "evaluatorType": "",
+          "hyperparameters": {
+            "algorithm": "ALGORITHM_UNSPECIFIED",
+            "enableTrialEarlyStopping": false,
+            "goal": "GOAL_TYPE_UNSPECIFIED",
+            "hyperparameterMetricTag": "",
+            "maxFailedTrials": 0,
+            "maxParallelTrials": 0,
+            "maxTrials": 0,
+            "params": [
+              {
+                "categoricalValues": [
+                  {}
+                ],
+                "discreteValues": [
+                  {}
+                ],
+                "maxValue": 0.0,
+                "minValue": 0.0,
+                "parameterName": "",
+                "scaleType": "NONE",
+                "type": "PARAMETER_TYPE_UNSPECIFIED"
+              }
+            ],
+            "resumePreviousJobId": ""
+          },
+          "jobDir": "",
+          "masterConfig": {
+            "acceleratorConfig": {
+              "count": "",
+              "type": "ACCELERATOR_TYPE_UNSPECIFIED"
+            },
+            "containerArgs": [
+              ""
+            ],
+            "containerCommand": [
+              ""
+            ],
+            "diskConfig": {
+              "bootDiskSizeGb": 0,
+              "bootDiskType": ""
+            },
+            "imageUri": "",
+            "tpuTfVersion": ""
+          },
+          "masterType": "",
+          "network": "",
+          "packageUris": [
+            ""
+          ],
+          "parameterServerConfig": {
+            "acceleratorConfig": {
+              "count": "",
+              "type": "ACCELERATOR_TYPE_UNSPECIFIED"
+            },
+            "containerArgs": [
+              ""
+            ],
+            "containerCommand": [
+              ""
+            ],
+            "diskConfig": {
+              "bootDiskSizeGb": 0,
+              "bootDiskType": ""
+            },
+            "imageUri": "",
+            "tpuTfVersion": ""
+          },
+          "parameterServerCount": "",
+          "parameterServerType": "",
+          "pythonModule": "",
+          "pythonVersion": "",
+          "region": "",
+          "runtimeVersion": "",
+          "scaleTier": "BASIC",
+          "scheduling": {
+            "maxRunningTime": "",
+            "maxWaitTime": "",
+            "priority": 0
+          },
+          "serviceAccount": "",
+          "useChiefInTfConfig": false,
+          "workerConfig": {
+            "acceleratorConfig": {
+              "count": "",
+              "type": "ACCELERATOR_TYPE_UNSPECIFIED"
+            },
+            "containerArgs": [
+              ""
+            ],
+            "containerCommand": [
+              ""
+            ],
+            "diskConfig": {
+              "bootDiskSizeGb": 0,
+              "bootDiskType": ""
+            },
+            "imageUri": "",
+            "tpuTfVersion": ""
+          },
+          "workerCount": "",
+          "workerType": ""
+        },
+        "trainingOutput": {
+          "builtInAlgorithmOutput": {
+            "framework": "",
+            "modelPath": "",
+            "pythonVersion": "",
+            "runtimeVersion": ""
+          },
+          "completedTrialCount": "",
+          "consumedMLUnits": 0.0,
+          "hyperparameterMetricTag": "",
+          "isBuiltInAlgorithmJob": false,
+          "isHyperparameterTuningJob": false,
+          "trials": [
+            {
+              "allMetrics": [
+                {
+                  "objectiveValue": {},
+                  "trainingStep": {}
+                }
+              ],
+              "builtInAlgorithmOutput": {
+                "framework": "",
+                "modelPath": "",
+                "pythonVersion": "",
+                "runtimeVersion": ""
+              },
+              "endTime": "",
+              "finalMetric": {
+                "objectiveValue": 0.0,
+                "trainingStep": ""
+              },
+              "hyperparameters": {},
+              "isTrialStoppedEarly": false,
+              "startTime": "",
+              "state": "STATE_UNSPECIFIED",
+              "trialId": "",
+              "webAccessUris": {}
+            }
+          ],
+          "webAccessUris": {}
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/jobs",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/locations",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/models",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/models"
+    },
+    {
+      "body": {
+        "defaultVersion": {
+          "acceleratorConfig": {
+            "count": "",
+            "type": "ACCELERATOR_TYPE_UNSPECIFIED"
+          },
+          "autoScaling": {
+            "maxNodes": 0,
+            "metrics": [
+              {
+                "name": "METRIC_NAME_UNSPECIFIED",
+                "target": 0
+              }
+            ],
+            "minNodes": 0
+          },
+          "container": {
+            "args": [
+              ""
+            ],
+            "command": [
+              ""
+            ],
+            "env": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "image": "",
+            "ports": [
+              {
+                "containerPort": 0
+              }
+            ]
+          },
+          "createTime": "",
+          "deploymentUri": "",
+          "description": "",
+          "errorMessage": "",
+          "etag": "",
+          "explanationConfig": {
+            "integratedGradientsAttribution": {
+              "numIntegralSteps": 0
+            },
+            "sampledShapleyAttribution": {
+              "numPaths": 0
+            },
+            "xraiAttribution": {
+              "numIntegralSteps": 0
+            }
+          },
+          "framework": "FRAMEWORK_UNSPECIFIED",
+          "isDefault": false,
+          "labels": {},
+          "lastMigrationModelId": "",
+          "lastMigrationTime": "",
+          "lastUseTime": "",
+          "machineType": "",
+          "manualScaling": {
+            "nodes": 0
+          },
+          "name": "",
+          "packageUris": [
+            ""
+          ],
+          "predictionClass": "",
+          "pythonVersion": "",
+          "requestLoggingConfig": {
+            "bigqueryTableName": "",
+            "samplingPercentage": 0.0
+          },
+          "routes": {
+            "health": "",
+            "predict": ""
+          },
+          "runtimeVersion": "",
+          "serviceAccount": "",
+          "state": "UNKNOWN"
+        },
+        "description": "",
+        "etag": "",
+        "labels": {},
+        "name": "",
+        "onlinePredictionConsoleLogging": false,
+        "onlinePredictionLogging": false,
+        "regions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/models",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/models"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/studies",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/studies"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "inactiveReason": "",
+        "name": "",
+        "state": "STATE_UNSPECIFIED",
+        "studyConfig": {
+          "algorithm": "ALGORITHM_UNSPECIFIED",
+          "automatedStoppingConfig": {
+            "decayCurveStoppingConfig": {
+              "useElapsedTime": false
+            },
+            "medianAutomatedStoppingConfig": {
+              "useElapsedTime": false
+            }
+          },
+          "metrics": [
+            {
+              "goal": "GOAL_TYPE_UNSPECIFIED",
+              "metric": ""
+            }
+          ],
+          "parameters": [
+            {
+              "categoricalValueSpec": {
+                "values": [
+                  {}
+                ]
+              },
+              "childParameterSpecs": [
+                {}
+              ],
+              "discreteValueSpec": {
+                "values": [
+                  {}
+                ]
+              },
+              "doubleValueSpec": {
+                "maxValue": 0.0,
+                "minValue": 0.0
+              },
+              "integerValueSpec": {
+                "maxValue": "",
+                "minValue": ""
+              },
+              "parameter": "",
+              "parentCategoricalValues": {
+                "values": [
+                  {}
+                ]
+              },
+              "parentDiscreteValues": {
+                "values": [
+                  {}
+                ]
+              },
+              "parentIntValues": {
+                "values": [
+                  {}
+                ]
+              },
+              "scaleType": "SCALE_TYPE_UNSPECIFIED",
+              "type": "PARAMETER_TYPE_UNSPECIFIED"
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/studies",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/studies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/trials",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/trials"
+    },
+    {
+      "body": {
+        "clientId": "",
+        "endTime": "",
+        "finalMeasurement": {
+          "elapsedTime": "",
+          "metrics": [
+            {
+              "metric": "",
+              "value": 0.0
+            }
+          ],
+          "stepCount": ""
+        },
+        "infeasibleReason": "",
+        "measurements": [
+          {
+            "elapsedTime": "",
+            "metrics": [
+              {
+                "metric": "",
+                "value": 0.0
+              }
+            ],
+            "stepCount": ""
+          }
+        ],
+        "name": "",
+        "parameters": [
+          {
+            "floatValue": 0.0,
+            "intValue": "",
+            "parameter": "",
+            "stringValue": ""
+          }
+        ],
+        "startTime": "",
+        "state": "STATE_UNSPECIFIED",
+        "trialInfeasible": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/trials",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/trials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/trials:listOptimalTrials",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/trials:listOptimalTrials"
+    },
+    {
+      "body": {
+        "clientId": "",
+        "suggestionCount": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/trials:suggest",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/trials:suggest"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/versions",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/versions"
+    },
+    {
+      "body": {
+        "acceleratorConfig": {
+          "count": "",
+          "type": "ACCELERATOR_TYPE_UNSPECIFIED"
+        },
+        "autoScaling": {
+          "maxNodes": 0,
+          "metrics": [
+            {
+              "name": "METRIC_NAME_UNSPECIFIED",
+              "target": 0
+            }
+          ],
+          "minNodes": 0
+        },
+        "container": {
+          "args": [
+            ""
+          ],
+          "command": [
+            ""
+          ],
+          "env": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "image": "",
+          "ports": [
+            {
+              "containerPort": 0
+            }
+          ]
+        },
+        "createTime": "",
+        "deploymentUri": "",
+        "description": "",
+        "errorMessage": "",
+        "etag": "",
+        "explanationConfig": {
+          "integratedGradientsAttribution": {
+            "numIntegralSteps": 0
+          },
+          "sampledShapleyAttribution": {
+            "numPaths": 0
+          },
+          "xraiAttribution": {
+            "numIntegralSteps": 0
+          }
+        },
+        "framework": "FRAMEWORK_UNSPECIFIED",
+        "isDefault": false,
+        "labels": {},
+        "lastMigrationModelId": "",
+        "lastMigrationTime": "",
+        "lastUseTime": "",
+        "machineType": "",
+        "manualScaling": {
+          "nodes": 0
+        },
+        "name": "",
+        "packageUris": [
+          ""
+        ],
+        "predictionClass": "",
+        "pythonVersion": "",
+        "requestLoggingConfig": {
+          "bigqueryTableName": "",
+          "samplingPercentage": 0.0
+        },
+        "routes": {
+          "health": "",
+          "predict": ""
+        },
+        "runtimeVersion": "",
+        "serviceAccount": "",
+        "state": "UNKNOWN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/versions",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{PARENT}}/versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{resource}:getIamPolicy",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{RESOURCE}}:getIamPolicy"
+    },
+    {
+      "body": {
+        "policy": {
+          "auditConfigs": [
+            {
+              "auditLogConfigs": [
+                {
+                  "exemptedMembers": {},
+                  "logType": {}
+                }
+              ],
+              "service": ""
+            }
+          ],
+          "bindings": [
+            {
+              "condition": {
+                "description": "",
+                "expression": "",
+                "location": "",
+                "title": ""
+              },
+              "members": [
+                ""
+              ],
+              "role": ""
+            }
+          ],
+          "etag": "",
+          "version": 0
+        },
+        "updateMask": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{resource}:setIamPolicy",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{RESOURCE}}:setIamPolicy"
+    },
+    {
+      "body": {
+        "permissions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{AI_PLATFORM_TRAINING_PREDICTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{resource}:testIamPermissions",
+      "note": "Replace {{AI_PLATFORM_TRAINING__PREDICTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ml.googleapis.com//v1/{{RESOURCE}}:testIamPermissions"
+    }
+  ]
+}

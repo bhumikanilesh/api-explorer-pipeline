@@ -1,0 +1,182 @@
+{
+  "id": "lumminary.com",
+  "info": {
+    "base_url": "https://api.lumminary.com/v1",
+    "description": "Get reference SNP information, from dbSNP",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Lumminary API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "General-purpose authentication",
+      "url": "https://api.lumminary.com/v1/auth/jwt"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get gene by symbol",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/clients/{{CLIENT_ID}}/datasets/{{DATASET_ID}}/genes/{{GENE_SYMBOL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clients/{clientId}/datasets/{datasetId}/snps/",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/clients/{{CLIENT_ID}}/datasets/{{DATASET_ID}}/snps/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get a large group of SNPs",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/clients/{{CLIENT_ID}}/datasets/{{DATASET_ID}}/snps/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get SNP information",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/clients/{{CLIENT_ID}}/datasets/{{DATASET_ID}}/snps/{{SNP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get product details",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/products/{{PRODUCT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /products/{productId}/authorizations",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/products/{{PRODUCT_ID}}/authorizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /products/{productId}/authorizations/{authorizationId}",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/products/{{PRODUCT_ID}}/authorizations/{{AUTHORIZATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Signal that processing is complete, without uploading any result",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/products/{{PRODUCT_ID}}/authorizations/{{AUTHORIZATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Provide a result for the authorization",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/products/{{PRODUCT_ID}}/authorizations/{{AUTHORIZATION_ID}}/credentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Provide a file result to the authorization, e",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/products/{{PRODUCT_ID}}/authorizations/{{AUTHORIZATION_ID}}/file"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Catch-all Authorization state, for authorizations that passed all verifications and should reach the partner Product, but cannot be fulfilled for various reasons",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/products/{{PRODUCT_ID}}/authorizations/{{AUTHORIZATION_ID}}/unfulfillable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Generic gene information",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/reference/genes/databases/{{DATABASE_NAME}}/accessions/{{ACCESSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Reference genome builds",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key",
+      "url": "https://api.lumminary.com/v1/reference/genomes/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Reference genome metadata",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/reference/genomes/{{GENOME_BUILD_ACCESSION}}/chromosomes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Sequence for a region of the reference genome",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/reference/genomes/{{GENOME_BUILD_ACCESSION}}/chromosomes/{{CHROMOSOME_ACCESSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LUMMINARY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Reference SNP data",
+      "note": "Replace {{LUMMINARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lumminary.com/v1/reference/snps/{{SNP_ACCESSION}}"
+    }
+  ]
+}

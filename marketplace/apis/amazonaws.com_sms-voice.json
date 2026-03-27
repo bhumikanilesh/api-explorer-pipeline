@@ -1,0 +1,159 @@
+{
+  "id": "amazonaws.com_sms-voice",
+  "info": {
+    "base_url": "http://sms-voice.pinpoint.{region}.amazonaws.com",
+    "description": "Create a new voice message and send it to a recipient's phone number.",
+    "source": "apis.guru",
+    "tags": [
+      "communication",
+      "voice"
+    ],
+    "title": "Amazon Pinpoint SMS and Voice Service",
+    "version": "2018-09-05"
+  },
+  "requests": [
+    {
+      "body": {
+        "ConfigurationSetName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_SMS_AND_VOICE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/sms-voice/configuration-sets",
+      "note": "Replace {{AMAZON_PINPOINT_SMS_AND_VOICE_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://sms-voice.pinpoint.{{REGION}}.amazonaws.com/v1/sms-voice/configuration-sets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_SMS_AND_VOICE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/sms-voice/configuration-sets",
+      "note": "Replace {{AMAZON_PINPOINT_SMS_AND_VOICE_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://sms-voice.pinpoint.{{REGION}}.amazonaws.com/v1/sms-voice/configuration-sets"
+    },
+    {
+      "body": {
+        "EventDestination": {
+          "CloudWatchLogsDestination": {
+            "IamRoleArn": {},
+            "LogGroupArn": {}
+          },
+          "Enabled": {},
+          "KinesisFirehoseDestination": {
+            "DeliveryStreamArn": {},
+            "IamRoleArn": {}
+          },
+          "MatchingEventTypes": [
+            "INITIATED_CALL"
+          ],
+          "SnsDestination": {
+            "TopicArn": {}
+          }
+        },
+        "EventDestinationName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_SMS_AND_VOICE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/sms-voice/configuration-sets/{ConfigurationSetName}/event-destinations",
+      "note": "Replace {{AMAZON_PINPOINT_SMS_AND_VOICE_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://sms-voice.pinpoint.{{REGION}}.amazonaws.com/v1/sms-voice/configuration-sets/{{CONFIGURATION_SET_NAME}}/event-destinations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_SMS_AND_VOICE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/sms-voice/configuration-sets/{ConfigurationSetName}/event-destinations",
+      "note": "Replace {{AMAZON_PINPOINT_SMS_AND_VOICE_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://sms-voice.pinpoint.{{REGION}}.amazonaws.com/v1/sms-voice/configuration-sets/{{CONFIGURATION_SET_NAME}}/event-destinations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_SMS_AND_VOICE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/sms-voice/configuration-sets/{ConfigurationSetName}",
+      "note": "Replace {{AMAZON_PINPOINT_SMS_AND_VOICE_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://sms-voice.pinpoint.{{REGION}}.amazonaws.com/v1/sms-voice/configuration-sets/{{CONFIGURATION_SET_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_SMS_AND_VOICE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/sms-voice/configuration-sets/{ConfigurationSetName}/event-destinations/{EventDestinationName}",
+      "note": "Replace {{AMAZON_PINPOINT_SMS_AND_VOICE_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://sms-voice.pinpoint.{{REGION}}.amazonaws.com/v1/sms-voice/configuration-sets/{{CONFIGURATION_SET_NAME}}/event-destinations/{{EVENT_DESTINATION_NAME}}"
+    },
+    {
+      "body": {
+        "EventDestination": {
+          "CloudWatchLogsDestination": {
+            "IamRoleArn": {},
+            "LogGroupArn": {}
+          },
+          "Enabled": {},
+          "KinesisFirehoseDestination": {
+            "DeliveryStreamArn": {},
+            "IamRoleArn": {}
+          },
+          "MatchingEventTypes": [
+            "INITIATED_CALL"
+          ],
+          "SnsDestination": {
+            "TopicArn": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_SMS_AND_VOICE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/sms-voice/configuration-sets/{ConfigurationSetName}/event-destinations/{EventDestinationName}",
+      "note": "Replace {{AMAZON_PINPOINT_SMS_AND_VOICE_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://sms-voice.pinpoint.{{REGION}}.amazonaws.com/v1/sms-voice/configuration-sets/{{CONFIGURATION_SET_NAME}}/event-destinations/{{EVENT_DESTINATION_NAME}}"
+    },
+    {
+      "body": {
+        "CallerId": "",
+        "ConfigurationSetName": "",
+        "Content": {
+          "CallInstructionsMessage": {
+            "Text": {}
+          },
+          "PlainTextMessage": {
+            "LanguageCode": {},
+            "Text": {},
+            "VoiceId": {}
+          },
+          "SSMLMessage": {
+            "LanguageCode": {},
+            "Text": {},
+            "VoiceId": {}
+          }
+        },
+        "DestinationPhoneNumber": "",
+        "OriginationPhoneNumber": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_SMS_AND_VOICE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/sms-voice/voice/message",
+      "note": "Replace {{AMAZON_PINPOINT_SMS_AND_VOICE_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://sms-voice.pinpoint.{{REGION}}.amazonaws.com/v1/sms-voice/voice/message"
+    }
+  ]
+}

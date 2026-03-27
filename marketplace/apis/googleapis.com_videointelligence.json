@@ -1,0 +1,94 @@
+{
+  "id": "googleapis.com_videointelligence",
+  "info": {
+    "base_url": "https://videointelligence.googleapis.com/",
+    "description": "Performs asynchronous video annotation. Progress and results can be retrieved through the `google.longrunning.Operations` interface. `Operation.metadata` contains `AnnotateVideoProgress` (progress)....",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "video"
+    ],
+    "title": "Cloud Video Intelligence API",
+    "version": "v1p3beta1"
+  },
+  "requests": [
+    {
+      "body": {
+        "features": [
+          "FEATURE_UNSPECIFIED"
+        ],
+        "inputContent": "",
+        "inputUri": "",
+        "locationId": "",
+        "outputUri": "",
+        "videoContext": {
+          "explicitContentDetectionConfig": {
+            "model": ""
+          },
+          "faceDetectionConfig": {
+            "includeAttributes": false,
+            "includeBoundingBoxes": false,
+            "model": ""
+          },
+          "labelDetectionConfig": {
+            "frameConfidenceThreshold": 0.0,
+            "labelDetectionMode": "LABEL_DETECTION_MODE_UNSPECIFIED",
+            "model": "",
+            "stationaryCamera": false,
+            "videoConfidenceThreshold": 0.0
+          },
+          "objectTrackingConfig": {
+            "model": ""
+          },
+          "personDetectionConfig": {
+            "includeAttributes": false,
+            "includeBoundingBoxes": false,
+            "includePoseLandmarks": false
+          },
+          "segments": [
+            {
+              "endTimeOffset": "",
+              "startTimeOffset": ""
+            }
+          ],
+          "shotChangeDetectionConfig": {
+            "model": ""
+          },
+          "speechTranscriptionConfig": {
+            "audioTracks": [
+              0
+            ],
+            "diarizationSpeakerCount": 0,
+            "enableAutomaticPunctuation": false,
+            "enableSpeakerDiarization": false,
+            "enableWordConfidence": false,
+            "filterProfanity": false,
+            "languageCode": "",
+            "maxAlternatives": 0,
+            "speechContexts": [
+              {
+                "phrases": [
+                  {}
+                ]
+              }
+            ]
+          },
+          "textDetectionConfig": {
+            "languageHints": [
+              ""
+            ],
+            "model": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_VIDEO_INTELLIGENCE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1p3beta1/videos:annotate",
+      "note": "Replace {{CLOUD_VIDEO_INTELLIGENCE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://videointelligence.googleapis.com//v1p3beta1/videos:annotate"
+    }
+  ]
+}

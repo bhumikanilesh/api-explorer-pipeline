@@ -1,0 +1,39 @@
+{
+  "id": "azure.com_mixedreality-proxy",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Check Name Availability for local uniqueness",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Mixed Reality",
+    "version": "2019-12-02-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MIXED_REALITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.MixedReality/operations",
+      "note": "Replace {{MIXED_REALITY_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.MixedReality/operations"
+    },
+    {
+      "body": {
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MIXED_REALITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.MixedReality/locations/{location}/checkNameAvailability",
+      "note": "Replace {{MIXED_REALITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.MixedReality/locations/{{LOCATION}}/checkNameAvailability"
+    }
+  ]
+}

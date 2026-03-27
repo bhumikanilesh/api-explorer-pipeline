@@ -1,0 +1,539 @@
+{
+  "id": "amazonaws.com_xray",
+  "info": {
+    "base_url": "http://xray.{region}.amazonaws.com",
+    "description": "Modifies a sampling rule's configuration.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS X-Ray",
+    "version": "2016-04-12"
+  },
+  "requests": [
+    {
+      "body": {
+        "NextToken": "",
+        "TraceIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /Traces",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/Traces"
+    },
+    {
+      "body": {
+        "FilterExpression": "",
+        "GroupName": "",
+        "InsightsConfiguration": {
+          "InsightsEnabled": {},
+          "NotificationsEnabled": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateGroup",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/CreateGroup"
+    },
+    {
+      "body": {
+        "SamplingRule": {
+          "Attributes": {},
+          "FixedRate": {},
+          "HTTPMethod": {},
+          "Host": {},
+          "Priority": {},
+          "ReservoirSize": {},
+          "ResourceARN": {},
+          "RuleARN": {},
+          "RuleName": {},
+          "ServiceName": {},
+          "ServiceType": {},
+          "URLPath": {},
+          "Version": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateSamplingRule",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/CreateSamplingRule"
+    },
+    {
+      "body": {
+        "GroupARN": "",
+        "GroupName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteGroup",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/DeleteGroup"
+    },
+    {
+      "body": {
+        "PolicyName": "",
+        "PolicyRevisionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteResourcePolicy",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/DeleteResourcePolicy"
+    },
+    {
+      "body": {
+        "RuleARN": "",
+        "RuleName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteSamplingRule",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/DeleteSamplingRule"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /EncryptionConfig",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/EncryptionConfig"
+    },
+    {
+      "body": {
+        "GroupARN": "",
+        "GroupName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetGroup",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/GetGroup"
+    },
+    {
+      "body": {
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /Groups",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/Groups"
+    },
+    {
+      "body": {
+        "InsightId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /Insight",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/Insight"
+    },
+    {
+      "body": {
+        "InsightId": "",
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /InsightEvents",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/InsightEvents"
+    },
+    {
+      "body": {
+        "EndTime": "",
+        "InsightId": "",
+        "NextToken": "",
+        "StartTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /InsightImpactGraph",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/InsightImpactGraph"
+    },
+    {
+      "body": {
+        "EndTime": "",
+        "GroupARN": "",
+        "GroupName": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "StartTime": "",
+        "States": [
+          "ACTIVE"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /InsightSummaries",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/InsightSummaries"
+    },
+    {
+      "body": {
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetSamplingRules",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/GetSamplingRules"
+    },
+    {
+      "body": {
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /SamplingStatisticSummaries",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/SamplingStatisticSummaries"
+    },
+    {
+      "body": {
+        "SamplingStatisticsDocuments": [
+          {
+            "BorrowCount": {},
+            "ClientID": {},
+            "RequestCount": {},
+            "RuleName": {},
+            "SampledCount": {},
+            "Timestamp": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /SamplingTargets",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/SamplingTargets"
+    },
+    {
+      "body": {
+        "EndTime": "",
+        "GroupARN": "",
+        "GroupName": "",
+        "NextToken": "",
+        "StartTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ServiceGraph",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/ServiceGraph"
+    },
+    {
+      "body": {
+        "EndTime": "",
+        "EntitySelectorExpression": "",
+        "ForecastStatistics": false,
+        "GroupARN": "",
+        "GroupName": "",
+        "NextToken": "",
+        "Period": 0,
+        "StartTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /TimeSeriesServiceStatistics",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/TimeSeriesServiceStatistics"
+    },
+    {
+      "body": {
+        "NextToken": "",
+        "TraceIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /TraceGraph",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/TraceGraph"
+    },
+    {
+      "body": {
+        "EndTime": "",
+        "FilterExpression": "",
+        "NextToken": "",
+        "Sampling": false,
+        "SamplingStrategy": {
+          "Name": {},
+          "Value": {}
+        },
+        "StartTime": "",
+        "TimeRangeType": "TraceId"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /TraceSummaries",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/TraceSummaries"
+    },
+    {
+      "body": {
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListResourcePolicies",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/ListResourcePolicies"
+    },
+    {
+      "body": {
+        "NextToken": "",
+        "ResourceARN": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListTagsForResource",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/ListTagsForResource"
+    },
+    {
+      "body": {
+        "KeyId": "",
+        "Type": "NONE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /PutEncryptionConfig",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/PutEncryptionConfig"
+    },
+    {
+      "body": {
+        "BypassPolicyLockoutCheck": false,
+        "PolicyDocument": "",
+        "PolicyName": "",
+        "PolicyRevisionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /PutResourcePolicy",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/PutResourcePolicy"
+    },
+    {
+      "body": {
+        "EC2InstanceId": "",
+        "Hostname": "",
+        "ResourceARN": "",
+        "TelemetryRecords": [
+          {
+            "BackendConnectionErrors": {
+              "ConnectionRefusedCount": {},
+              "HTTPCode4XXCount": {},
+              "HTTPCode5XXCount": {},
+              "OtherCount": {},
+              "TimeoutCount": {},
+              "UnknownHostCount": {}
+            },
+            "SegmentsReceivedCount": {},
+            "SegmentsRejectedCount": {},
+            "SegmentsSentCount": {},
+            "SegmentsSpilloverCount": {},
+            "Timestamp": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /TelemetryRecords",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/TelemetryRecords"
+    },
+    {
+      "body": {
+        "TraceSegmentDocuments": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /TraceSegments",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/TraceSegments"
+    },
+    {
+      "body": {
+        "ResourceARN": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /TagResource",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/TagResource"
+    },
+    {
+      "body": {
+        "ResourceARN": "",
+        "TagKeys": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UntagResource",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/UntagResource"
+    },
+    {
+      "body": {
+        "FilterExpression": "",
+        "GroupARN": "",
+        "GroupName": "",
+        "InsightsConfiguration": {
+          "InsightsEnabled": {},
+          "NotificationsEnabled": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateGroup",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/UpdateGroup"
+    },
+    {
+      "body": {
+        "SamplingRuleUpdate": {
+          "Attributes": {},
+          "FixedRate": {},
+          "HTTPMethod": {},
+          "Host": {},
+          "Priority": {},
+          "ReservoirSize": {},
+          "ResourceARN": {},
+          "RuleARN": {},
+          "RuleName": {},
+          "ServiceName": {},
+          "ServiceType": {},
+          "URLPath": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_XRAY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateSamplingRule",
+      "note": "Replace {{AWS_XRAY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://xray.{{REGION}}.amazonaws.com/UpdateSamplingRule"
+    }
+  ]
+}

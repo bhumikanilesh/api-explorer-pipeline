@@ -1,0 +1,155 @@
+{
+  "id": "amazonaws.com_kinesis-video-archived-media",
+  "info": {
+    "base_url": "http://kinesisvideo.{region}.amazonaws.com",
+    "description": "Returns a list of Fragment objects from the specified stream and timestamp range within the archived data. Listing fragments is eventually consistent. This means that even if the producer receives an...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "video"
+    ],
+    "title": "Amazon Kinesis Video Streams Archived Media",
+    "version": "2017-09-30"
+  },
+  "requests": [
+    {
+      "body": {
+        "ClipFragmentSelector": {
+          "FragmentSelectorType": {},
+          "TimestampRange": {
+            "EndTimestamp": {},
+            "StartTimestamp": {}
+          }
+        },
+        "StreamARN": "",
+        "StreamName": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /getClip",
+      "note": "Replace {{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kinesisvideo.{{REGION}}.amazonaws.com/getClip"
+    },
+    {
+      "body": {
+        "DASHFragmentSelector": {
+          "FragmentSelectorType": {},
+          "TimestampRange": {
+            "EndTimestamp": {},
+            "StartTimestamp": {}
+          }
+        },
+        "DisplayFragmentNumber": "ALWAYS",
+        "DisplayFragmentTimestamp": "ALWAYS",
+        "Expires": 0,
+        "MaxManifestFragmentResults": 0,
+        "PlaybackMode": "LIVE",
+        "StreamARN": "",
+        "StreamName": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /getDASHStreamingSessionURL",
+      "note": "Replace {{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kinesisvideo.{{REGION}}.amazonaws.com/getDASHStreamingSessionURL"
+    },
+    {
+      "body": {
+        "ContainerFormat": "FRAGMENTED_MP4",
+        "DiscontinuityMode": "ALWAYS",
+        "DisplayFragmentTimestamp": "ALWAYS",
+        "Expires": 0,
+        "HLSFragmentSelector": {
+          "FragmentSelectorType": {},
+          "TimestampRange": {
+            "EndTimestamp": {},
+            "StartTimestamp": {}
+          }
+        },
+        "MaxMediaPlaylistFragmentResults": 0,
+        "PlaybackMode": "LIVE",
+        "StreamARN": "",
+        "StreamName": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /getHLSStreamingSessionURL",
+      "note": "Replace {{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kinesisvideo.{{REGION}}.amazonaws.com/getHLSStreamingSessionURL"
+    },
+    {
+      "body": {
+        "EndTimestamp": "",
+        "Format": "JPEG",
+        "FormatConfig": {},
+        "HeightPixels": 0,
+        "ImageSelectorType": "PRODUCER_TIMESTAMP",
+        "MaxResults": 0,
+        "NextToken": "",
+        "SamplingInterval": 0,
+        "StartTimestamp": "",
+        "StreamARN": "",
+        "StreamName": "",
+        "WidthPixels": 0
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /getImages",
+      "note": "Replace {{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kinesisvideo.{{REGION}}.amazonaws.com/getImages"
+    },
+    {
+      "body": {
+        "Fragments": [
+          ""
+        ],
+        "StreamARN": "",
+        "StreamName": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /getMediaForFragmentList",
+      "note": "Replace {{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kinesisvideo.{{REGION}}.amazonaws.com/getMediaForFragmentList"
+    },
+    {
+      "body": {
+        "FragmentSelector": {
+          "FragmentSelectorType": {},
+          "TimestampRange": {
+            "EndTimestamp": {},
+            "StartTimestamp": {}
+          }
+        },
+        "MaxResults": 0,
+        "NextToken": "",
+        "StreamARN": "",
+        "StreamName": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /listFragments",
+      "note": "Replace {{AMAZON_KINESIS_VIDEO_STREAMS_ARCHIVED_MEDIA_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kinesisvideo.{{REGION}}.amazonaws.com/listFragments"
+    }
+  ]
+}

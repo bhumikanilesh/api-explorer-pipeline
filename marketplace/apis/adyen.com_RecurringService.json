@@ -1,0 +1,151 @@
+{
+  "id": "adyen.com_RecurringService",
+  "info": {
+    "base_url": "https://pal-test.adyen.com/pal/servlet/Recurring/v68",
+    "description": "When making the API call, you can submit either the credit card information, or the recurring detail reference and the shopper reference:\n* If the card information is provided, all the sub-fields for...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Adyen Recurring API",
+    "version": "68"
+  },
+  "requests": [
+    {
+      "body": {
+        "merchantAccount": "",
+        "permits": [
+          {
+            "partnerId": "",
+            "profileReference": "",
+            "restriction": {
+              "maxAmount": {
+                "currency": "",
+                "value": 0
+              },
+              "singleTransactionLimit": {
+                "currency": "",
+                "value": 0
+              },
+              "singleUse": false
+            },
+            "resultKey": "",
+            "validTillDate": ""
+          }
+        ],
+        "recurringDetailReference": "",
+        "shopperReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_RECURRING_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create new permits linked to a recurring contract.",
+      "note": "Replace {{ADYEN_RECURRING_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Recurring/v68/createPermit"
+    },
+    {
+      "body": {
+        "contract": "",
+        "merchantAccount": "",
+        "recurringDetailReference": "",
+        "shopperReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_RECURRING_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Disable stored payment details",
+      "note": "Replace {{ADYEN_RECURRING_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Recurring/v68/disable"
+    },
+    {
+      "body": {
+        "merchantAccount": "",
+        "token": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_RECURRING_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Disable an existing permit.",
+      "note": "Replace {{ADYEN_RECURRING_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Recurring/v68/disablePermit"
+    },
+    {
+      "body": {
+        "merchantAccount": "",
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "shopperReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_RECURRING_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get stored payment details",
+      "note": "Replace {{ADYEN_RECURRING_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Recurring/v68/listRecurringDetails"
+    },
+    {
+      "body": {
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "billingDate": "",
+        "billingSequenceNumber": "",
+        "displayedReference": "",
+        "merchantAccount": "",
+        "recurringDetailReference": "",
+        "reference": "",
+        "shopperReference": "",
+        "storedPaymentMethodId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_RECURRING_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Ask issuer to notify the shopper",
+      "note": "Replace {{ADYEN_RECURRING_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Recurring/v68/notifyShopper"
+    },
+    {
+      "body": {
+        "additionalData": {},
+        "card": {
+          "cvc": "",
+          "expiryMonth": "",
+          "expiryYear": "",
+          "holderName": "",
+          "issueNumber": "",
+          "number": "",
+          "startMonth": "",
+          "startYear": ""
+        },
+        "merchantAccount": "",
+        "reference": "",
+        "selectedRecurringDetailReference": "",
+        "shopperReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_RECURRING_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Schedule running the Account Updater",
+      "note": "Replace {{ADYEN_RECURRING_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Recurring/v68/scheduleAccountUpdater"
+    }
+  ]
+}

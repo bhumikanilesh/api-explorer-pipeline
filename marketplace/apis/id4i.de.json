@@ -1,0 +1,641 @@
+{
+  "id": "id4i.de",
+  "info": {
+    "base_url": "//backend.id4i.de",
+    "description": "Adds or replaces aliases for single ID4ns (alias type item and mapp) or groups of ID4ns (alias types gtin, ean and article)",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "ID4i API",
+    "version": "1.0.2"
+  },
+  "requests": [
+    {
+      "body": {
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request password reset",
+      "url": "//backend.id4i.de/account/password"
+    },
+    {
+      "body": {
+        "password": "",
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Verify password reset",
+      "url": "//backend.id4i.de/account/password"
+    },
+    {
+      "body": {
+        "email": "",
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register user",
+      "url": "//backend.id4i.de/account/registration"
+    },
+    {
+      "body": {
+        "password": "",
+        "username": "",
+        "verificationToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Complete registration",
+      "url": "//backend.id4i.de/account/registration"
+    },
+    {
+      "body": {
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Verify registration",
+      "url": "//backend.id4i.de/account/verification"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find API key by organization",
+      "note": "Replace {{ID4I_API_KEY}} with your API key",
+      "url": "//backend.id4i.de/api/v1/apikeys"
+    },
+    {
+      "body": {
+        "label": "",
+        "organizationId": "de.acme",
+        "secret": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create API key",
+      "note": "Replace {{ID4I_API_KEY}} with your API key",
+      "url": "//backend.id4i.de/api/v1/apikeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all privileges",
+      "note": "Replace {{ID4I_API_KEY}} with your API key",
+      "url": "//backend.id4i.de/api/v1/apikeys/privileges"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete API key",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show API key",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "newLabel": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update API keys",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}"
+    },
+    {
+      "body": {
+        "privilege": ""
+      },
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove privilege",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}/privileges"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List privileges",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}/privileges"
+    },
+    {
+      "body": {
+        "privilege": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add privilege",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}/privileges"
+    },
+    {
+      "body": {
+        "id4ns": [
+          ""
+        ]
+      },
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove id4ns of a privilege",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}/privileges/{{PRIVILEGE}}/id4ns"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "ID4ns of a privilege",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}/privileges/{{PRIVILEGE}}/id4ns"
+    },
+    {
+      "body": {
+        "id4ns": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add ID4ns of a privilege",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/apikeys/{{KEY}}/privileges/{{PRIVILEGE}}/id4ns"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get billing amount of services for a given organization",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/billing/{{ORGANIZATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get billing positions for a given organization",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/billing/{{ORGANIZATION_ID}}/positions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List change log entries of an organization",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/changelog/organization/{{ORGANIZATION_ID}}/"
+    },
+    {
+      "body": {
+        "label": "",
+        "length": 0,
+        "organizationId": "de.acme",
+        "type": "ROUTING_COLLECTION"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key",
+      "url": "//backend.id4i.de/api/v1/collections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/collections/{{ID4N}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/collections/{{ID4N}}"
+    },
+    {
+      "body": {
+        "createdTimestamp": 0,
+        "holderOrganizationId": "",
+        "id4n": "",
+        "label": "",
+        "ownerOrganizationId": "",
+        "physicalState": "UNATTACHED",
+        "type": "ROUTING_COLLECTION"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/collections/{{ID4N}}"
+    },
+    {
+      "body": {
+        "id4ns": [
+          ""
+        ]
+      },
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove elements from collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/collections/{{ID4N}}/elements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List contents of the collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/collections/{{ID4N}}/elements"
+    },
+    {
+      "body": {
+        "id4ns": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add elements to collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/collections/{{ID4N}}/elements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List countries",
+      "note": "Replace {{ID4I_API_KEY}} with your API key",
+      "url": "//backend.id4i.de/api/v1/countries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List documents",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/documents/{{ID4N}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List organization specific documents",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/documents/{{ID4N}}/{{ORGANIZATION_ID}}"
+    },
+    {
+      "body": {
+        "content": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create an document for an id4n",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/documents/{{ID4N}}/{{ORGANIZATION_ID}}"
+    },
+    {
+      "body": {
+        "content": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Put an document for an id4n",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/documents/{{ID4N}}/{{ORGANIZATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a document",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/documents/{{ID4N}}/{{ORGANIZATION_ID}}/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read document contents",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/documents/{{ID4N}}/{{ORGANIZATION_ID}}/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a document (meta-data only, no content)",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/documents/{{ID4N}}/{{ORGANIZATION_ID}}/{{FILE_NAME}}/metadata"
+    },
+    {
+      "body": {
+        "filename": "publicInfo.pdf",
+        "mimeType": "text/plain",
+        "visibility": {
+          "public": true,
+          "sharedWithOrganizationIds": [
+            "de.acme",
+            "com.porsche",
+            "de.bluerain"
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a document",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/documents/{{ID4N}}/{{ORGANIZATION_ID}}/{{FILE_NAME}}/metadata"
+    },
+    {
+      "body": {
+        "count": 1,
+        "length": 40,
+        "organizationId": "de.acme"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create GUID(s)",
+      "note": "Replace {{ID4I_API_KEY}} with your API key",
+      "url": "//backend.id4i.de/api/v1/guids"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve GUIDs not in any collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key",
+      "url": "//backend.id4i.de/api/v1/guids/withoutCollection"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve GUID information",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/guids/{{ID4N}}"
+    },
+    {
+      "body": {
+        "createdTimestamp": 1517232722,
+        "holderOrganizationId": "",
+        "id4n": "3THvgrWxqgTFC4",
+        "ownerOrganizationId": "",
+        "physicalState": "UNATTACHED",
+        "properties": "de.example"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Change GUID information.",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/guids/{{ID4N}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List history",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/history/{{ID4N}}"
+    },
+    {
+      "body": {
+        "additionalProperties": {},
+        "organizationId": "org.acme",
+        "ownerOrganizationId": "de.bluerain",
+        "sequenceId": 9784,
+        "timestamp": 1517232722,
+        "type": "DISPATCHED",
+        "visibility": {
+          "public": true,
+          "sharedOrganizationIds": [
+            "de.acme",
+            "com.porsche",
+            "de.bluerain"
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add history item",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/history/{{ID4N}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "DEPRECATED - List history",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/history/{{ID4N}}/{{ORGANIZATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get history item",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/history/{{ID4N}}/{{ORGANIZATION_ID}}/{{SEQUENCE_ID}}"
+    },
+    {
+      "body": {
+        "organizationId": "de.acme",
+        "visibility": {
+          "public": true,
+          "sharedOrganizationIds": [
+            "de.acme",
+            "com.porsche",
+            "de.bluerain"
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update history item",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/history/{{ID4N}}/{{ORGANIZATION_ID}}/{{SEQUENCE_ID}}"
+    },
+    {
+      "body": {
+        "public": true,
+        "sharedOrganizationIds": [
+          "de.acme",
+          "com.porsche",
+          "de.bluerain"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Set history item visibility",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/history/{{ID4N}}/{{ORGANIZATION_ID}}/{{SEQUENCE_ID}}/visibility"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve ID4n information",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/id4ns/{{ID4N}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all aliases for the given GUID or Collection.",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/id4ns/{{ID4N}}/alias"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove aliases from GUID or Collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/id4ns/{{ID4N}}/alias/{{ALIAS_TYPE}}"
+    },
+    {
+      "body": {
+        "alias": "alias"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ID4I_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add alias for GUID or Collection",
+      "note": "Replace {{ID4I_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//backend.id4i.de/api/v1/id4ns/{{ID4N}}/alias/{{ALIAS_TYPE}}"
+    }
+  ]
+}

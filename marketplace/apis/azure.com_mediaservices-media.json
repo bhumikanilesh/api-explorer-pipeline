@@ -1,0 +1,147 @@
+{
+  "id": "azure.com_mediaservices-media",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Synchronizes storage account keys for a storage account associated with the Media Service account.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "MediaServicesManagementClient",
+    "version": "2015-10-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Media/operations",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Media/operations"
+    },
+    {
+      "body": {
+        "name": "contosomedia",
+        "type": "mediaservices"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.Media/CheckNameAvailability",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Media/CheckNameAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Media/mediaservices",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Media/mediaservices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Media/mediaservices/{mediaServiceName}",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Media/mediaservices/{{MEDIA_SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Media/mediaservices/{mediaServiceName}",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Media/mediaservices/{{MEDIA_SERVICE_NAME}}"
+    },
+    {
+      "body": {
+        "location": "West US",
+        "properties": {
+          "storageAccounts": [
+            {
+              "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/contosoresources/providers/Microsoft.Storage/storageAccounts/contosomedia",
+              "isPrimary": true
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Media/mediaservices/{mediaServiceName}",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Media/mediaservices/{{MEDIA_SERVICE_NAME}}"
+    },
+    {
+      "body": {
+        "location": "West US",
+        "properties": {
+          "storageAccounts": [
+            {
+              "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/contosoresources/providers/Microsoft.Storage/storageAccounts/contosomedia",
+              "isPrimary": true
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Media/mediaservices/{mediaServiceName}",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Media/mediaservices/{{MEDIA_SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Media/mediaservices/{mediaServiceName}/listKeys",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Media/mediaservices/{{MEDIA_SERVICE_NAME}}/listKeys"
+    },
+    {
+      "body": {
+        "keyType": "Primary"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Media/mediaservices/{mediaServiceName}/regenerateKey",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Media/mediaservices/{{MEDIA_SERVICE_NAME}}/regenerateKey"
+    },
+    {
+      "body": {
+        "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/contosoresources/providers/Microsoft.Storage/storageAccounts/contosomedia"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Media/mediaservices/{mediaServiceName}/syncStorageKeys",
+      "note": "Replace {{MEDIASERVICESMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Media/mediaservices/{{MEDIA_SERVICE_NAME}}/syncStorageKeys"
+    }
+  ]
+}

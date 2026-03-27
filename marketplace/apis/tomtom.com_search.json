@@ -1,0 +1,310 @@
+{
+  "id": "tomtom.com_search",
+  "info": {
+    "base_url": "https://api.tomtom.com",
+    "description": "Search provides Embeddings & Search capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "Search",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Additional Data",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/additionalData.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Low Bandwith Category Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/cS/{{CATEGORY}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Category Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/categorySearch/{{QUERY}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Geocode",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/geocode/{{QUERY}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Geometry Filter",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/geometryFilter.{{EXT}}"
+    },
+    {
+      "body": {
+        "geometryList": [
+          {
+            "position": "40.80558,-73.96548",
+            "radius": 100,
+            "type": "CIRCLE"
+          },
+          {
+            "type": "POLYGON",
+            "vertices": [
+              "37.7524152343544,-122.43576049804686",
+              "37.70660472542312,-122.43301391601562",
+              "37.712059855877314,-122.36434936523438",
+              "37.75350561243041,-122.37396240234374"
+            ]
+          }
+        ],
+        "poiList": [
+          {
+            "address": {
+              "freeformAddress": "2880 Broadway, New York, NY 10025"
+            },
+            "poi": {
+              "name": "S Restaurant Tom's"
+            },
+            "position": {
+              "lat": 40.80558,
+              "lon": -73.96548
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Geometry Filter",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/geometryFilter.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Geometry Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/geometrySearch/{{QUERY}}.{{EXT}}"
+    },
+    {
+      "body": {
+        "geometryList": [
+          {
+            "type": "POLYGON",
+            "vertices": [
+              "37.7524152343544,-122.43576049804686",
+              "37.70660472542312,-122.43301391601562",
+              "37.712059855877314,-122.36434936523438",
+              "37.75350561243041,-122.37396240234374"
+            ]
+          },
+          {
+            "position": "37.71205,-121.36434",
+            "radius": 6000,
+            "type": "CIRCLE"
+          },
+          {
+            "position": "37.31205,-121.36434",
+            "radius": 1000,
+            "type": "CIRCLE"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Geometry Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/geometrySearch/{{QUERY}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Nearby Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/nearbySearch/.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Points of Interest Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/poiSearch/{{QUERY}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Cross Street lookup",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/reverseGeocode/crossStreet/{{POSITION}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Reverse Geocode",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/reverseGeocode/{{POSITION}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Routed Filter",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/routedFilter/{{POSITION}}/{{HEADING}}.{{EXT}}"
+    },
+    {
+      "body": {
+        "poiList": [
+          {
+            "address": {
+              "freeformAddress": "9500 Gilman Dr, San Diego, CA 92037"
+            },
+            "poi": {
+              "name": "University of California San Diego"
+            },
+            "position": {
+              "lat": 32.87349,
+              "lon": -117.2378
+            }
+          },
+          {
+            "address": {
+              "freeformAddress": "7220 Trade St, San Diego, CA 92121"
+            },
+            "poi": {
+              "name": "Cleaire Advanced Emission Controls"
+            },
+            "position": {
+              "lat": 37.83274,
+              "lon": -122.27631
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Routed Filter",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/routedFilter/{{POSITION}}/{{HEADING}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Routed Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/routedSearch/{{QUERY}}/{{POSITION}}/{{HEADING}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Low bandwith Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/s/{{QUERY}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fuzzy Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/search/{{QUERY}}.{{EXT}}"
+    },
+    {
+      "body": {
+        "route": {
+          "points": [
+            {
+              "lat": 37.7524152343544,
+              "lon": -122.43576049804686
+            },
+            {
+              "lat": 37.70660472542312,
+              "lon": -122.43301391601562
+            },
+            {
+              "lat": 37.712059855877314,
+              "lon": -122.36434936523438
+            },
+            {
+              "lat": 37.75350561243041,
+              "lon": -122.37396240234374
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Along Route Search",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/searchAlongRoute/{{QUERY}}.{{EXT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SEARCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Structured Geocode",
+      "note": "Replace {{SEARCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.tomtom.com/search/{{VERSION_NUMBER}}/structuredGeocode.{{EXT}}"
+    }
+  ]
+}

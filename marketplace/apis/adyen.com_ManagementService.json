@@ -1,0 +1,924 @@
+{
+  "id": "adyen.com_ManagementService",
+  "info": {
+    "base_url": "https://management-test.adyen.com/v1",
+    "description": "Returns the merchant account specified in the path. Your API credential must have access to the merchant account.\n\nTo make this request, your API credential must have the following...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Management API",
+    "version": "1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of company accounts",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://management-test.adyen.com/v1/companies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a company account",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of Android apps",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/androidApps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of Android certificates",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/androidCertificates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of API credentials",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials"
+    },
+    {
+      "body": {
+        "allowedOrigins": [
+          ""
+        ],
+        "associatedMerchantAccounts": [
+          ""
+        ],
+        "description": "",
+        "roles": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an API credential.",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get an API credential",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials/{{API_CREDENTIAL_ID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "allowedOrigins": [
+          ""
+        ],
+        "associatedMerchantAccounts": [
+          ""
+        ],
+        "description": "",
+        "roles": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an API credential.",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials/{{API_CREDENTIAL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of allowed origins",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials/{{API_CREDENTIAL_ID}}/allowedOrigins"
+    },
+    {
+      "body": {
+        "_links": {
+          "self": {
+            "href": ""
+          }
+        },
+        "domain": "",
+        "id": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an allowed origin",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials/{{API_CREDENTIAL_ID}}/allowedOrigins"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an allowed origin",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials/{{API_CREDENTIAL_ID}}/allowedOrigins/{{ORIGIN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get an allowed origin",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials/{{API_CREDENTIAL_ID}}/allowedOrigins/{{ORIGIN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Generate new API key",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials/{{API_CREDENTIAL_ID}}/generateApiKey"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Generate new client key",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/apiCredentials/{{API_CREDENTIAL_ID}}/generateClientKey"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of billing entities",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/billingEntities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of merchant accounts",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/merchants"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of shipping locations",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/shippingLocations"
+    },
+    {
+      "body": {
+        "address": {
+          "city": "",
+          "companyName": "",
+          "country": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "streetAddress": "",
+          "streetAddress2": ""
+        },
+        "contact": {
+          "email": "",
+          "firstName": "",
+          "infix": "",
+          "lastName": "",
+          "phoneNumber": ""
+        },
+        "id": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a shipping location",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/shippingLocations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of terminal actions",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalActions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get terminal action",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalActions/{{ACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the terminal logo",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalLogos"
+    },
+    {
+      "body": {
+        "data": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update the terminal logo",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalLogos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of terminal models",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalModels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of orders",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalOrders"
+    },
+    {
+      "body": {
+        "billingEntityId": "",
+        "customerOrderReference": "",
+        "items": [
+          {
+            "id": "",
+            "installments": 0,
+            "name": "",
+            "quantity": 0
+          }
+        ],
+        "shippingLocationId": "",
+        "taxId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an order",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalOrders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get an order",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalOrders/{{ORDER_ID}}"
+    },
+    {
+      "body": {
+        "billingEntityId": "",
+        "customerOrderReference": "",
+        "items": [
+          {
+            "id": "",
+            "installments": 0,
+            "name": "",
+            "quantity": 0
+          }
+        ],
+        "shippingLocationId": "",
+        "taxId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an order",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalOrders/{{ORDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Cancel an order",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalOrders/{{ORDER_ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of terminal products",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalProducts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get terminal settings",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalSettings"
+    },
+    {
+      "body": {
+        "cardholderReceipt": {
+          "headerForAuthorizedReceipt": ""
+        },
+        "connectivity": {
+          "simcardStatus": "ACTIVATED"
+        },
+        "gratuities": [
+          {
+            "allowCustomAmount": false,
+            "currency": "",
+            "predefinedTipEntries": [
+              ""
+            ],
+            "usePredefinedTipEntries": false
+          }
+        ],
+        "hardware": {
+          "displayMaximumBackLight": 0
+        },
+        "nexo": {
+          "displayUrls": {
+            "localUrls": [
+              {
+                "encrypted": false,
+                "password": "",
+                "url": "",
+                "username": ""
+              }
+            ],
+            "publicUrls": [
+              {
+                "encrypted": false,
+                "password": "",
+                "url": "",
+                "username": ""
+              }
+            ]
+          },
+          "encryptionKey": {
+            "identifier": "",
+            "passphrase": "",
+            "version": 0
+          },
+          "eventUrls": {
+            "eventLocalUrls": [
+              {
+                "encrypted": false,
+                "password": "",
+                "url": "",
+                "username": ""
+              }
+            ],
+            "eventPublicUrls": [
+              {
+                "encrypted": false,
+                "password": "",
+                "url": "",
+                "username": ""
+              }
+            ]
+          },
+          "nexoEventUrls": [
+            ""
+          ]
+        },
+        "offlineProcessing": {
+          "chipFloorLimit": 0,
+          "offlineSwipeLimits": [
+            {
+              "amount": 0,
+              "currencyCode": ""
+            }
+          ]
+        },
+        "opi": {
+          "enablePayAtTable": false,
+          "payAtTableStoreNumber": "",
+          "payAtTableURL": ""
+        },
+        "passcodes": {
+          "adminMenuPin": "",
+          "refundPin": "",
+          "screenLockPin": "",
+          "txMenuPin": ""
+        },
+        "payAtTable": {
+          "authenticationMethod": "MAGSWIPE",
+          "enablePayAtTable": false
+        },
+        "payment": {
+          "hideMinorUnitsInCurrencies": [
+            ""
+          ]
+        },
+        "receiptOptions": {
+          "logo": "",
+          "qrCodeData": ""
+        },
+        "receiptPrinting": {
+          "merchantApproved": false,
+          "merchantCancelled": false,
+          "merchantCaptureApproved": false,
+          "merchantCaptureRefused": false,
+          "merchantRefundApproved": false,
+          "merchantRefundRefused": false,
+          "merchantRefused": false,
+          "merchantVoid": false,
+          "shopperApproved": false,
+          "shopperCancelled": false,
+          "shopperCaptureApproved": false,
+          "shopperCaptureRefused": false,
+          "shopperRefundApproved": false,
+          "shopperRefundRefused": false,
+          "shopperRefused": false,
+          "shopperVoid": false
+        },
+        "signature": {
+          "askSignatureOnScreen": false,
+          "deviceName": "",
+          "deviceSlogan": "",
+          "skipSignature": false
+        },
+        "standalone": {
+          "currencyCode": "",
+          "enableStandalone": false
+        },
+        "surcharge": {
+          "askConfirmation": false,
+          "configurations": [
+            {
+              "brand": "",
+              "currencies": [
+                {
+                  "amount": {},
+                  "currencyCode": {},
+                  "percentage": {}
+                }
+              ],
+              "sources": [
+                ""
+              ]
+            }
+          ]
+        },
+        "timeouts": {
+          "fromActiveToSleep": 0
+        },
+        "wifiProfiles": {
+          "profiles": [
+            {
+              "authType": "",
+              "autoWifi": false,
+              "bssType": "",
+              "channel": 0,
+              "defaultProfile": false,
+              "eap": "",
+              "eapCaCert": {
+                "data": "",
+                "name": ""
+              },
+              "eapClientCert": {
+                "data": "",
+                "name": ""
+              },
+              "eapClientKey": {
+                "data": "",
+                "name": ""
+              },
+              "eapClientPwd": "",
+              "eapIdentity": "",
+              "eapIntermediateCert": {
+                "data": "",
+                "name": ""
+              },
+              "eapPwd": "",
+              "hiddenSsid": false,
+              "name": "",
+              "psk": "",
+              "ssid": "",
+              "wsec": ""
+            }
+          ],
+          "settings": {
+            "band": "",
+            "roaming": false,
+            "timeout": 0
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update terminal settings",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/terminalSettings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of users",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/users"
+    },
+    {
+      "body": {
+        "accountGroups": [
+          ""
+        ],
+        "associatedMerchantAccounts": [
+          ""
+        ],
+        "authnApps": [
+          ""
+        ],
+        "email": "",
+        "name": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "roles": [
+          ""
+        ],
+        "timeZoneCode": "",
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new user",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get user details",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/users/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "accountGroups": [
+          ""
+        ],
+        "active": false,
+        "associatedMerchantAccounts": [
+          ""
+        ],
+        "authnAppsToAdd": [
+          ""
+        ],
+        "authnAppsToRemove": [
+          ""
+        ],
+        "email": "",
+        "name": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "roles": [
+          ""
+        ],
+        "timeZoneCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update user details",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all webhooks",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/webhooks"
+    },
+    {
+      "body": {
+        "acceptsExpiredCertificate": false,
+        "acceptsSelfSignedCertificate": false,
+        "acceptsUntrustedRootCertificate": false,
+        "active": false,
+        "additionalSettings": {
+          "includeEventCodes": [
+            ""
+          ],
+          "properties": {}
+        },
+        "communicationFormat": "http",
+        "description": "",
+        "filterMerchantAccountType": "allAccounts",
+        "filterMerchantAccounts": [
+          ""
+        ],
+        "networkType": "LOCAL",
+        "password": "",
+        "populateSoapActionHeader": false,
+        "sslVersion": "HTTP",
+        "type": "",
+        "url": "",
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Set up a webhook",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a webhook",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/webhooks/{{WEBHOOK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a webhook",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/webhooks/{{WEBHOOK_ID}}"
+    },
+    {
+      "body": {
+        "acceptsExpiredCertificate": false,
+        "acceptsSelfSignedCertificate": false,
+        "acceptsUntrustedRootCertificate": false,
+        "active": false,
+        "additionalSettings": {
+          "includeEventCodes": [
+            ""
+          ],
+          "properties": {}
+        },
+        "communicationFormat": "http",
+        "description": "",
+        "filterMerchantAccountType": "allAccounts",
+        "filterMerchantAccounts": [
+          ""
+        ],
+        "networkType": "LOCAL",
+        "password": "",
+        "populateSoapActionHeader": false,
+        "sslVersion": "HTTP",
+        "url": "",
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a webhook",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/webhooks/{{WEBHOOK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Generate an HMAC key",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/webhooks/{{WEBHOOK_ID}}/generateHmac"
+    },
+    {
+      "body": {
+        "merchantIds": [
+          ""
+        ],
+        "notification": {
+          "amount": {
+            "currency": "",
+            "value": 0
+          },
+          "eventCode": "",
+          "eventDate": "",
+          "merchantReference": "",
+          "paymentMethod": "",
+          "reason": "",
+          "success": false
+        },
+        "types": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Test a webhook",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/companies/{{COMPANY_ID}}/webhooks/{{WEBHOOK_ID}}/test"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get API credential details",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://management-test.adyen.com/v1/me"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get allowed origins",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://management-test.adyen.com/v1/me/allowedOrigins"
+    },
+    {
+      "body": {
+        "_links": {
+          "self": {
+            "href": ""
+          }
+        },
+        "domain": "",
+        "id": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add allowed origin",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://management-test.adyen.com/v1/me/allowedOrigins"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Remove allowed origin",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/me/allowedOrigins/{{ORIGIN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get allowed origin details",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/me/allowedOrigins/{{ORIGIN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a list of merchant accounts",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://management-test.adyen.com/v1/merchants"
+    },
+    {
+      "body": {
+        "businessLineId": "",
+        "companyId": "",
+        "description": "",
+        "legalEntityId": "",
+        "pricingPlan": "",
+        "reference": "",
+        "salesChannels": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a merchant account",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://management-test.adyen.com/v1/merchants"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a merchant account",
+      "note": "Replace {{MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management-test.adyen.com/v1/merchants/{{MERCHANT_ID}}"
+    }
+  ]
+}

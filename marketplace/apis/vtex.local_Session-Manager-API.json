@@ -1,0 +1,62 @@
+{
+  "id": "vtex.local_Session-Manager-API",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "The response should contain a session cookie. Further `POST` or `PATCH` requests will edit the existing session rather than creating a new one. All parameters in the body that are not within the...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Session Manager API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Segment",
+      "url": "https://vtex.local/segments"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Session",
+      "url": "https://vtex.local/sessions"
+    },
+    {
+      "body": {
+        "public": {
+          "newValue": {
+            "value": "patched"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Edit session",
+      "url": "https://vtex.local/sessions"
+    },
+    {
+      "body": {
+        "public": {
+          "country": {
+            "value": "BR"
+          },
+          "postalCode": {
+            "value": "12345"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create new session",
+      "url": "https://vtex.local/sessions"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": "vectara.io",
+  "info": {
+    "base_url": "https://api.vectara.io",
+    "description": "File Upload",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Vectara REST API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "corpus": {
+          "customDimensions": [
+            {
+              "description": "",
+              "indexingDefault": 0.0,
+              "name": "",
+              "servingDefault": 0.0
+            }
+          ],
+          "description": "",
+          "dtProvision": "",
+          "enabled": false,
+          "encoderId": "",
+          "encrypted": false,
+          "filterAttributes": [
+            {
+              "description": "",
+              "indexed": false,
+              "level": "FILTER_ATTRIBUTE_LEVEL__UNDEFINED",
+              "name": "",
+              "type": "FILTER_ATTRIBUTE_TYPE__UNDEFINED"
+            }
+          ],
+          "id": 0,
+          "metadataMaxBytes": 0,
+          "name": "",
+          "swapIenc": false,
+          "swapQenc": false,
+          "textless": false
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{VECTARA_REST_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/create-corpus",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key",
+      "url": "https://api.vectara.io/v1/create-corpus"
+    },
+    {
+      "body": {
+        "corpusId": 0,
+        "customerId": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{VECTARA_REST_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/delete-corpus",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key",
+      "url": "https://api.vectara.io/v1/delete-corpus"
+    },
+    {
+      "body": {
+        "corpusId": "",
+        "customerId": "",
+        "documentId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VECTARA_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/delete-doc",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key",
+      "url": "https://api.vectara.io/v1/delete-doc"
+    },
+    {
+      "body": {
+        "corpusId": "",
+        "customerId": "",
+        "document": {
+          "customDims": [
+            {
+              "name": "",
+              "value": 0.0
+            }
+          ],
+          "description": "",
+          "documentId": "",
+          "metadataJson": "",
+          "section": [
+            {
+              "customDims": [
+                {
+                  "name": {},
+                  "value": {}
+                }
+              ],
+              "id": 0,
+              "metadataJson": "",
+              "section": [
+                {}
+              ],
+              "text": "",
+              "title": ""
+            }
+          ],
+          "title": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VECTARA_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/index",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key",
+      "url": "https://api.vectara.io/v1/index"
+    },
+    {
+      "body": {
+        "filter": "",
+        "numResults": 0,
+        "pageKey": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{VECTARA_REST_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/list-corpora",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key",
+      "url": "https://api.vectara.io/v1/list-corpora"
+    },
+    {
+      "body": {
+        "query": [
+          {
+            "corpusKey": [
+              {
+                "corpusId": 0,
+                "customerId": 0,
+                "dim": [
+                  {}
+                ],
+                "metadataFilter": "",
+                "semantics": "DEFAULT"
+              }
+            ],
+            "numResults": 0,
+            "query": "",
+            "rerankingConfig": {
+              "rerankerId": 0
+            },
+            "start": 0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VECTARA_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/query",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key",
+      "url": "https://api.vectara.io/v1/query"
+    },
+    {
+      "body": {
+        "corpusId": 0,
+        "customerId": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{VECTARA_REST_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/reset-corpus",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key",
+      "url": "https://api.vectara.io/v1/reset-corpus"
+    },
+    {
+      "body": {
+        "query": [
+          {
+            "corpusKey": [
+              {
+                "corpusId": 0,
+                "customerId": 0,
+                "dim": [
+                  {}
+                ],
+                "metadataFilter": "",
+                "semantics": "DEFAULT"
+              }
+            ],
+            "numResults": 0,
+            "query": "",
+            "rerankingConfig": {
+              "rerankerId": 0
+            },
+            "start": 0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VECTARA_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/stream-query",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key",
+      "url": "https://api.vectara.io/v1/stream-query"
+    },
+    {
+      "body": {
+        "doc_metadata": "",
+        "file": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{VECTARA_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/upload",
+      "note": "Replace {{VECTARA_REST_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.vectara.io/v1/upload"
+    }
+  ]
+}

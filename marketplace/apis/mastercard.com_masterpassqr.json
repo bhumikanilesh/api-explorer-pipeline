@@ -1,0 +1,552 @@
+{
+  "id": "mastercard.com_masterpassqr",
+  "info": {
+    "base_url": "https://api.mastercard.com",
+    "description": "Used to retreive a digital account reference list from Incontrol",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Send Person to Merchant",
+    "version": "V1"
+  },
+  "requests": [
+    {
+      "body": {
+        "merchant_transfer": {
+          "additional_message": "DEV123456",
+          "convenience_amount": "10",
+          "convenience_indicator": "01",
+          "digital_account_reference_number": "pan:5234568000001234",
+          "interchange_rate_designator": "QR",
+          "mastercard_assigned_id": "111111",
+          "participant": {
+            "card_acceptor_id": "CardAcceptor1",
+            "card_acceptor_name": "THE BEST BANK"
+          },
+          "participation_id": "TERMINAL34763",
+          "payment_origination_country": "USA",
+          "payment_type": "P2M",
+          "processor_id": "2147483647",
+          "qr_data": "001006XX123400201012353611110030073041233004008LYL44354005009EEB",
+          "recipient": {
+            "additional_merchant_data": {
+              "payment_facilitator_id": "123456",
+              "sub_merchant_id": "A1234D"
+            },
+            "address": {
+              "city": "St. Louis",
+              "country": "USA",
+              "country_subdivision": "MO",
+              "line1": "435 Tucker St",
+              "line2": "Apartment 9",
+              "postal_code": "63103"
+            },
+            "authentication_value": "ucaf: jJJLtQa+Iws8AREAEbjsA1MAAAA",
+            "email": "john.smith123@abcmail.com",
+            "first_name": "John",
+            "last_name": "Jones",
+            "merchant_category_code": "0763",
+            "middle_name": "Tyler",
+            "phone": "2147483647",
+            "token_cryptogram": {
+              "pan_sequence_number": "011",
+              "type": "CONTACTLESS_CHIP",
+              "value": "jjoutwsdgfdou124354ljlsdhgout968957"
+            }
+          },
+          "recipient_account_uri": "pan:5125589999999905;exp=2019-08",
+          "reconciliation_data": {
+            "custom_field": [
+              {
+                "name": "TransactionID",
+                "value": "456FDWBS43"
+              }
+            ]
+          },
+          "routing_transit_number": "965730000",
+          "sender": {
+            "additional_merchant_data": {
+              "payment_facilitator_id": "123456",
+              "sub_merchant_id": "A1234D"
+            },
+            "address": {
+              "city": "Chicago",
+              "country": "USA",
+              "country_subdivision": "IL",
+              "line1": "123 Elm St",
+              "line2": "Apartment 9",
+              "postal_code": "60618"
+            },
+            "authentication_value": "ucaf: jJJLtQa+Iws8AREAEbjsA1MAAAA",
+            "email": "jane.smith123@abcmail.com",
+            "first_name": "John",
+            "last_name": "Jones",
+            "middle_name": "Tyler",
+            "phone": "2147483647",
+            "token_cryptogram": {
+              "pan_sequence_number": "011",
+              "type": "CONTACTLESS_CHIP",
+              "value": "jjoutwsdgfdou124354ljlsdhgout968957"
+            }
+          },
+          "sender_account_uri": "pan:5299926000000542;exp=2019-08",
+          "transaction_local_date_time": "2016-09-22T13:22:11-05:30",
+          "transfer_amount": {
+            "currency": "USD",
+            "value": "5300"
+          },
+          "transfer_reference": "TRNREF_20170815183830495",
+          "unique_reference_number": 592087939
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Initiates a Mastercard Merchant Presented QR purchase transaction by securing funds from a consumer’s account with a Funding Transaction and pushing funds to a merchant account with a Payment Transaction.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/#env/v1/partners/{{PARTNER_ID}}/merchant/transfer"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Purpose of this service is to retrieve the Transfer resource associated with a specified transfer_reference value.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/#env/v1/partners/{{PARTNER_ID}}/merchant/transfers"
+    },
+    {
+      "body": {
+        "merchant_payment_transfer": {
+          "additional_message": "DEV123456",
+          "amount": "5300",
+          "authentication_value": "ucaf: jJJLtQa+Iws8AREAEbjsA1MAAAA",
+          "channel": "WEB",
+          "convenience_amount": "11",
+          "convenience_indicator": "02",
+          "currency": "USD",
+          "device_id": "DEV123456",
+          "digital_account_reference_number": "pan:5234568000001234",
+          "funding_source": "DEBIT",
+          "funding_transaction_reference": {
+            "network": "MASTERCARD",
+            "reference_number": 592087939
+          },
+          "interchange_rate_designator": "QR",
+          "location": "state:MO",
+          "mastercard_assigned_id": "111111",
+          "participant": {
+            "card_acceptor_id": "CardAcceptor1",
+            "card_acceptor_name": "THE BEST BANK"
+          },
+          "participation_id": "TERMINAL34728",
+          "payment_origination_country": "USA",
+          "payment_type": "P2M",
+          "processor_id": "2147483647",
+          "qr_data": "Q1Q2Q3",
+          "recipient": {
+            "additional_merchant_data": {
+              "payment_facilitator_id": "123456",
+              "sub_merchant_id": "A1234D"
+            },
+            "address": {
+              "city": "St. Louis",
+              "country": "USA",
+              "country_subdivision": "MO",
+              "line1": "435 Tucker St",
+              "line2": "Apartment 9",
+              "postal_code": "63103"
+            },
+            "email": "john.smith123@abcmail.com",
+            "first_name": "John",
+            "last_name": "Jones",
+            "merchant_category_code": "0763",
+            "middle_name": "Tyler",
+            "phone": "2147483647"
+          },
+          "recipient_account_uri": "pan:5125589999999905",
+          "reconciliation_data": {
+            "custom_field": [
+              {
+                "name": "TransactionID",
+                "value": "456FDWBS43"
+              }
+            ]
+          },
+          "routing_transit_number": "965730000",
+          "sender": {
+            "address": {
+              "city": "Chicago",
+              "country": "USA",
+              "country_subdivision": "IL",
+              "line1": "123 Elm St",
+              "line2": "Apartment 9",
+              "postal_code": "60618"
+            },
+            "date_of_birth": "1999-12-30",
+            "email": "jane.smith123@abcmail.com",
+            "first_name": "John",
+            "last_name": "Jones",
+            "middle_name": "Tyler",
+            "phone": "12125551234"
+          },
+          "sender_account_uri": "pan:5299926000000542",
+          "token_cryptogram": {
+            "pan_sequence_number": "011",
+            "type": "CONTACTLESS_CHIP",
+            "value": "jjoutwsdgfdou124354ljlsdhgout968957"
+          },
+          "transaction_local_date_time": "2016-09-22T13:22:11-05:30",
+          "transfer_reference": "PAYMENT123456"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Initiates a Mastercard Merchant Presented QR purchase transaction by pushing funds to a merchant account.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/#env/v1/partners/{{PARTNER_ID}}/merchant/transfers/payment"
+    },
+    {
+      "body": {
+        "merchant_refund_transfer": {
+          "additional_message": "DEV123456",
+          "amount": "5300",
+          "authentication_value": "ucaf: jJJLtQa+Iws8AREAEbjsA1MAAAA",
+          "channel": "WEB",
+          "currency": "USD",
+          "device_id": "DEV123456",
+          "digital_account_reference_number": "pan:5234568000001234",
+          "funding_source": "DEBIT",
+          "interchange_rate_designator": "QR",
+          "location": "state:MO",
+          "mastercard_assigned_id": "111111",
+          "participant": {
+            "card_acceptor_id": "CardAcceptor1",
+            "card_acceptor_name": "THE BEST BANK"
+          },
+          "participation_id": "TERMINAL34728",
+          "payment_origination_country": "USA",
+          "payment_transaction_reference": {
+            "network": "MASTERCARDSEND",
+            "reference_number": 592087939
+          },
+          "payment_type": "MRF",
+          "processor_id": "2147483647",
+          "recipient": {
+            "additional_merchant_data": {
+              "payment_facilitator_id": "123456",
+              "sub_merchant_id": "A1234D"
+            },
+            "address": {
+              "city": "St. Louis",
+              "country": "USA",
+              "country_subdivision": "MO",
+              "line1": "435 Tucker St",
+              "line2": "Apartment 9",
+              "postal_code": "63103"
+            },
+            "email": "john.smith123@abcmail.com",
+            "first_name": "John",
+            "last_name": "Jones",
+            "merchant_category_code": "0763",
+            "middle_name": "Tyler",
+            "phone": "2147483647"
+          },
+          "reconciliation_data": {
+            "custom_field": [
+              {
+                "name": "TransactionID",
+                "value": "456FDWBS43"
+              }
+            ]
+          },
+          "routing_transit_number": "965730000",
+          "sender": {
+            "address": {
+              "city": "Chicago",
+              "country": "USA",
+              "country_subdivision": "IL",
+              "line1": "123 Elm St",
+              "line2": "Apartment 9",
+              "postal_code": "60618"
+            },
+            "date_of_birth": "1999-12-30",
+            "email": "jane.smith123@abcmail.com",
+            "first_name": "John",
+            "last_name": "Jones",
+            "merchant_category_code": "0763",
+            "middle_name": "Tyler",
+            "phone": "12125551234"
+          },
+          "sender_account_uri": "pan:5299926000000542",
+          "token_cryptogram": {
+            "pan_sequence_number": "011",
+            "type": "CONTACTLESS_CHIP",
+            "value": "jjoutwsdgfdou124354ljlsdhgout968957"
+          },
+          "transaction_local_date_time": "2016-09-22T13:22:11-05:30",
+          "transfer_reference": "PAYMENT123456"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Initiates a Mastercard Merchant Presented QR Refund transaction by pushing funds from a merchant account back to the customer's account.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/#env/v1/partners/{{PARTNER_ID}}/merchant/transfers/refund"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Purpose of this service is to retrieve the Transfer resource associated with the specified transfer-id.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/#env/v1/partners/{{PARTNER_ID}}/merchant/transfers/{{TRANSFER_ID}}"
+    },
+    {
+      "body": {
+        "funding_reversal": {
+          "reversal_reason": "Payment Not Completed"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Funding Reversals must be submitted within 30 minutes of the funding transfer request, and should only be submitted for the following conditions:  Funding Transaction must be reversed if payment transaction cannot complete successfully, i.e. the payment transaction is rejected or declined.  Upon a successful reversal of a funding transaction, the refund must be credited to the sending consumer’s Funding Account.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/partners/{{PARTNER-ID}}/transfers/{{TRANSFER-ID}}/transactions/{{TRANSACTION-ID}}/reversals"
+    },
+    {
+      "body": {
+        "notification_request": {
+          "additional_message": "001006XX123400201012353611110030073041233004008LYL44354005009EEB",
+          "mastercard_assigned_id": "523457",
+          "merchant_category_code": "1234",
+          "payment_facilitator_id": "00000123456",
+          "payment_type": "P2M",
+          "recipient": {
+            "address": "O'Fallon , MO, USA",
+            "name_on_account": "Merchant ABC"
+          },
+          "recipient_account_uri": "pan:5013040000000018",
+          "transaction_amount": {
+            "currency": "USD",
+            "value": "5300"
+          },
+          "transfer_status": "APPROVED"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Client can simulate a Mastercard Merchant Presented QR Payment notification to the registered URL endpoint. ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/partners/{{PARTNER_ID}}/events/generate/payment"
+    },
+    {
+      "body": {
+        "notification_request": {
+          "additional_message": "001006XX123400201012353611110030073041233004008LYL44354005009EEB",
+          "mastercard_assigned_id": "523457",
+          "merchant_category_code": "1234",
+          "payment_facilitator_id": "00000123456",
+          "payment_type": "MRF",
+          "recipient": {
+            "address": "O'Fallon , MO, USA",
+            "name_on_account": "Merchant ABC"
+          },
+          "recipient_account_uri": "pan:5013040000000018",
+          "transaction_amount": {
+            "currency": "USD",
+            "value": "5300"
+          },
+          "transfer_status": "APPROVED"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Client can simulate a Mastercard Merchant Presented QR Refund notification to the registered URL endpoint. ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/partners/{{PARTNER_ID}}/events/generate/refund"
+    },
+    {
+      "body": {
+        "accountregistration": {
+          "account_uri": "pan:5299926000000542",
+          "notification_partner_id": "ptnr_A37V2q91WUqSonkfEG29Q-Bf4s9"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "This service allows Mastercard Merchant QR originating and receiving partners to register a PAN and service provider to receive notifications on an inbound Merchant Refund or Merchant Payment Transaction.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/partners/{{PARTNER_ID}}/notification-registries"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "This service allows Mastercard Merchant QR originating and receiving partners to delete a registered PAN for notifications. ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/partners/{{PARTNER_ID}}/notification-registries/{{ACCOUNT-REG-REF}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "This service allows Mastercard Merchant QR originating and receiving partners to retrieve the service provider's information for a registered PAN for notifications. ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/partners/{{PARTNER_ID}}/notification-registries/{{ACCOUNT-REG-REF}}"
+    },
+    {
+      "body": {
+        "accountregistration": {
+          "account_uri": "pan:5299926000000542",
+          "notification_partner_id": "ptnr_A37V2q91WUqSonkfEG29Q-Bf4s9"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "This service allows Mastercard Merchant QR originating and receiving partners to update the notitification service provider for a registered PAN.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/partners/{{PARTNER_ID}}/notification-registries/{{ACCOUNT-REG-REF}}"
+    },
+    {
+      "body": {
+        "funding_transfer": {
+          "additional_message": "DEV123456",
+          "amount": "100",
+          "authentication_value": "ucaf: jJJLtQa+Iws8AREAEbjsA1MAAAA",
+          "channel": "WEB",
+          "currency": "USD",
+          "device_id": "DEV123456",
+          "funding_hints": "ucaf:123456789;mcaid=123344",
+          "interchange_rate_designator": "QR",
+          "language_data": "",
+          "language_identification": "",
+          "location": "state:MO",
+          "participation_id": "TERMINAL34728",
+          "payment_type": "P2M",
+          "recipient": {
+            "address": {
+              "city": "St. Louis",
+              "country": "USA",
+              "country_subdivision": "MO",
+              "line1": "1 Main St",
+              "line2": "Apartment 9",
+              "postal_code": "63368"
+            },
+            "date_of_birth": "1999-12-30",
+            "email": "Jane.Smith123@abcmail.com",
+            "first_name": "John",
+            "government_ids": {
+              "government_id_uri": [
+                ""
+              ]
+            },
+            "last_name": "Jones",
+            "merchant_category_code": "0763",
+            "middle_name": "Tyler",
+            "nationality": "USA",
+            "phone": "11234567890"
+          },
+          "recipient_account_uri": "acct-ref:ABCD123456789",
+          "reconciliation_data": {
+            "custom_field": [
+              {
+                "name": "TransactionID",
+                "value": "456FDWBS43"
+              }
+            ]
+          },
+          "sanction_screening_override": "true",
+          "sender": {
+            "additional_merchant_data": {
+              "payment_facilitator_id": "123456",
+              "sub_merchant_id": "A1234"
+            },
+            "address": {
+              "city": "Chicago",
+              "country": "USA",
+              "country_subdivision": "MO",
+              "line1": "1 Main St",
+              "line2": "Apartment 9",
+              "postal_code": "63368"
+            },
+            "date_of_birth": "1999-12-30",
+            "email": "Jane.Smith123@abcmail.com",
+            "first_name": "John",
+            "government_ids": {
+              "government_id_uri": [
+                ""
+              ]
+            },
+            "last_name": "Jones",
+            "middle_name": "Tyler",
+            "nationality": "USA",
+            "phone": "11234567890"
+          },
+          "sender_account_uri": "consumer-ref:SNDR123456789",
+          "statement_descriptor": "TST*THANKYOU",
+          "token_cryptogram": {
+            "pan_sequence_number": "011",
+            "type": "CONTACTLESS_CHIP",
+            "value": "jjoutwsdgfdou124354ljlsdhgout968957"
+          },
+          "transfer_reference": "DEF123456"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "The Funding Transaction enables the 'pull' of money from the sender's card to the Transaction Originator who is providing the Person to Merchant service. The amount that is debited from the Funding Account (sending consumer's account) will be the amount 'pushed' to the recipient via a payment transfer request.  Funds can be transferred from Mastercard® or Maestro® debit card accounts. To initiate the funding transaction, users can provide the sending consumer's Primary Account Number (PAN) or a unique identifier previously mapped to the sending consumer's account.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/partners/{{PARTNER_ID}}/transfers/funding"
+    },
+    {
+      "body": {
+        "digital_account": {
+          "account_type": "DEBIT",
+          "account_uri": "raw:558900009012",
+          "reference": "ABC_231231233243242"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Used to create a digital account reference number from Incontrol ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/{{PARTNER_ID}}/digital-account"
+    },
+    {
+      "body": {
+        "digital_account": {
+          "account_type": "DEBIT",
+          "account_uri": "raw:558900009012",
+          "reference": "ABC_231231233243242"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Used to retreive a digital account reference list from Incontrol ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/send/v1/{{PARTNER_ID}}/digital-account/search"
+    }
+  ]
+}

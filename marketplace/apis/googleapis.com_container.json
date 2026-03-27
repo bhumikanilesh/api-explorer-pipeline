@@ -1,0 +1,2195 @@
+{
+  "id": "googleapis.com_container",
+  "info": {
+    "base_url": "https://container.googleapis.com/",
+    "description": "SetNodePoolSizeRequest sets the size of a node pool. The new size will be used for all replicas, including future replicas created by modifying NodePool.locations.",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "Kubernetes Engine API",
+    "version": "v1beta1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/projects/{projectId}/zones/{zone}/clusters",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters"
+    },
+    {
+      "body": {
+        "cluster": {
+          "addonsConfig": {
+            "cloudRunConfig": {
+              "disabled": false,
+              "loadBalancerType": "LOAD_BALANCER_TYPE_UNSPECIFIED"
+            },
+            "configConnectorConfig": {
+              "enabled": false
+            },
+            "dnsCacheConfig": {
+              "enabled": false
+            },
+            "gcePersistentDiskCsiDriverConfig": {
+              "enabled": false
+            },
+            "gcpFilestoreCsiDriverConfig": {
+              "enabled": false
+            },
+            "gkeBackupAgentConfig": {
+              "enabled": false
+            },
+            "horizontalPodAutoscaling": {
+              "disabled": false
+            },
+            "httpLoadBalancing": {
+              "disabled": false
+            },
+            "istioConfig": {
+              "auth": "AUTH_NONE",
+              "disabled": false
+            },
+            "kalmConfig": {
+              "enabled": false
+            },
+            "kubernetesDashboard": {
+              "disabled": false
+            },
+            "networkPolicyConfig": {
+              "disabled": false
+            }
+          },
+          "authenticatorGroupsConfig": {
+            "enabled": false,
+            "securityGroup": ""
+          },
+          "autopilot": {
+            "enabled": false
+          },
+          "autoscaling": {
+            "autoprovisioningLocations": [
+              ""
+            ],
+            "autoprovisioningNodePoolDefaults": {
+              "bootDiskKmsKey": "",
+              "diskSizeGb": 0,
+              "diskType": "",
+              "imageType": "",
+              "management": {
+                "autoRepair": false,
+                "autoUpgrade": false,
+                "upgradeOptions": {}
+              },
+              "minCpuPlatform": "",
+              "oauthScopes": [
+                ""
+              ],
+              "serviceAccount": "",
+              "shieldedInstanceConfig": {
+                "enableIntegrityMonitoring": false,
+                "enableSecureBoot": false
+              },
+              "upgradeSettings": {
+                "blueGreenSettings": {},
+                "maxSurge": 0,
+                "maxUnavailable": 0,
+                "strategy": "NODE_POOL_UPDATE_STRATEGY_UNSPECIFIED"
+              }
+            },
+            "autoscalingProfile": "PROFILE_UNSPECIFIED",
+            "enableNodeAutoprovisioning": false,
+            "resourceLimits": [
+              {
+                "maximum": "",
+                "minimum": "",
+                "resourceType": ""
+              }
+            ]
+          },
+          "binaryAuthorization": {
+            "enabled": false,
+            "evaluationMode": "EVALUATION_MODE_UNSPECIFIED"
+          },
+          "clusterIpv4Cidr": "",
+          "clusterTelemetry": {
+            "type": "UNSPECIFIED"
+          },
+          "conditions": [
+            {
+              "canonicalCode": "OK",
+              "code": "UNKNOWN",
+              "message": ""
+            }
+          ],
+          "confidentialNodes": {
+            "enabled": false
+          },
+          "costManagementConfig": {
+            "enabled": false
+          },
+          "createTime": "",
+          "currentMasterVersion": "",
+          "currentNodeCount": 0,
+          "currentNodeVersion": "",
+          "databaseEncryption": {
+            "keyName": "",
+            "state": "UNKNOWN"
+          },
+          "defaultMaxPodsConstraint": {
+            "maxPodsPerNode": ""
+          },
+          "description": "",
+          "enableKubernetesAlpha": false,
+          "enableTpu": false,
+          "endpoint": "",
+          "etag": "",
+          "expireTime": "",
+          "fleet": {
+            "membership": "",
+            "preRegistered": false,
+            "project": ""
+          },
+          "id": "",
+          "identityServiceConfig": {
+            "enabled": false
+          },
+          "initialClusterVersion": "",
+          "initialNodeCount": 0,
+          "instanceGroupUrls": [
+            ""
+          ],
+          "ipAllocationPolicy": {
+            "additionalPodRangesConfig": {
+              "podRangeNames": [
+                ""
+              ]
+            },
+            "allowRouteOverlap": false,
+            "clusterIpv4Cidr": "",
+            "clusterIpv4CidrBlock": "",
+            "clusterSecondaryRangeName": "",
+            "createSubnetwork": false,
+            "ipv6AccessType": "IPV6_ACCESS_TYPE_UNSPECIFIED",
+            "nodeIpv4Cidr": "",
+            "nodeIpv4CidrBlock": "",
+            "podCidrOverprovisionConfig": {
+              "disable": false
+            },
+            "servicesIpv4Cidr": "",
+            "servicesIpv4CidrBlock": "",
+            "servicesIpv6CidrBlock": "",
+            "servicesSecondaryRangeName": "",
+            "stackType": "STACK_TYPE_UNSPECIFIED",
+            "subnetIpv6CidrBlock": "",
+            "subnetworkName": "",
+            "tpuIpv4CidrBlock": "",
+            "useIpAliases": false,
+            "useRoutes": false
+          },
+          "labelFingerprint": "",
+          "legacyAbac": {
+            "enabled": false
+          },
+          "location": "",
+          "locations": [
+            ""
+          ],
+          "loggingConfig": {
+            "componentConfig": {
+              "enableComponents": [
+                "COMPONENT_UNSPECIFIED"
+              ]
+            }
+          },
+          "loggingService": "",
+          "maintenancePolicy": {
+            "resourceVersion": "",
+            "window": {
+              "dailyMaintenanceWindow": {
+                "duration": "",
+                "startTime": ""
+              },
+              "maintenanceExclusions": {},
+              "recurringWindow": {
+                "recurrence": "",
+                "window": {}
+              }
+            }
+          },
+          "master": {},
+          "masterAuth": {
+            "clientCertificate": "",
+            "clientCertificateConfig": {
+              "issueClientCertificate": false
+            },
+            "clientKey": "",
+            "clusterCaCertificate": "",
+            "password": "",
+            "username": ""
+          },
+          "masterAuthorizedNetworksConfig": {
+            "cidrBlocks": [
+              {
+                "cidrBlock": "",
+                "displayName": ""
+              }
+            ],
+            "enabled": false,
+            "gcpPublicCidrsAccessEnabled": false
+          },
+          "masterIpv4CidrBlock": "",
+          "meshCertificates": {
+            "enableCertificates": false
+          },
+          "monitoringConfig": {
+            "componentConfig": {
+              "enableComponents": [
+                "COMPONENT_UNSPECIFIED"
+              ]
+            },
+            "managedPrometheusConfig": {
+              "enabled": false
+            }
+          },
+          "monitoringService": "",
+          "name": "",
+          "network": "",
+          "networkConfig": {
+            "datapathProvider": "DATAPATH_PROVIDER_UNSPECIFIED",
+            "defaultSnatStatus": {
+              "disabled": false
+            },
+            "dnsConfig": {
+              "clusterDns": "PROVIDER_UNSPECIFIED",
+              "clusterDnsDomain": "",
+              "clusterDnsScope": "DNS_SCOPE_UNSPECIFIED"
+            },
+            "enableIntraNodeVisibility": false,
+            "enableL4ilbSubsetting": false,
+            "gatewayApiConfig": {
+              "channel": "CHANNEL_UNSPECIFIED"
+            },
+            "network": "",
+            "privateIpv6GoogleAccess": "PRIVATE_IPV6_GOOGLE_ACCESS_UNSPECIFIED",
+            "serviceExternalIpsConfig": {
+              "enabled": false
+            },
+            "subnetwork": ""
+          },
+          "networkPolicy": {
+            "enabled": false,
+            "provider": "PROVIDER_UNSPECIFIED"
+          },
+          "nodeConfig": {
+            "accelerators": [
+              {
+                "acceleratorCount": "",
+                "acceleratorType": "",
+                "gpuPartitionSize": "",
+                "gpuSharingConfig": {
+                  "gpuSharingStrategy": {},
+                  "maxSharedClientsPerGpu": {}
+                },
+                "maxTimeSharedClientsPerGpu": ""
+              }
+            ],
+            "advancedMachineFeatures": {
+              "threadsPerCore": ""
+            },
+            "bootDiskKmsKey": "",
+            "confidentialNodes": {
+              "enabled": false
+            },
+            "diskSizeGb": 0,
+            "diskType": "",
+            "ephemeralStorageConfig": {
+              "localSsdCount": 0
+            },
+            "ephemeralStorageLocalSsdConfig": {
+              "localSsdCount": 0
+            },
+            "fastSocket": {
+              "enabled": false
+            },
+            "gcfsConfig": {
+              "enabled": false
+            },
+            "gvnic": {
+              "enabled": false
+            },
+            "imageType": "",
+            "kubeletConfig": {
+              "cpuCfsQuota": false,
+              "cpuCfsQuotaPeriod": "",
+              "cpuManagerPolicy": "",
+              "podPidsLimit": ""
+            },
+            "labels": {},
+            "linuxNodeConfig": {
+              "cgroupMode": "CGROUP_MODE_UNSPECIFIED",
+              "sysctls": {}
+            },
+            "localNvmeSsdBlockConfig": {
+              "localSsdCount": 0
+            },
+            "localSsdCount": 0,
+            "loggingConfig": {
+              "variantConfig": {
+                "variant": "VARIANT_UNSPECIFIED"
+              }
+            },
+            "machineType": "",
+            "metadata": {},
+            "minCpuPlatform": "",
+            "nodeGroup": "",
+            "oauthScopes": [
+              ""
+            ],
+            "preemptible": false,
+            "reservationAffinity": {
+              "consumeReservationType": "UNSPECIFIED",
+              "key": "",
+              "values": [
+                ""
+              ]
+            },
+            "resourceLabels": {},
+            "sandboxConfig": {
+              "sandboxType": "",
+              "type": "UNSPECIFIED"
+            },
+            "serviceAccount": "",
+            "shieldedInstanceConfig": {
+              "enableIntegrityMonitoring": false,
+              "enableSecureBoot": false
+            },
+            "spot": false,
+            "tags": [
+              ""
+            ],
+            "taints": [
+              {
+                "effect": "EFFECT_UNSPECIFIED",
+                "key": "",
+                "value": ""
+              }
+            ],
+            "windowsNodeConfig": {
+              "osVersion": "OS_VERSION_UNSPECIFIED"
+            },
+            "workloadMetadataConfig": {
+              "mode": "MODE_UNSPECIFIED",
+              "nodeMetadata": "UNSPECIFIED"
+            }
+          },
+          "nodeIpv4CidrSize": 0,
+          "nodePoolAutoConfig": {
+            "networkTags": {
+              "tags": [
+                ""
+              ]
+            }
+          },
+          "nodePoolDefaults": {
+            "nodeConfigDefaults": {
+              "gcfsConfig": {
+                "enabled": false
+              },
+              "loggingConfig": {
+                "variantConfig": {}
+              }
+            }
+          },
+          "nodePools": [
+            {
+              "autoscaling": {
+                "autoprovisioned": false,
+                "enabled": false,
+                "locationPolicy": "LOCATION_POLICY_UNSPECIFIED",
+                "maxNodeCount": 0,
+                "minNodeCount": 0,
+                "totalMaxNodeCount": 0,
+                "totalMinNodeCount": 0
+              },
+              "conditions": [
+                {
+                  "canonicalCode": {},
+                  "code": {},
+                  "message": {}
+                }
+              ],
+              "config": {
+                "accelerators": [
+                  {}
+                ],
+                "advancedMachineFeatures": {
+                  "threadsPerCore": {}
+                },
+                "bootDiskKmsKey": "",
+                "confidentialNodes": {
+                  "enabled": {}
+                },
+                "diskSizeGb": 0,
+                "diskType": "",
+                "ephemeralStorageConfig": {
+                  "localSsdCount": {}
+                },
+                "ephemeralStorageLocalSsdConfig": {
+                  "localSsdCount": {}
+                },
+                "fastSocket": {
+                  "enabled": {}
+                },
+                "gcfsConfig": {
+                  "enabled": {}
+                },
+                "gvnic": {
+                  "enabled": {}
+                },
+                "imageType": "",
+                "kubeletConfig": {
+                  "cpuCfsQuota": {},
+                  "cpuCfsQuotaPeriod": {},
+                  "cpuManagerPolicy": {},
+                  "podPidsLimit": {}
+                },
+                "labels": {},
+                "linuxNodeConfig": {
+                  "cgroupMode": {},
+                  "sysctls": {}
+                },
+                "localNvmeSsdBlockConfig": {
+                  "localSsdCount": {}
+                },
+                "localSsdCount": 0,
+                "loggingConfig": {
+                  "variantConfig": {}
+                },
+                "machineType": "",
+                "metadata": {},
+                "minCpuPlatform": "",
+                "nodeGroup": "",
+                "oauthScopes": [
+                  {}
+                ],
+                "preemptible": false,
+                "reservationAffinity": {
+                  "consumeReservationType": {},
+                  "key": {},
+                  "values": {}
+                },
+                "resourceLabels": {},
+                "sandboxConfig": {
+                  "sandboxType": {},
+                  "type": {}
+                },
+                "serviceAccount": "",
+                "shieldedInstanceConfig": {
+                  "enableIntegrityMonitoring": {},
+                  "enableSecureBoot": {}
+                },
+                "spot": false,
+                "tags": [
+                  {}
+                ],
+                "taints": [
+                  {}
+                ],
+                "windowsNodeConfig": {
+                  "osVersion": {}
+                },
+                "workloadMetadataConfig": {
+                  "mode": {},
+                  "nodeMetadata": {}
+                }
+              },
+              "etag": "",
+              "initialNodeCount": 0,
+              "instanceGroupUrls": [
+                ""
+              ],
+              "locations": [
+                ""
+              ],
+              "management": {
+                "autoRepair": false,
+                "autoUpgrade": false,
+                "upgradeOptions": {
+                  "autoUpgradeStartTime": {},
+                  "description": {}
+                }
+              },
+              "maxPodsConstraint": {
+                "maxPodsPerNode": ""
+              },
+              "name": "",
+              "networkConfig": {
+                "createPodRange": false,
+                "enablePrivateNodes": false,
+                "networkPerformanceConfig": {
+                  "externalIpEgressBandwidthTier": {},
+                  "totalEgressBandwidthTier": {}
+                },
+                "podCidrOverprovisionConfig": {
+                  "disable": {}
+                },
+                "podIpv4CidrBlock": "",
+                "podRange": ""
+              },
+              "placementPolicy": {
+                "type": "TYPE_UNSPECIFIED"
+              },
+              "podIpv4CidrSize": 0,
+              "selfLink": "",
+              "status": "STATUS_UNSPECIFIED",
+              "statusMessage": "",
+              "updateInfo": {
+                "blueGreenInfo": {
+                  "blueInstanceGroupUrls": {},
+                  "bluePoolDeletionStartTime": {},
+                  "greenInstanceGroupUrls": {},
+                  "greenPoolVersion": {},
+                  "phase": {}
+                }
+              },
+              "upgradeSettings": {
+                "blueGreenSettings": {
+                  "nodePoolSoakDuration": {},
+                  "standardRolloutPolicy": {}
+                },
+                "maxSurge": 0,
+                "maxUnavailable": 0,
+                "strategy": "NODE_POOL_UPDATE_STRATEGY_UNSPECIFIED"
+              },
+              "version": ""
+            }
+          ],
+          "notificationConfig": {
+            "pubsub": {
+              "enabled": false,
+              "filter": {
+                "eventType": [
+                  {}
+                ]
+              },
+              "topic": ""
+            }
+          },
+          "podSecurityPolicyConfig": {
+            "enabled": false
+          },
+          "privateCluster": false,
+          "privateClusterConfig": {
+            "enablePrivateEndpoint": false,
+            "enablePrivateNodes": false,
+            "masterGlobalAccessConfig": {
+              "enabled": false
+            },
+            "masterIpv4CidrBlock": "",
+            "peeringName": "",
+            "privateEndpoint": "",
+            "privateEndpointSubnetwork": "",
+            "publicEndpoint": ""
+          },
+          "protectConfig": {
+            "workloadConfig": {
+              "auditMode": "MODE_UNSPECIFIED"
+            },
+            "workloadVulnerabilityMode": "WORKLOAD_VULNERABILITY_MODE_UNSPECIFIED"
+          },
+          "releaseChannel": {
+            "channel": "UNSPECIFIED"
+          },
+          "resourceLabels": {},
+          "resourceUsageExportConfig": {
+            "bigqueryDestination": {
+              "datasetId": ""
+            },
+            "consumptionMeteringConfig": {
+              "enabled": false
+            },
+            "enableNetworkEgressMetering": false
+          },
+          "selfLink": "",
+          "servicesIpv4Cidr": "",
+          "shieldedNodes": {
+            "enabled": false
+          },
+          "status": "STATUS_UNSPECIFIED",
+          "statusMessage": "",
+          "subnetwork": "",
+          "tpuConfig": {
+            "enabled": false,
+            "ipv4CidrBlock": "",
+            "useServiceNetworking": false
+          },
+          "tpuIpv4CidrBlock": "",
+          "verticalPodAutoscaling": {
+            "enabled": false
+          },
+          "workloadAltsConfig": {
+            "enableAlts": false
+          },
+          "workloadCertificates": {
+            "enableCertificates": false
+          },
+          "workloadIdentityConfig": {
+            "identityNamespace": "",
+            "identityProvider": "",
+            "workloadPool": ""
+          },
+          "zone": ""
+        },
+        "parent": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "projectId": "",
+        "update": {
+          "additionalPodRangesConfig": {
+            "podRangeNames": [
+              ""
+            ]
+          },
+          "desiredAddonsConfig": {
+            "cloudRunConfig": {
+              "disabled": false,
+              "loadBalancerType": "LOAD_BALANCER_TYPE_UNSPECIFIED"
+            },
+            "configConnectorConfig": {
+              "enabled": false
+            },
+            "dnsCacheConfig": {
+              "enabled": false
+            },
+            "gcePersistentDiskCsiDriverConfig": {
+              "enabled": false
+            },
+            "gcpFilestoreCsiDriverConfig": {
+              "enabled": false
+            },
+            "gkeBackupAgentConfig": {
+              "enabled": false
+            },
+            "horizontalPodAutoscaling": {
+              "disabled": false
+            },
+            "httpLoadBalancing": {
+              "disabled": false
+            },
+            "istioConfig": {
+              "auth": "AUTH_NONE",
+              "disabled": false
+            },
+            "kalmConfig": {
+              "enabled": false
+            },
+            "kubernetesDashboard": {
+              "disabled": false
+            },
+            "networkPolicyConfig": {
+              "disabled": false
+            }
+          },
+          "desiredAuthenticatorGroupsConfig": {
+            "enabled": false,
+            "securityGroup": ""
+          },
+          "desiredBinaryAuthorization": {
+            "enabled": false,
+            "evaluationMode": "EVALUATION_MODE_UNSPECIFIED"
+          },
+          "desiredClusterAutoscaling": {
+            "autoprovisioningLocations": [
+              ""
+            ],
+            "autoprovisioningNodePoolDefaults": {
+              "bootDiskKmsKey": "",
+              "diskSizeGb": 0,
+              "diskType": "",
+              "imageType": "",
+              "management": {
+                "autoRepair": false,
+                "autoUpgrade": false,
+                "upgradeOptions": {}
+              },
+              "minCpuPlatform": "",
+              "oauthScopes": [
+                ""
+              ],
+              "serviceAccount": "",
+              "shieldedInstanceConfig": {
+                "enableIntegrityMonitoring": false,
+                "enableSecureBoot": false
+              },
+              "upgradeSettings": {
+                "blueGreenSettings": {},
+                "maxSurge": 0,
+                "maxUnavailable": 0,
+                "strategy": "NODE_POOL_UPDATE_STRATEGY_UNSPECIFIED"
+              }
+            },
+            "autoscalingProfile": "PROFILE_UNSPECIFIED",
+            "enableNodeAutoprovisioning": false,
+            "resourceLimits": [
+              {
+                "maximum": "",
+                "minimum": "",
+                "resourceType": ""
+              }
+            ]
+          },
+          "desiredClusterTelemetry": {
+            "type": "UNSPECIFIED"
+          },
+          "desiredCostManagementConfig": {
+            "enabled": false
+          },
+          "desiredDatabaseEncryption": {
+            "keyName": "",
+            "state": "UNKNOWN"
+          },
+          "desiredDatapathProvider": "DATAPATH_PROVIDER_UNSPECIFIED",
+          "desiredDefaultSnatStatus": {
+            "disabled": false
+          },
+          "desiredDnsConfig": {
+            "clusterDns": "PROVIDER_UNSPECIFIED",
+            "clusterDnsDomain": "",
+            "clusterDnsScope": "DNS_SCOPE_UNSPECIFIED"
+          },
+          "desiredEnablePrivateEndpoint": false,
+          "desiredGatewayApiConfig": {
+            "channel": "CHANNEL_UNSPECIFIED"
+          },
+          "desiredGcfsConfig": {
+            "enabled": false
+          },
+          "desiredIdentityServiceConfig": {
+            "enabled": false
+          },
+          "desiredImageType": "",
+          "desiredIntraNodeVisibilityConfig": {
+            "enabled": false
+          },
+          "desiredL4ilbSubsettingConfig": {
+            "enabled": false
+          },
+          "desiredLocations": [
+            ""
+          ],
+          "desiredLoggingConfig": {
+            "componentConfig": {
+              "enableComponents": [
+                "COMPONENT_UNSPECIFIED"
+              ]
+            }
+          },
+          "desiredLoggingService": "",
+          "desiredMaster": {},
+          "desiredMasterAuthorizedNetworksConfig": {
+            "cidrBlocks": [
+              {
+                "cidrBlock": "",
+                "displayName": ""
+              }
+            ],
+            "enabled": false,
+            "gcpPublicCidrsAccessEnabled": false
+          },
+          "desiredMasterVersion": "",
+          "desiredMeshCertificates": {
+            "enableCertificates": false
+          },
+          "desiredMonitoringConfig": {
+            "componentConfig": {
+              "enableComponents": [
+                "COMPONENT_UNSPECIFIED"
+              ]
+            },
+            "managedPrometheusConfig": {
+              "enabled": false
+            }
+          },
+          "desiredMonitoringService": "",
+          "desiredNodePoolAutoConfigNetworkTags": {
+            "tags": [
+              ""
+            ]
+          },
+          "desiredNodePoolAutoscaling": {
+            "autoprovisioned": false,
+            "enabled": false,
+            "locationPolicy": "LOCATION_POLICY_UNSPECIFIED",
+            "maxNodeCount": 0,
+            "minNodeCount": 0,
+            "totalMaxNodeCount": 0,
+            "totalMinNodeCount": 0
+          },
+          "desiredNodePoolId": "",
+          "desiredNodePoolLoggingConfig": {
+            "variantConfig": {
+              "variant": "VARIANT_UNSPECIFIED"
+            }
+          },
+          "desiredNodeVersion": "",
+          "desiredNotificationConfig": {
+            "pubsub": {
+              "enabled": false,
+              "filter": {
+                "eventType": [
+                  {}
+                ]
+              },
+              "topic": ""
+            }
+          },
+          "desiredPodSecurityPolicyConfig": {
+            "enabled": false
+          },
+          "desiredPrivateClusterConfig": {
+            "enablePrivateEndpoint": false,
+            "enablePrivateNodes": false,
+            "masterGlobalAccessConfig": {
+              "enabled": false
+            },
+            "masterIpv4CidrBlock": "",
+            "peeringName": "",
+            "privateEndpoint": "",
+            "privateEndpointSubnetwork": "",
+            "publicEndpoint": ""
+          },
+          "desiredPrivateIpv6GoogleAccess": "PRIVATE_IPV6_GOOGLE_ACCESS_UNSPECIFIED",
+          "desiredProtectConfig": {
+            "workloadConfig": {
+              "auditMode": "MODE_UNSPECIFIED"
+            },
+            "workloadVulnerabilityMode": "WORKLOAD_VULNERABILITY_MODE_UNSPECIFIED"
+          },
+          "desiredReleaseChannel": {
+            "channel": "UNSPECIFIED"
+          },
+          "desiredResourceUsageExportConfig": {
+            "bigqueryDestination": {
+              "datasetId": ""
+            },
+            "consumptionMeteringConfig": {
+              "enabled": false
+            },
+            "enableNetworkEgressMetering": false
+          },
+          "desiredServiceExternalIpsConfig": {
+            "enabled": false
+          },
+          "desiredShieldedNodes": {
+            "enabled": false
+          },
+          "desiredStackType": "STACK_TYPE_UNSPECIFIED",
+          "desiredTpuConfig": {
+            "enabled": false,
+            "ipv4CidrBlock": "",
+            "useServiceNetworking": false
+          },
+          "desiredVerticalPodAutoscaling": {
+            "enabled": false
+          },
+          "desiredWorkloadAltsConfig": {
+            "enableAlts": false
+          },
+          "desiredWorkloadCertificates": {
+            "enableCertificates": false
+          },
+          "desiredWorkloadIdentityConfig": {
+            "identityNamespace": "",
+            "identityProvider": "",
+            "workloadPool": ""
+          },
+          "etag": "",
+          "removedAdditionalPodRangesConfig": {
+            "podRangeNames": [
+              ""
+            ]
+          }
+        },
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}"
+    },
+    {
+      "body": {
+        "addonsConfig": {
+          "cloudRunConfig": {
+            "disabled": false,
+            "loadBalancerType": "LOAD_BALANCER_TYPE_UNSPECIFIED"
+          },
+          "configConnectorConfig": {
+            "enabled": false
+          },
+          "dnsCacheConfig": {
+            "enabled": false
+          },
+          "gcePersistentDiskCsiDriverConfig": {
+            "enabled": false
+          },
+          "gcpFilestoreCsiDriverConfig": {
+            "enabled": false
+          },
+          "gkeBackupAgentConfig": {
+            "enabled": false
+          },
+          "horizontalPodAutoscaling": {
+            "disabled": false
+          },
+          "httpLoadBalancing": {
+            "disabled": false
+          },
+          "istioConfig": {
+            "auth": "AUTH_NONE",
+            "disabled": false
+          },
+          "kalmConfig": {
+            "enabled": false
+          },
+          "kubernetesDashboard": {
+            "disabled": false
+          },
+          "networkPolicyConfig": {
+            "disabled": false
+          }
+        },
+        "clusterId": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/addons",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/addons"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "enabled": false,
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/legacyAbac",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/legacyAbac"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "locations": [
+          ""
+        ],
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/locations",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/locations"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "loggingService": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/logging",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/logging"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "masterVersion": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/master",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/master"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "monitoringService": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/monitoring",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/monitoring"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "nodePool": {
+          "autoscaling": {
+            "autoprovisioned": false,
+            "enabled": false,
+            "locationPolicy": "LOCATION_POLICY_UNSPECIFIED",
+            "maxNodeCount": 0,
+            "minNodeCount": 0,
+            "totalMaxNodeCount": 0,
+            "totalMinNodeCount": 0
+          },
+          "conditions": [
+            {
+              "canonicalCode": "OK",
+              "code": "UNKNOWN",
+              "message": ""
+            }
+          ],
+          "config": {
+            "accelerators": [
+              {
+                "acceleratorCount": "",
+                "acceleratorType": "",
+                "gpuPartitionSize": "",
+                "gpuSharingConfig": {
+                  "gpuSharingStrategy": {},
+                  "maxSharedClientsPerGpu": {}
+                },
+                "maxTimeSharedClientsPerGpu": ""
+              }
+            ],
+            "advancedMachineFeatures": {
+              "threadsPerCore": ""
+            },
+            "bootDiskKmsKey": "",
+            "confidentialNodes": {
+              "enabled": false
+            },
+            "diskSizeGb": 0,
+            "diskType": "",
+            "ephemeralStorageConfig": {
+              "localSsdCount": 0
+            },
+            "ephemeralStorageLocalSsdConfig": {
+              "localSsdCount": 0
+            },
+            "fastSocket": {
+              "enabled": false
+            },
+            "gcfsConfig": {
+              "enabled": false
+            },
+            "gvnic": {
+              "enabled": false
+            },
+            "imageType": "",
+            "kubeletConfig": {
+              "cpuCfsQuota": false,
+              "cpuCfsQuotaPeriod": "",
+              "cpuManagerPolicy": "",
+              "podPidsLimit": ""
+            },
+            "labels": {},
+            "linuxNodeConfig": {
+              "cgroupMode": "CGROUP_MODE_UNSPECIFIED",
+              "sysctls": {}
+            },
+            "localNvmeSsdBlockConfig": {
+              "localSsdCount": 0
+            },
+            "localSsdCount": 0,
+            "loggingConfig": {
+              "variantConfig": {
+                "variant": "VARIANT_UNSPECIFIED"
+              }
+            },
+            "machineType": "",
+            "metadata": {},
+            "minCpuPlatform": "",
+            "nodeGroup": "",
+            "oauthScopes": [
+              ""
+            ],
+            "preemptible": false,
+            "reservationAffinity": {
+              "consumeReservationType": "UNSPECIFIED",
+              "key": "",
+              "values": [
+                ""
+              ]
+            },
+            "resourceLabels": {},
+            "sandboxConfig": {
+              "sandboxType": "",
+              "type": "UNSPECIFIED"
+            },
+            "serviceAccount": "",
+            "shieldedInstanceConfig": {
+              "enableIntegrityMonitoring": false,
+              "enableSecureBoot": false
+            },
+            "spot": false,
+            "tags": [
+              ""
+            ],
+            "taints": [
+              {
+                "effect": "EFFECT_UNSPECIFIED",
+                "key": "",
+                "value": ""
+              }
+            ],
+            "windowsNodeConfig": {
+              "osVersion": "OS_VERSION_UNSPECIFIED"
+            },
+            "workloadMetadataConfig": {
+              "mode": "MODE_UNSPECIFIED",
+              "nodeMetadata": "UNSPECIFIED"
+            }
+          },
+          "etag": "",
+          "initialNodeCount": 0,
+          "instanceGroupUrls": [
+            ""
+          ],
+          "locations": [
+            ""
+          ],
+          "management": {
+            "autoRepair": false,
+            "autoUpgrade": false,
+            "upgradeOptions": {
+              "autoUpgradeStartTime": "",
+              "description": ""
+            }
+          },
+          "maxPodsConstraint": {
+            "maxPodsPerNode": ""
+          },
+          "name": "",
+          "networkConfig": {
+            "createPodRange": false,
+            "enablePrivateNodes": false,
+            "networkPerformanceConfig": {
+              "externalIpEgressBandwidthTier": "TIER_UNSPECIFIED",
+              "totalEgressBandwidthTier": "TIER_UNSPECIFIED"
+            },
+            "podCidrOverprovisionConfig": {
+              "disable": false
+            },
+            "podIpv4CidrBlock": "",
+            "podRange": ""
+          },
+          "placementPolicy": {
+            "type": "TYPE_UNSPECIFIED"
+          },
+          "podIpv4CidrSize": 0,
+          "selfLink": "",
+          "status": "STATUS_UNSPECIFIED",
+          "statusMessage": "",
+          "updateInfo": {
+            "blueGreenInfo": {
+              "blueInstanceGroupUrls": [
+                ""
+              ],
+              "bluePoolDeletionStartTime": "",
+              "greenInstanceGroupUrls": [
+                ""
+              ],
+              "greenPoolVersion": "",
+              "phase": "PHASE_UNSPECIFIED"
+            }
+          },
+          "upgradeSettings": {
+            "blueGreenSettings": {
+              "nodePoolSoakDuration": "",
+              "standardRolloutPolicy": {
+                "batchNodeCount": 0,
+                "batchPercentage": 0.0,
+                "batchSoakDuration": ""
+              }
+            },
+            "maxSurge": 0,
+            "maxUnavailable": 0,
+            "strategy": "NODE_POOL_UPDATE_STRATEGY_UNSPECIFIED"
+          },
+          "version": ""
+        },
+        "parent": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools/{nodePoolId}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools/{{NODE_POOL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools/{nodePoolId}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools/{{NODE_POOL_ID}}"
+    },
+    {
+      "body": {
+        "autoscaling": {
+          "autoprovisioned": false,
+          "enabled": false,
+          "locationPolicy": "LOCATION_POLICY_UNSPECIFIED",
+          "maxNodeCount": 0,
+          "minNodeCount": 0,
+          "totalMaxNodeCount": 0,
+          "totalMinNodeCount": 0
+        },
+        "clusterId": "",
+        "name": "",
+        "nodePoolId": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools/{nodePoolId}/autoscaling",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools/{{NODE_POOL_ID}}/autoscaling"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "management": {
+          "autoRepair": false,
+          "autoUpgrade": false,
+          "upgradeOptions": {
+            "autoUpgradeStartTime": "",
+            "description": ""
+          }
+        },
+        "name": "",
+        "nodePoolId": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools/{nodePoolId}/setManagement",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools/{{NODE_POOL_ID}}/setManagement"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "nodeCount": 0,
+        "nodePoolId": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools/{nodePoolId}/setSize",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools/{{NODE_POOL_ID}}/setSize"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "confidentialNodes": {
+          "enabled": false
+        },
+        "etag": "",
+        "fastSocket": {
+          "enabled": false
+        },
+        "gcfsConfig": {
+          "enabled": false
+        },
+        "gvnic": {
+          "enabled": false
+        },
+        "imageType": "",
+        "kubeletConfig": {
+          "cpuCfsQuota": false,
+          "cpuCfsQuotaPeriod": "",
+          "cpuManagerPolicy": "",
+          "podPidsLimit": ""
+        },
+        "labels": {
+          "labels": {}
+        },
+        "linuxNodeConfig": {
+          "cgroupMode": "CGROUP_MODE_UNSPECIFIED",
+          "sysctls": {}
+        },
+        "locations": [
+          ""
+        ],
+        "loggingConfig": {
+          "variantConfig": {
+            "variant": "VARIANT_UNSPECIFIED"
+          }
+        },
+        "name": "",
+        "nodeNetworkConfig": {
+          "createPodRange": false,
+          "enablePrivateNodes": false,
+          "networkPerformanceConfig": {
+            "externalIpEgressBandwidthTier": "TIER_UNSPECIFIED",
+            "totalEgressBandwidthTier": "TIER_UNSPECIFIED"
+          },
+          "podCidrOverprovisionConfig": {
+            "disable": false
+          },
+          "podIpv4CidrBlock": "",
+          "podRange": ""
+        },
+        "nodePoolId": "",
+        "nodeVersion": "",
+        "projectId": "",
+        "resourceLabels": {
+          "labels": {}
+        },
+        "tags": {
+          "tags": [
+            ""
+          ]
+        },
+        "taints": {
+          "taints": [
+            {
+              "effect": "EFFECT_UNSPECIFIED",
+              "key": "",
+              "value": ""
+            }
+          ]
+        },
+        "upgradeSettings": {
+          "blueGreenSettings": {
+            "nodePoolSoakDuration": "",
+            "standardRolloutPolicy": {
+              "batchNodeCount": 0,
+              "batchPercentage": 0.0,
+              "batchSoakDuration": ""
+            }
+          },
+          "maxSurge": 0,
+          "maxUnavailable": 0,
+          "strategy": "NODE_POOL_UPDATE_STRATEGY_UNSPECIFIED"
+        },
+        "windowsNodeConfig": {
+          "osVersion": "OS_VERSION_UNSPECIFIED"
+        },
+        "workloadMetadataConfig": {
+          "mode": "MODE_UNSPECIFIED",
+          "nodeMetadata": "UNSPECIFIED"
+        },
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools/{nodePoolId}/update",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools/{{NODE_POOL_ID}}/update"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "nodePoolId": "",
+        "projectId": "",
+        "respectPdb": false,
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/nodePools/{nodePoolId}:rollback",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/nodePools/{{NODE_POOL_ID}}:rollback"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "labelFingerprint": "",
+        "name": "",
+        "projectId": "",
+        "resourceLabels": {},
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}/resourceLabels",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}/resourceLabels"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}:completeIpRotation",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}:completeIpRotation"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "maintenancePolicy": {
+          "resourceVersion": "",
+          "window": {
+            "dailyMaintenanceWindow": {
+              "duration": "",
+              "startTime": ""
+            },
+            "maintenanceExclusions": {},
+            "recurringWindow": {
+              "recurrence": "",
+              "window": {
+                "endTime": "",
+                "maintenanceExclusionOptions": {},
+                "startTime": ""
+              }
+            }
+          }
+        },
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}:setMaintenancePolicy",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}:setMaintenancePolicy"
+    },
+    {
+      "body": {
+        "action": "UNKNOWN",
+        "clusterId": "",
+        "name": "",
+        "projectId": "",
+        "update": {
+          "clientCertificate": "",
+          "clientCertificateConfig": {
+            "issueClientCertificate": false
+          },
+          "clientKey": "",
+          "clusterCaCertificate": "",
+          "password": "",
+          "username": ""
+        },
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}:setMasterAuth",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}:setMasterAuth"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "networkPolicy": {
+          "enabled": false,
+          "provider": "PROVIDER_UNSPECIFIED"
+        },
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}:setNetworkPolicy",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}:setNetworkPolicy"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "projectId": "",
+        "rotateCredentials": false,
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/clusters/{clusterId}:startIpRotation",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/clusters/{{CLUSTER_ID}}:startIpRotation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/projects/{projectId}/zones/{zone}/operations",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/projects/{projectId}/zones/{zone}/operations/{operationId}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/operations/{{OPERATION_ID}}"
+    },
+    {
+      "body": {
+        "name": "",
+        "operationId": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/projects/{projectId}/zones/{zone}/operations/{operationId}:cancel",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/operations/{{OPERATION_ID}}:cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/projects/{projectId}/zones/{zone}/serverconfig",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/projects/{{PROJECT_ID}}/zones/{{ZONE}}/serverconfig"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta1/{name}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "confidentialNodes": {
+          "enabled": false
+        },
+        "etag": "",
+        "fastSocket": {
+          "enabled": false
+        },
+        "gcfsConfig": {
+          "enabled": false
+        },
+        "gvnic": {
+          "enabled": false
+        },
+        "imageType": "",
+        "kubeletConfig": {
+          "cpuCfsQuota": false,
+          "cpuCfsQuotaPeriod": "",
+          "cpuManagerPolicy": "",
+          "podPidsLimit": ""
+        },
+        "labels": {
+          "labels": {}
+        },
+        "linuxNodeConfig": {
+          "cgroupMode": "CGROUP_MODE_UNSPECIFIED",
+          "sysctls": {}
+        },
+        "locations": [
+          ""
+        ],
+        "loggingConfig": {
+          "variantConfig": {
+            "variant": "VARIANT_UNSPECIFIED"
+          }
+        },
+        "name": "",
+        "nodeNetworkConfig": {
+          "createPodRange": false,
+          "enablePrivateNodes": false,
+          "networkPerformanceConfig": {
+            "externalIpEgressBandwidthTier": "TIER_UNSPECIFIED",
+            "totalEgressBandwidthTier": "TIER_UNSPECIFIED"
+          },
+          "podCidrOverprovisionConfig": {
+            "disable": false
+          },
+          "podIpv4CidrBlock": "",
+          "podRange": ""
+        },
+        "nodePoolId": "",
+        "nodeVersion": "",
+        "projectId": "",
+        "resourceLabels": {
+          "labels": {}
+        },
+        "tags": {
+          "tags": [
+            ""
+          ]
+        },
+        "taints": {
+          "taints": [
+            {
+              "effect": "EFFECT_UNSPECIFIED",
+              "key": "",
+              "value": ""
+            }
+          ]
+        },
+        "upgradeSettings": {
+          "blueGreenSettings": {
+            "nodePoolSoakDuration": "",
+            "standardRolloutPolicy": {
+              "batchNodeCount": 0,
+              "batchPercentage": 0.0,
+              "batchSoakDuration": ""
+            }
+          },
+          "maxSurge": 0,
+          "maxUnavailable": 0,
+          "strategy": "NODE_POOL_UPDATE_STRATEGY_UNSPECIFIED"
+        },
+        "windowsNodeConfig": {
+          "osVersion": "OS_VERSION_UNSPECIFIED"
+        },
+        "workloadMetadataConfig": {
+          "mode": "MODE_UNSPECIFIED",
+          "nodeMetadata": "UNSPECIFIED"
+        },
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /v1beta1/{name}",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}/serverConfig",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}/serverConfig"
+    },
+    {
+      "body": {
+        "name": "",
+        "operationId": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:cancel",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:cancel"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:completeIpRotation",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:completeIpRotation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:completeUpgrade",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:completeUpgrade"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "nodePoolId": "",
+        "projectId": "",
+        "respectPdb": false,
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:rollback",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:rollback"
+    },
+    {
+      "body": {
+        "addonsConfig": {
+          "cloudRunConfig": {
+            "disabled": false,
+            "loadBalancerType": "LOAD_BALANCER_TYPE_UNSPECIFIED"
+          },
+          "configConnectorConfig": {
+            "enabled": false
+          },
+          "dnsCacheConfig": {
+            "enabled": false
+          },
+          "gcePersistentDiskCsiDriverConfig": {
+            "enabled": false
+          },
+          "gcpFilestoreCsiDriverConfig": {
+            "enabled": false
+          },
+          "gkeBackupAgentConfig": {
+            "enabled": false
+          },
+          "horizontalPodAutoscaling": {
+            "disabled": false
+          },
+          "httpLoadBalancing": {
+            "disabled": false
+          },
+          "istioConfig": {
+            "auth": "AUTH_NONE",
+            "disabled": false
+          },
+          "kalmConfig": {
+            "enabled": false
+          },
+          "kubernetesDashboard": {
+            "disabled": false
+          },
+          "networkPolicyConfig": {
+            "disabled": false
+          }
+        },
+        "clusterId": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setAddons",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setAddons"
+    },
+    {
+      "body": {
+        "autoscaling": {
+          "autoprovisioned": false,
+          "enabled": false,
+          "locationPolicy": "LOCATION_POLICY_UNSPECIFIED",
+          "maxNodeCount": 0,
+          "minNodeCount": 0,
+          "totalMaxNodeCount": 0,
+          "totalMinNodeCount": 0
+        },
+        "clusterId": "",
+        "name": "",
+        "nodePoolId": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setAutoscaling",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setAutoscaling"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "enabled": false,
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setLegacyAbac",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setLegacyAbac"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "locations": [
+          ""
+        ],
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setLocations",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setLocations"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "loggingService": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setLogging",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setLogging"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "maintenancePolicy": {
+          "resourceVersion": "",
+          "window": {
+            "dailyMaintenanceWindow": {
+              "duration": "",
+              "startTime": ""
+            },
+            "maintenanceExclusions": {},
+            "recurringWindow": {
+              "recurrence": "",
+              "window": {
+                "endTime": "",
+                "maintenanceExclusionOptions": {},
+                "startTime": ""
+              }
+            }
+          }
+        },
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setMaintenancePolicy",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setMaintenancePolicy"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "management": {
+          "autoRepair": false,
+          "autoUpgrade": false,
+          "upgradeOptions": {
+            "autoUpgradeStartTime": "",
+            "description": ""
+          }
+        },
+        "name": "",
+        "nodePoolId": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setManagement",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setManagement"
+    },
+    {
+      "body": {
+        "action": "UNKNOWN",
+        "clusterId": "",
+        "name": "",
+        "projectId": "",
+        "update": {
+          "clientCertificate": "",
+          "clientCertificateConfig": {
+            "issueClientCertificate": false
+          },
+          "clientKey": "",
+          "clusterCaCertificate": "",
+          "password": "",
+          "username": ""
+        },
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setMasterAuth",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setMasterAuth"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "monitoringService": "",
+        "name": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setMonitoring",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setMonitoring"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "networkPolicy": {
+          "enabled": false,
+          "provider": "PROVIDER_UNSPECIFIED"
+        },
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setNetworkPolicy",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setNetworkPolicy"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "labelFingerprint": "",
+        "name": "",
+        "projectId": "",
+        "resourceLabels": {},
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setResourceLabels",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setResourceLabels"
+    },
+    {
+      "body": {
+        "clusterId": "",
+        "name": "",
+        "nodeCount": 0,
+        "nodePoolId": "",
+        "projectId": "",
+        "zone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{KUBERNETES_ENGINE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:setSize",
+      "note": "Replace {{KUBERNETES_ENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://container.googleapis.com//v1beta1/{{NAME}}:setSize"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "wmata.com_rail-realtime",
+  "info": {
+    "base_url": "http://api.wmata.com/StationPrediction.svc",
+    "description": "Description\r\n\r\nReturns next train arrival information for one or more stations. Will return\r\nan empty set of results when no predictions are available. Use All for the StationCodes parameter to...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "maps",
+      "text-generation"
+    ],
+    "title": "Real-Time Rail Predictions",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REALTIME_RAIL_PREDICTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "XML - Next Trains",
+      "note": "Replace {{REALTIME_RAIL_PREDICTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.wmata.com/StationPrediction.svc/GetPrediction/{{STATION_CODES}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REALTIME_RAIL_PREDICTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "JSON - Next Trains",
+      "note": "Replace {{REALTIME_RAIL_PREDICTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.wmata.com/StationPrediction.svc/json/GetPrediction/{{STATION_CODES}}"
+    }
+  ]
+}

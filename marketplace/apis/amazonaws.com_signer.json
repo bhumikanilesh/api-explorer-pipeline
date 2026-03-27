@@ -1,0 +1,241 @@
+{
+  "id": "amazonaws.com_signer",
+  "info": {
+    "base_url": "http://signer.{region}.amazonaws.com",
+    "description": "Removes one or more tags from a signing profile. To remove the tags, specify a list of tag keys.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Signer",
+    "version": "2017-08-25"
+  },
+  "requests": [
+    {
+      "body": {
+        "action": "",
+        "principal": "",
+        "profileVersion": "",
+        "revisionId": "",
+        "statementId": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /signing-profiles/{profileName}/permissions",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-profiles/{{PROFILE_NAME}}/permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /signing-profiles/{profileName}/permissions",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-profiles/{{PROFILE_NAME}}/permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /signing-profiles/{profileName}",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-profiles/{{PROFILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /signing-profiles/{profileName}",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-profiles/{{PROFILE_NAME}}"
+    },
+    {
+      "body": {
+        "overrides": {
+          "signingConfiguration": {
+            "encryptionAlgorithm": {},
+            "hashAlgorithm": {}
+          },
+          "signingImageFormat": {}
+        },
+        "platformId": "",
+        "signatureValidityPeriod": {
+          "type": {},
+          "value": {}
+        },
+        "signingMaterial": {
+          "certificateArn": {}
+        },
+        "signingParameters": {},
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /signing-profiles/{profileName}",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-profiles/{{PROFILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /signing-jobs/{jobId}",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /signing-platforms/{platformId}",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-platforms/{{PLATFORM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /signing-jobs",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-jobs"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "destination": {
+          "s3": {
+            "bucketName": {},
+            "prefix": {}
+          }
+        },
+        "profileName": "",
+        "profileOwner": "",
+        "source": {
+          "s3": {
+            "bucketName": {},
+            "key": {},
+            "version": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /signing-jobs",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /signing-platforms",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-platforms"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /signing-profiles",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-profiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /signing-profiles/{profileName}/permissions/{statementId}#revisionId",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-profiles/{{PROFILE_NAME}}/permissions/{{STATEMENT_ID}}#revisionId"
+    },
+    {
+      "body": {
+        "jobOwner": "",
+        "reason": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /signing-jobs/{jobId}/revoke",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-jobs/{{JOB_ID}}/revoke"
+    },
+    {
+      "body": {
+        "effectiveTime": "",
+        "profileVersion": "",
+        "reason": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /signing-profiles/{profileName}/revoke",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/signing-profiles/{{PROFILE_NAME}}/revoke"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SIGNER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AWS_SIGNER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://signer.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "id": "credas.co.uk_pi",
+  "info": {
+    "base_url": "",
+    "description": "It may return none or one matching result.\r\nEach result contains a secure url; UTC date/time of when the link expires; name details of a person associated with the registration.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Credas API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "accountDetails": {
+          "accountNumber": "12345678",
+          "sortcode": "123456"
+        },
+        "address": {
+          "addressLine1": "10 Downing St",
+          "addressLine2": "Westminster",
+          "addressLine3": null,
+          "city": "London",
+          "country": "United Kingdom",
+          "county": null,
+          "postcode": "SW1A2AA"
+        },
+        "person": {
+          "forename": "Angela",
+          "middleName": null,
+          "surname": "UK Specimen"
+        },
+        "regEntryId": "141dbb24-c4ff-4658-9556-15ea25428d48"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Verifies bank account details.",
+      "url": "/api/bank-accounts/verify"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Searches for a company based on its Company Number and returns its details.",
+      "url": "/api/companies"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /api/companies/{companyId}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/companies/{{COMPANY_ID}}"
+    },
+    {
+      "body": {
+        "address": {
+          "addressLine1": "",
+          "addressLine2": "",
+          "addressLine3": "",
+          "city": "",
+          "country": "",
+          "county": "",
+          "postcode": ""
+        },
+        "person": {
+          "dateOfBirth": "",
+          "forename": "",
+          "middleName": "",
+          "surname": ""
+        },
+        "regEntryId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Check includes identifying bankruptcy, insolvency, CCJ's or Company Directorship.",
+      "url": "/api/credit-status/perform"
+    },
+    {
+      "body": {
+        "checkType": 2,
+        "currentAddress": {
+          "addressLine1": "25 Westgate Street",
+          "addressLine2": "",
+          "addressLine3": "",
+          "city": "Cardiff",
+          "country": "United Kingdom",
+          "county": "Cardiff",
+          "postcode": "CF101NS"
+        },
+        "person": {
+          "dateOfBirth": "1988-12-04T00:00:00",
+          "forename": "Angela",
+          "middleName": null,
+          "surname": "UK Specimen"
+        },
+        "regEntryId": "141dbb24-c4ff-4658-9556-15ea25428d48"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates new data check against a specified registration.",
+      "url": "/api/datachecks"
+    },
+    {
+      "body": {
+        "documentParameters": null,
+        "documentType": 1,
+        "imageData": "Base64EncodedJpegImage",
+        "registrationId": "141dbb24-c4ff-4658-9556-15ea25428d48"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add an id document image to the specified registration.",
+      "url": "/api/images/id-document"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all id document images associated with a registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/images/id-document/{{REGISTRATION_ID}}"
+    },
+    {
+      "body": {
+        "imageData": "Base64EncodedJpegImage",
+        "registrationId": "141dbb24-c4ff-4658-9556-15ea25428d48"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a liveness image (UAP) to the specified registration.",
+      "url": "/api/images/liveness"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the liveness performed image associated with a registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/images/liveness-performed/{{REGISTRATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the liveness action image (UAP) associated with a registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/images/liveness/{{REGISTRATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns a detailed report on the analysis that has taken place of a scanned document",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/images/scan-report-pdf/{{SCAN_ID}}"
+    },
+    {
+      "body": {
+        "imageData": "Base64EncodedJpegImage",
+        "registrationId": "141dbb24-c4ff-4658-9556-15ea25428d48"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a selfie image to the registration.",
+      "url": "/api/images/selfie"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the selfie image associated with a registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/images/selfie/{{REGISTRATION_ID}}"
+    },
+    {
+      "body": {
+        "address": {
+          "addressLine1": "25 Westgate Street",
+          "addressLine2": null,
+          "addressLine3": null,
+          "city": "Cardiff",
+          "country": "United Kingdom",
+          "county": "Cardiff",
+          "postcode": "CF101NS"
+        },
+        "person": {
+          "forename": "Angela",
+          "middleName": null,
+          "surname": "UK Specimen"
+        },
+        "regEntryId": "12345678-1234-1234-1234-1234567890ab"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates new property registry check against the registration.",
+      "url": "/api/property-register"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieves property registry check associated with the registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/property-register/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all available RegTypes.",
+      "url": "/api/reg-types"
+    },
+    {
+      "body": {
+        "diallingCode": "+44",
+        "duplicateAcknowledgement": false,
+        "emailAddress": "user@email.com",
+        "forename": "Alan",
+        "middleName": null,
+        "parameters": [
+          {
+            "key": "Param1",
+            "value": "Value 1"
+          },
+          {
+            "key": "Param2",
+            "value": "123456"
+          },
+          {
+            "key": "Param3",
+            "value": "true"
+          }
+        ],
+        "phoneNumber": "7123456789",
+        "provideWebJourneyLink": true,
+        "referenceId": "HID-12345-336-10",
+        "regTypeId": "12345678-1234-1234-1234-1234567890ab",
+        "returnUrls": {
+          "returnUrl": "https://www.example.com/registration-complete/123456"
+        },
+        "sendEmail": true,
+        "sendSms": false,
+        "settings": {
+          "capturePersonalDetails": true,
+          "checkProfile": 2,
+          "legislation": 3,
+          "nameMatchRoutine": null,
+          "requiredChecks": null,
+          "skipEmailStep": true
+        },
+        "significantPersonId": null,
+        "surname": "Harper"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates new registration.",
+      "url": "/api/registrations"
+    },
+    {
+      "body": {
+        "document": "Base64EncodedJpegImage",
+        "documentParameters": null,
+        "documentType": 1,
+        "forename": "Alan",
+        "middleName": null,
+        "parameters": [
+          {
+            "key": "Param1",
+            "value": "Value 1"
+          },
+          {
+            "key": "Param2",
+            "value": "123456"
+          },
+          {
+            "key": "Param3",
+            "value": "true"
+          }
+        ],
+        "referenceId": "MyRef123",
+        "regTypeId": "12345678-1234-1234-1234-1234567890ab",
+        "selfie": "Base64EncodedJpegImage",
+        "significantPersonId": null,
+        "surname": "Harper"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates new registration record, adds an ID document and optional selfie image in one go.",
+      "url": "/api/registrations/instant"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Finds registrations by the ReferenceId.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/referenceid/{{REFERENCE_ID}}/summary"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Finds a registration by the RegCode.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/regcode/{{REG_CODE}}/summary"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets paged registration list by search criteria or nothing if there are no matching fields.\r\nOptional parameters may be appended to the query string.\r\nMaximum page size is 50.",
+      "url": "/api/registrations/search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Checks if submitted documents are sufficient to complete registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/check-submitted-id-documents"
+    },
+    {
+      "body": {
+        "deliveryMethod": 1,
+        "diallingCode": "+44",
+        "email": "alan.harper@example.com",
+        "forename": "Alun",
+        "middleName": null,
+        "phoneNumber": "07123456780",
+        "surname": "Harpers"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates a registration's contact details.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/contact-details"
+    },
+    {
+      "body": {
+        "checkType": 1,
+        "comment": "Documents look genuine.",
+        "status": 1
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Sets an override for a specific check on the registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/override-check-status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns PDF export for a given registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/pdf-export"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns a PDF report for a given registration containing specified sections",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/pdf-export-sections"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns settlement status PDF (Share Code) for a given registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/pdf-settlement-status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Resends any invitation for the specified registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/resend-invitation"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets registration settings or nothing if there are no settings associated with the registration.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/settings"
+    },
+    {
+      "body": {
+        "capturePersonalDetails": false,
+        "nameMatchRoutine": 0,
+        "requiredChecks": [
+          0
+        ],
+        "skipEmailStep": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates registration settings.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/settings"
+    },
+    {
+      "body": {
+        "status": 2
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates the status of the registration to one specified in the request.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Finds a registration by the Id.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/summary"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of supported id document for the specified registration id.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/registrations/{{ID}}/supported-id-documents"
+    },
+    {
+      "body": {
+        "canChangeStatus": false,
+        "canVerify": true,
+        "referenceId": "JD0387152001",
+        "user": "Emily Jones"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Retrieves secure links to registration details pages searching by the Reference Id.",
+      "url": "/api/report-view/by-referenceid"
+    },
+    {
+      "body": {
+        "canChangeStatus": true,
+        "canVerify": true,
+        "registrationId": "4bf4db0a-1c0c-4acd-8e92-701f55163891",
+        "user": "Rob Starr"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Retrieves secure link to registration details page searching by the Registration Id.",
+      "url": "/api/report-view/by-registrationid"
+    },
+    {
+      "body": {
+        "referenceId": "JD0387152001",
+        "returnUrls": {
+          "returnUrl": "https://www.company.co.uk/registration-completed"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Retrieves secure links to web verification pages searching by the Reference Id.",
+      "url": "/api/web-verifications/by-referenceid"
+    },
+    {
+      "body": {
+        "registrationId": "4bf4db0a-1c0c-4acd-8e92-701f55163891",
+        "returnUrls": {
+          "returnUrl": "https://www.company.co.uk/registration-completed"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Retrieves secure link to web verification page searching by the Registration Id.",
+      "url": "/api/web-verifications/by-registrationid"
+    }
+  ]
+}

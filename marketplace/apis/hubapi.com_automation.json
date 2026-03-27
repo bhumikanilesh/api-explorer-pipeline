@@ -1,0 +1,294 @@
+{
+  "id": "hubapi.com_automation",
+  "info": {
+    "base_url": "https://api.hubapi.com/",
+    "description": "Returns the given version of a custom workflow action.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Custom Workflow Actions",
+    "version": "v4"
+  },
+  "requests": [
+    {
+      "body": {
+        "inputs": [
+          {
+            "callbackId": "ap-123-123-123-0",
+            "outputFields": {
+              "hs_execution_state": "SUCCESS"
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CUSTOM_WORKFLOW_ACTIONS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Complete a batch of callbacks",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key",
+      "url": "https://api.hubapi.com//automation/v4/actions/callbacks/complete"
+    },
+    {
+      "body": {
+        "outputFields": {
+          "hs_execution_state": "SUCCESS"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CUSTOM_WORKFLOW_ACTIONS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Complete a callback",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/callbacks/{{CALLBACK_ID}}/complete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all custom actions",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}"
+    },
+    {
+      "body": {
+        "actionUrl": "",
+        "archivedAt": 0,
+        "functions": [
+          {
+            "functionSource": "",
+            "functionType": "PRE_ACTION_EXECUTION",
+            "id": ""
+          }
+        ],
+        "inputFieldDependencies": [
+          {
+            "controllingFieldName": "",
+            "dependencyType": "SINGLE_FIELD",
+            "dependentFieldNames": [
+              ""
+            ]
+          }
+        ],
+        "inputFields": [
+          {
+            "isRequired": false,
+            "supportedValueTypes": [
+              "STATIC_VALUE"
+            ],
+            "typeDefinition": {
+              "fieldType": "booleancheckbox",
+              "name": "",
+              "options": [
+                {
+                  "description": {},
+                  "displayOrder": {},
+                  "doubleData": {},
+                  "hidden": {},
+                  "label": {},
+                  "readOnly": {},
+                  "value": {}
+                }
+              ],
+              "optionsUrl": "",
+              "referencedObjectType": "CONTACT",
+              "type": "string"
+            }
+          }
+        ],
+        "labels": {},
+        "objectRequestOptions": {
+          "properties": [
+            ""
+          ]
+        },
+        "objectTypes": [
+          ""
+        ],
+        "published": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create new custom action",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Archive a custom action",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a custom action",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}"
+    },
+    {
+      "body": {
+        "actionUrl": "",
+        "inputFieldDependencies": [
+          {
+            "controllingFieldName": "",
+            "dependencyType": "SINGLE_FIELD",
+            "dependentFieldNames": [
+              ""
+            ]
+          }
+        ],
+        "inputFields": [
+          {
+            "isRequired": false,
+            "supportedValueTypes": [
+              "STATIC_VALUE"
+            ],
+            "typeDefinition": {
+              "fieldType": "booleancheckbox",
+              "name": "",
+              "options": [
+                {
+                  "description": {},
+                  "displayOrder": {},
+                  "doubleData": {},
+                  "hidden": {},
+                  "label": {},
+                  "readOnly": {},
+                  "value": {}
+                }
+              ],
+              "optionsUrl": "",
+              "referencedObjectType": "CONTACT",
+              "type": "string"
+            }
+          }
+        ],
+        "labels": {},
+        "objectRequestOptions": {
+          "properties": [
+            ""
+          ]
+        },
+        "objectTypes": [
+          ""
+        ],
+        "published": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a custom action",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all custom action functions",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/functions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a custom action function",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/functions/{{FUNCTION_TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a custom action function",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/functions/{{FUNCTION_TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create or replace a custom action function",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/functions/{{FUNCTION_TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a custom action function",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/functions/{{FUNCTION_TYPE}}/{{FUNCTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a custom action function",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/functions/{{FUNCTION_TYPE}}/{{FUNCTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create or replace a custom action function",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/functions/{{FUNCTION_TYPE}}/{{FUNCTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all revisions for a custom action",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/revisions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CUSTOM_WORKFLOW_ACTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a revision for a custom action",
+      "note": "Replace {{CUSTOM_WORKFLOW_ACTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//automation/v4/actions/{{APP_ID}}/{{DEFINITION_ID}}/revisions/{{REVISION_ID}}"
+    }
+  ]
+}

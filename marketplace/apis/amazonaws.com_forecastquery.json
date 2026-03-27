@@ -1,0 +1,49 @@
+{
+  "id": "amazonaws.com_forecastquery",
+  "info": {
+    "base_url": "http://forecastquery.{region}.amazonaws.com",
+    "description": "Retrieves a what-if forecast.",
+    "source": "apis.guru",
+    "tags": [
+      "weather"
+    ],
+    "title": "Amazon Forecast Query Service",
+    "version": "2018-06-26"
+  },
+  "requests": [
+    {
+      "body": {
+        "EndDate": {},
+        "Filters": {},
+        "ForecastArn": {},
+        "NextToken": {},
+        "StartDate": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_QUERY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecastRuntime.QueryForecast",
+      "note": "Replace {{AMAZON_FORECAST_QUERY_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecastquery.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecastRuntime.QueryForecast"
+    },
+    {
+      "body": {
+        "EndDate": {},
+        "Filters": {},
+        "NextToken": {},
+        "StartDate": {},
+        "WhatIfForecastArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_FORECAST_QUERY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AmazonForecastRuntime.QueryWhatIfForecast",
+      "note": "Replace {{AMAZON_FORECAST_QUERY_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://forecastquery.{{REGION}}.amazonaws.com/#X-Amz-Target=AmazonForecastRuntime.QueryWhatIfForecast"
+    }
+  ]
+}

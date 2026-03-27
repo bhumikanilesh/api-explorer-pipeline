@@ -1,0 +1,146 @@
+{
+  "id": "inboxroute.com",
+  "info": {
+    "base_url": "https://api.inboxroute.com/api",
+    "description": "Subscribe an email address to a list. This api call has the same behavior as\na regular subscribe form. However, single opt-in is allowed for system integration\npurposes.\n\n- If email address does not...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "communication",
+      "maps"
+    ],
+    "title": "Mailsquad",
+    "version": "0.9"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MAILSQUAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /contacts",
+      "note": "Replace {{MAILSQUAD_API_KEY}} with your API key",
+      "url": "https://api.inboxroute.com/api/contacts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MAILSQUAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /contacts/lists",
+      "note": "Replace {{MAILSQUAD_API_KEY}} with your API key",
+      "url": "https://api.inboxroute.com/api/contacts/lists"
+    },
+    {
+      "body": {
+        "customfields": [
+          {
+            "key": "",
+            "label": "",
+            "required": false,
+            "type": 0
+          }
+        ],
+        "eventcustomizations": [
+          {
+            "redirecturl": "",
+            "type": 0
+          }
+        ],
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MAILSQUAD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /contacts/lists",
+      "note": "Replace {{MAILSQUAD_API_KEY}} with your API key",
+      "url": "https://api.inboxroute.com/api/contacts/lists"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MAILSQUAD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /contacts/lists/{listid}",
+      "note": "Replace {{MAILSQUAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.inboxroute.com/api/contacts/lists/{{LISTID}}"
+    },
+    {
+      "body": {
+        "customfields": [
+          {
+            "key": "",
+            "label": "",
+            "required": false,
+            "type": 0
+          }
+        ],
+        "eventcustomizations": [
+          {
+            "redirecturl": "",
+            "type": 0
+          }
+        ],
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MAILSQUAD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /contacts/lists/{listid}",
+      "note": "Replace {{MAILSQUAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.inboxroute.com/api/contacts/lists/{{LISTID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MAILSQUAD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /contacts/{contactid}",
+      "note": "Replace {{MAILSQUAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.inboxroute.com/api/contacts/{{CONTACTID}}"
+    },
+    {
+      "body": {
+        "confirmed": "",
+        "customfields": {},
+        "email": "",
+        "ip": "",
+        "status": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MAILSQUAD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /contacts/{contactid}",
+      "note": "Replace {{MAILSQUAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.inboxroute.com/api/contacts/{{CONTACTID}}"
+    },
+    {
+      "body": {
+        "confirmed": "",
+        "email": "",
+        "fullname": "",
+        "ip": "",
+        "lang": "",
+        "singleoptin": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MAILSQUAD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /subscription/{listid}",
+      "note": "Replace {{MAILSQUAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.inboxroute.com/api/subscription/{{LISTID}}"
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "id": "amazonaws.com_greengrassv2",
+  "info": {
+    "base_url": "http://greengrass.{region}.amazonaws.com",
+    "description": "Removes a tag from an IoT Greengrass resource.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS IoT Greengrass V2",
+    "version": "2020-11-30"
+  },
+  "requests": [
+    {
+      "body": {
+        "RoleArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /greengrass/servicerole",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/servicerole"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /greengrass/servicerole",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/servicerole"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/servicerole",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/servicerole"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "thingName": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /greengrass/v2/coreDevices/{coreDeviceThingName}/associateClientDevices",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/coreDevices/{{CORE_DEVICE_THING_NAME}}/associateClientDevices"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "thingName": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /greengrass/v2/coreDevices/{coreDeviceThingName}/disassociateClientDevices",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/coreDevices/{{CORE_DEVICE_THING_NAME}}/disassociateClientDevices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /greengrass/v2/deployments/{deploymentId}/cancel",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/deployments/{{DEPLOYMENT_ID}}/cancel"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "inlineRecipe": "",
+        "lambdaFunction": {
+          "componentDependencies": {},
+          "componentLambdaParameters": {
+            "environmentVariables": {},
+            "eventSources": {},
+            "execArgs": {},
+            "inputPayloadEncodingType": {},
+            "linuxProcessParams": {
+              "containerParams": {},
+              "isolationMode": {}
+            },
+            "maxIdleTimeInSeconds": {},
+            "maxInstancesCount": {},
+            "maxQueueSize": {},
+            "pinned": {},
+            "statusTimeoutInSeconds": {},
+            "timeoutInSeconds": {}
+          },
+          "componentName": {},
+          "componentPlatforms": {},
+          "componentVersion": {},
+          "lambdaArn": {}
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /greengrass/v2/createComponentVersion",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/createComponentVersion"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "components": {},
+        "deploymentName": "",
+        "deploymentPolicies": {
+          "componentUpdatePolicy": {
+            "action": {},
+            "timeoutInSeconds": {}
+          },
+          "configurationValidationPolicy": {
+            "timeoutInSeconds": {}
+          },
+          "failureHandlingPolicy": {}
+        },
+        "iotJobConfiguration": {
+          "abortConfig": {
+            "criteriaList": {}
+          },
+          "jobExecutionsRolloutConfig": {
+            "exponentialRate": {
+              "baseRatePerMinute": {},
+              "incrementFactor": {},
+              "rateIncreaseCriteria": {}
+            },
+            "maximumPerMinute": {}
+          },
+          "timeoutConfig": {
+            "inProgressTimeoutInMinutes": {}
+          }
+        },
+        "parentTargetArn": "",
+        "tags": {},
+        "targetArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /greengrass/v2/deployments",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/deployments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/deployments",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/deployments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /greengrass/v2/components/{arn}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/components/{{ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/components/{arn}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/components/{{ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /greengrass/v2/coreDevices/{coreDeviceThingName}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/coreDevices/{{CORE_DEVICE_THING_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/coreDevices/{coreDeviceThingName}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/coreDevices/{{CORE_DEVICE_THING_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /greengrass/v2/deployments/{deploymentId}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/deployments/{{DEPLOYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/deployments/{deploymentId}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/deployments/{{DEPLOYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/components/{arn}/metadata",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/components/{{ARN}}/metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/components/{arn}/artifacts/{artifactName}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/components/{{ARN}}/artifacts/{{ARTIFACT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/things/{thingName}/connectivityInfo",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/things/{{THING_NAME}}/connectivityInfo"
+    },
+    {
+      "body": {
+        "ConnectivityInfo": [
+          {
+            "hostAddress": {},
+            "id": {},
+            "metadata": {},
+            "portNumber": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /greengrass/things/{thingName}/connectivityInfo",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/things/{{THING_NAME}}/connectivityInfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/coreDevices/{coreDeviceThingName}/associatedClientDevices",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/coreDevices/{{CORE_DEVICE_THING_NAME}}/associatedClientDevices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/components/{arn}/versions",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/components/{{ARN}}/versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/components",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/components"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/coreDevices",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/coreDevices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/coreDevices/{coreDeviceThingName}/effectiveDeployments",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/coreDevices/{{CORE_DEVICE_THING_NAME}}/effectiveDeployments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /greengrass/v2/coreDevices/{coreDeviceThingName}/installedComponents",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/coreDevices/{{CORE_DEVICE_THING_NAME}}/installedComponents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "componentCandidates": [
+          {
+            "componentName": {},
+            "componentVersion": {},
+            "versionRequirements": {}
+          }
+        ],
+        "platform": {
+          "attributes": {},
+          "name": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /greengrass/v2/resolveComponentCandidates",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/greengrass/v2/resolveComponentCandidates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_GREENGRASS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AWS_IOT_GREENGRASS_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://greengrass.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    }
+  ]
+}

@@ -1,0 +1,797 @@
+{
+  "id": "telnyx.com",
+  "info": {
+    "base_url": "https://api.telnyx.com/v2",
+    "description": "Reject an incoming call.\n\n**Expected Webhooks:**\n\n- `call.hangup`",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Telnyx API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete several credentials",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/actions/bulk/telephony_credentials"
+    },
+    {
+      "body": {
+        "connection_id": "804252963366242252",
+        "name": "Default Name",
+        "tag": "My Credentials"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update several credentials",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/actions/bulk/telephony_credentials"
+    },
+    {
+      "body": {
+        "connection_id": "804252963366242252",
+        "name": "Default Name",
+        "tag": "My Credentials"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates several credentials",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/actions/bulk/telephony_credentials"
+    },
+    {
+      "body": {
+        "mobile_operator_networks_preferences": [
+          {
+            "mobile_operator_network_id": "6a09cdc3-8948-47f0-aa62-74ac943d6c58",
+            "priority": 0
+          }
+        ],
+        "sim_card_ids": [
+          "6b14e151-8493-4fa1-8664-1cc4e6d14158",
+          "6b14e151-8493-4fa1-8664-1cc4e6d14158"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Bulk Network Preferences for SIM cards",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/actions/network_preferences/sim_cards"
+    },
+    {
+      "body": {
+        "registration_codes": [
+          "0000000001",
+          "0000000002",
+          "0000000003"
+        ],
+        "sim_card_group_id": "6a09cdc3-8948-47f0-aa62-74ac943d6c58",
+        "status": "standby",
+        "tags": [
+          "personal",
+          "customers",
+          "active-customers"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register SIM cards",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/actions/register/sim_cards"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Perform activate or deactivate action on all credentials filtered by the provided tag.",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/actions/{{ACTION}}/telephony_credentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all addresses",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/addresses"
+    },
+    {
+      "body": {
+        "address_book": false,
+        "administrative_area": "IL",
+        "borough": "Guadalajara",
+        "business_name": "Toy-O'Kon",
+        "country_code": "US",
+        "customer_reference": "MY REF 001",
+        "extended_address": "#504",
+        "first_name": "Alfred",
+        "last_name": "Foster",
+        "locality": "Chicago",
+        "neighborhood": "Ciudad de los deportes",
+        "phone_number": "+12125559000",
+        "postal_code": "60654",
+        "street_address": "311 W Superior Street",
+        "validate_address": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates an address",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/addresses"
+    },
+    {
+      "body": {
+        "administrative_area": "IL",
+        "country_code": "US",
+        "extended_address": "#504",
+        "locality": "Chicago",
+        "postal_code": "60654",
+        "street_address": "311 W Superior Street"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Validate an address",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/addresses/actions/validate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes an address",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/addresses/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an address",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/addresses/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all SSO authentication providers",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/authentication_providers"
+    },
+    {
+      "body": {
+        "active": true,
+        "name": "Okta",
+        "settings": {
+          "idp_cert_fingerprint": "13:38:C7:BB:C9:FF:4A:70:38:3A:E3:D9:5C:CD:DB:2E:50:1E:80:A7",
+          "idp_cert_fingerprint_algorithm": "sha256",
+          "idp_entity_id": "https://myorg.myidp.com/saml/metadata",
+          "idp_sso_target_url": "https://myorg.myidp.com/trust/saml2/http-post/sso"
+        },
+        "settings_url": "https://myorg.myidp.com/saml/metadata",
+        "short_name": "myorg"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates an authentication provider",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/authentication_providers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes an authentication provider",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/authentication_providers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an authentication provider",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/authentication_providers/{{ID}}"
+    },
+    {
+      "body": {
+        "active": true,
+        "name": "Okta",
+        "settings": {
+          "idp_cert_fingerprint": "13:38:C7:BB:C9:FF:4A:70:38:3A:E3:D9:5C:CD:DB:2E:50:1E:80:A7",
+          "idp_cert_fingerprint_algorithm": "sha1",
+          "idp_entity_id": "https://myorg.myidp.com/saml/metadata",
+          "idp_sso_target_url": "https://myorg.myidp.com/trust/saml2/http-post/sso"
+        },
+        "short_name": "myorg"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a authentication provider",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/authentication_providers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List available phone number blocks",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/available_phone_number_blocks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List available phone numbers",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/available_phone_numbers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve user balance details",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/balance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all billing groups",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/billing_groups"
+    },
+    {
+      "body": {
+        "name": "string"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a billing group",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/billing_groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a billing group",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/billing_groups/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a billing group",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/billing_groups/{{ID}}"
+    },
+    {
+      "body": {
+        "name": "string"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a billing group",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/billing_groups/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List call control applications",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/call_control_applications"
+    },
+    {
+      "body": {
+        "active": false,
+        "anchorsite_override": "\"Latency\"",
+        "application_name": "call-router",
+        "dtmf_type": "Inband",
+        "first_command_timeout": true,
+        "first_command_timeout_secs": 10,
+        "inbound": {
+          "channel_limit": 10,
+          "sip_subdomain": "example",
+          "sip_subdomain_receive_settings": "only_my_connections"
+        },
+        "outbound": {
+          "channel_limit": 10,
+          "outbound_voice_profile_id": "1293384261075731499"
+        },
+        "webhook_api_version": "1",
+        "webhook_event_failover_url": "https://failover.example.com",
+        "webhook_event_url": "https://example.com",
+        "webhook_timeout_secs": 25
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a call control application",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/call_control_applications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a call control application",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/call_control_applications/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a call control application",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/call_control_applications/{{ID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "anchorsite_override": "\"Latency\"",
+        "application_name": "call-router",
+        "dtmf_type": "Inband",
+        "first_command_timeout": true,
+        "first_command_timeout_secs": 10,
+        "inbound": {
+          "channel_limit": 10,
+          "sip_subdomain": "example",
+          "sip_subdomain_receive_settings": "only_my_connections"
+        },
+        "outbound": {
+          "channel_limit": 10,
+          "outbound_voice_profile_id": "1293384261075731499"
+        },
+        "webhook_api_version": "1",
+        "webhook_event_failover_url": "https://failover.example.com",
+        "webhook_event_url": "https://example.com",
+        "webhook_timeout_secs": 25
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a call control application",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/call_control_applications/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List call events",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/call_events"
+    },
+    {
+      "body": {
+        "answering_machine_detection": "detect",
+        "answering_machine_detection_config": {
+          "after_greeting_silence_millis": 1000,
+          "between_words_silence_millis": 1000,
+          "greeting_duration_millis": 1000,
+          "greeting_silence_duration_millis": 2000,
+          "greeting_total_analysis_time_millis": 50000,
+          "initial_silence_millis": 1000,
+          "maximum_number_of_words": 1000,
+          "maximum_word_length_millis": 2000,
+          "silence_threshold": 512,
+          "total_analysis_time_millis": 5000
+        },
+        "audio_url": "http://www.example.com/sounds/greeting.wav",
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "connection_id": "7267xxxxxxxxxxxxxx",
+        "custom_headers": [
+          {
+            "name": "head_1",
+            "value": "val_1"
+          },
+          {
+            "name": "head_2",
+            "value": "val_2"
+          }
+        ],
+        "from": "+18005550101",
+        "from_display_name": "Company Name",
+        "link_to": "ilditnZK_eVysupV21KzmzN_sM29ygfauQojpm4BgFtfX5hXAcjotg==",
+        "sip_auth_password": "password",
+        "sip_auth_username": "username",
+        "timeout_limit_secs": 60,
+        "timeout_secs": 60,
+        "to": "+18005550100 or sip:username@sip.telnyx.com",
+        "webhook_url": "https://www.example.com/server-b/",
+        "webhook_url_method": "POST"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Dial",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key",
+      "url": "https://api.telnyx.com/v2/calls"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a call status",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "webhook_url": "https://www.example.com/server-b/",
+        "webhook_url_method": "POST"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Answer call",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/answer"
+    },
+    {
+      "body": {
+        "call_control_id": "v2:T02llQxIyaRkhfRKxgAP8nY511EhFLizdvdUKJiSw8d6A9BborherQ",
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "park_after_unbridge": "self"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Bridge calls",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/bridge"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "max_size": 20,
+        "max_wait_time_secs": 600,
+        "queue": "support"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Enqueue call",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/enqueue"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "rx": "192.0.2.1:9000",
+        "target": "udp:192.0.2.1:9000",
+        "tx": "192.0.2.1:9001"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Forking start",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/fork_start"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Forking stop",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/fork_stop"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Gather stop",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/gather_stop"
+    },
+    {
+      "body": {
+        "audio_url": "http://example.com/message.wav",
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "inter_digit_timeout_millis": 10000,
+        "invalid_audio_url": "http://example.com/message.wav",
+        "maximum_digits": 10,
+        "minimum_digits": 1,
+        "terminating_digit": "#",
+        "timeout_millis": 10000,
+        "valid_digits": "123"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Gather using audio",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/gather_using_audio"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "inter_digit_timeout_millis": 10000,
+        "invalid_payload": "say this on call",
+        "language": "arb",
+        "maximum_digits": 10,
+        "minimum_digits": 1,
+        "payload": "say this on call",
+        "payload_type": "text",
+        "service_level": "premium",
+        "terminating_digit": "#",
+        "valid_digits": "123",
+        "voice": "male"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Gather using speak",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/gather_using_speak"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Hangup call",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/hangup"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Remove call from a queue",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/leave_queue"
+    },
+    {
+      "body": {
+        "audio_url": "http://www.example.com/sounds/greeting.wav",
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "loop": "infinity",
+        "overlay": true,
+        "stop": "current",
+        "target_legs": "self"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Play audio URL",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/playback_start"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "stop": "all"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Stop audio playback",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/playback_stop"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Record pause",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/record_pause"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Record resume",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/record_resume"
+    },
+    {
+      "body": {
+        "channels": "single",
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901",
+        "format": "wav",
+        "max_length": 0,
+        "play_beep": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Recording start",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/record_start"
+    },
+    {
+      "body": {
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Recording stop",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/record_stop"
+    },
+    {
+      "body": {
+        "sip_address": "sip:username@sip.non-telnyx-address.com"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "SIP Refer a call",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/refer"
+    },
+    {
+      "body": {
+        "cause": "USER_BUSY",
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "command_id": "891510ac-f3e4-11e8-af5b-de00688a4901"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TELNYX_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reject a call",
+      "note": "Replace {{TELNYX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.telnyx.com/v2/calls/{{CALL_CONTROL_ID}}/actions/reject"
+    }
+  ]
+}

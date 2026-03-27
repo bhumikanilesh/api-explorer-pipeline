@@ -1,0 +1,1449 @@
+{
+  "id": "openbanking.org.uk_payment-initiation-openapi",
+  "info": {
+    "base_url": "https://openbanking.org.uk",
+    "description": "Payment Initiation API provides Finance & Payments capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "Payment Initiation API",
+    "version": "3.1.7"
+  },
+  "requests": [
+    {
+      "body": {
+        "Data": {
+          "Authorisation": {
+            "AuthorisationType": "Any",
+            "CompletionDateTime": ""
+          },
+          "Initiation": {
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorPostalAddress": {
+              "AddressLine": [
+                ""
+              ],
+              "AddressType": "Business",
+              "BuildingNumber": "",
+              "Country": "",
+              "CountrySubDivision": "",
+              "Department": "",
+              "PostCode": "",
+              "StreetName": "",
+              "SubDepartment": "",
+              "TownName": ""
+            },
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "EndToEndIdentification": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "InstructionIdentification": "",
+            "LocalInstrument": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "SupplementaryData": {}
+          },
+          "ReadRefundAccount": "No",
+          "SCASupportData": {
+            "AppliedAuthenticationApproach": "CA",
+            "ReferencePaymentOrderId": "",
+            "RequestedSCAExemptionType": "BillPayment"
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Domestic Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/domestic-payment-consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Domestic Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-payment-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Domestic Payment Consents Funds Confirmation",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-payment-consents/{{CONSENT_ID}}/funds-confirmation"
+    },
+    {
+      "body": {
+        "Data": {
+          "ConsentId": "",
+          "Initiation": {
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorPostalAddress": {
+              "AddressLine": [
+                ""
+              ],
+              "AddressType": "Business",
+              "BuildingNumber": "",
+              "Country": "",
+              "CountrySubDivision": "",
+              "Department": "",
+              "PostCode": "",
+              "StreetName": "",
+              "SubDepartment": "",
+              "TownName": ""
+            },
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "EndToEndIdentification": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "InstructionIdentification": "",
+            "LocalInstrument": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "SupplementaryData": {}
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Domestic Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/domestic-payments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Domestic Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-payments/{{DOMESTIC_PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payment Details",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-payments/{{DOMESTIC_PAYMENT_ID}}/payment-details"
+    },
+    {
+      "body": {
+        "Data": {
+          "Authorisation": {
+            "AuthorisationType": "Any",
+            "CompletionDateTime": ""
+          },
+          "Initiation": {
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorPostalAddress": {
+              "AddressLine": [
+                ""
+              ],
+              "AddressType": "Business",
+              "BuildingNumber": "",
+              "Country": "",
+              "CountrySubDivision": "",
+              "Department": "",
+              "PostCode": "",
+              "StreetName": "",
+              "SubDepartment": "",
+              "TownName": ""
+            },
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "EndToEndIdentification": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "InstructionIdentification": "",
+            "LocalInstrument": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "RequestedExecutionDateTime": "",
+            "SupplementaryData": {}
+          },
+          "Permission": "Create",
+          "ReadRefundAccount": "No",
+          "SCASupportData": {
+            "AppliedAuthenticationApproach": "CA",
+            "ReferencePaymentOrderId": "",
+            "RequestedSCAExemptionType": "BillPayment"
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Domestic Scheduled Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/domestic-scheduled-payment-consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Domestic Scheduled Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-scheduled-payment-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {
+        "Data": {
+          "ConsentId": "",
+          "Initiation": {
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorPostalAddress": {
+              "AddressLine": [
+                ""
+              ],
+              "AddressType": "Business",
+              "BuildingNumber": "",
+              "Country": "",
+              "CountrySubDivision": "",
+              "Department": "",
+              "PostCode": "",
+              "StreetName": "",
+              "SubDepartment": "",
+              "TownName": ""
+            },
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "EndToEndIdentification": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "InstructionIdentification": "",
+            "LocalInstrument": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "RequestedExecutionDateTime": "",
+            "SupplementaryData": {}
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Domestic Scheduled Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/domestic-scheduled-payments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Domestic Scheduled Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-scheduled-payments/{{DOMESTIC_SCHEDULED_PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payment Details",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-scheduled-payments/{{DOMESTIC_SCHEDULED_PAYMENT_ID}}/payment-details"
+    },
+    {
+      "body": {
+        "Data": {
+          "Authorisation": {
+            "AuthorisationType": "Any",
+            "CompletionDateTime": ""
+          },
+          "Initiation": {
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "FinalPaymentAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "FinalPaymentDateTime": "",
+            "FirstPaymentAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "FirstPaymentDateTime": "",
+            "Frequency": "",
+            "NumberOfPayments": "",
+            "RecurringPaymentAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "RecurringPaymentDateTime": "",
+            "Reference": "",
+            "SupplementaryData": {}
+          },
+          "Permission": "Create",
+          "ReadRefundAccount": "No",
+          "SCASupportData": {
+            "AppliedAuthenticationApproach": "CA",
+            "ReferencePaymentOrderId": "",
+            "RequestedSCAExemptionType": "BillPayment"
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Domestic Standing Order Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/domestic-standing-order-consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Domestic Standing Order Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-standing-order-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {
+        "Data": {
+          "ConsentId": "",
+          "Initiation": {
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "FinalPaymentAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "FinalPaymentDateTime": "",
+            "FirstPaymentAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "FirstPaymentDateTime": "",
+            "Frequency": "",
+            "NumberOfPayments": "",
+            "RecurringPaymentAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "RecurringPaymentDateTime": "",
+            "Reference": "",
+            "SupplementaryData": {}
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Domestic Standing Orders",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/domestic-standing-orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Domestic Standing Orders",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-standing-orders/{{DOMESTIC_STANDING_ORDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payment Details",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/domestic-standing-orders/{{DOMESTIC_STANDING_ORDER_ID}}/payment-details"
+    },
+    {
+      "body": {
+        "Data": {
+          "Authorisation": {
+            "AuthorisationType": "Any",
+            "CompletionDateTime": ""
+          },
+          "Initiation": {
+            "ControlSum": 0.0,
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "FileHash": "",
+            "FileReference": "",
+            "FileType": "",
+            "LocalInstrument": "",
+            "NumberOfTransactions": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "RequestedExecutionDateTime": "",
+            "SupplementaryData": {}
+          },
+          "SCASupportData": {
+            "AppliedAuthenticationApproach": "CA",
+            "ReferencePaymentOrderId": "",
+            "RequestedSCAExemptionType": "BillPayment"
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create File Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://openbanking.org.uk/file-payment-consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get File Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/file-payment-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get File Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/file-payment-consents/{{CONSENT_ID}}/file"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Create File Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/file-payment-consents/{{CONSENT_ID}}/file"
+    },
+    {
+      "body": {
+        "Data": {
+          "ConsentId": "",
+          "Initiation": {
+            "ControlSum": 0.0,
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "FileHash": "",
+            "FileReference": "",
+            "FileType": "",
+            "LocalInstrument": "",
+            "NumberOfTransactions": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "RequestedExecutionDateTime": "",
+            "SupplementaryData": {}
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create File Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://openbanking.org.uk/file-payments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get File Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/file-payments/{{FILE_PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payment Details",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/file-payments/{{FILE_PAYMENT_ID}}/payment-details"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get File Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/file-payments/{{FILE_PAYMENT_ID}}/report-file"
+    },
+    {
+      "body": {
+        "Data": {
+          "Authorisation": {
+            "AuthorisationType": "Any",
+            "CompletionDateTime": ""
+          },
+          "Initiation": {
+            "ChargeBearer": "BorneByCreditor",
+            "Creditor": {
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              }
+            },
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorAgent": {
+              "Identification": "",
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              },
+              "SchemeName": ""
+            },
+            "CurrencyOfTransfer": "",
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "DestinationCountryCode": "",
+            "EndToEndIdentification": "",
+            "ExchangeRateInformation": {
+              "ContractIdentification": "",
+              "ExchangeRate": 0.0,
+              "RateType": "Actual",
+              "UnitCurrency": ""
+            },
+            "ExtendedPurpose": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "InstructionIdentification": "",
+            "InstructionPriority": "Normal",
+            "LocalInstrument": "",
+            "Purpose": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "SupplementaryData": {}
+          },
+          "ReadRefundAccount": "No",
+          "SCASupportData": {
+            "AppliedAuthenticationApproach": "CA",
+            "ReferencePaymentOrderId": "",
+            "RequestedSCAExemptionType": "BillPayment"
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create International Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/international-payment-consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get International Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-payment-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get International Payment Consents Funds Confirmation",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-payment-consents/{{CONSENT_ID}}/funds-confirmation"
+    },
+    {
+      "body": {
+        "Data": {
+          "ConsentId": "",
+          "Initiation": {
+            "ChargeBearer": "BorneByCreditor",
+            "Creditor": {
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              }
+            },
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorAgent": {
+              "Identification": "",
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              },
+              "SchemeName": ""
+            },
+            "CurrencyOfTransfer": "",
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "DestinationCountryCode": "",
+            "EndToEndIdentification": "",
+            "ExchangeRateInformation": {
+              "ContractIdentification": "",
+              "ExchangeRate": 0.0,
+              "RateType": "Actual",
+              "UnitCurrency": ""
+            },
+            "ExtendedPurpose": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "InstructionIdentification": "",
+            "InstructionPriority": "Normal",
+            "LocalInstrument": "",
+            "Purpose": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "SupplementaryData": {}
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create International Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/international-payments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get International Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-payments/{{INTERNATIONAL_PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payment Details",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-payments/{{INTERNATIONAL_PAYMENT_ID}}/payment-details"
+    },
+    {
+      "body": {
+        "Data": {
+          "Authorisation": {
+            "AuthorisationType": "Any",
+            "CompletionDateTime": ""
+          },
+          "Initiation": {
+            "ChargeBearer": "BorneByCreditor",
+            "Creditor": {
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              }
+            },
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorAgent": {
+              "Identification": "",
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              },
+              "SchemeName": ""
+            },
+            "CurrencyOfTransfer": "",
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "DestinationCountryCode": "",
+            "EndToEndIdentification": "",
+            "ExchangeRateInformation": {
+              "ContractIdentification": "",
+              "ExchangeRate": 0.0,
+              "RateType": "Actual",
+              "UnitCurrency": ""
+            },
+            "ExtendedPurpose": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "InstructionIdentification": "",
+            "InstructionPriority": "Normal",
+            "LocalInstrument": "",
+            "Purpose": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "RequestedExecutionDateTime": "",
+            "SupplementaryData": {}
+          },
+          "Permission": "Create",
+          "ReadRefundAccount": "No",
+          "SCASupportData": {
+            "AppliedAuthenticationApproach": "CA",
+            "ReferencePaymentOrderId": "",
+            "RequestedSCAExemptionType": "BillPayment"
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create International Scheduled Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/international-scheduled-payment-consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get International Scheduled Payment Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-scheduled-payment-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get International Scheduled Payment Consents Funds Confirmation",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-scheduled-payment-consents/{{CONSENT_ID}}/funds-confirmation"
+    },
+    {
+      "body": {
+        "Data": {
+          "ConsentId": "",
+          "Initiation": {
+            "ChargeBearer": "BorneByCreditor",
+            "Creditor": {
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              }
+            },
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorAgent": {
+              "Identification": "",
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              },
+              "SchemeName": ""
+            },
+            "CurrencyOfTransfer": "",
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "DestinationCountryCode": "",
+            "EndToEndIdentification": "",
+            "ExchangeRateInformation": {
+              "ContractIdentification": "",
+              "ExchangeRate": 0.0,
+              "RateType": "Actual",
+              "UnitCurrency": ""
+            },
+            "ExtendedPurpose": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "InstructionIdentification": "",
+            "InstructionPriority": "Normal",
+            "LocalInstrument": "",
+            "Purpose": "",
+            "RemittanceInformation": {
+              "Reference": "",
+              "Unstructured": ""
+            },
+            "RequestedExecutionDateTime": "",
+            "SupplementaryData": {}
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create International Scheduled Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/international-scheduled-payments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get International Scheduled Payments",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-scheduled-payments/{{INTERNATIONAL_SCHEDULED_PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payment Details",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-scheduled-payments/{{INTERNATIONAL_SCHEDULED_PAYMENT_ID}}/payment-details"
+    },
+    {
+      "body": {
+        "Data": {
+          "Authorisation": {
+            "AuthorisationType": "Any",
+            "CompletionDateTime": ""
+          },
+          "Initiation": {
+            "ChargeBearer": "BorneByCreditor",
+            "Creditor": {
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              }
+            },
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorAgent": {
+              "Identification": "",
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              },
+              "SchemeName": ""
+            },
+            "CurrencyOfTransfer": "",
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "DestinationCountryCode": "",
+            "ExtendedPurpose": "",
+            "FinalPaymentDateTime": "",
+            "FirstPaymentDateTime": "",
+            "Frequency": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "NumberOfPayments": "",
+            "Purpose": "",
+            "Reference": "",
+            "SupplementaryData": {}
+          },
+          "Permission": "Create",
+          "ReadRefundAccount": "No",
+          "SCASupportData": {
+            "AppliedAuthenticationApproach": "CA",
+            "ReferencePaymentOrderId": "",
+            "RequestedSCAExemptionType": "BillPayment"
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create International Standing Order Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/international-standing-order-consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get International Standing Order Consents",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-standing-order-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {
+        "Data": {
+          "ConsentId": "",
+          "Initiation": {
+            "ChargeBearer": "BorneByCreditor",
+            "Creditor": {
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              }
+            },
+            "CreditorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "CreditorAgent": {
+              "Identification": "",
+              "Name": "",
+              "PostalAddress": {
+                "AddressLine": [
+                  {}
+                ],
+                "AddressType": "Business",
+                "BuildingNumber": "",
+                "Country": "",
+                "CountrySubDivision": "",
+                "Department": "",
+                "PostCode": "",
+                "StreetName": "",
+                "SubDepartment": "",
+                "TownName": ""
+              },
+              "SchemeName": ""
+            },
+            "CurrencyOfTransfer": "",
+            "DebtorAccount": {
+              "Identification": "",
+              "Name": "",
+              "SchemeName": "",
+              "SecondaryIdentification": ""
+            },
+            "DestinationCountryCode": "",
+            "ExtendedPurpose": "",
+            "FinalPaymentDateTime": "",
+            "FirstPaymentDateTime": "",
+            "Frequency": "",
+            "InstructedAmount": {
+              "Amount": "",
+              "Currency": ""
+            },
+            "NumberOfPayments": "",
+            "Purpose": "",
+            "Reference": "",
+            "SupplementaryData": {}
+          }
+        },
+        "Risk": {
+          "DeliveryAddress": {
+            "AddressLine": [
+              ""
+            ],
+            "BuildingNumber": "",
+            "Country": "",
+            "CountrySubDivision": "",
+            "PostCode": "",
+            "StreetName": "",
+            "TownName": ""
+          },
+          "MerchantCategoryCode": "",
+          "MerchantCustomerIdentification": "",
+          "PaymentContextCode": "BillPayment"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create International Standing Orders",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/international-standing-orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get International Standing Orders",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-standing-orders/{{INTERNATIONAL_STANDING_ORDER_PAYMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PAYMENT_INITIATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payment Details",
+      "note": "Replace {{PAYMENT_INITIATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/international-standing-orders/{{INTERNATIONAL_STANDING_ORDER_PAYMENT_ID}}/payment-details"
+    }
+  ]
+}

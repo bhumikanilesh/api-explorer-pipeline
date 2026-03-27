@@ -1,0 +1,212 @@
+{
+  "id": "amazonaws.com_marketplace-catalog",
+  "info": {
+    "base_url": "http://catalog.marketplace.{region}.amazonaws.com",
+    "description": "Removes a tag or list of tags from a resource (either an entity or change set).",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Marketplace Catalog Service",
+    "version": "2018-09-17"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /CancelChangeSet#catalog&changeSetId",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/CancelChangeSet#catalog&changeSetId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /DeleteResourcePolicy#resourceArn",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/DeleteResourcePolicy#resourceArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /DescribeChangeSet#catalog&changeSetId",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/DescribeChangeSet#catalog&changeSetId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /DescribeEntity#catalog&entityId",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/DescribeEntity#catalog&entityId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetResourcePolicy#resourceArn",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/GetResourcePolicy#resourceArn"
+    },
+    {
+      "body": {
+        "Catalog": "",
+        "FilterList": [
+          {
+            "Name": {},
+            "ValueList": {}
+          }
+        ],
+        "MaxResults": 0,
+        "NextToken": "",
+        "Sort": {
+          "SortBy": {},
+          "SortOrder": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListChangeSets",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/ListChangeSets"
+    },
+    {
+      "body": {
+        "Catalog": "",
+        "EntityType": "",
+        "FilterList": [
+          {
+            "Name": {},
+            "ValueList": {}
+          }
+        ],
+        "MaxResults": 0,
+        "NextToken": "",
+        "OwnershipType": "SELF",
+        "Sort": {
+          "SortBy": {},
+          "SortOrder": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListEntities",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/ListEntities"
+    },
+    {
+      "body": {
+        "ResourceArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListTagsForResource",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/ListTagsForResource"
+    },
+    {
+      "body": {
+        "Policy": "",
+        "ResourceArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /PutResourcePolicy",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/PutResourcePolicy"
+    },
+    {
+      "body": {
+        "Catalog": "",
+        "ChangeSet": [
+          {
+            "ChangeName": {},
+            "ChangeType": {},
+            "Details": {},
+            "Entity": {
+              "Identifier": {},
+              "Type": {}
+            },
+            "EntityTags": {}
+          }
+        ],
+        "ChangeSetName": "",
+        "ChangeSetTags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "ClientRequestToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /StartChangeSet",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/StartChangeSet"
+    },
+    {
+      "body": {
+        "ResourceArn": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /TagResource",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/TagResource"
+    },
+    {
+      "body": {
+        "ResourceArn": "",
+        "TagKeys": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MARKETPLACE_CATALOG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UntagResource",
+      "note": "Replace {{AWS_MARKETPLACE_CATALOG_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://catalog.marketplace.{{REGION}}.amazonaws.com/UntagResource"
+    }
+  ]
+}

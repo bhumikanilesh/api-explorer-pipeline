@@ -1,0 +1,67 @@
+{
+  "id": "hubapi.com_communication-preferences",
+  "info": {
+    "base_url": "https://api.hubapi.com/",
+    "description": "Unsubscribes a contact from the given subscription type. This API is not valid to use for unsubscribing a contact at a brand or portal level and will return an error.",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Subscriptions",
+    "version": "v3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUBSCRIPTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get subscription definitions",
+      "note": "Replace {{SUBSCRIPTIONS_API_KEY}} with your API key",
+      "url": "https://api.hubapi.com//communication-preferences/v3/definitions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUBSCRIPTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get subscription statuses for a contact",
+      "note": "Replace {{SUBSCRIPTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//communication-preferences/v3/status/email/{{EMAIL_ADDRESS}}"
+    },
+    {
+      "body": {
+        "emailAddress": "",
+        "legalBasis": "LEGITIMATE_INTEREST_PQL",
+        "legalBasisExplanation": "",
+        "subscriptionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SUBSCRIPTIONS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Subscribe a contact",
+      "note": "Replace {{SUBSCRIPTIONS_API_KEY}} with your API key",
+      "url": "https://api.hubapi.com//communication-preferences/v3/subscribe"
+    },
+    {
+      "body": {
+        "emailAddress": "",
+        "legalBasis": "LEGITIMATE_INTEREST_PQL",
+        "legalBasisExplanation": "",
+        "subscriptionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{SUBSCRIPTIONS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Unsubscribe a contact",
+      "note": "Replace {{SUBSCRIPTIONS_API_KEY}} with your API key",
+      "url": "https://api.hubapi.com//communication-preferences/v3/unsubscribe"
+    }
+  ]
+}

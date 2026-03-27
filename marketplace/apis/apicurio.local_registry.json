@@ -1,0 +1,471 @@
+{
+  "id": "apicurio.local_registry",
+  "info": {
+    "base_url": "http://apicurio.local",
+    "description": "Retrieves the metadata for a single version of the artifact.  The version metadata is \na subset of the artifact metadata and only includes the metadata that is specific to\nthe version (for example,...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Apicurio Registry API [v2]",
+    "version": "2.4.x"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List artifact types",
+      "url": "http://apicurio.local/admin/artifactTypes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all configuration properties",
+      "url": "http://apicurio.local/admin/config/properties"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Reset a configuration property",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/config/properties/{{PROPERTY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get configuration property value",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/config/properties/{{PROPERTY_NAME}}"
+    },
+    {
+      "body": {
+        "value": "true"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a configuration property",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/config/properties/{{PROPERTY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Export registry data",
+      "url": "http://apicurio.local/admin/export"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Import registry data",
+      "url": "http://apicurio.local/admin/import"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List logging configurations",
+      "url": "http://apicurio.local/admin/loggers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Removes logger configuration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/loggers/{{LOGGER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a single logger configuration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/loggers/{{LOGGER}}"
+    },
+    {
+      "body": {
+        "level": "DEBUG"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Set a logger's configuration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/loggers/{{LOGGER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all role mappings",
+      "url": "http://apicurio.local/admin/roleMappings"
+    },
+    {
+      "body": {
+        "principalId": "svc_account_84874587_123484",
+        "principalName": "famartin-svc-account",
+        "role": "READ_ONLY"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new role mapping",
+      "url": "http://apicurio.local/admin/roleMappings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a role mapping",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/roleMappings/{{PRINCIPAL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Return a single role mapping",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/roleMappings/{{PRINCIPAL_ID}}"
+    },
+    {
+      "body": {
+        "role": "READ_ONLY"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a role mapping",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/roleMappings/{{PRINCIPAL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete all global rules",
+      "url": "http://apicurio.local/admin/rules"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List global rules",
+      "url": "http://apicurio.local/admin/rules"
+    },
+    {
+      "body": {
+        "config": "FULL",
+        "type": "VALIDITY"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create global rule",
+      "url": "http://apicurio.local/admin/rules"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete global rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/rules/{{RULE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get global rule configuration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/rules/{{RULE}}"
+    },
+    {
+      "body": {
+        "config": "FULL",
+        "type": "VALIDITY"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update global rule configuration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/admin/rules/{{RULE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List groups",
+      "url": "http://apicurio.local/groups"
+    },
+    {
+      "body": {
+        "description": "The description of the artifact.",
+        "id": "group-identifier",
+        "properties": {
+          "custom-1": "foo",
+          "custom-2": "bar"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new group",
+      "url": "http://apicurio.local/groups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a group by the specified ID.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a group by the specified ID.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete artifacts in group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List artifacts in group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Create artifact",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete artifact",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get latest artifact",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Update artifact",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get artifact metadata",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/meta"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Get artifact version metadata by content",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/meta"
+    },
+    {
+      "body": {
+        "description": "The description of the artifact.",
+        "labels": [
+          "regional",
+          "global"
+        ],
+        "name": "Artifact Name",
+        "properties": {
+          "custom-1": "foo",
+          "custom-2": "bar"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update artifact metadata",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/meta"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get artifact owner",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/owner"
+    },
+    {
+      "body": {
+        "owner": "bwayne"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update artifact owner",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/owner"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete artifact rules",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/rules"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List artifact rules",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/rules"
+    },
+    {
+      "body": {
+        "config": "FULL",
+        "type": "VALIDITY"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create artifact rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/rules"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete artifact rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/rules/{{RULE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get artifact rule configuration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/rules/{{RULE}}"
+    },
+    {
+      "body": {
+        "config": "FULL",
+        "type": "VALIDITY"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update artifact rule configuration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/rules/{{RULE}}"
+    },
+    {
+      "body": {
+        "state": "DISABLED"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update artifact state",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/state"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Test update artifact",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/test"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List artifact versions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/versions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Create artifact version",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/versions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get artifact version",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/versions/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete artifact version metadata",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/versions/{{VERSION}}/meta"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get artifact version metadata",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://apicurio.local/groups/{{GROUP_ID}}/artifacts/{{ARTIFACT_ID}}/versions/{{VERSION}}/meta"
+    }
+  ]
+}

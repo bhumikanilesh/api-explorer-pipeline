@@ -1,0 +1,233 @@
+{
+  "id": "googleapis.com_remotebuildexecution",
+  "info": {
+    "base_url": "https://admin-remotebuildexecution.googleapis.com/",
+    "description": "Creates a new worker pool with a specified size and configuration. Returns a long running operation which contains a worker pool on completion. While the long running operation is in progress, any...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "text-generation"
+    ],
+    "title": "Remote Build Execution API",
+    "version": "v1alpha"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REMOTE_BUILD_EXECUTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1alpha/{name}",
+      "note": "Replace {{REMOTE_BUILD_EXECUTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admin-remotebuildexecution.googleapis.com//v1alpha/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REMOTE_BUILD_EXECUTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1alpha/{name}",
+      "note": "Replace {{REMOTE_BUILD_EXECUTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admin-remotebuildexecution.googleapis.com//v1alpha/{{NAME}}"
+    },
+    {
+      "body": {
+        "updateMask": "",
+        "workerPool": {
+          "autoscale": {
+            "maxSize": "",
+            "minSize": ""
+          },
+          "channel": "",
+          "hostOs": "",
+          "name": "",
+          "state": "STATE_UNSPECIFIED",
+          "workerConfig": {
+            "accelerator": {
+              "acceleratorCount": "",
+              "acceleratorType": ""
+            },
+            "diskSizeGb": "",
+            "diskType": "",
+            "labels": {},
+            "machineType": "",
+            "maxConcurrentActions": "",
+            "minCpuPlatform": "",
+            "networkAccess": "",
+            "reserved": false,
+            "soleTenantNodeType": "",
+            "vmImage": ""
+          },
+          "workerCount": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{REMOTE_BUILD_EXECUTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1alpha/{name}",
+      "note": "Replace {{REMOTE_BUILD_EXECUTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admin-remotebuildexecution.googleapis.com//v1alpha/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REMOTE_BUILD_EXECUTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1alpha/{name}:testNotify",
+      "note": "Replace {{REMOTE_BUILD_EXECUTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admin-remotebuildexecution.googleapis.com//v1alpha/{{NAME}}:testNotify"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REMOTE_BUILD_EXECUTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1alpha/{parent}/instances",
+      "note": "Replace {{REMOTE_BUILD_EXECUTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admin-remotebuildexecution.googleapis.com//v1alpha/{{PARENT}}/instances"
+    },
+    {
+      "body": {
+        "instance": {
+          "featurePolicy": {
+            "actionHermeticity": "ACTION_HERMETICITY_UNSPECIFIED",
+            "actionIsolation": "ACTION_ISOLATION_UNSPECIFIED",
+            "containerImageSources": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "dockerAddCapabilities": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "dockerChrootPath": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "dockerNetwork": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "dockerPrivileged": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "dockerRunAsContainerProvidedUser": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "dockerRunAsRoot": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "dockerRuntime": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "dockerSiblingContainers": {
+              "allowedValues": [
+                ""
+              ],
+              "policy": "POLICY_UNSPECIFIED"
+            },
+            "linuxExecution": "LINUX_EXECUTION_UNSPECIFIED",
+            "linuxIsolation": "LINUX_ISOLATION_UNSPECIFIED",
+            "macExecution": "MAC_EXECUTION_UNSPECIFIED",
+            "vmVerification": "VM_VERIFICATION_UNSPECIFIED",
+            "windowsExecution": "WINDOWS_EXECUTION_UNSPECIFIED"
+          },
+          "location": "",
+          "loggingEnabled": false,
+          "name": "",
+          "schedulerNotificationConfig": {
+            "topic": ""
+          },
+          "state": "STATE_UNSPECIFIED"
+        },
+        "instanceId": "",
+        "parent": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REMOTE_BUILD_EXECUTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1alpha/{parent}/instances",
+      "note": "Replace {{REMOTE_BUILD_EXECUTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admin-remotebuildexecution.googleapis.com//v1alpha/{{PARENT}}/instances"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REMOTE_BUILD_EXECUTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1alpha/{parent}/workerpools",
+      "note": "Replace {{REMOTE_BUILD_EXECUTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admin-remotebuildexecution.googleapis.com//v1alpha/{{PARENT}}/workerpools"
+    },
+    {
+      "body": {
+        "parent": "",
+        "poolId": "",
+        "workerPool": {
+          "autoscale": {
+            "maxSize": "",
+            "minSize": ""
+          },
+          "channel": "",
+          "hostOs": "",
+          "name": "",
+          "state": "STATE_UNSPECIFIED",
+          "workerConfig": {
+            "accelerator": {
+              "acceleratorCount": "",
+              "acceleratorType": ""
+            },
+            "diskSizeGb": "",
+            "diskType": "",
+            "labels": {},
+            "machineType": "",
+            "maxConcurrentActions": "",
+            "minCpuPlatform": "",
+            "networkAccess": "",
+            "reserved": false,
+            "soleTenantNodeType": "",
+            "vmImage": ""
+          },
+          "workerCount": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{REMOTE_BUILD_EXECUTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1alpha/{parent}/workerpools",
+      "note": "Replace {{REMOTE_BUILD_EXECUTION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admin-remotebuildexecution.googleapis.com//v1alpha/{{PARENT}}/workerpools"
+    }
+  ]
+}

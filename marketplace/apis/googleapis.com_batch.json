@@ -1,0 +1,296 @@
+{
+  "id": "googleapis.com_batch",
+  "info": {
+    "base_url": "https://batch.googleapis.com/",
+    "description": "List Tasks associated with a job.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Batch API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}/locations",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{NAME}}/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}/operations",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{NAME}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:cancel",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{NAME}}:cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/jobs",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{PARENT}}/jobs"
+    },
+    {
+      "body": {
+        "allocationPolicy": {
+          "instances": [
+            {
+              "installGpuDrivers": false,
+              "instanceTemplate": "",
+              "policy": {
+                "accelerators": [
+                  {}
+                ],
+                "bootDisk": {
+                  "diskInterface": {},
+                  "image": {},
+                  "sizeGb": {},
+                  "snapshot": {},
+                  "type": {}
+                },
+                "disks": [
+                  {}
+                ],
+                "machineType": "",
+                "minCpuPlatform": "",
+                "provisioningModel": "PROVISIONING_MODEL_UNSPECIFIED"
+              }
+            }
+          ],
+          "labels": {},
+          "location": {
+            "allowedLocations": [
+              ""
+            ]
+          },
+          "network": {
+            "networkInterfaces": [
+              {
+                "network": "",
+                "noExternalIpAddress": false,
+                "subnetwork": ""
+              }
+            ]
+          },
+          "placement": {
+            "collocation": "",
+            "maxDistance": ""
+          },
+          "serviceAccount": {
+            "email": "",
+            "scopes": [
+              ""
+            ]
+          }
+        },
+        "createTime": "",
+        "labels": {},
+        "logsPolicy": {
+          "destination": "DESTINATION_UNSPECIFIED",
+          "logsPath": ""
+        },
+        "name": "",
+        "notifications": [
+          {
+            "message": {
+              "newJobState": "STATE_UNSPECIFIED",
+              "newTaskState": "STATE_UNSPECIFIED",
+              "type": "TYPE_UNSPECIFIED"
+            },
+            "pubsubTopic": ""
+          }
+        ],
+        "priority": "",
+        "status": {
+          "runDuration": "",
+          "state": "STATE_UNSPECIFIED",
+          "statusEvents": [
+            {
+              "description": "",
+              "eventTime": "",
+              "taskExecution": {
+                "exitCode": 0
+              },
+              "taskState": "STATE_UNSPECIFIED",
+              "type": ""
+            }
+          ],
+          "taskGroups": {}
+        },
+        "taskGroups": [
+          {
+            "name": "",
+            "parallelism": "",
+            "permissiveSsh": false,
+            "requireHostsFile": false,
+            "taskCount": "",
+            "taskCountPerNode": "",
+            "taskEnvironments": [
+              {
+                "encryptedVariables": {
+                  "cipherText": {},
+                  "keyName": {}
+                },
+                "secretVariables": {},
+                "variables": {}
+              }
+            ],
+            "taskSpec": {
+              "computeResource": {
+                "bootDiskMib": "",
+                "cpuMilli": "",
+                "memoryMib": ""
+              },
+              "environment": {
+                "encryptedVariables": {
+                  "cipherText": {},
+                  "keyName": {}
+                },
+                "secretVariables": {},
+                "variables": {}
+              },
+              "environments": {},
+              "lifecyclePolicies": [
+                {
+                  "action": {},
+                  "actionCondition": {}
+                }
+              ],
+              "maxRetryCount": 0,
+              "maxRunDuration": "",
+              "runnables": [
+                {
+                  "alwaysRun": {},
+                  "background": {},
+                  "barrier": {},
+                  "container": {},
+                  "environment": {},
+                  "ignoreExitStatus": {},
+                  "labels": {},
+                  "script": {},
+                  "timeout": {}
+                }
+              ],
+              "volumes": [
+                {
+                  "deviceName": {},
+                  "gcs": {},
+                  "mountOptions": {},
+                  "mountPath": {},
+                  "nfs": {}
+                }
+              ]
+            }
+          }
+        ],
+        "uid": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/jobs",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{PARENT}}/jobs"
+    },
+    {
+      "body": {
+        "agentInfo": {
+          "jobId": "",
+          "reportTime": "",
+          "state": "AGENT_STATE_UNSPECIFIED",
+          "taskGroupId": "",
+          "tasks": [
+            {
+              "runnable": "",
+              "taskId": "",
+              "taskStatus": {
+                "state": "STATE_UNSPECIFIED",
+                "statusEvents": [
+                  {}
+                ]
+              }
+            }
+          ]
+        },
+        "agentTimingInfo": {
+          "agentStartupTime": "",
+          "bootTime": "",
+          "scriptStartupTime": ""
+        },
+        "metadata": {
+          "creationTime": "",
+          "creator": "",
+          "imageVersion": "",
+          "instance": "",
+          "instanceId": "",
+          "instancePreemptionNoticeReceived": false,
+          "osRelease": {},
+          "version": "",
+          "zone": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/state:report",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{PARENT}}/state:report"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/tasks",
+      "note": "Replace {{BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://batch.googleapis.com//v1/{{PARENT}}/tasks"
+    }
+  ]
+}

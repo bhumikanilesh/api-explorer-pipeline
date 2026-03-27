@@ -1,0 +1,100 @@
+{
+  "id": "docker.com_dvp",
+  "info": {
+    "base_url": "https://hub.docker.com/api/publisher/analytics/v1",
+    "description": "Creates and returns a bearer token in JWT format that you can use to\nauthenticate with Docker Hub APIs.\n\nThe returned token is used in the HTTP Authorization header like `Authorization: Bearer...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "image-generation"
+    ],
+    "title": "DVP Data API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DVP_DATA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get namespaces and repos",
+      "note": "Replace {{DVP_DATA_API_KEY}} with your API key",
+      "url": "https://hub.docker.com/api/publisher/analytics/v1/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DVP_DATA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get namespace",
+      "note": "Replace {{DVP_DATA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com/api/publisher/analytics/v1/namespaces/{{NAMESPACE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DVP_DATA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get years with data",
+      "note": "Replace {{DVP_DATA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com/api/publisher/analytics/v1/namespaces/{{NAMESPACE}}/pulls/exports/years"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DVP_DATA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get timespans with data",
+      "note": "Replace {{DVP_DATA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com/api/publisher/analytics/v1/namespaces/{{NAMESPACE}}/pulls/exports/years/{{YEAR}}/{{TIMESPANTYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DVP_DATA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get namespace metadata for timespan",
+      "note": "Replace {{DVP_DATA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com/api/publisher/analytics/v1/namespaces/{{NAMESPACE}}/pulls/exports/years/{{YEAR}}/{{TIMESPANTYPE}}/{{TIMESPAN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DVP_DATA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get namespace data for timespan",
+      "note": "Replace {{DVP_DATA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com/api/publisher/analytics/v1/namespaces/{{NAMESPACE}}/pulls/exports/years/{{YEAR}}/{{TIMESPANTYPE}}/{{TIMESPAN}}/{{DATAVIEW}}"
+    },
+    {
+      "body": {
+        "code": 123456,
+        "login_2fa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Second factor authentication.",
+      "url": "https://hub.docker.com/api/publisher/analytics/v1/v2/users/2fa-login"
+    },
+    {
+      "body": {
+        "password": "hunter2",
+        "username": "myusername"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an authentication token",
+      "url": "https://hub.docker.com/api/publisher/analytics/v1/v2/users/login"
+    }
+  ]
+}

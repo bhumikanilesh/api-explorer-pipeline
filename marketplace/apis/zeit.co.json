@@ -1,0 +1,69 @@
+{
+  "id": "zeit.co",
+  "info": {
+    "base_url": "https://api.zeit.co",
+    "description": "ZEIT API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "ZEIT API",
+    "version": "v2019-01-07"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZEIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of existent webhooks",
+      "note": "Replace {{ZEIT_API_KEY}} with your API key",
+      "url": "https://api.zeit.co/v1/integrations/webhooks"
+    },
+    {
+      "body": {
+        "name": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZEIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new webhook",
+      "note": "Replace {{ZEIT_API_KEY}} with your API key",
+      "url": "https://api.zeit.co/v1/integrations/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZEIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a webhook by id",
+      "note": "Replace {{ZEIT_API_KEY}} with your API key",
+      "url": "https://api.zeit.co/v1/integrations/webhooks/:id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZEIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Gets a list of domains registered for the authenticating user.",
+      "note": "Replace {{ZEIT_API_KEY}} with your API key",
+      "url": "https://api.zeit.co/v4/domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZEIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a domain for the authenticated user by name",
+      "note": "Replace {{ZEIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeit.co/v4/domains/{{NAME}}"
+    }
+  ]
+}

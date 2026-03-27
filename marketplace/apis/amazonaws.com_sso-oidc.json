@@ -1,0 +1,70 @@
+{
+  "id": "amazonaws.com_sso-oidc",
+  "info": {
+    "base_url": "http://oidc.{region}.amazonaws.com",
+    "description": "Initiates device authorization by requesting a pair of verification codes from the authorization service.",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation"
+    ],
+    "title": "AWS SSO OIDC",
+    "version": "2019-06-10"
+  },
+  "requests": [
+    {
+      "body": {
+        "clientId": "",
+        "clientSecret": "",
+        "code": "",
+        "deviceCode": "",
+        "grantType": "",
+        "redirectUri": "",
+        "refreshToken": "",
+        "scope": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SSO_OIDC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /token",
+      "note": "Replace {{AWS_SSO_OIDC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://oidc.{{REGION}}.amazonaws.com/token"
+    },
+    {
+      "body": {
+        "clientName": "",
+        "clientType": "",
+        "scopes": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SSO_OIDC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /client/register",
+      "note": "Replace {{AWS_SSO_OIDC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://oidc.{{REGION}}.amazonaws.com/client/register"
+    },
+    {
+      "body": {
+        "clientId": "",
+        "clientSecret": "",
+        "startUrl": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SSO_OIDC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /device_authorization",
+      "note": "Replace {{AWS_SSO_OIDC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://oidc.{{REGION}}.amazonaws.com/device_authorization"
+    }
+  ]
+}

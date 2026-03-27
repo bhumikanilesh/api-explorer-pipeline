@@ -1,0 +1,297 @@
+{
+  "id": "adyen.com_PayoutService",
+  "info": {
+    "base_url": "https://pal-test.adyen.com/pal/servlet/Payout/v68",
+    "description": "Submits a payout using the previously stored payment details. To store payment details, use the `/storeDetail` API call.\n\nThe submitted payout must be confirmed or declined either by a reviewer or...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "finance"
+    ],
+    "title": "Adyen Payout API",
+    "version": "68"
+  },
+  "requests": [
+    {
+      "body": {
+        "additionalData": {},
+        "merchantAccount": "",
+        "originalReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYOUT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Confirm a payout",
+      "note": "Replace {{ADYEN_PAYOUT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payout/v68/confirmThirdParty"
+    },
+    {
+      "body": {
+        "additionalData": {},
+        "merchantAccount": "",
+        "originalReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYOUT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cancel a payout",
+      "note": "Replace {{ADYEN_PAYOUT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payout/v68/declineThirdParty"
+    },
+    {
+      "body": {
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "billingAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "card": {
+          "cvc": "",
+          "expiryMonth": "",
+          "expiryYear": "",
+          "holderName": "",
+          "issueNumber": "",
+          "number": "",
+          "startMonth": "",
+          "startYear": ""
+        },
+        "fraudOffset": 0,
+        "fundSource": {
+          "additionalData": {},
+          "billingAddress": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "card": {
+            "cvc": "",
+            "expiryMonth": "",
+            "expiryYear": "",
+            "holderName": "",
+            "issueNumber": "",
+            "number": "",
+            "startMonth": "",
+            "startYear": ""
+          },
+          "shopperEmail": "",
+          "shopperName": {
+            "firstName": "",
+            "lastName": ""
+          },
+          "telephoneNumber": ""
+        },
+        "merchantAccount": "",
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "reference": "",
+        "selectedRecurringDetailReference": "",
+        "shopperEmail": "",
+        "shopperInteraction": "Ecommerce",
+        "shopperName": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "shopperReference": "",
+        "telephoneNumber": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYOUT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Make an instant card payout",
+      "note": "Replace {{ADYEN_PAYOUT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payout/v68/payout"
+    },
+    {
+      "body": {
+        "additionalData": {},
+        "bank": {
+          "bankAccountNumber": "",
+          "bankCity": "",
+          "bankLocationId": "",
+          "bankName": "",
+          "bic": "",
+          "countryCode": "",
+          "iban": "",
+          "ownerName": "",
+          "taxId": ""
+        },
+        "billingAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "card": {
+          "cvc": "",
+          "expiryMonth": "",
+          "expiryYear": "",
+          "holderName": "",
+          "issueNumber": "",
+          "number": "",
+          "startMonth": "",
+          "startYear": ""
+        },
+        "dateOfBirth": "",
+        "entityType": "NaturalPerson",
+        "fraudOffset": 0,
+        "merchantAccount": "",
+        "nationality": "",
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "selectedBrand": "",
+        "shopperEmail": "",
+        "shopperName": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "shopperReference": "",
+        "socialSecurityNumber": "",
+        "telephoneNumber": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYOUT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Store payout details",
+      "note": "Replace {{ADYEN_PAYOUT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payout/v68/storeDetail"
+    },
+    {
+      "body": {
+        "additionalData": {},
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "bank": {
+          "bankAccountNumber": "",
+          "bankCity": "",
+          "bankLocationId": "",
+          "bankName": "",
+          "bic": "",
+          "countryCode": "",
+          "iban": "",
+          "ownerName": "",
+          "taxId": ""
+        },
+        "billingAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "card": {
+          "cvc": "",
+          "expiryMonth": "",
+          "expiryYear": "",
+          "holderName": "",
+          "issueNumber": "",
+          "number": "",
+          "startMonth": "",
+          "startYear": ""
+        },
+        "dateOfBirth": "",
+        "entityType": "NaturalPerson",
+        "fraudOffset": 0,
+        "merchantAccount": "",
+        "nationality": "",
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "reference": "",
+        "selectedBrand": "",
+        "shopperEmail": "",
+        "shopperName": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "shopperReference": "",
+        "shopperStatement": "",
+        "socialSecurityNumber": "",
+        "telephoneNumber": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYOUT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Store details and submit a payout",
+      "note": "Replace {{ADYEN_PAYOUT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payout/v68/storeDetailAndSubmitThirdParty"
+    },
+    {
+      "body": {
+        "additionalData": {},
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "dateOfBirth": "",
+        "entityType": "NaturalPerson",
+        "fraudOffset": 0,
+        "merchantAccount": "",
+        "nationality": "",
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "reference": "",
+        "selectedRecurringDetailReference": "",
+        "shopperEmail": "",
+        "shopperName": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "shopperReference": "",
+        "shopperStatement": "",
+        "socialSecurityNumber": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYOUT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Submit a payout",
+      "note": "Replace {{ADYEN_PAYOUT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payout/v68/submitThirdParty"
+    }
+  ]
+}

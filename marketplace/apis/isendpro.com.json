@@ -1,0 +1,186 @@
+{
+  "id": "isendpro.com",
+  "info": {
+    "base_url": "https://apirest.isendpro.com/cgi-bin",
+    "description": "Edit a subaccount",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "API iSendPro",
+    "version": "1.1.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retourne les SMS envoyés sur une période donnée",
+      "url": "https://apirest.isendpro.com/cgi-bin/campagne"
+    },
+    {
+      "body": {
+        "comptage": "1",
+        "emetteur": "iSendPro",
+        "keyid": "VOTRE_KEYID",
+        "num": "0600123456",
+        "sms": "Bonjour! Bienvenue sur iSendPro!"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Compter le nombre de caractère ",
+      "url": "https://apirest.isendpro.com/cgi-bin/comptage"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Interrogation credit",
+      "url": "https://apirest.isendpro.com/cgi-bin/credit"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Ajoute un numero en liste noire",
+      "url": "https://apirest.isendpro.com/cgi-bin/dellistenoire"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Retourne le liste noire",
+      "url": "https://apirest.isendpro.com/cgi-bin/getlistenoire"
+    },
+    {
+      "body": {
+        "getHLR": "1",
+        "keyid": "VOTRE_KEYID",
+        "num": [
+          "06123456789",
+          "06345687899"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Vérifier la validité d'un numéro",
+      "url": "https://apirest.isendpro.com/cgi-bin/hlr"
+    },
+    {
+      "body": {
+        "keyid": "VOTRE_KEYID",
+        "repertoireEdit": "create",
+        "repertoireNom": "Repertoire de test"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Gestion repertoire (creation)",
+      "url": "https://apirest.isendpro.com/cgi-bin/repertoire"
+    },
+    {
+      "body": {
+        "keyid": "VOTRE_KEYID",
+        "num": [
+          "06123456789",
+          "07123456789"
+        ],
+        "repertoireEdit": "add",
+        "repertoireId": "VOTRE_REPERTOIRE_ID"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Gestion repertoire (modification)",
+      "url": "https://apirest.isendpro.com/cgi-bin/repertoire"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Ajoute un numero en liste noire",
+      "url": "https://apirest.isendpro.com/cgi-bin/setlistenoire"
+    },
+    {
+      "body": {
+        "keyid": "",
+        "shortlink": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "add a shortlink",
+      "url": "https://apirest.isendpro.com/cgi-bin/shortlink"
+    },
+    {
+      "body": {
+        "emetteur": "iSendPro",
+        "keyid": "VOTRE_KEYID",
+        "num": "0600123456",
+        "sms": "Bonjour! Bienvenue sur iSendPro!"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Envoyer un sms",
+      "url": "https://apirest.isendpro.com/cgi-bin/sms"
+    },
+    {
+      "body": {
+        "emetteur": "iSendPro",
+        "keyid": "VOTRE_KEYID",
+        "num": [
+          "0600123456",
+          "0612345678"
+        ],
+        "sms": "Bonjour! Bienvenue sur iSendPro!"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Envoyer des SMS",
+      "url": "https://apirest.isendpro.com/cgi-bin/smsmulti"
+    },
+    {
+      "body": {
+        "keyid": "",
+        "subAccountEdit": "addAccount",
+        "subAccountLogin": "",
+        "subAccountPassword": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Ajoute un sous compte",
+      "url": "https://apirest.isendpro.com/cgi-bin/subaccount"
+    },
+    {
+      "body": {
+        "keyid": "",
+        "subAccountAddCredit": "",
+        "subAccountCountryCode": "",
+        "subAccountEdit": "setPrice",
+        "subAccountKeyId": "",
+        "subAccountPrice": "",
+        "subAccountRestrictionStop": "0",
+        "subAccountRestrictionTime": "0"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Edit a subaccount",
+      "url": "https://apirest.isendpro.com/cgi-bin/subaccount"
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "id": "rumble.run",
+  "info": {
+    "base_url": "https://console.rumble.run/api/v1.0",
+    "description": "Rumble API (deprecated) provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Rumble API (deprecated)",
+    "version": "2.15.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all agents across all organizations",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/agents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all account credentials",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/credentials"
+    },
+    {
+      "body": {
+        "acl": {
+          "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8": "user",
+          "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa9": "none"
+        },
+        "cidrs": "10.0.0.17/32, 192.168.1.0/24",
+        "global": false,
+        "name": "credentials_name",
+        "secret": {
+          "api_key": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+          "hostname": "yourcompanyinc.online.miradore.com"
+        },
+        "type": "miradore_api_key_v1"
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create a new credential",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/credentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove this credential",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/credentials/{{CREDENTIAL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get credential details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/credentials/{{CREDENTIAL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "System event log as JSON",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/events.json"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "System event log as JSON line-delimited",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/events.jsonl"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all groups",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/groups"
+    },
+    {
+      "body": {
+        "description": "Viewers Group",
+        "expires_at": 1576300370,
+        "name": "Viewers",
+        "org_default_role": "admin",
+        "org_roles": {
+          "1a5e612e-4d64-45fe-aa3e-afba5cf3b9bf": "viewer",
+          "fd6d6662-732b-4c4b-8331-051178994384": "admin"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new group",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/groups"
+    },
+    {
+      "body": {
+        "description": "Viewers Group",
+        "expires_at": 1576300370,
+        "id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "name": "Viewers",
+        "org_default_role": "admin",
+        "org_roles": {
+          "1a5e612e-4d64-45fe-aa3e-afba5cf3b9bf": "viewer",
+          "fd6d6662-732b-4c4b-8331-051178994384": "admin"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an existing group",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove this group",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get group details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all active API keys",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/keys"
+    },
+    {
+      "body": {
+        "comment": "Splunk integration key",
+        "organization_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8"
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create a new key",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/keys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove this key",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/keys/{{KEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get key details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/keys/{{KEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Rotates the key secret",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/keys/{{KEY_ID}}/rotate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get license details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/license"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all organization details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/orgs"
+    },
+    {
+      "body": {
+        "description": "Wobbly Widgets, Inc.",
+        "expiration_assets_offline": "365",
+        "expiration_assets_stale": "365",
+        "expiration_scans": "365",
+        "export_token": "ETXXXXXXXXXXXXXXXX",
+        "name": "My Organization",
+        "parent_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "project": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create a new organization",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/orgs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove this organization",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/orgs/{{ORG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get organization details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/orgs/{{ORG_ID}}"
+    },
+    {
+      "body": {
+        "description": "Wobbly Widgets, Inc.",
+        "expiration_assets_offline": "365",
+        "expiration_assets_stale": "365",
+        "expiration_scans": "365",
+        "export_token": "ETXXXXXXXXXXXXXXXX",
+        "name": "My Organization",
+        "parent_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "project": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update organization details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/orgs/{{ORG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Removes the export token from the specified organization",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/orgs/{{ORG_ID}}/exportToken"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Rotates the organization export token and returns the updated organization",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/orgs/{{ORG_ID}}/exportToken/rotate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all sites details across all organizations",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/sites"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all SSO group mappings",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/sso/groups"
+    },
+    {
+      "body": {
+        "created_at": 1576300370,
+        "created_by_email": "jsmith@example.com",
+        "description": "Maps basic-attribute to Viewers Group",
+        "group_id": "2b096711-4d28-4417-8635-64af4f62c1ae",
+        "group_name": "Viewers Group",
+        "id": "f6cfb91a-52ea-4a86-bf9a-5a891a26f52b",
+        "sso_attribute": "basic-attribute",
+        "sso_value": "basic-attribute-value",
+        "updated_at": 1576300370
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new SSO group mapping",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/sso/groups"
+    },
+    {
+      "body": {
+        "created_at": 1576300370,
+        "created_by_email": "jsmith@example.com",
+        "description": "Maps basic-attribute to Viewers Group",
+        "group_id": "2b096711-4d28-4417-8635-64af4f62c1ae",
+        "group_name": "Viewers Group",
+        "id": "f6cfb91a-52ea-4a86-bf9a-5a891a26f52b",
+        "sso_attribute": "basic-attribute",
+        "sso_value": "basic-attribute-value",
+        "updated_at": 1576300370
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an existing SSO group mapping",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/sso/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove this SSO group mapping",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/sso/groups/{{GROUP_MAPPING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get SSO group mapping details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/sso/groups/{{GROUP_MAPPING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all task details across all organizations (up to 1000)",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/tasks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all scan templates across all organizations (up to 1000)",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/tasks/templates"
+    },
+    {
+      "body": {
+        "acl": {
+          "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8": "user"
+        },
+        "description": "My Scan Template",
+        "global": false,
+        "name": "My Scan Template",
+        "params": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new scan template",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/tasks/templates"
+    },
+    {
+      "body": {
+        "acl": {
+          "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8": "user"
+        },
+        "agent_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "client_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "created_at": 1576300370,
+        "created_by": "user@example.com",
+        "created_by_user_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "cruncher_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "description": "My Scan Template",
+        "error": "agent unavailable",
+        "global": false,
+        "grace_period": "4",
+        "hidden": false,
+        "hosted_zone_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "linked_task_count": 1,
+        "name": "My Scan Template",
+        "organization_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "params": {},
+        "parent_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "recur": false,
+        "recur_frequency": "hour",
+        "recur_last": 1576300370,
+        "recur_last_task_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "recur_next": 1576300370,
+        "site_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "size_data": 0,
+        "size_results": 0,
+        "size_site": 0,
+        "source_id": "1",
+        "start_time": 1576300370,
+        "stats": {},
+        "status": "processed",
+        "template_id": "e77602e0-3fb8-4734-aef9-fbc6fdcb0fa8",
+        "type": "scan",
+        "updated_at": 1576300370
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update scan template",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/tasks/templates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove scan template",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/tasks/templates/{{SCAN_TEMPLATE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get scan template details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/tasks/templates/{{SCAN_TEMPLATE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all users",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/users"
+    },
+    {
+      "body": {
+        "client_admin": true,
+        "email": "jsmith@example.com",
+        "first_name": "James",
+        "last_name": "Smith",
+        "org_default_role": "admin",
+        "org_roles": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create a new user account",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/users"
+    },
+    {
+      "body": {
+        "client_admin": true,
+        "email": "jsmith@example.com",
+        "first_name": "James",
+        "last_name": "Smith",
+        "message": "You have been invited to the Rumble Network Discovery platform",
+        "org_default_role": "admin",
+        "org_roles": {},
+        "subject": "Welcome to Rumble"
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create a new user account and send an email invite",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/account/users/invite"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove this user",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get user details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/users/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "client_admin": true,
+        "email": "jsmith@example.com",
+        "first_name": "James",
+        "last_name": "Smith",
+        "org_default_role": "admin",
+        "org_roles": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a user's details",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Resets the user's lockout status",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/users/{{USER_ID}}/resetLockout"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Resets the user's MFA tokens",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/users/{{USER_ID}}/resetMFA"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Sends the user a password reset email",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://console.rumble.run/api/v1.0/account/users/{{USER_ID}}/resetPassword"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Cisco serial number and model name export for Cisco Smart Net Total Care Service.",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/export/org/assets.cisco.csv"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Asset inventory as CSV",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/export/org/assets.csv"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Exports the asset inventory",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/export/org/assets.json"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUMBLE_API_DEPRECATED_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Asset inventory as JSON line-delimited",
+      "note": "Replace {{RUMBLE_API_DEPRECATED_API_KEY}} with your API key",
+      "url": "https://console.rumble.run/api/v1.0/export/org/assets.jsonl"
+    }
+  ]
+}

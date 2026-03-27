@@ -1,0 +1,333 @@
+{
+  "id": "zeno.fm",
+  "info": {
+    "base_url": "https://api.zeno.fm",
+    "description": "Search stations",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "Aggregators API Service",
+    "version": "0.6-99cfdac"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/podcasts/categories",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/podcasts/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/podcasts/countries",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/podcasts/countries"
+    },
+    {
+      "body": {
+        "file_logo": "",
+        "podcast": {
+          "author": "",
+          "block": false,
+          "categories": [
+            ""
+          ],
+          "copyright": "",
+          "country": "",
+          "description": "",
+          "explicit": false,
+          "image": "",
+          "key": "",
+          "keywords": [
+            ""
+          ],
+          "language": "",
+          "link": "",
+          "ownerEmail": "",
+          "ownerName": "",
+          "showType": "",
+          "subtitle": "",
+          "summary": "",
+          "title": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v2/podcasts/create",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/podcasts/create"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/podcasts/languages",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/podcasts/languages"
+    },
+    {
+      "body": {
+        "filters": {
+          "category": [
+            ""
+          ],
+          "country": [
+            ""
+          ],
+          "language": [
+            ""
+          ],
+          "podcastType": "podcasts"
+        },
+        "hitsPerPage": 10,
+        "page": 1,
+        "query": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v2/podcasts/search",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/podcasts/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v2/podcasts/{podcastKey}",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeno.fm/api/v2/podcasts/{{PODCAST_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/podcasts/{podcastKey}",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeno.fm/api/v2/podcasts/{{PODCAST_KEY}}"
+    },
+    {
+      "body": {
+        "file_logo": "",
+        "podcast": {
+          "author": "",
+          "block": false,
+          "categories": [
+            ""
+          ],
+          "copyright": "",
+          "country": "",
+          "description": "",
+          "explicit": false,
+          "image": "",
+          "key": "",
+          "keywords": [
+            ""
+          ],
+          "language": "",
+          "link": "",
+          "ownerEmail": "",
+          "ownerName": "",
+          "showType": "",
+          "subtitle": "",
+          "summary": "",
+          "title": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /api/v2/podcasts/{podcastKey}",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeno.fm/api/v2/podcasts/{{PODCAST_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/podcasts/{podcastKey}/episodes",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeno.fm/api/v2/podcasts/{{PODCAST_KEY}}/episodes"
+    },
+    {
+      "body": {
+        "episode": {
+          "author": "",
+          "block": false,
+          "description": "",
+          "duration": 0,
+          "episode": 0,
+          "episodeType": "",
+          "explicit": false,
+          "fileUrl": "",
+          "image": "",
+          "key": "",
+          "link": "",
+          "publishDate": "",
+          "season": 0,
+          "size": 0,
+          "subtitle": "",
+          "summary": "",
+          "tags": [
+            ""
+          ],
+          "title": ""
+        },
+        "file_logo": "",
+        "file_media": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v2/podcasts/{podcastKey}/episodes/create",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeno.fm/api/v2/podcasts/{{PODCAST_KEY}}/episodes/create"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v2/podcasts/{podcastKey}/episodes/{episodeKey}",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeno.fm/api/v2/podcasts/{{PODCAST_KEY}}/episodes/{{EPISODE_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/podcasts/{podcastKey}/episodes/{episodeKey}",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeno.fm/api/v2/podcasts/{{PODCAST_KEY}}/episodes/{{EPISODE_KEY}}"
+    },
+    {
+      "body": {
+        "episode": {
+          "author": "",
+          "block": false,
+          "description": "",
+          "duration": 0,
+          "episode": 0,
+          "episodeType": "",
+          "explicit": false,
+          "fileUrl": "",
+          "image": "",
+          "key": "",
+          "link": "",
+          "publishDate": "",
+          "season": 0,
+          "size": 0,
+          "subtitle": "",
+          "summary": "",
+          "tags": [
+            ""
+          ],
+          "title": ""
+        },
+        "file_logo": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /api/v2/podcasts/{podcastKey}/episodes/{episodeKey}",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zeno.fm/api/v2/podcasts/{{PODCAST_KEY}}/episodes/{{EPISODE_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/stations/countries",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/stations/countries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/stations/genres",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/stations/genres"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/stations/languages",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/stations/languages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/stations/list",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/stations/list"
+    },
+    {
+      "body": {
+        "filters": {
+          "country": [
+            ""
+          ],
+          "genre": [
+            ""
+          ],
+          "language": [
+            ""
+          ]
+        },
+        "hitsPerPage": 10,
+        "page": 1,
+        "query": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AGGREGATORS_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v2/stations/search",
+      "note": "Replace {{AGGREGATORS_API_SERVICE_API_KEY}} with your API key",
+      "url": "https://api.zeno.fm/api/v2/stations/search"
+    }
+  ]
+}

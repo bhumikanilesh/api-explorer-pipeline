@@ -1,0 +1,95 @@
+{
+  "id": "miataru.com",
+  "info": {
+    "base_url": "http://service.miataru.com/v1",
+    "description": "This method is used to update the location of a device. The device does not need to be known already to the Miataru server but it rather creates a unique identifier for itself in the client...",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "Miataru",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "MiataruConfig": {
+          "RequestMiataruDeviceID": "6140c3c0-4a7d-40d2-99ab-39414cac3509"
+        },
+        "MiataruGetLocation": [
+          {
+            "Device": "7b8e6e0ee5296db345162dc2ef652c1350761823"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /GetLocation",
+      "url": "http://service.miataru.com/v1/GetLocation"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /GetLocationGeoJSON/{deviceID}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.miataru.com/v1/GetLocationGeoJSON/{{DEVICE_I_D}}"
+    },
+    {
+      "body": {
+        "MiataruConfig": {
+          "RequestMiataruDeviceID": "6140c3c0-4a7d-40d2-99ab-39414cac3509"
+        },
+        "MiataruGetLocationHistory": {
+          "Amount": "10",
+          "Device": "7b8e6e0ee5296db345162dc2ef652c1350761823"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /GetLocationHistory",
+      "url": "http://service.miataru.com/v1/GetLocationHistory"
+    },
+    {
+      "body": {
+        "MiataruGetVisitorHistory": {
+          "Amount": "10",
+          "Device": "7b8e6e0ee5296db345162dc2ef652c1350761823"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /GetVisitorHistory",
+      "url": "http://service.miataru.com/v1/GetVisitorHistory"
+    },
+    {
+      "body": {
+        "MiataruConfig": {
+          "EnableLocationHistory": "False",
+          "LocationDataRetentionTime": "30"
+        },
+        "MiataruLocation": [
+          {
+            "Device": "7b8e6e0ee5296db345162dc2ef652c1350761823",
+            "HorizontalAccuracy": "50",
+            "Latitude": "41.079351",
+            "Longitude": "-4.394531",
+            "Timestamp": "1441360863"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /UpdateLocation",
+      "url": "http://service.miataru.com/v1/UpdateLocation"
+    }
+  ]
+}

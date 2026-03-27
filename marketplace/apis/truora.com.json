@@ -1,0 +1,363 @@
+{
+  "id": "truora.com",
+  "info": {
+    "base_url": "https://api.truora.com",
+    "description": "Upload multiple checks and associate them to the report. The inputs for these checks must be sent in an xlsx file, please use the following templates:\n\n**Person:**...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Checks API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "birth_date": "",
+        "country": {},
+        "document_id": "",
+        "document_type": {},
+        "email": "",
+        "feedback_date": "",
+        "first_name": "",
+        "last_name": "",
+        "phone_number": "",
+        "reason": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Report Behavior",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/behavior"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Checks",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/checks"
+    },
+    {
+      "body": {
+        "country": {},
+        "date_of_birth": "string",
+        "expedition_date": "string",
+        "first_name": "string",
+        "force_creation": true,
+        "last_name": "string",
+        "license_plate": "string",
+        "national_id": "string",
+        "report_id": "string"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a background check",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/checks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Health Dashboard",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/checks/health"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Background Check",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/checks/{{CHECK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Check Details",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/checks/{{CHECK_ID}}/details"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get PDF",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/checks/{{CHECK_ID}}/pdf"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create PDF",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/checks/{{CHECK_ID}}/pdf"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Custom Type",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Score Configurations",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/config"
+    },
+    {
+      "body": {
+        "country": "ALL",
+        "dataset_affiliations_and_insurances": 0.0,
+        "dataset_alert_in_media": 0.0,
+        "dataset_business_background": 0.0,
+        "dataset_criminal_record": 0.0,
+        "dataset_driving_licenses": 0.0,
+        "dataset_international_background": 0.0,
+        "dataset_legal_background": 0.0,
+        "dataset_personal_identity": 0.0,
+        "dataset_professional_background": 0.0,
+        "dataset_taxes_and_finances": 0.0,
+        "dataset_traffic_fines": 0.0,
+        "dataset_vehicle_information": 0.0,
+        "dataset_vehicle_permits": 0.0,
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Score Configurations",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/config"
+    },
+    {
+      "body": {
+        "country": "ALL",
+        "dataset_affiliations_and_insurances": 0.0,
+        "dataset_alert_in_media": 0.0,
+        "dataset_business_background": 0.0,
+        "dataset_criminal_record": 0.0,
+        "dataset_driving_licenses": 0.0,
+        "dataset_international_background": 0.0,
+        "dataset_legal_background": 0.0,
+        "dataset_personal_identity": 0.0,
+        "dataset_professional_background": 0.0,
+        "dataset_taxes_and_finances": 0.0,
+        "dataset_traffic_fines": 0.0,
+        "dataset_vehicle_information": 0.0,
+        "dataset_vehicle_permits": 0.0,
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Custom Type",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/continuous-checks",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/continuous-checks"
+    },
+    {
+      "body": {
+        "check_id": "",
+        "frequency": "",
+        "status": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/continuous-checks",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/continuous-checks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/continuous-checks/{continuous_check_id}",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/continuous-checks/{{CONTINUOUS_CHECK_ID}}"
+    },
+    {
+      "body": {
+        "frequency": "",
+        "status": "enabled"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/continuous-checks/{continuous_check_id}",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/continuous-checks/{{CONTINUOUS_CHECK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/continuous-checks/{continuous_check_id}/history",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/continuous-checks/{{CONTINUOUS_CHECK_ID}}/history"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Lists all hooks",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/hooks"
+    },
+    {
+      "body": {
+        "actions": [
+          ""
+        ],
+        "event_type": "all",
+        "status": "enabled",
+        "subscriber_address": "",
+        "subscriber_language": "af",
+        "subscriber_name": "",
+        "subscriber_type": "web",
+        "subscriber_url": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Creates a hook subscription",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/hooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes hook",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/hooks/{{HOOK_ID}}"
+    },
+    {
+      "body": {
+        "actions": [
+          ""
+        ],
+        "event_type": "all",
+        "status": "enabled",
+        "subscriber_address": "",
+        "subscriber_language": "af",
+        "subscriber_name": "",
+        "subscriber_type": "web",
+        "subscriber_url": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Updates hook",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/hooks/{{HOOK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Reports",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/reports"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Report",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key",
+      "url": "https://api.truora.com/v1/reports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Report",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/reports/{{REPORT_ID}}"
+    },
+    {
+      "body": {
+        "file": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{CHECKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Batch Upload",
+      "note": "Replace {{CHECKS_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.truora.com/v1/reports/{{REPORT_ID}}/upload"
+    }
+  ]
+}

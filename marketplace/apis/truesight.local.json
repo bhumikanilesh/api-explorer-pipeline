@@ -1,0 +1,209 @@
+{
+  "id": "truesight.local",
+  "info": {
+    "base_url": "http://truesight.local",
+    "description": "You need to provide a Service ID ID :- use the hardware/services service to get all available service IDs.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Hardware Sentry TrueSight Presentation Server REST API",
+    "version": "11.1.00"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Triggers a new collect on a specific device.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/actions/{{DEVICE_ID}}/collect-now"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Triggers a new discovery on a specific device.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/actions/{{DEVICE_ID}}/rediscover"
+    },
+    {
+      "body": {
+        "resetAlertActions": 1,
+        "resetAlertAfterNTimes": 1,
+        "resetDebugMode": 1,
+        "resetDiscoveryAndPollingIntervals": 1,
+        "resetJavaSettings": 1,
+        "resetOtherAlertSettings": 1,
+        "resetRemovedPausedObjectList": 1,
+        "resetReportSettings": 1,
+        "resetThresholds": 1
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Sends a 'Reinitialize KM' command.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/actions/{{DEVICE_ID}}/reinitialize"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Removes a specific instance from the monitoring environment.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/actions/{{DEVICE_ID}}/remove"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Resets the Error Count parameter.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/actions/{{DEVICE_ID}}/reset-error-count"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets summarized information about all monitored applications.",
+      "url": "http://truesight.local/hardware/applications"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets detailed information for a specific application.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/applications/{{APPLICATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the Monitors for a specific device.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/device-monitors/{{DEVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets summarized information about all monitored devices.",
+      "url": "http://truesight.local/hardware/devices"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets overall information for all devices.",
+      "url": "http://truesight.local/hardware/devices-summary"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets detailed information about a specific device.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/devices/{{DEVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets detailed information about an Agent.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/devices/{{DEVICE_ID}}/agent"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of all the devices monitored by an Agent.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/devices/{{DEVICE_ID}}/agent-devices"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets data history for a parameter of a specific device over a given period.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/devices/{{DEVICE_ID}}/parameter-history"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the energy usage for a specific device and a given period.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/energy-usage/{{DEVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all group summaries.",
+      "url": "http://truesight.local/hardware/groups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets detailed information about a specific group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {
+        "co2Emission": 0.3,
+        "energyCost": 0.3,
+        "groupNameFilter": "Group [0-9]+"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates the values of the energy footprint parameter for a specific group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the heating margin values for each monitored device, when available.",
+      "url": "http://truesight.local/hardware/heating-margin-devices"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets historical data for a specific group, application or service.",
+      "url": "http://truesight.local/hardware/history"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Searches devices by name, model, manufacturer or serial number.",
+      "url": "http://truesight.local/hardware/search-devices"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets summarized information about all monitored services.",
+      "url": "http://truesight.local/hardware/services"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets detailed information about a specific service.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://truesight.local/hardware/services/{{SERVICE_ID}}"
+    }
+  ]
+}

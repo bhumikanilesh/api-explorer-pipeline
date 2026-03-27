@@ -1,0 +1,545 @@
+{
+  "id": "powerdns.local",
+  "info": {
+    "base_url": "/api/v1",
+    "description": "This does not take into account the API-RECTIFY metadata. Fails on slave zones and zones that do not have DNSSEC.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "PowerDNS Authoritative HTTP API",
+    "version": "0.0.13"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all servers",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key",
+      "url": "/api/v1/servers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List a server",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Flush a cache-entry by name",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/cache/flush"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns all ConfigSettings for a single server",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a specific ConfigSetting for a single server",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/config/{{CONFIG_SETTING_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Search the data inside PowerDNS",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/search-data"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Query statistics.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/statistics"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all TSIGKeys on the server, except the actual key",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/tsigkeys"
+    },
+    {
+      "body": {
+        "algorithm": "",
+        "id": "",
+        "key": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add a TSIG key",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/tsigkeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the TSIGKey with tsigkey_id",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/tsigkeys/{{TSIGKEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a specific TSIGKeys on the server, including the actual key",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/tsigkeys/{{TSIGKEY_ID}}"
+    },
+    {
+      "body": {
+        "algorithm": "",
+        "id": "",
+        "key": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /servers/{server_id}/tsigkeys/{tsigkey_id}",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/tsigkeys/{{TSIGKEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all Zones in a server",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones"
+    },
+    {
+      "body": {
+        "account": "",
+        "api_rectify": false,
+        "dnssec": false,
+        "edited_serial": 0,
+        "id": "",
+        "kind": "Native",
+        "master_tsig_key_ids": [
+          ""
+        ],
+        "masters": [
+          ""
+        ],
+        "name": "",
+        "nameservers": [
+          ""
+        ],
+        "notified_serial": 0,
+        "nsec3narrow": false,
+        "nsec3param": "",
+        "presigned": false,
+        "rrsets": [
+          {
+            "changetype": "",
+            "comments": [
+              {
+                "account": "",
+                "content": "",
+                "modified_at": 0
+              }
+            ],
+            "name": "",
+            "records": [
+              {
+                "content": "",
+                "disabled": false
+              }
+            ],
+            "ttl": 0,
+            "type": ""
+          }
+        ],
+        "serial": 0,
+        "slave_tsig_key_ids": [
+          ""
+        ],
+        "soa_edit": "",
+        "soa_edit_api": "",
+        "type": "",
+        "url": "",
+        "zone": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Creates a new domain, returns the Zone on creation.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes this zone, all attached metadata and rrsets.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "zone managed by a server",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}"
+    },
+    {
+      "body": {
+        "account": "",
+        "api_rectify": false,
+        "dnssec": false,
+        "edited_serial": 0,
+        "id": "",
+        "kind": "Native",
+        "master_tsig_key_ids": [
+          ""
+        ],
+        "masters": [
+          ""
+        ],
+        "name": "",
+        "nameservers": [
+          ""
+        ],
+        "notified_serial": 0,
+        "nsec3narrow": false,
+        "nsec3param": "",
+        "presigned": false,
+        "rrsets": [
+          {
+            "changetype": "",
+            "comments": [
+              {
+                "account": "",
+                "content": "",
+                "modified_at": 0
+              }
+            ],
+            "name": "",
+            "records": [
+              {
+                "content": "",
+                "disabled": false
+              }
+            ],
+            "ttl": 0,
+            "type": ""
+          }
+        ],
+        "serial": 0,
+        "slave_tsig_key_ids": [
+          ""
+        ],
+        "soa_edit": "",
+        "soa_edit_api": "",
+        "type": "",
+        "url": "",
+        "zone": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Creates/modifies/deletes RRsets present in the payload and their comments. Returns 204 No Content on success.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}"
+    },
+    {
+      "body": {
+        "account": "",
+        "api_rectify": false,
+        "dnssec": false,
+        "edited_serial": 0,
+        "id": "",
+        "kind": "Native",
+        "master_tsig_key_ids": [
+          ""
+        ],
+        "masters": [
+          ""
+        ],
+        "name": "",
+        "nameservers": [
+          ""
+        ],
+        "notified_serial": 0,
+        "nsec3narrow": false,
+        "nsec3param": "",
+        "presigned": false,
+        "rrsets": [
+          {
+            "changetype": "",
+            "comments": [
+              {
+                "account": "",
+                "content": "",
+                "modified_at": 0
+              }
+            ],
+            "name": "",
+            "records": [
+              {
+                "content": "",
+                "disabled": false
+              }
+            ],
+            "ttl": 0,
+            "type": ""
+          }
+        ],
+        "serial": 0,
+        "slave_tsig_key_ids": [
+          ""
+        ],
+        "soa_edit": "",
+        "soa_edit_api": "",
+        "type": "",
+        "url": "",
+        "zone": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Modifies basic zone data.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Retrieve slave zone from its master.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/axfr-retrieve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all CryptoKeys for a zone, except the privatekey",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/cryptokeys"
+    },
+    {
+      "body": {
+        "active": false,
+        "algorithm": "",
+        "bits": 0,
+        "dnskey": "",
+        "ds": [
+          ""
+        ],
+        "id": 0,
+        "keytype": "ksk",
+        "privatekey": "",
+        "published": false,
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Creates a Cryptokey",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/cryptokeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "This method deletes a key specified by cryptokey_id.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/cryptokeys/{{CRYPTOKEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns all data about the CryptoKey, including the privatekey.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/cryptokeys/{{CRYPTOKEY_ID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "algorithm": "",
+        "bits": 0,
+        "dnskey": "",
+        "ds": [
+          ""
+        ],
+        "id": 0,
+        "keytype": "ksk",
+        "privatekey": "",
+        "published": false,
+        "type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "This method (de)activates a key from zone_name specified by cryptokey_id",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/cryptokeys/{{CRYPTOKEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the zone in AXFR format.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/export"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all the Metadata associated with the zone.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/metadata"
+    },
+    {
+      "body": {
+        "kind": "",
+        "metadata": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Creates a set of metadata entries",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete all items of a single kind of domain metadata.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/metadata/{{METADATA_KIND}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get the content of a single kind of domain metadata as a Metadata object.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/metadata/{{METADATA_KIND}}"
+    },
+    {
+      "body": {
+        "kind": "",
+        "metadata": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Replace the content of a single kind of domain metadata.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/metadata/{{METADATA_KIND}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Send a DNS NOTIFY to all slaves.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/notify"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Rectify the zone data.",
+      "note": "Replace {{POWERDNS_AUTHORITATIVE_HTTP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/servers/{{SERVER_ID}}/zones/{{ZONE_ID}}/rectify"
+    }
+  ]
+}

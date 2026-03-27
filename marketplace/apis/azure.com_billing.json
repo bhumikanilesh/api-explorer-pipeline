@@ -1,0 +1,653 @@
+{
+  "id": "azure.com_billing",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Lists the transactions by invoice section name for given start date and end date.",
+    "source": "apis.guru",
+    "tags": [
+      "finance",
+      "voice"
+    ],
+    "title": "BillingManagementClient",
+    "version": "2019-10-01-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}"
+    },
+    {
+      "body": {
+        "properties": {
+          "address": {
+            "addressLine1": "",
+            "addressLine2": "",
+            "addressLine3": "",
+            "city": "",
+            "companyName": "",
+            "country": "",
+            "firstName": "",
+            "lastName": "",
+            "postalCode": "",
+            "region": ""
+          },
+          "agreementType": "MicrosoftCustomerAgreement",
+          "billingProfiles": [
+            {
+              "id": "",
+              "name": "",
+              "type": ""
+            }
+          ],
+          "customerType": "Enterprise",
+          "departments": [
+            {
+              "id": "",
+              "name": "",
+              "type": ""
+            }
+          ],
+          "displayName": "",
+          "enrollmentAccounts": [
+            {
+              "id": "",
+              "name": "",
+              "type": ""
+            }
+          ],
+          "enrollmentDetails": {
+            "billingCycle": "",
+            "channel": "",
+            "countryCode": "",
+            "currency": "",
+            "endDate": "",
+            "language": "",
+            "policies": {
+              "accountOwnerViewCharges": false,
+              "departmentAdminViewCharges": false,
+              "marketplacesEnabled": false,
+              "reservedInstancesEnabled": false
+            },
+            "startDate": "",
+            "status": ""
+          },
+          "organizationId": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /providers/Microsoft.Billing/billingAccounts/{billingAccountName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/agreements",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/agreements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/agreements/{agreementName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/agreements/{{AGREEMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingPermissions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingPermissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "PATCH /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}"
+    },
+    {
+      "body": {
+        "address": {
+          "addressLine1": "",
+          "addressLine2": "",
+          "addressLine3": "",
+          "city": "",
+          "companyName": "",
+          "country": "",
+          "firstName": "",
+          "lastName": "",
+          "postalCode": "",
+          "region": ""
+        },
+        "displayName": "",
+        "enabledAzurePlans": [
+          {
+            "skuDescription": "",
+            "skuId": ""
+          }
+        ],
+        "invoiceEmailOptIn": false,
+        "poNumber": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "PUT /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/availableBalance/default",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/availableBalance/default"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/billingPermissions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/billingPermissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/billingRoleAssignments",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/billingRoleAssignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/billingRoleAssignments/{billingRoleAssignmentName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/billingRoleAssignments/{{BILLING_ROLE_ASSIGNMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/billingRoleAssignments/{billingRoleAssignmentName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/billingRoleAssignments/{{BILLING_ROLE_ASSIGNMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/billingRoleDefinitions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/billingRoleDefinitions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/billingRoleDefinitions/{billingRoleDefinitionName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/billingRoleDefinitions/{{BILLING_ROLE_DEFINITION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/billingSubscriptions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/billingSubscriptions"
+    },
+    {
+      "body": {
+        "billingRoleDefinitionId": "",
+        "principalId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/createBillingRoleAssignment",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/createBillingRoleAssignment"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/customers"
+    },
+    {
+      "body": {
+        "properties": {
+          "recipientEmailId": "",
+          "resellerId": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers/{customerName}/initiateTransfer",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/customers/{{CUSTOMER_NAME}}/initiateTransfer"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers/{customerName}/transfers",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/customers/{{CUSTOMER_NAME}}/transfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers/{customerName}/transfers/{transferName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/customers/{{CUSTOMER_NAME}}/transfers/{{TRANSFER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers/{customerName}/transfers/{transferName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/customers/{{CUSTOMER_NAME}}/transfers/{{TRANSFER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/instructions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/instructions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/instructions/{instructionName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/instructions/{{INSTRUCTION_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "PUT /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/instructions/{instructionName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/instructions/{{INSTRUCTION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "PATCH /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}"
+    },
+    {
+      "body": {
+        "displayName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "PUT /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingPermissions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingPermissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingRoleAssignments",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingRoleAssignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingRoleAssignments/{billingRoleAssignmentName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingRoleAssignments/{{BILLING_ROLE_ASSIGNMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingRoleAssignments/{billingRoleAssignmentName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingRoleAssignments/{{BILLING_ROLE_ASSIGNMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingRoleDefinitions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingRoleDefinitions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingRoleDefinitions/{billingRoleDefinitionName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingRoleDefinitions/{{BILLING_ROLE_DEFINITION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingSubscriptions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingSubscriptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingSubscriptions/{billingSubscriptionName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingSubscriptions/{{BILLING_SUBSCRIPTION_NAME}}"
+    },
+    {
+      "body": {
+        "destinationBillingProfileId": "",
+        "destinationInvoiceSectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingSubscriptions/{billingSubscriptionName}/transfer",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingSubscriptions/{{BILLING_SUBSCRIPTION_NAME}}/transfer"
+    },
+    {
+      "body": {
+        "destinationBillingProfileId": "",
+        "destinationInvoiceSectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/billingSubscriptions/{billingSubscriptionName}/validateTransferEligibility",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/billingSubscriptions/{{BILLING_SUBSCRIPTION_NAME}}/validateTransferEligibility"
+    },
+    {
+      "body": {
+        "billingRoleDefinitionId": "",
+        "principalId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/createBillingRoleAssignment",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/createBillingRoleAssignment"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/elevate",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/elevate"
+    },
+    {
+      "body": {
+        "properties": {
+          "recipientEmailId": "",
+          "resellerId": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/initiateTransfer",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/initiateTransfer"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/products",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/products"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/products/{productName}",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/products/{{PRODUCT_NAME}}"
+    },
+    {
+      "body": {
+        "destinationBillingProfileId": "",
+        "destinationInvoiceSectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/products/{productName}/transfer",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/products/{{PRODUCT_NAME}}/transfer"
+    },
+    {
+      "body": {
+        "autoRenew": "true"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/products/{productName}/updateAutoRenew",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/products/{{PRODUCT_NAME}}/updateAutoRenew"
+    },
+    {
+      "body": {
+        "destinationBillingProfileId": "",
+        "destinationInvoiceSectionId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/products/{productName}/validateTransferEligibility",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/products/{{PRODUCT_NAME}}/validateTransferEligibility"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BILLINGMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/transactions",
+      "note": "Replace {{BILLINGMANAGEMENTCLIENT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Billing/billingAccounts/{{BILLING_ACCOUNT_NAME}}/billingProfiles/{{BILLING_PROFILE_NAME}}/invoiceSections/{{INVOICE_SECTION_NAME}}/transactions"
+    }
+  ]
+}

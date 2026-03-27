@@ -1,0 +1,1118 @@
+{
+  "id": "rudder.example.local",
+  "info": {
+    "base_url": "https://rudder.example.local/rudder/api/latest/",
+    "description": "Get all endpoints in the given section with their supported version.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Rudder API",
+    "version": "16"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all change requests",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//api/changeRequests"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a ZIP archive of the requested items and their dependencies",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//archives/export"
+    },
+    {
+      "body": {
+        "archive": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Import a ZIP archive of policies into Rudder",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//archives/import"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get branding configuration",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//branding"
+    },
+    {
+      "body": {
+        "barColor": {
+          "alpha": 0.5,
+          "blue": 0.235,
+          "green": 0.01,
+          "red": 0.2
+        },
+        "displayBar": false,
+        "displayBarLogin": false,
+        "displayLabel": false,
+        "displayMotd": false,
+        "labelColor": {
+          "alpha": 0.5,
+          "blue": 0.235,
+          "green": 0.01,
+          "red": 0.2
+        },
+        "labelText": "Production",
+        "motd": "Welcome, please sign in:",
+        "smallLogo": {
+          "enable": false
+        },
+        "wideLogo": {
+          "enable": false
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update web interface customization",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//branding"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reload branding file",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//branding/reload"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Decline a request details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//changeRequests/{{CHANGE_REQUEST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a change request details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//changeRequests/{{CHANGE_REQUEST_ID}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update a request details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//changeRequests/{{CHANGE_REQUEST_ID}}"
+    },
+    {
+      "body": {
+        "status": "deployed"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Accept a request details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//changeRequests/{{CHANGE_REQUEST_ID}}/accept"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Global compliance",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//compliance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Compliance details for all nodes",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//compliance/nodes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Compliance details by node",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//compliance/nodes/{{NODE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Compliance details for all rules",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//compliance/rules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Compliance details by rule",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//compliance/rules/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all CVE details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//cve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Trigger a CVE check",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//cve/check"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get CVE check config",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//cve/check/config"
+    },
+    {
+      "body": {
+        "apiKey": "",
+        "url": "https://api.rudder.io/cve/v1/"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update cve check config",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//cve/check/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get last CVE check result",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//cve/check/last"
+    },
+    {
+      "body": {
+        "cveIds": [
+          "CVE-2019-5953"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get a list of CVE details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//cve/list"
+    },
+    {
+      "body": {
+        "url": "https://nvd.nist.gov/feeds/json/cve/1.1",
+        "years": [
+          "2019"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update CVE database from remote source",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//cve/update/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update CVE database from file system",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//cve/update/fs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all data sources",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//datasources"
+    },
+    {
+      "body": {
+        "description": "Synchronize example data from the CMDB",
+        "enabled": true,
+        "id": "test-data-source",
+        "name": "Test data source",
+        "runParameters": {
+          "onGeneration": true,
+          "onNewNode": true,
+          "schedule": {
+            "type": "scheduled"
+          }
+        },
+        "type": {
+          "name": "HTTP",
+          "parameters": {
+            "checkSsl": true,
+            "headers": [
+              {
+                "name": "X-API-Key",
+                "value": "05ce8e3d9df6"
+              }
+            ],
+            "path": "",
+            "requestMethod": "GET",
+            "requestMode": {
+              "name": "byNode"
+            },
+            "requestTimeout": 10,
+            "url": "http://jsonplaceholder.typicode.com/users/1"
+          }
+        },
+        "updateTimeout": 30
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create a data source",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//datasources"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update properties from data sources",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//datasources/reload"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update properties from data sources",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//datasources/reload/{{DATASOURCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a data source",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//datasources/{{DATASOURCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get data source configuration",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//datasources/{{DATASOURCE_ID}}"
+    },
+    {
+      "body": {
+        "description": "Synchronize example data from the CMDB",
+        "enabled": true,
+        "id": "test-data-source",
+        "name": "Test data source",
+        "runParameters": {
+          "onGeneration": true,
+          "onNewNode": true,
+          "schedule": {
+            "type": "scheduled"
+          }
+        },
+        "type": {
+          "name": "HTTP",
+          "parameters": {
+            "checkSsl": true,
+            "headers": [
+              {
+                "name": "X-API-Key",
+                "value": "05ce8e3d9df6"
+              }
+            ],
+            "path": "",
+            "requestMethod": "GET",
+            "requestMode": {
+              "name": "byNode"
+            },
+            "requestTimeout": 10,
+            "url": "http://jsonplaceholder.typicode.com/users/1"
+          }
+        },
+        "updateTimeout": 30
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update a data source configuration",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//datasources/{{DATASOURCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all directives",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//directives"
+    },
+    {
+      "body": {
+        "displayName": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "enabled": true,
+        "id": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "longDescription": "# Documentation\n* [Ticket link](https://tickets.example.com/issues/3456)",
+        "parameters": {
+          "name": "sections",
+          "sections": [
+            {
+              "section": {
+                "name": "File to manage",
+                "sections": [
+                  {
+                    "section": {
+                      "name": "File",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_PATH",
+                            "value": "/root/test"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "File cleaning options",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_DAYS",
+                            "value": "0"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_OPTION",
+                            "value": "none"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_PATTERN",
+                            "value": ".*"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "Permissions",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_CHECK_PERMISSIONS",
+                            "value": "false"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_GROUP",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_OWNER",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_PERM",
+                            "value": "000"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_RECURSIVE",
+                            "value": "1"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "Post-modification hook",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_POST_HOOK_COMMAND",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_POST_HOOK_RUN",
+                            "value": "false"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "vars": [
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_ACTION",
+                      "value": "copy"
+                    }
+                  },
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_SOURCE",
+                      "value": "/vagrant/node.sh"
+                    }
+                  },
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_SYMLINK_ENFORCE",
+                      "value": "false"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "priority": 5,
+        "shortDescription": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "source": "b9f6d98a-28bc-4d80-90f7-d2f14269e215",
+        "system": false,
+        "tags": [
+          {
+            "customer": "MyCompany"
+          }
+        ],
+        "techniqueName": "userManagement",
+        "techniqueVersion": "8.0"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create a directive",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//directives"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a directive",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//directives/{{DIRECTIVE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get directive details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//directives/{{DIRECTIVE_ID}}"
+    },
+    {
+      "body": {
+        "displayName": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "enabled": true,
+        "id": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "longDescription": "# Documentation\n* [Ticket link](https://tickets.example.com/issues/3456)",
+        "parameters": {
+          "name": "sections",
+          "sections": [
+            {
+              "section": {
+                "name": "File to manage",
+                "sections": [
+                  {
+                    "section": {
+                      "name": "File",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_PATH",
+                            "value": "/root/test"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "File cleaning options",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_DAYS",
+                            "value": "0"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_OPTION",
+                            "value": "none"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_PATTERN",
+                            "value": ".*"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "Permissions",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_CHECK_PERMISSIONS",
+                            "value": "false"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_GROUP",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_OWNER",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_PERM",
+                            "value": "000"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_RECURSIVE",
+                            "value": "1"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "Post-modification hook",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_POST_HOOK_COMMAND",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_POST_HOOK_RUN",
+                            "value": "false"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "vars": [
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_ACTION",
+                      "value": "copy"
+                    }
+                  },
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_SOURCE",
+                      "value": "/vagrant/node.sh"
+                    }
+                  },
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_SYMLINK_ENFORCE",
+                      "value": "false"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "policyMode": "audit",
+        "priority": 5,
+        "shortDescription": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "system": false,
+        "tags": [
+          {
+            "customer": "MyCompany"
+          }
+        ],
+        "techniqueName": "userManagement",
+        "techniqueVersion": "8.0"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update a directive details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//directives/{{DIRECTIVE_ID}}"
+    },
+    {
+      "body": {
+        "displayName": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "enabled": true,
+        "id": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "longDescription": "# Documentation\n* [Ticket link](https://tickets.example.com/issues/3456)",
+        "parameters": {
+          "name": "sections",
+          "sections": [
+            {
+              "section": {
+                "name": "File to manage",
+                "sections": [
+                  {
+                    "section": {
+                      "name": "File",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_PATH",
+                            "value": "/root/test"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "File cleaning options",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_DAYS",
+                            "value": "0"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_OPTION",
+                            "value": "none"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_DELETION_PATTERN",
+                            "value": ".*"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "Permissions",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_CHECK_PERMISSIONS",
+                            "value": "false"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_GROUP",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_OWNER",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_PERM",
+                            "value": "000"
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_RECURSIVE",
+                            "value": "1"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "section": {
+                      "name": "Post-modification hook",
+                      "vars": [
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_POST_HOOK_COMMAND",
+                            "value": ""
+                          }
+                        },
+                        {
+                          "var": {
+                            "name": "FILE_AND_FOLDER_MANAGEMENT_POST_HOOK_RUN",
+                            "value": "false"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "vars": [
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_ACTION",
+                      "value": "copy"
+                    }
+                  },
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_SOURCE",
+                      "value": "/vagrant/node.sh"
+                    }
+                  },
+                  {
+                    "var": {
+                      "name": "FILE_AND_FOLDER_MANAGEMENT_SYMLINK_ENFORCE",
+                      "value": "false"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "policyMode": "audit",
+        "priority": 5,
+        "shortDescription": "91252ea2-feb2-412d-8599-c6945fee02c4",
+        "system": false,
+        "tags": [
+          {
+            "customer": "MyCompany"
+          }
+        ],
+        "techniqueName": "userManagement",
+        "techniqueVersion": "8.0"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Check that update on a directive is valid",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//directives/{{DIRECTIVE_ID}}/check"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all groups",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//groups"
+    },
+    {
+      "body": {
+        "category": "e17ecf6a-a9f2-44de-a97c-116d24d30ff4",
+        "description": "Documentation for the group",
+        "displayName": "Ubuntu 18.04 nodes",
+        "dynamic": true,
+        "enabled": true,
+        "id": "32d013f7-b6d8-46c8-99d3-016307fa66c0",
+        "properties": [
+          {
+            "name": "os",
+            "value": "debian10"
+          }
+        ],
+        "query": {
+          "composition": "and",
+          "select": "node",
+          "where": [
+            {
+              "attribute": "OS",
+              "comparator": "eq",
+              "objectType": "node",
+              "value": "Linux"
+            }
+          ]
+        },
+        "source": "b9f6d98a-28bc-4d80-90f7-d2f14269e215"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create a group",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//groups"
+    },
+    {
+      "body": {
+        "description": "Nodes by hardware provider",
+        "id": "32d013f7-b6d8-46c8-99d3-016307fa66c0",
+        "name": "Hardware groups",
+        "parent": "b9f6d98a-28bc-4d80-90f7-d2f14269e215"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create a group category",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete group category",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/categories/{{GROUP_CATEGORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get group category details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/categories/{{GROUP_CATEGORY_ID}}"
+    },
+    {
+      "body": {
+        "description": "Nodes by hardware provider",
+        "name": "Hardware groups",
+        "parent": "b9f6d98a-28bc-4d80-90f7-d2f14269e215"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update group category details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/categories/{{GROUP_CATEGORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get groups tree",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/tree"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a group",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get group details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {
+        "category": "e17ecf6a-a9f2-44de-a97c-116d24d30ff4",
+        "description": "Documentation for the group",
+        "displayName": "Ubuntu 18.04 nodes",
+        "dynamic": true,
+        "enabled": true,
+        "query": {
+          "composition": "and",
+          "select": "node",
+          "where": [
+            {
+              "attribute": "OS",
+              "comparator": "eq",
+              "objectType": "node",
+              "value": "Linux"
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update group details",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reload a group",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//groups/{{GROUP_ID}}/reload"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all endoints",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key",
+      "url": "https://rudder.example.local/rudder/api/latest//info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get information about one API endpoint",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//info/details/{{ENDPOINT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{RUDDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get information on endpoint in a section",
+      "note": "Replace {{RUDDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rudder.example.local/rudder/api/latest//info/{{SECTION_ID}}"
+    }
+  ]
+}

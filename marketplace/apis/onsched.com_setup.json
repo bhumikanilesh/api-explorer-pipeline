@@ -1,0 +1,906 @@
+{
+  "id": "onsched.com_setup",
+  "info": {
+    "base_url": "https://sandbox-api.onsched.com/",
+    "description": "Use this endpoint to Delete a business location. A valid business location id is required. The location is not permanently deleted and can be recovered by using the PUT...",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "OnSched Setup API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Appointments",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/appointments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Appointment",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/appointments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Reassign Appointment",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/appointments/{{ID}}/reassign/resource/{{RESOURCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Users",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/businessusers"
+    },
+    {
+      "body": {
+        "email": "",
+        "locationId": "",
+        "name": "",
+        "resourceId": "",
+        "role": "",
+        "sendRegistrationInvite": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create User",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/businessusers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List User Permissions",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/businessusers/permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List User Companies",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/businessusers/{{EMAIL}}/companies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete User",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/businessusers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get User",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/businessusers/{{ID}}"
+    },
+    {
+      "body": {
+        "email": "",
+        "name": "",
+        "resourceId": "",
+        "role": "",
+        "sendRegistrationInvite": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update User",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/businessusers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Calendars",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars"
+    },
+    {
+      "body": {
+        "availability": {
+          "fri": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "mon": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "sat": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "sun": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "thu": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "tue": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "wed": {
+            "endTime": 0,
+            "startTime": 0
+          }
+        },
+        "bookingsPerSlot": 0,
+        "interval": 0,
+        "locationId": "",
+        "name": "",
+        "resourceGroupId": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "DEPRECATING: Create",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Calendar Block",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/block/{{ID}}"
+    },
+    {
+      "body": {
+        "endDate": "",
+        "endTime": 0,
+        "reason": "",
+        "repeat": {
+          "frequency": "",
+          "interval": 0,
+          "monthDay": 0,
+          "monthType": "",
+          "weekdays": ""
+        },
+        "repeats": false,
+        "startDate": "",
+        "startTime": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Calendar Block",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/block/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Calendar Block",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/blocks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Calendar",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Calendar",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/{{ID}}"
+    },
+    {
+      "body": {
+        "availability": {
+          "fri": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "mon": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "sat": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "sun": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "thu": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "tue": {
+            "endTime": 0,
+            "startTime": 0
+          },
+          "wed": {
+            "endTime": 0,
+            "startTime": 0
+          }
+        },
+        "bookingsPerSlot": 0,
+        "interval": 0,
+        "locationId": "",
+        "name": "",
+        "resourceGroupId": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Calendar",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/{{ID}}"
+    },
+    {
+      "body": {
+        "endDate": "",
+        "endTime": 0,
+        "reason": "",
+        "repeat": {
+          "frequency": "",
+          "interval": 0,
+          "monthDay": 0,
+          "monthType": "",
+          "weekdays": ""
+        },
+        "repeats": false,
+        "startDate": "",
+        "startTime": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Calendar Block",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/{{ID}}/block"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Calendar Blocks",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/{{ID}}/blocks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Recover Calendar",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/{{ID}}/recover"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Calendar Services",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/calendars/{{ID}}/services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Company",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies"
+    },
+    {
+      "body": {
+        "addressLine1": "",
+        "addressLine2": "",
+        "bookingWebhookUrl": "",
+        "city": "",
+        "country": "",
+        "customerWebhookUrl": "",
+        "disableEmailAndSmsNotifications": false,
+        "email": "",
+        "fax": "",
+        "name": "",
+        "notificationFromEmailAddress": "",
+        "notificationFromName": "",
+        "phone": "",
+        "postalCode": "",
+        "registrationEmail": "",
+        "reminderWebhookUrl": "",
+        "resourceWebhookUrl": "",
+        "state": "",
+        "timezoneName": "",
+        "webhookSignatureHash": "",
+        "website": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Company",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies"
+    },
+    {
+      "body": {
+        "addressLine1": "",
+        "addressLine2": "",
+        "bookingWebhookUrl": "",
+        "city": "",
+        "country": "",
+        "customerWebhookUrl": "",
+        "disableEmailAndSmsNotifications": false,
+        "email": "",
+        "fax": "",
+        "name": "",
+        "notificationFromEmailAddress": "",
+        "notificationFromName": "",
+        "phone": "",
+        "postalCode": "",
+        "registrationEmail": "",
+        "reminderWebhookUrl": "",
+        "resourceWebhookUrl": "",
+        "state": "",
+        "timezoneName": "",
+        "webhookSignatureHash": "",
+        "website": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Company",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Company Domains",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/domains"
+    },
+    {
+      "body": {
+        "domain": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Company Domain",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Company Domain",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/domains/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Company Domain",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/domains/{{ID}}"
+    },
+    {
+      "body": {
+        "domain": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Company Domain",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/domains/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Email Templates",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/email/templates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Master Template Settings",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/email/templates/master"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Master Template Settings",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/email/templates/master"
+    },
+    {
+      "body": {
+        "centerEmailContent": false,
+        "centerEmailContentPanel": false,
+        "centerEmailFooter": false,
+        "contentBackgroundColor": "",
+        "contentColor": "",
+        "contentLinkColor": "",
+        "emailBackgroundColor": "",
+        "emailColor": "",
+        "emailLinkColor": "",
+        "footerFontSize": "",
+        "footerLogoHeight": "",
+        "footerLogoPadding": "",
+        "footerPanelEmailContact": false,
+        "footerPanelPhoneContact": false,
+        "footerPanelWebsiteContact": false,
+        "headerLogoHeight": "",
+        "headerLogoPadding": "",
+        "panelBackgroundColor": "",
+        "panelColor": "",
+        "panelLinkColor": "",
+        "privacyPolicyLink": "",
+        "showContentPanel": false,
+        "showFooterLogo": false,
+        "showFooterPanel": false,
+        "showHeaderLogo": false,
+        "showHeaderPanel": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Master Template Settings",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/email/templates/master"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Email Template",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/email/templates/{{TEMPLATE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Regions",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/regions"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Region",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/regions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Region",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/regions/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Region",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/regions/{{ID}}"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Region",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/regions/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Time Zones",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/companies/timezones/{{DATE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Customers",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/customers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Customer",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/customers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Customer Data",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/customers/{{ID}}/privacy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Locations",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/locations"
+    },
+    {
+      "body": {
+        "address": {
+          "addressLine1": "",
+          "addressLine2": "",
+          "city": "",
+          "country": "",
+          "postalCode": "",
+          "state": ""
+        },
+        "adminEmail": "",
+        "adminName": "",
+        "appointmentReminders": {
+          "emailFirstReminder": 0,
+          "emailFirstReminderInterval": 0,
+          "emailSecondReminder": 0,
+          "emailSecondReminderInterval": 0,
+          "smsFirstReminder": 0,
+          "smsFirstReminderInterval": 0,
+          "smsSecondReminder": 0,
+          "smsSecondReminderInterval": 0
+        },
+        "businessHours": {
+          "fri": {
+            "endTime": 0,
+            "is24Hours": false,
+            "isOpen": false,
+            "startTime": 0
+          },
+          "mon": {
+            "endTime": 0,
+            "is24Hours": false,
+            "isOpen": false,
+            "startTime": 0
+          },
+          "sat": {
+            "endTime": 0,
+            "is24Hours": false,
+            "isOpen": false,
+            "startTime": 0
+          },
+          "sun": {
+            "endTime": 0,
+            "is24Hours": false,
+            "isOpen": false,
+            "startTime": 0
+          },
+          "thu": {
+            "endTime": 0,
+            "is24Hours": false,
+            "isOpen": false,
+            "startTime": 0
+          },
+          "tue": {
+            "endTime": 0,
+            "is24Hours": false,
+            "isOpen": false,
+            "startTime": 0
+          },
+          "wed": {
+            "endTime": 0,
+            "is24Hours": false,
+            "isOpen": false,
+            "startTime": 0
+          }
+        },
+        "defaults": {
+          "autoUpdateCustomer": false,
+          "businessNotification": false,
+          "customerCity": false,
+          "customerState": false,
+          "emailInfo": false,
+          "enableUtcTimezone": false
+        },
+        "email": "",
+        "fax": "",
+        "friendlyId": "",
+        "name": "",
+        "phone": "",
+        "regionId": "",
+        "settings": {
+          "bookAheadUnit": 0,
+          "bookAheadValue": 0,
+          "bookInAdvance": 0,
+          "bookingTimerMins": 0,
+          "customerBookingsPerDay": 0,
+          "enableWorldTimezones": false
+        },
+        "timezoneName": "",
+        "website": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Location",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/locations"
+    },
+    {
+      "body": {
+        "locations": [
+          {
+            "address": {
+              "addressLine1": "",
+              "addressLine2": "",
+              "city": "",
+              "country": "",
+              "postalCode": "",
+              "state": ""
+            },
+            "adminEmail": "",
+            "adminName": "",
+            "appointmentReminders": {
+              "emailFirstReminder": 0,
+              "emailFirstReminderInterval": 0,
+              "emailSecondReminder": 0,
+              "emailSecondReminderInterval": 0,
+              "smsFirstReminder": 0,
+              "smsFirstReminderInterval": 0,
+              "smsSecondReminder": 0,
+              "smsSecondReminderInterval": 0
+            },
+            "businessHours": {
+              "fri": {
+                "endTime": 0,
+                "is24Hours": false,
+                "isOpen": false,
+                "startTime": 0
+              },
+              "mon": {
+                "endTime": 0,
+                "is24Hours": false,
+                "isOpen": false,
+                "startTime": 0
+              },
+              "sat": {
+                "endTime": 0,
+                "is24Hours": false,
+                "isOpen": false,
+                "startTime": 0
+              },
+              "sun": {
+                "endTime": 0,
+                "is24Hours": false,
+                "isOpen": false,
+                "startTime": 0
+              },
+              "thu": {
+                "endTime": 0,
+                "is24Hours": false,
+                "isOpen": false,
+                "startTime": 0
+              },
+              "tue": {
+                "endTime": 0,
+                "is24Hours": false,
+                "isOpen": false,
+                "startTime": 0
+              },
+              "wed": {
+                "endTime": 0,
+                "is24Hours": false,
+                "isOpen": false,
+                "startTime": 0
+              }
+            },
+            "defaults": {
+              "autoUpdateCustomer": false,
+              "businessNotification": false,
+              "customerCity": false,
+              "customerState": false,
+              "emailInfo": false,
+              "enableUtcTimezone": false
+            },
+            "email": "",
+            "fax": "",
+            "friendlyId": "",
+            "name": "",
+            "phone": "",
+            "regionId": "",
+            "settings": {
+              "bookAheadUnit": 0,
+              "bookAheadValue": 0,
+              "bookInAdvance": 0,
+              "bookingTimerMins": 0,
+              "customerBookingsPerDay": 0,
+              "enableWorldTimezones": false
+            },
+            "timezoneName": "",
+            "website": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Locations Bulk",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//setup/v1/locations/bulk"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unlink Service",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/locations/services/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Linked Service",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/locations/services/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_SETUP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Location",
+      "note": "Replace {{ONSCHED_SETUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//setup/v1/locations/{{ID}}"
+    }
+  ]
+}

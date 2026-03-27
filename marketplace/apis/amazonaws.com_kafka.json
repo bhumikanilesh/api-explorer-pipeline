@@ -1,0 +1,669 @@
+{
+  "id": "amazonaws.com_kafka",
+  "info": {
+    "base_url": "http://kafka.{region}.amazonaws.com",
+    "description": "Updates cluster broker volume size (or) sets cluster storage mode to TIERED.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Managed Streaming for Kafka",
+    "version": "2018-11-14"
+  },
+  "requests": [
+    {
+      "body": {
+        "secretArnList": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/clusters/{clusterArn}/scram-secrets",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/scram-secrets"
+    },
+    {
+      "body": {
+        "secretArnList": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/clusters/{clusterArn}/scram-secrets",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/scram-secrets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/clusters/{clusterArn}/scram-secrets",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/scram-secrets"
+    },
+    {
+      "body": {
+        "brokerNodeGroupInfo": {
+          "BrokerAZDistribution": {},
+          "ClientSubnets": {},
+          "ConnectivityInfo": {
+            "PublicAccess": {
+              "Type": {}
+            }
+          },
+          "InstanceType": {},
+          "SecurityGroups": {},
+          "StorageInfo": {
+            "EbsStorageInfo": {
+              "ProvisionedThroughput": {},
+              "VolumeSize": {}
+            }
+          }
+        },
+        "clientAuthentication": {
+          "Sasl": {
+            "Iam": {
+              "Enabled": {}
+            },
+            "Scram": {
+              "Enabled": {}
+            }
+          },
+          "Tls": {
+            "CertificateAuthorityArnList": {},
+            "Enabled": {}
+          },
+          "Unauthenticated": {
+            "Enabled": {}
+          }
+        },
+        "clusterName": "",
+        "configurationInfo": {
+          "Arn": {},
+          "Revision": {}
+        },
+        "encryptionInfo": {
+          "EncryptionAtRest": {
+            "DataVolumeKMSKeyId": {}
+          },
+          "EncryptionInTransit": {
+            "ClientBroker": {},
+            "InCluster": {}
+          }
+        },
+        "enhancedMonitoring": "DEFAULT",
+        "kafkaVersion": "",
+        "loggingInfo": {
+          "BrokerLogs": {
+            "CloudWatchLogs": {
+              "Enabled": {},
+              "LogGroup": {}
+            },
+            "Firehose": {
+              "DeliveryStream": {},
+              "Enabled": {}
+            },
+            "S3": {
+              "Bucket": {},
+              "Enabled": {},
+              "Prefix": {}
+            }
+          }
+        },
+        "numberOfBrokerNodes": 0,
+        "openMonitoring": {
+          "Prometheus": {
+            "JmxExporter": {
+              "EnabledInBroker": {}
+            },
+            "NodeExporter": {
+              "EnabledInBroker": {}
+            }
+          }
+        },
+        "storageMode": "LOCAL",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/clusters",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/clusters",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters"
+    },
+    {
+      "body": {
+        "clusterName": "",
+        "provisioned": {
+          "BrokerNodeGroupInfo": {
+            "BrokerAZDistribution": {},
+            "ClientSubnets": {},
+            "ConnectivityInfo": {
+              "PublicAccess": {}
+            },
+            "InstanceType": {},
+            "SecurityGroups": {},
+            "StorageInfo": {
+              "EbsStorageInfo": {}
+            }
+          },
+          "ClientAuthentication": {
+            "Sasl": {
+              "Iam": {},
+              "Scram": {}
+            },
+            "Tls": {
+              "CertificateAuthorityArnList": {},
+              "Enabled": {}
+            },
+            "Unauthenticated": {
+              "Enabled": {}
+            }
+          },
+          "ConfigurationInfo": {
+            "Arn": {},
+            "Revision": {}
+          },
+          "EncryptionInfo": {
+            "EncryptionAtRest": {
+              "DataVolumeKMSKeyId": {}
+            },
+            "EncryptionInTransit": {
+              "ClientBroker": {},
+              "InCluster": {}
+            }
+          },
+          "EnhancedMonitoring": {},
+          "KafkaVersion": {},
+          "LoggingInfo": {
+            "BrokerLogs": {
+              "CloudWatchLogs": {},
+              "Firehose": {},
+              "S3": {}
+            }
+          },
+          "NumberOfBrokerNodes": {},
+          "OpenMonitoring": {
+            "Prometheus": {
+              "JmxExporter": {},
+              "NodeExporter": {}
+            }
+          },
+          "StorageMode": {}
+        },
+        "serverless": {
+          "ClientAuthentication": {
+            "Sasl": {
+              "Iam": {}
+            }
+          },
+          "VpcConfigs": {}
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v2/clusters",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/api/v2/clusters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/clusters",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/api/v2/clusters"
+    },
+    {
+      "body": {
+        "description": "",
+        "kafkaVersions": [
+          ""
+        ],
+        "name": "",
+        "serverProperties": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/configurations",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/configurations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/configurations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/clusters/{clusterArn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/clusters/{clusterArn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/configurations/{arn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/configurations/{{ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations/{arn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/configurations/{{ARN}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "serverProperties": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/configurations/{arn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/configurations/{{ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v2/clusters/{clusterArn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/api/v2/clusters/{{CLUSTER_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/operations/{clusterOperationArn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/operations/{{CLUSTER_OPERATION_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations/{arn}/revisions/{revision}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/configurations/{{ARN}}/revisions/{{REVISION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/clusters/{clusterArn}/bootstrap-brokers",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/bootstrap-brokers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/compatible-kafka-versions",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/compatible-kafka-versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/clusters/{clusterArn}/operations",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations/{arn}/revisions",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/configurations/{{ARN}}/revisions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/kafka-versions",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/kafka-versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/clusters/{clusterArn}/nodes",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/nodes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/tags/{resourceArn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/tags/{resourceArn}",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "brokerIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/reboot-broker",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/reboot-broker"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/tags/{resourceArn}#tagKeys",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "currentVersion": "",
+        "targetNumberOfBrokerNodes": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/nodes/count",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/nodes/count"
+    },
+    {
+      "body": {
+        "currentVersion": "",
+        "targetInstanceType": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/nodes/type",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/nodes/type"
+    },
+    {
+      "body": {
+        "currentVersion": "",
+        "targetBrokerEBSVolumeInfo": [
+          {
+            "KafkaBrokerNodeId": {},
+            "ProvisionedThroughput": {
+              "Enabled": {},
+              "VolumeThroughput": {}
+            },
+            "VolumeSizeGB": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/nodes/storage",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/nodes/storage"
+    },
+    {
+      "body": {
+        "connectivityInfo": {
+          "PublicAccess": {
+            "Type": {}
+          }
+        },
+        "currentVersion": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/connectivity",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/connectivity"
+    },
+    {
+      "body": {
+        "configurationInfo": {
+          "Arn": {},
+          "Revision": {}
+        },
+        "currentVersion": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/configuration",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/configuration"
+    },
+    {
+      "body": {
+        "configurationInfo": {
+          "Arn": {},
+          "Revision": {}
+        },
+        "currentVersion": "",
+        "targetKafkaVersion": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/version",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/version"
+    },
+    {
+      "body": {
+        "currentVersion": "",
+        "enhancedMonitoring": "DEFAULT",
+        "loggingInfo": {
+          "BrokerLogs": {
+            "CloudWatchLogs": {
+              "Enabled": {},
+              "LogGroup": {}
+            },
+            "Firehose": {
+              "DeliveryStream": {},
+              "Enabled": {}
+            },
+            "S3": {
+              "Bucket": {},
+              "Enabled": {},
+              "Prefix": {}
+            }
+          }
+        },
+        "openMonitoring": {
+          "Prometheus": {
+            "JmxExporter": {
+              "EnabledInBroker": {}
+            },
+            "NodeExporter": {
+              "EnabledInBroker": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/monitoring",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/monitoring"
+    },
+    {
+      "body": {
+        "clientAuthentication": {
+          "Sasl": {
+            "Iam": {
+              "Enabled": {}
+            },
+            "Scram": {
+              "Enabled": {}
+            }
+          },
+          "Tls": {
+            "CertificateAuthorityArnList": {},
+            "Enabled": {}
+          },
+          "Unauthenticated": {
+            "Enabled": {}
+          }
+        },
+        "currentVersion": "",
+        "encryptionInfo": {
+          "EncryptionAtRest": {
+            "DataVolumeKMSKeyId": {}
+          },
+          "EncryptionInTransit": {
+            "ClientBroker": {},
+            "InCluster": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/clusters/{clusterArn}/security",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/security"
+    },
+    {
+      "body": {
+        "currentVersion": "",
+        "provisionedThroughput": {
+          "Enabled": {},
+          "VolumeThroughput": {}
+        },
+        "storageMode": "LOCAL",
+        "volumeSizeGB": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MANAGED_STREAMING_FOR_KAFKA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/clusters/{clusterArn}/storage",
+      "note": "Replace {{MANAGED_STREAMING_FOR_KAFKA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://kafka.{{REGION}}.amazonaws.com/v1/clusters/{{CLUSTER_ARN}}/storage"
+    }
+  ]
+}

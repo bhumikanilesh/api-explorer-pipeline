@@ -1,0 +1,593 @@
+{
+  "id": "flat.io",
+  "info": {
+    "base_url": "https://api.flat.io/v2",
+    "description": "Flat API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Flat API",
+    "version": "2.13.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the classes available for the current user",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/classes"
+    },
+    {
+      "body": {
+        "name": "Music Theory Course",
+        "section": "Music Theory 101"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/classes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Join a class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/enroll/{{ENROLLMENT_CODE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the details of a single class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}"
+    },
+    {
+      "body": {
+        "name": "Music Theory Course",
+        "section": "Music Theory 101"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update the class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Activate the class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/activate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unarchive the class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/archive"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Archive the class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/archive"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Assignments listing",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments"
+    },
+    {
+      "body": {
+        "attachments": [
+          {
+            "score": "0000000000000000",
+            "type": "flat"
+          },
+          {
+            "type": "link",
+            "url": "https://flat.io/developers"
+          }
+        ],
+        "description": "Get started with Flat",
+        "dueDate": "2017-07-12T13:56:19.613000Z",
+        "maxPoints": 100,
+        "scheduledDate": "2017-06-20T13:56:19.613000Z",
+        "title": "First assignment"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Assignment creation",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unarchive the assignment.",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/archive"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Archive the assignment",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/archive"
+    },
+    {
+      "body": {
+        "classroom": "0000000000000000"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Copy an assignment",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/copy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the students' submissions",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions"
+    },
+    {
+      "body": {
+        "attachments": [
+          {
+            "score": "58c4955a226ffff257211a8d",
+            "title": "Hello - Student",
+            "type": "flat"
+          }
+        ],
+        "submit": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or edit a submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "CSV Grades exports",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/csv"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Excel Grades exports",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/excel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/{{SUBMISSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a student submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/{{SUBMISSION}}"
+    },
+    {
+      "body": {
+        "attachments": [
+          {
+            "score": "58c4955a226ffff257211a8d",
+            "title": "Hello - Student",
+            "type": "flat"
+          }
+        ],
+        "submit": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Edit a submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/{{SUBMISSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the feedback comments of a submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/{{SUBMISSION}}/comments"
+    },
+    {
+      "body": {
+        "comment": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a feedback comment to a submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/{{SUBMISSION}}/comments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a feedback comment to a submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/{{SUBMISSION}}/comments/{{COMMENT}}"
+    },
+    {
+      "body": {
+        "comment": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a feedback comment to a submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/{{SUBMISSION}}/comments/{{COMMENT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the history of the submission",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/assignments/{{ASSIGNMENT}}/submissions/{{SUBMISSION}}/history"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the submissions for a student",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/students/{{USER}}/submissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a user from the class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/users/{{USER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Add a user to the class",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/classes/{{CLASS}}/users/{{USER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the collections",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/collections"
+    },
+    {
+      "body": {
+        "privacy": "private",
+        "title": "Jazz scores"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new collection",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/collections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the collection",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/collections/{{COLLECTION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get collection details",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/collections/{{COLLECTION}}"
+    },
+    {
+      "body": {
+        "privacy": "private",
+        "title": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a collection's metadata",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/collections/{{COLLECTION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the scores contained in a collection",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/collections/{{COLLECTION}}/scores"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a score from the collection",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/collections/{{COLLECTION}}/scores/{{SCORE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Add a score to the collection",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/collections/{{COLLECTION}}/scores/{{SCORE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Untrash a collection",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/collections/{{COLLECTION}}/untrash"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get group information",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/groups/{{GROUP}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List group's scores",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/groups/{{GROUP}}/scores"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List group's users",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/groups/{{GROUP}}/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get current user profile",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/me"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the organization invitations",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/organizations/invitations"
+    },
+    {
+      "body": {
+        "email": "edu@flat.io",
+        "organizationRole": "teacher"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new invitation to join the organization",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/organizations/invitations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove an organization invitation",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/organizations/invitations/{{INVITATION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List LTI 1.x credentials",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/organizations/lti/credentials"
+    },
+    {
+      "body": {
+        "lms": "canvas",
+        "name": "My couple of credentials for Canvas"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new couple of LTI 1.x credentials",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/organizations/lti/credentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Revoke LTI 1.x credentials",
+      "note": "Replace {{FLAT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.flat.io/v2/organizations/lti/credentials/{{CREDENTIALS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the organization users",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/organizations/users"
+    },
+    {
+      "body": {
+        "email": "",
+        "firstname": "",
+        "lastname": "",
+        "locale": "en",
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new user account",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/organizations/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FLAT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Count the organization users using the provided filters",
+      "note": "Replace {{FLAT_API_KEY}} with your API key",
+      "url": "https://api.flat.io/v2/organizations/users/count"
+    }
+  ]
+}

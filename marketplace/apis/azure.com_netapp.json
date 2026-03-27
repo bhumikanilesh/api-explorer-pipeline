@@ -1,0 +1,472 @@
+{
+  "id": "azure.com_netapp",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Create the specified snapshot within the given volume",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Microsoft NetApp",
+    "version": "2019-11-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describes the Resource Provider",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.NetApp/operations"
+    },
+    {
+      "body": {
+        "name": "",
+        "resourceGroup": "",
+        "type": "Microsoft.NetApp/netAppAccounts"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Check file path availability",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.NetApp/locations/{{LOCATION}}/checkFilePathAvailability"
+    },
+    {
+      "body": {
+        "name": "",
+        "resourceGroup": "",
+        "type": "Microsoft.NetApp/netAppAccounts"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check resource name availability",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.NetApp/locations/{{LOCATION}}/checkNameAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describe all NetApp Accounts in a resource group",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a NetApp account",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describe a NetApp Account",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "activeDirectories": [
+            {
+              "activeDirectoryId": "",
+              "dns": "",
+              "domain": "",
+              "organizationalUnit": "",
+              "password": "",
+              "site": "",
+              "smbServerName": "",
+              "status": "",
+              "username": ""
+            }
+          ],
+          "provisioningState": ""
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a NetApp account",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "activeDirectories": [
+            {
+              "activeDirectoryId": "",
+              "dns": "",
+              "domain": "",
+              "organizationalUnit": "",
+              "password": "",
+              "site": "",
+              "smbServerName": "",
+              "status": "",
+              "username": ""
+            }
+          ],
+          "provisioningState": ""
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or update a NetApp account",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describe all Capacity Pools",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a capacity pool",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describe a Capacity Pool",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "serviceLevel": "Ultra",
+          "size": 4398046511104
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a capacity pool",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "poolId": "9760acf5-4638-11e7-9bdb-020073ca7778",
+          "provisioningState": "",
+          "serviceLevel": "Ultra",
+          "size": 0
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or Update the specified capacity pool within the resource group",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describe all volumes",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a volume",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describe a volume",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "exportPolicy": {
+            "rules": [
+              {
+                "allowedClients": "",
+                "cifs": false,
+                "nfsv3": false,
+                "nfsv41": false,
+                "ruleIndex": 0,
+                "unixReadOnly": false,
+                "unixReadWrite": false
+              }
+            ]
+          },
+          "serviceLevel": "Ultra",
+          "usageThreshold": 107374182400
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a volume",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "baremetalTenantId": "9560acf5-4e3a-12e7-9bdb-02007cca7779",
+          "creationToken": "some-amazing-filepath",
+          "dataProtection": {
+            "replication": {
+              "endpointType": "src",
+              "remoteVolumeRegion": "",
+              "remoteVolumeResourceId": "",
+              "replicationId": "",
+              "replicationSchedule": "_10minutely"
+            }
+          },
+          "exportPolicy": {
+            "rules": [
+              {
+                "allowedClients": "",
+                "cifs": false,
+                "nfsv3": false,
+                "nfsv41": false,
+                "ruleIndex": 0,
+                "unixReadOnly": false,
+                "unixReadWrite": false
+              }
+            ]
+          },
+          "fileSystemId": "9760acf5-4638-11e7-9bdb-020073ca7778",
+          "isRestoring": false,
+          "mountTargets": {},
+          "protocolTypes": [
+            "NFSv4.1"
+          ],
+          "provisioningState": "",
+          "serviceLevel": "Ultra",
+          "snapshotId": "9760acf5-4638-11e7-9bdb-020073ca3333",
+          "subnetId": "",
+          "usageThreshold": 107374182400,
+          "volumeType": "DataProtection"
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or Update a volume",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}"
+    },
+    {
+      "body": {
+        "remoteVolumeResourceId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Authorize source volume replication",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/authorizeReplication"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Break volume replication",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/breakReplication"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Delete volume replication",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/deleteReplication"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get volume replication status",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/replicationStatus"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Resync volume replication",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/resyncReplication"
+    },
+    {
+      "body": {
+        "snapshotId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Revert a volume to one of its snapshots",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/revert"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describe all snapshots",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/snapshots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a snapshot",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/snapshots/{{SNAPSHOT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Describe a snapshot",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/snapshots/{{SNAPSHOT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PATCH",
+      "name": "Update a snapshot",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/snapshots/{{SNAPSHOT_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "created": "2017-08-15 13:23:33",
+          "fileSystemId": "9760acf5-4638-11e7-9bdb-020073ca3333",
+          "provisioningState": "",
+          "snapshotId": "9760acf5-4638-11e7-9bdb-020073ca3333"
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFT_NETAPP_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create a snapshot",
+      "note": "Replace {{MICROSOFT_NETAPP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.NetApp/netAppAccounts/{{ACCOUNT_NAME}}/capacityPools/{{POOL_NAME}}/volumes/{{VOLUME_NAME}}/snapshots/{{SNAPSHOT_NAME}}"
+    }
+  ]
+}

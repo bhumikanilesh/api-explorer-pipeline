@@ -1,0 +1,172 @@
+{
+  "id": "openapi.space",
+  "info": {
+    "base_url": "https://openapi.space/api/v1",
+    "description": "OpenAPI space provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "OpenAPI space",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of currently defined APIs in API meta list format.",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key",
+      "url": "https://openapi.space/api/v1/apis"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves an API meta listing of all APIs defined for this owner",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openapi.space/api/v1/apis/{{OWNER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the specified API",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openapi.space/api/v1/apis/{{OWNER}}/{{API}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves an API meta listing for all API versions for this owner and API",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openapi.space/api/v1/apis/{{OWNER}}/{{API}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Saves the provided Swagger definition",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openapi.space/api/v1/apis/{{OWNER}}/{{API}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a particular version of the specified API",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openapi.space/api/v1/apis/{{OWNER}}/{{API}}/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Publish a particular version of the specified API",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openapi.space/api/v1/apis/{{OWNER}}/{{API}}/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves the Swagger definition for the specified API and version in JSON format",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openapi.space/api/v1/apis/{{OWNER}}/{{API}}/{{VERSION}}/swagger.json"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves the Swagger definition for the specified API and version in YAML format",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openapi.space/api/v1/apis/{{OWNER}}/{{API}}/{{VERSION}}/swagger.yaml"
+    },
+    {
+      "body": {
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Log in to OpenAPI space",
+      "url": "https://openapi.space/api/v1/auth/login"
+    },
+    {
+      "body": {
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Log in to OpenAPI space using an APInf account",
+      "url": "https://openapi.space/api/v1/auth/login/apinf"
+    },
+    {
+      "body": {
+        "auth_token": "",
+        "user_id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Log in to OpenAPI space using an APInf authentication token",
+      "url": "https://openapi.space/api/v1/auth/login/apinf_token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Log out from OpenAPI space",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key",
+      "url": "https://openapi.space/api/v1/auth/logout"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OPENAPI_SPACE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Check whether or not you are authenticated",
+      "note": "Replace {{OPENAPI_SPACE_API_KEY}} with your API key",
+      "url": "https://openapi.space/api/v1/auth/ping"
+    },
+    {
+      "body": {
+        "email": "",
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register to OpenAPI space",
+      "url": "https://openapi.space/api/v1/auth/register"
+    }
+  ]
+}

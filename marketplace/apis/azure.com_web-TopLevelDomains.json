@@ -1,0 +1,50 @@
+{
+  "id": "azure.com_web-TopLevelDomains",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Description for Gets all legal agreements that user needs to accept before purchasing a domain.",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation"
+    ],
+    "title": "TopLevelDomains API Client",
+    "version": "2019-08-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TOPLEVELDOMAINS_API_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all top-level domains supported for registration.",
+      "note": "Replace {{TOPLEVELDOMAINS_API_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/topLevelDomains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TOPLEVELDOMAINS_API_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get details of a top-level domain.",
+      "note": "Replace {{TOPLEVELDOMAINS_API_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/topLevelDomains/{{NAME}}"
+    },
+    {
+      "body": {
+        "forTransfer": false,
+        "includePrivacy": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{TOPLEVELDOMAINS_API_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Gets all legal agreements that user needs to accept before purchasing a domain.",
+      "note": "Replace {{TOPLEVELDOMAINS_API_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/topLevelDomains/{{NAME}}/listAgreements"
+    }
+  ]
+}

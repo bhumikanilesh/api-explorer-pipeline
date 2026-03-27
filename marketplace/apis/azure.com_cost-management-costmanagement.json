@@ -1,0 +1,157 @@
+{
+  "id": "azure.com_cost-management-costmanagement",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Query the usage data for scope defined.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "CostManagementClient",
+    "version": "2019-11-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.CostManagement/operations",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.CostManagement/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{scope}/providers/Microsoft.CostManagement/dimensions",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.CostManagement/dimensions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{scope}/providers/Microsoft.CostManagement/exports",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.CostManagement/exports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /{scope}/providers/Microsoft.CostManagement/exports/{exportName}",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.CostManagement/exports/{{EXPORT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{scope}/providers/Microsoft.CostManagement/exports/{exportName}",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.CostManagement/exports/{{EXPORT_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /{scope}/providers/Microsoft.CostManagement/exports/{exportName}",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.CostManagement/exports/{{EXPORT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /{scope}/providers/Microsoft.CostManagement/exports/{exportName}/run",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.CostManagement/exports/{{EXPORT_NAME}}/run"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{scope}/providers/Microsoft.CostManagement/exports/{exportName}/runHistory",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.CostManagement/exports/{{EXPORT_NAME}}/runHistory"
+    },
+    {
+      "body": {
+        "dataset": {
+          "aggregation": {},
+          "configuration": {
+            "columns": [
+              ""
+            ]
+          },
+          "filter": {
+            "and": [
+              {}
+            ],
+            "dimension": {
+              "name": "",
+              "operator": "In",
+              "values": [
+                ""
+              ]
+            },
+            "not": {},
+            "or": [
+              {}
+            ],
+            "tag": {
+              "name": "",
+              "operator": "In",
+              "values": [
+                ""
+              ]
+            }
+          },
+          "granularity": "Daily",
+          "grouping": [
+            {
+              "name": "",
+              "type": "Tag"
+            }
+          ]
+        },
+        "timePeriod": {
+          "from": "",
+          "to": ""
+        },
+        "timeframe": "MonthToDate",
+        "type": "Usage"
+      },
+      "headers": {
+        "Authorization": "Bearer {{COSTMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /{scope}/providers/Microsoft.CostManagement/query",
+      "note": "Replace {{COSTMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.CostManagement/query"
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "id": "azure.com_batch-BatchManagement",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Synchronizes access keys for the auto-storage account configured for the specified Batch account.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "BatchManagement",
+    "version": "2019-08-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Batch/operations",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Batch/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Batch/batchAccounts",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Batch/batchAccounts"
+    },
+    {
+      "body": {
+        "name": "",
+        "type": "Microsoft.Batch/batchAccounts"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.Batch/locations/{locationName}/checkNameAvailability",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Batch/locations/{{LOCATION_NAME}}/checkNameAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Batch/locations/{locationName}/quotas",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Batch/locations/{{LOCATION_NAME}}/quotas"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {
+        "properties": {
+          "autoStorage": {
+            "storageAccountId": ""
+          }
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "autoStorage": {
+            "storageAccountId": ""
+          },
+          "keyVaultReference": {
+            "id": "",
+            "url": ""
+          },
+          "poolAllocationMode": "BatchService"
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}/versions",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}/versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}/versions/{versionName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}/versions/{{VERSION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}/versions/{versionName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}/versions/{{VERSION_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}/versions/{versionName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}/versions/{{VERSION_NAME}}"
+    },
+    {
+      "body": {
+        "format": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/applications/{applicationName}/versions/{versionName}/activate",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/applications/{{APPLICATION_NAME}}/versions/{{VERSION_NAME}}/activate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/certificates",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/certificates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/certificates/{certificateName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/certificates/{{CERTIFICATE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/certificates/{certificateName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/certificates/{{CERTIFICATE_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/certificates/{certificateName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/certificates/{{CERTIFICATE_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/certificates/{certificateName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/certificates/{{CERTIFICATE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Cancels a failed deletion of a certificate from the specified account.",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/certificates/{{CERTIFICATE_NAME}}/cancelDelete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Gets the account keys for the specified Batch account.",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/listKeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/pools",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/pools"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/pools/{poolName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/pools/{{POOL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/pools/{poolName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/pools/{{POOL_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/pools/{poolName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/pools/{{POOL_NAME}}"
+    },
+    {
+      "body": {
+        "etag": "",
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/pools/{poolName}",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/pools/{{POOL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/pools/{poolName}/disableAutoScale",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/pools/{{POOL_NAME}}/disableAutoScale"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Stops an ongoing resize operation on the pool.",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/pools/{{POOL_NAME}}/stopResize"
+    },
+    {
+      "body": {
+        "keyName": "Primary"
+      },
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/regenerateKeys",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/regenerateKeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BATCHMANAGEMENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/syncAutoStorageKeys",
+      "note": "Replace {{BATCHMANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Batch/batchAccounts/{{ACCOUNT_NAME}}/syncAutoStorageKeys"
+    }
+  ]
+}

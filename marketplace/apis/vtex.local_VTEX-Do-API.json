@@ -1,0 +1,139 @@
+{
+  "id": "vtex.local_VTEX-Do-API",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "Adds a comment to a given task, filtering by `taskId`.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "VTEX Do API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VTEX_DO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Notes by orderId",
+      "note": "Replace {{VTEX_DO_API_KEY}} with your API key",
+      "url": "https://vtex.local/notes"
+    },
+    {
+      "body": {
+        "description": "Order ID in the marketplace is 786-09.",
+        "domain": "oms",
+        "target": {
+          "id": "v964735bdev-01",
+          "type": "order",
+          "url": "https://basedevmkp.vtexcommercebeta.com.br/admin/checkout/#/orders/v964741bdev-01"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VTEX_DO_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Note",
+      "note": "Replace {{VTEX_DO_API_KEY}} with your API key",
+      "url": "https://vtex.local/notes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VTEX_DO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Note",
+      "note": "Replace {{VTEX_DO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/notes/{{NOTE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VTEX_DO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List tasks",
+      "note": "Replace {{VTEX_DO_API_KEY}} with your API key",
+      "url": "https://vtex.local/tasks"
+    },
+    {
+      "body": {
+        "assignee": {
+          "email": "frederico.santos@vtex.com.br",
+          "id": null,
+          "name": null
+        },
+        "context": "Marketplace",
+        "description": "Ajudar na doc API para lancar no postman",
+        "domain": "oms",
+        "dueDate": "2016-03-01",
+        "followers": [
+          {
+            "email": "alan.dantas@vtex.com.br",
+            "id": null,
+            "name": null
+          }
+        ],
+        "name": "pricing",
+        "parentTaskId": null,
+        "priority": "Critical",
+        "surrogateKey": "505224-0",
+        "target": [
+          {
+            "id": "633730670642-01",
+            "type": "order",
+            "url": "https://recorrenciaqa.vtexcommercebeta.com.br/admin/checkout/orders/633730670642-01"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VTEX_DO_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Task",
+      "note": "Replace {{VTEX_DO_API_KEY}} with your API key",
+      "url": "https://vtex.local/tasks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VTEX_DO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Task",
+      "note": "Replace {{VTEX_DO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/tasks/{{TASK_ID}}"
+    },
+    {
+      "body": {
+        "status": "InProgress"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VTEX_DO_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Task",
+      "note": "Replace {{VTEX_DO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/tasks/{{TASK_ID}}"
+    },
+    {
+      "body": {
+        "text": "escreva seu comentário"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VTEX_DO_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add Comment on a Task",
+      "note": "Replace {{VTEX_DO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/tasks/{{TASK_ID}}/comments"
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "id": "amazonaws.com_imagebuilder",
+  "info": {
+    "base_url": "http://imagebuilder.{region}.amazonaws.com",
+    "description": "Applies a policy to an image. We recommend that you call the RAM API CreateResourceShare to share resources. If you call the Image Builder API PutImagePolicy, you must also call the RAM API...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation",
+      "image-generation"
+    ],
+    "title": "EC2 Image Builder",
+    "version": "2019-12-02"
+  },
+  "requests": [
+    {
+      "body": {
+        "clientToken": "",
+        "imageBuildVersionArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /CancelImageCreation",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/CancelImageCreation"
+    },
+    {
+      "body": {
+        "changeDescription": "",
+        "clientToken": "",
+        "data": "",
+        "description": "",
+        "kmsKeyId": "",
+        "name": "",
+        "platform": "Windows",
+        "semanticVersion": "",
+        "supportedOsVersions": [
+          ""
+        ],
+        "tags": {},
+        "uri": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /CreateComponent",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/CreateComponent"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "components": [
+          {
+            "componentArn": {},
+            "parameters": {}
+          }
+        ],
+        "containerType": "DOCKER",
+        "description": "",
+        "dockerfileTemplateData": "",
+        "dockerfileTemplateUri": "",
+        "imageOsVersionOverride": "",
+        "instanceConfiguration": {
+          "blockDeviceMappings": {},
+          "image": {}
+        },
+        "kmsKeyId": "",
+        "name": "",
+        "parentImage": "",
+        "platformOverride": "Windows",
+        "semanticVersion": "",
+        "tags": {},
+        "targetRepository": {
+          "repositoryName": {},
+          "service": {}
+        },
+        "workingDirectory": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /CreateContainerRecipe",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/CreateContainerRecipe"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "description": "",
+        "distributions": [
+          {
+            "amiDistributionConfiguration": {
+              "amiTags": {},
+              "description": {},
+              "kmsKeyId": {},
+              "launchPermission": {},
+              "name": {},
+              "targetAccountIds": {}
+            },
+            "containerDistributionConfiguration": {
+              "containerTags": {},
+              "description": {},
+              "targetRepository": {}
+            },
+            "fastLaunchConfigurations": {},
+            "launchTemplateConfigurations": {},
+            "licenseConfigurationArns": {},
+            "region": {},
+            "s3ExportConfiguration": {
+              "diskImageFormat": {},
+              "roleName": {},
+              "s3Bucket": {},
+              "s3Prefix": {}
+            }
+          }
+        ],
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /CreateDistributionConfiguration",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/CreateDistributionConfiguration"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "containerRecipeArn": "",
+        "distributionConfigurationArn": "",
+        "enhancedImageMetadataEnabled": false,
+        "imageRecipeArn": "",
+        "imageScanningConfiguration": {
+          "ecrConfiguration": {
+            "containerTags": {},
+            "repositoryName": {}
+          },
+          "imageScanningEnabled": {}
+        },
+        "imageTestsConfiguration": {
+          "imageTestsEnabled": {},
+          "timeoutMinutes": {}
+        },
+        "infrastructureConfigurationArn": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /CreateImage",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/CreateImage"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "containerRecipeArn": "",
+        "description": "",
+        "distributionConfigurationArn": "",
+        "enhancedImageMetadataEnabled": false,
+        "imageRecipeArn": "",
+        "imageScanningConfiguration": {
+          "ecrConfiguration": {
+            "containerTags": {},
+            "repositoryName": {}
+          },
+          "imageScanningEnabled": {}
+        },
+        "imageTestsConfiguration": {
+          "imageTestsEnabled": {},
+          "timeoutMinutes": {}
+        },
+        "infrastructureConfigurationArn": "",
+        "name": "",
+        "schedule": {
+          "pipelineExecutionStartCondition": {},
+          "scheduleExpression": {},
+          "timezone": {}
+        },
+        "status": "DISABLED",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /CreateImagePipeline",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/CreateImagePipeline"
+    },
+    {
+      "body": {
+        "additionalInstanceConfiguration": {
+          "systemsManagerAgent": {
+            "uninstallAfterBuild": {}
+          },
+          "userDataOverride": {}
+        },
+        "blockDeviceMappings": [
+          {
+            "deviceName": {},
+            "ebs": {
+              "deleteOnTermination": {},
+              "encrypted": {},
+              "iops": {},
+              "kmsKeyId": {},
+              "snapshotId": {},
+              "throughput": {},
+              "volumeSize": {},
+              "volumeType": {}
+            },
+            "noDevice": {},
+            "virtualName": {}
+          }
+        ],
+        "clientToken": "",
+        "components": [
+          {
+            "componentArn": {},
+            "parameters": {}
+          }
+        ],
+        "description": "",
+        "name": "",
+        "parentImage": "",
+        "semanticVersion": "",
+        "tags": {},
+        "workingDirectory": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /CreateImageRecipe",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/CreateImageRecipe"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "description": "",
+        "instanceMetadataOptions": {
+          "httpPutResponseHopLimit": {},
+          "httpTokens": {}
+        },
+        "instanceProfileName": "",
+        "instanceTypes": [
+          ""
+        ],
+        "keyPair": "",
+        "logging": {
+          "s3Logs": {
+            "s3BucketName": {},
+            "s3KeyPrefix": {}
+          }
+        },
+        "name": "",
+        "resourceTags": {},
+        "securityGroupIds": [
+          ""
+        ],
+        "snsTopicArn": "",
+        "subnetId": "",
+        "tags": {},
+        "terminateInstanceOnFailure": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /CreateInfrastructureConfiguration",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/CreateInfrastructureConfiguration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /DeleteComponent#componentBuildVersionArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/DeleteComponent#componentBuildVersionArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /DeleteContainerRecipe#containerRecipeArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/DeleteContainerRecipe#containerRecipeArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /DeleteDistributionConfiguration#distributionConfigurationArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/DeleteDistributionConfiguration#distributionConfigurationArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /DeleteImage#imageBuildVersionArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/DeleteImage#imageBuildVersionArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /DeleteImagePipeline#imagePipelineArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/DeleteImagePipeline#imagePipelineArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /DeleteImageRecipe#imageRecipeArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/DeleteImageRecipe#imageRecipeArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /DeleteInfrastructureConfiguration#infrastructureConfigurationArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/DeleteInfrastructureConfiguration#infrastructureConfigurationArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetComponent#componentBuildVersionArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetComponent#componentBuildVersionArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetComponentPolicy#componentArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetComponentPolicy#componentArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetContainerRecipe#containerRecipeArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetContainerRecipe#containerRecipeArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetContainerRecipePolicy#containerRecipeArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetContainerRecipePolicy#containerRecipeArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetDistributionConfiguration#distributionConfigurationArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetDistributionConfiguration#distributionConfigurationArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetImage#imageBuildVersionArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetImage#imageBuildVersionArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetImagePipeline#imagePipelineArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetImagePipeline#imagePipelineArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetImagePolicy#imageArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetImagePolicy#imageArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetImageRecipe#imageRecipeArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetImageRecipe#imageRecipeArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetImageRecipePolicy#imageRecipeArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetImageRecipePolicy#imageRecipeArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetInfrastructureConfiguration#infrastructureConfigurationArn",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetInfrastructureConfiguration#infrastructureConfigurationArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetWorkflowExecution#workflowExecutionId",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetWorkflowExecution#workflowExecutionId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /GetWorkflowStepExecution#stepExecutionId",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/GetWorkflowStepExecution#stepExecutionId"
+    },
+    {
+      "body": {
+        "changeDescription": "",
+        "clientToken": "",
+        "data": "",
+        "description": "",
+        "format": "SHELL",
+        "kmsKeyId": "",
+        "name": "",
+        "platform": "Windows",
+        "semanticVersion": "",
+        "tags": {},
+        "type": "BUILD",
+        "uri": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /ImportComponent",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ImportComponent"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "description": "",
+        "name": "",
+        "osVersion": "",
+        "platform": "Windows",
+        "semanticVersion": "",
+        "tags": {},
+        "vmImportTaskId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /ImportVmImage",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ImportVmImage"
+    },
+    {
+      "body": {
+        "componentVersionArn": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListComponentBuildVersions",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListComponentBuildVersions"
+    },
+    {
+      "body": {
+        "byName": false,
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": "",
+        "owner": "Self"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListComponents",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListComponents"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": "",
+        "owner": "Self"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListContainerRecipes",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListContainerRecipes"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListDistributionConfigurations",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListDistributionConfigurations"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "imageVersionArn": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImageBuildVersions",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListImageBuildVersions"
+    },
+    {
+      "body": {
+        "imageBuildVersionArn": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImagePackages",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListImagePackages"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "imagePipelineArn": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImagePipelineImages",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListImagePipelineImages"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImagePipelines",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListImagePipelines"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": "",
+        "owner": "Self"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImageRecipes",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListImageRecipes"
+    },
+    {
+      "body": {
+        "filter": {
+          "name": {},
+          "values": {}
+        },
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImageScanFindingAggregations",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListImageScanFindingAggregations"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImageScanFindings",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListImageScanFindings"
+    },
+    {
+      "body": {
+        "byName": false,
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "includeDeprecated": false,
+        "maxResults": 0,
+        "nextToken": "",
+        "owner": "Self"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImages",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListImages"
+    },
+    {
+      "body": {
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListInfrastructureConfigurations",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListInfrastructureConfigurations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "imageBuildVersionArn": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListWorkflowExecutions",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListWorkflowExecutions"
+    },
+    {
+      "body": {
+        "maxResults": 0,
+        "nextToken": "",
+        "workflowExecutionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListWorkflowStepExecutions",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/ListWorkflowStepExecutions"
+    },
+    {
+      "body": {
+        "componentArn": "",
+        "policy": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /PutComponentPolicy",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/PutComponentPolicy"
+    },
+    {
+      "body": {
+        "containerRecipeArn": "",
+        "policy": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /PutContainerRecipePolicy",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/PutContainerRecipePolicy"
+    },
+    {
+      "body": {
+        "imageArn": "",
+        "policy": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EC2_IMAGE_BUILDER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /PutImagePolicy",
+      "note": "Replace {{EC2_IMAGE_BUILDER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://imagebuilder.{{REGION}}.amazonaws.com/PutImagePolicy"
+    }
+  ]
+}

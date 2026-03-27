@@ -1,0 +1,79 @@
+{
+  "id": "azure.com_compute-runCommands",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Run command on the VM.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "RunCommandsClient",
+    "version": "2019-07-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNCOMMANDSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/runCommands",
+      "note": "Replace {{RUNCOMMANDSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Compute/locations/{{LOCATION}}/runCommands"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNCOMMANDSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/runCommands/{commandId}",
+      "note": "Replace {{RUNCOMMANDSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Compute/locations/{{LOCATION}}/runCommands/{{COMMAND_ID}}"
+    },
+    {
+      "body": {
+        "commandId": "",
+        "parameters": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "script": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNCOMMANDSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/virtualmachines/{instanceId}/runCommand",
+      "note": "Replace {{RUNCOMMANDSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Compute/virtualMachineScaleSets/{{VM_SCALE_SET_NAME}}/virtualmachines/{{INSTANCE_ID}}/runCommand"
+    },
+    {
+      "body": {
+        "commandId": "",
+        "parameters": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "script": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNCOMMANDSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/runCommand",
+      "note": "Replace {{RUNCOMMANDSCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Compute/virtualMachines/{{VM_NAME}}/runCommand"
+    }
+  ]
+}

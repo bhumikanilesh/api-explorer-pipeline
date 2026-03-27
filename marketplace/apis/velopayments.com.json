@@ -1,0 +1,620 @@
+{
+  "id": "velopayments.com",
+  "info": {
+    "base_url": "https://api.sandbox.velopayments.com/",
+    "description": "Update the user's Role",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "Velo Payments APIs",
+    "version": "2.34.63"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{VELO_PAYMENTS_APIS_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Authentication endpoint",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/authenticate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Funding Audit Delta",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/deltas/fundings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "V1 List Payment Changes",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/deltas/payments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Funding",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/fundings/{{FUNDING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Logout",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/logout"
+    },
+    {
+      "body": {
+        "email": "foo@example.com"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reset password",
+      "url": "https://api.sandbox.velopayments.com//v1/password/reset"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Payment Channel Country Rules",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/paymentChannelRules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "V1 Get Fundings for Payor",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/paymentaudit/fundings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "V1 Get Payout Statistics",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/paymentaudit/payoutStatistics"
+    },
+    {
+      "body": {
+        "reason": "Payment submitted in error"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Withdraw a Payment",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/payments/{{PAYMENT_ID}}/withdraw"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Payor Links",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/payorLinks"
+    },
+    {
+      "body": {
+        "fromPayorId": "046b6c7f-0b8a-43b9-b35d-6489e6daee91",
+        "linkType": "PARENT_OF",
+        "toPayorId": "046b6c7f-0b8a-43b9-b35d-6489e6daee91"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Payor Link",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/payorLinks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payor",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/payors/{{PAYOR_ID}}"
+    },
+    {
+      "body": {
+        "description": "SAP Application integration",
+        "name": "SAP"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Application",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/payors/{{PAYOR_ID}}/applications"
+    },
+    {
+      "body": {
+        "description": "Key for iOS mobile application",
+        "name": "iOS Key",
+        "roles": [
+          "velo.payor.admin"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create API Key",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/payors/{{PAYOR_ID}}/applications/{{APPLICATION_ID}}/keys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Branding",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/payors/{{PAYOR_ID}}/branding"
+    },
+    {
+      "body": {
+        "logo": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add Logo",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/payors/{{PAYOR_ID}}/branding/logos"
+    },
+    {
+      "body": {
+        "reminderEmailsOptOut": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reminder Email Opt-Out",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/payors/{{PAYOR_ID}}/reminderEmailsUpdate"
+    },
+    {
+      "body": {
+        "minimumBalance": 800828190
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Set notifications",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/sourceAccounts/{{SOURCE_ACCOUNT_ID}}/notifications"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Supported Countries",
+      "url": "https://api.sandbox.velopayments.com//v1/supportedCountries"
+    },
+    {
+      "body": {
+        "otp": "123456"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "validate",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/validate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the details about the webhooks for the given payor.",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/webhooks"
+    },
+    {
+      "body": {
+        "authorizationHeader": "authorizationHeader",
+        "categories": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "payorId": "046b6c7f-0b8a-43b9-b35d-6489e6daee91",
+        "webhookUrl": "webhookUrl"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Webhook",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v1/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get details about the given webhook.",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/webhooks/{{WEBHOOK_ID}}"
+    },
+    {
+      "body": {
+        "authorizationHeader": "authorizationHeader",
+        "categories": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "webhookUrl": "webhookUrl"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update Webhook",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/webhooks/{{WEBHOOK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/webhooks/{webhookId}/ping",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v1/webhooks/{{WEBHOOK_ID}}/ping"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Supported Currencies",
+      "url": "https://api.sandbox.velopayments.com//v2/currencies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Funding Accounts",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/fundingAccounts"
+    },
+    {
+      "body": {
+        "accountName": "accountName",
+        "accountNumber": "accountNumber",
+        "currency": "USD",
+        "name": "name",
+        "payorId": "046b6c7f-0b8a-43b9-b35d-6489e6daee91",
+        "routingNumber": "routingNumber",
+        "type": "FBO"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Funding Account",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/fundingAccounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Funding Account",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/fundingAccounts/{{FUNDING_ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Payor",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/payors/{{PAYOR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get list of source accounts",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/sourceAccounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Source Account",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/sourceAccounts/{{SOURCE_ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "amount": 800828191
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Funding Request",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/sourceAccounts/{{SOURCE_ACCOUNT_ID}}/fundingRequest"
+    },
+    {
+      "body": {
+        "amount": 800828191,
+        "currency": "USD",
+        "toSourceAccountId": "046b6c7f-0b8a-43b9-b35d-6489e6daee91"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Transfer Funds between source accounts",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/sourceAccounts/{{SOURCE_ACCOUNT_ID}}/transfers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Supported Countries",
+      "url": "https://api.sandbox.velopayments.com//v2/supportedCountries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Users",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/users"
+    },
+    {
+      "body": {
+        "email": "foo@example.com",
+        "entityId": "7fffa261-ac68-49e6-b605-d24a444d9206",
+        "firstName": "John",
+        "lastName": "Doe",
+        "mfaType": "TOTP",
+        "primaryContactNumber": "11235555555",
+        "roles": [
+          "velo.payor.admin"
+        ],
+        "secondaryContactNumber": "11235555550",
+        "smsNumber": "11235555555",
+        "userType": "PAYEE",
+        "verificationCode": "123456"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Invite a User",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/users/invite"
+    },
+    {
+      "body": {
+        "smsNumber": "11235555555"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register SMS Number",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/users/registration/sms"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Self",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/users/self"
+    },
+    {
+      "body": {
+        "mfaType": "TOTP"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Unregister MFA for Self",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/users/self/mfa/unregister"
+    },
+    {
+      "body": {
+        "newPassword": "My_new_password",
+        "oldPassword": "My_current_password"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update Password for self",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/users/self/password"
+    },
+    {
+      "body": {
+        "password": "My_strong_password"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Validate the proposed password",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/users/self/password/validate"
+    },
+    {
+      "body": {
+        "email": "foo@example.com",
+        "firstName": "John",
+        "lastName": "Doe",
+        "primaryContactNumber": "11235555555",
+        "secondaryContactNumber": "11235555550",
+        "smsNumber": "11235555555"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update User Details for self",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key",
+      "url": "https://api.sandbox.velopayments.com//v2/users/self/userDetailsUpdate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a User",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get User",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Disable a User",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/users/{{USER_ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Enable a User",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/users/{{USER_ID}}/enable"
+    },
+    {
+      "body": {
+        "mfaType": "TOTP",
+        "verificationCode": "123456"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Unregister MFA for the user",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/users/{{USER_ID}}/mfa/unregister"
+    },
+    {
+      "body": {
+        "roles": [
+          "payor.admin"
+        ],
+        "verificationCode": "123456"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VELO_PAYMENTS_APIS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update User Role",
+      "note": "Replace {{VELO_PAYMENTS_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.sandbox.velopayments.com//v2/users/{{USER_ID}}/roleUpdate"
+    }
+  ]
+}

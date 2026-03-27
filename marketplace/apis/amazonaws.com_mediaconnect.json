@@ -1,0 +1,1074 @@
+{
+  "id": "amazonaws.com_mediaconnect",
+  "info": {
+    "base_url": "http://mediaconnect.{region}.amazonaws.com",
+    "description": "Updates the bridge state",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS MediaConnect",
+    "version": "2018-11-14"
+  },
+  "requests": [
+    {
+      "body": {
+        "outputs": [
+          {
+            "NetworkOutput": {
+              "IpAddress": {},
+              "Name": {},
+              "NetworkName": {},
+              "Port": {},
+              "Protocol": {},
+              "Ttl": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/bridges/{bridgeArn}/outputs",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}/outputs"
+    },
+    {
+      "body": {
+        "sources": [
+          {
+            "FlowSource": {
+              "FlowArn": {},
+              "FlowVpcInterfaceAttachment": {},
+              "Name": {}
+            },
+            "NetworkSource": {
+              "MulticastIp": {},
+              "Name": {},
+              "NetworkName": {},
+              "Port": {},
+              "Protocol": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/bridges/{bridgeArn}/sources",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}/sources"
+    },
+    {
+      "body": {
+        "mediaStreams": [
+          {
+            "Attributes": {
+              "Fmtp": {},
+              "Lang": {}
+            },
+            "ClockRate": {},
+            "Description": {},
+            "MediaStreamId": {},
+            "MediaStreamName": {},
+            "MediaStreamType": {},
+            "VideoFormat": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/flows/{flowArn}/mediaStreams",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/mediaStreams"
+    },
+    {
+      "body": {
+        "outputs": [
+          {
+            "CidrAllowList": {},
+            "Description": {},
+            "Destination": {},
+            "Encryption": {
+              "Algorithm": {},
+              "ConstantInitializationVector": {},
+              "DeviceId": {},
+              "KeyType": {},
+              "Region": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SecretArn": {},
+              "Url": {}
+            },
+            "MaxLatency": {},
+            "MediaStreamOutputConfigurations": {},
+            "MinLatency": {},
+            "Name": {},
+            "Port": {},
+            "Protocol": {},
+            "RemoteId": {},
+            "SenderControlPort": {},
+            "SmoothingLatency": {},
+            "StreamId": {},
+            "VpcInterfaceAttachment": {
+              "VpcInterfaceName": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/flows/{flowArn}/outputs",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/outputs"
+    },
+    {
+      "body": {
+        "sources": [
+          {
+            "Decryption": {
+              "Algorithm": {},
+              "ConstantInitializationVector": {},
+              "DeviceId": {},
+              "KeyType": {},
+              "Region": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SecretArn": {},
+              "Url": {}
+            },
+            "Description": {},
+            "EntitlementArn": {},
+            "GatewayBridgeSource": {
+              "BridgeArn": {},
+              "VpcInterfaceAttachment": {}
+            },
+            "IngestPort": {},
+            "MaxBitrate": {},
+            "MaxLatency": {},
+            "MaxSyncBuffer": {},
+            "MediaStreamSourceConfigurations": {},
+            "MinLatency": {},
+            "Name": {},
+            "Protocol": {},
+            "SenderControlPort": {},
+            "SenderIpAddress": {},
+            "SourceListenerAddress": {},
+            "SourceListenerPort": {},
+            "StreamId": {},
+            "VpcInterfaceName": {},
+            "WhitelistCidr": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/flows/{flowArn}/source",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/source"
+    },
+    {
+      "body": {
+        "vpcInterfaces": [
+          {
+            "Name": {},
+            "NetworkInterfaceType": {},
+            "RoleArn": {},
+            "SecurityGroupIds": {},
+            "SubnetId": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/flows/{flowArn}/vpcInterfaces",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/vpcInterfaces"
+    },
+    {
+      "body": {
+        "egressGatewayBridge": {
+          "MaxBitrate": {}
+        },
+        "ingressGatewayBridge": {
+          "MaxBitrate": {},
+          "MaxOutputs": {}
+        },
+        "name": "",
+        "outputs": [
+          {
+            "NetworkOutput": {
+              "IpAddress": {},
+              "Name": {},
+              "NetworkName": {},
+              "Port": {},
+              "Protocol": {},
+              "Ttl": {}
+            }
+          }
+        ],
+        "placementArn": "",
+        "sourceFailoverConfig": {
+          "FailoverMode": {},
+          "RecoveryWindow": {},
+          "SourcePriority": {
+            "PrimarySource": {}
+          },
+          "State": {}
+        },
+        "sources": [
+          {
+            "FlowSource": {
+              "FlowArn": {},
+              "FlowVpcInterfaceAttachment": {},
+              "Name": {}
+            },
+            "NetworkSource": {
+              "MulticastIp": {},
+              "Name": {},
+              "NetworkName": {},
+              "Port": {},
+              "Protocol": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/bridges",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/bridges",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges"
+    },
+    {
+      "body": {
+        "availabilityZone": "",
+        "entitlements": [
+          {
+            "DataTransferSubscriberFeePercent": {},
+            "Description": {},
+            "Encryption": {
+              "Algorithm": {},
+              "ConstantInitializationVector": {},
+              "DeviceId": {},
+              "KeyType": {},
+              "Region": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SecretArn": {},
+              "Url": {}
+            },
+            "EntitlementStatus": {},
+            "Name": {},
+            "Subscribers": {}
+          }
+        ],
+        "maintenance": {
+          "MaintenanceDay": {},
+          "MaintenanceStartHour": {}
+        },
+        "mediaStreams": [
+          {
+            "Attributes": {
+              "Fmtp": {},
+              "Lang": {}
+            },
+            "ClockRate": {},
+            "Description": {},
+            "MediaStreamId": {},
+            "MediaStreamName": {},
+            "MediaStreamType": {},
+            "VideoFormat": {}
+          }
+        ],
+        "name": "",
+        "outputs": [
+          {
+            "CidrAllowList": {},
+            "Description": {},
+            "Destination": {},
+            "Encryption": {
+              "Algorithm": {},
+              "ConstantInitializationVector": {},
+              "DeviceId": {},
+              "KeyType": {},
+              "Region": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SecretArn": {},
+              "Url": {}
+            },
+            "MaxLatency": {},
+            "MediaStreamOutputConfigurations": {},
+            "MinLatency": {},
+            "Name": {},
+            "Port": {},
+            "Protocol": {},
+            "RemoteId": {},
+            "SenderControlPort": {},
+            "SmoothingLatency": {},
+            "StreamId": {},
+            "VpcInterfaceAttachment": {
+              "VpcInterfaceName": {}
+            }
+          }
+        ],
+        "source": {
+          "Decryption": {
+            "Algorithm": {},
+            "ConstantInitializationVector": {},
+            "DeviceId": {},
+            "KeyType": {},
+            "Region": {},
+            "ResourceId": {},
+            "RoleArn": {},
+            "SecretArn": {},
+            "Url": {}
+          },
+          "Description": {},
+          "EntitlementArn": {},
+          "GatewayBridgeSource": {
+            "BridgeArn": {},
+            "VpcInterfaceAttachment": {
+              "VpcInterfaceName": {}
+            }
+          },
+          "IngestPort": {},
+          "MaxBitrate": {},
+          "MaxLatency": {},
+          "MaxSyncBuffer": {},
+          "MediaStreamSourceConfigurations": {},
+          "MinLatency": {},
+          "Name": {},
+          "Protocol": {},
+          "SenderControlPort": {},
+          "SenderIpAddress": {},
+          "SourceListenerAddress": {},
+          "SourceListenerPort": {},
+          "StreamId": {},
+          "VpcInterfaceName": {},
+          "WhitelistCidr": {}
+        },
+        "sourceFailoverConfig": {
+          "FailoverMode": {},
+          "RecoveryWindow": {},
+          "SourcePriority": {
+            "PrimarySource": {}
+          },
+          "State": {}
+        },
+        "sources": [
+          {
+            "Decryption": {
+              "Algorithm": {},
+              "ConstantInitializationVector": {},
+              "DeviceId": {},
+              "KeyType": {},
+              "Region": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SecretArn": {},
+              "Url": {}
+            },
+            "Description": {},
+            "EntitlementArn": {},
+            "GatewayBridgeSource": {
+              "BridgeArn": {},
+              "VpcInterfaceAttachment": {}
+            },
+            "IngestPort": {},
+            "MaxBitrate": {},
+            "MaxLatency": {},
+            "MaxSyncBuffer": {},
+            "MediaStreamSourceConfigurations": {},
+            "MinLatency": {},
+            "Name": {},
+            "Protocol": {},
+            "SenderControlPort": {},
+            "SenderIpAddress": {},
+            "SourceListenerAddress": {},
+            "SourceListenerPort": {},
+            "StreamId": {},
+            "VpcInterfaceName": {},
+            "WhitelistCidr": {}
+          }
+        ],
+        "vpcInterfaces": [
+          {
+            "Name": {},
+            "NetworkInterfaceType": {},
+            "RoleArn": {},
+            "SecurityGroupIds": {},
+            "SubnetId": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/flows",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/flows",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows"
+    },
+    {
+      "body": {
+        "egressCidrBlocks": [
+          ""
+        ],
+        "name": "",
+        "networks": [
+          {
+            "CidrBlock": {},
+            "Name": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/gateways",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/gateways"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/gateways",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/gateways"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/bridges/{bridgeArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/bridges/{bridgeArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}"
+    },
+    {
+      "body": {
+        "egressGatewayBridge": {
+          "MaxBitrate": {}
+        },
+        "ingressGatewayBridge": {
+          "MaxBitrate": {},
+          "MaxOutputs": {}
+        },
+        "sourceFailoverConfig": {
+          "FailoverMode": {},
+          "RecoveryWindow": {},
+          "SourcePriority": {
+            "PrimarySource": {}
+          },
+          "State": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/bridges/{bridgeArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/flows/{flowArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/flows/{flowArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}"
+    },
+    {
+      "body": {
+        "maintenance": {
+          "MaintenanceDay": {},
+          "MaintenanceScheduledDate": {},
+          "MaintenanceStartHour": {}
+        },
+        "sourceFailoverConfig": {
+          "FailoverMode": {},
+          "RecoveryWindow": {},
+          "SourcePriority": {
+            "PrimarySource": {}
+          },
+          "State": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/flows/{flowArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/gateways/{gatewayArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/gateways/{{GATEWAY_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/gateways/{gatewayArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/gateways/{{GATEWAY_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/gateway-instances/{gatewayInstanceArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/gateway-instances/{{GATEWAY_INSTANCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/gateway-instances/{gatewayInstanceArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/gateway-instances/{{GATEWAY_INSTANCE_ARN}}"
+    },
+    {
+      "body": {
+        "bridgePlacement": "AVAILABLE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/gateway-instances/{gatewayInstanceArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/gateway-instances/{{GATEWAY_INSTANCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/offerings/{offeringArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/offerings/{{OFFERING_ARN}}"
+    },
+    {
+      "body": {
+        "reservationName": "",
+        "start": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/offerings/{offeringArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/offerings/{{OFFERING_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/reservations/{reservationArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/reservations/{{RESERVATION_ARN}}"
+    },
+    {
+      "body": {
+        "entitlements": [
+          {
+            "DataTransferSubscriberFeePercent": {},
+            "Description": {},
+            "Encryption": {
+              "Algorithm": {},
+              "ConstantInitializationVector": {},
+              "DeviceId": {},
+              "KeyType": {},
+              "Region": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SecretArn": {},
+              "Url": {}
+            },
+            "EntitlementStatus": {},
+            "Name": {},
+            "Subscribers": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/flows/{flowArn}/entitlements",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/entitlements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/entitlements",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/entitlements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/gateway-instances",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/gateway-instances"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/offerings",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/offerings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/reservations",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/reservations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/bridges/{bridgeArn}/outputs/{outputName}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}/outputs/{{OUTPUT_NAME}}"
+    },
+    {
+      "body": {
+        "networkOutput": {
+          "IpAddress": {},
+          "NetworkName": {},
+          "Port": {},
+          "Protocol": {},
+          "Ttl": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/bridges/{bridgeArn}/outputs/{outputName}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}/outputs/{{OUTPUT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/bridges/{bridgeArn}/sources/{sourceName}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}/sources/{{SOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "flowSource": {
+          "FlowArn": {},
+          "FlowVpcInterfaceAttachment": {
+            "VpcInterfaceName": {}
+          }
+        },
+        "networkSource": {
+          "MulticastIp": {},
+          "NetworkName": {},
+          "Port": {},
+          "Protocol": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/bridges/{bridgeArn}/sources/{sourceName}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}/sources/{{SOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/flows/{flowArn}/mediaStreams/{mediaStreamName}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/mediaStreams/{{MEDIA_STREAM_NAME}}"
+    },
+    {
+      "body": {
+        "attributes": {
+          "Fmtp": {
+            "ChannelOrder": {},
+            "Colorimetry": {},
+            "ExactFramerate": {},
+            "Par": {},
+            "Range": {},
+            "ScanMode": {},
+            "Tcs": {}
+          },
+          "Lang": {}
+        },
+        "clockRate": 0,
+        "description": "",
+        "mediaStreamType": "video",
+        "videoFormat": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/flows/{flowArn}/mediaStreams/{mediaStreamName}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/mediaStreams/{{MEDIA_STREAM_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/flows/{flowArn}/outputs/{outputArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/outputs/{{OUTPUT_ARN}}"
+    },
+    {
+      "body": {
+        "cidrAllowList": [
+          ""
+        ],
+        "description": "",
+        "destination": "",
+        "encryption": {
+          "Algorithm": {},
+          "ConstantInitializationVector": {},
+          "DeviceId": {},
+          "KeyType": {},
+          "Region": {},
+          "ResourceId": {},
+          "RoleArn": {},
+          "SecretArn": {},
+          "Url": {}
+        },
+        "maxLatency": 0,
+        "mediaStreamOutputConfigurations": [
+          {
+            "DestinationConfigurations": {},
+            "EncodingName": {},
+            "EncodingParameters": {
+              "CompressionFactor": {},
+              "EncoderProfile": {}
+            },
+            "MediaStreamName": {}
+          }
+        ],
+        "minLatency": 0,
+        "port": 0,
+        "protocol": "zixi-push",
+        "remoteId": "",
+        "senderControlPort": 0,
+        "senderIpAddress": "",
+        "smoothingLatency": 0,
+        "streamId": "",
+        "vpcInterfaceAttachment": {
+          "VpcInterfaceName": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/flows/{flowArn}/outputs/{outputArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/outputs/{{OUTPUT_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/flows/{flowArn}/source/{sourceArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/source/{{SOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "decryption": {
+          "Algorithm": {},
+          "ConstantInitializationVector": {},
+          "DeviceId": {},
+          "KeyType": {},
+          "Region": {},
+          "ResourceId": {},
+          "RoleArn": {},
+          "SecretArn": {},
+          "Url": {}
+        },
+        "description": "",
+        "entitlementArn": "",
+        "gatewayBridgeSource": {
+          "BridgeArn": {},
+          "VpcInterfaceAttachment": {
+            "VpcInterfaceName": {}
+          }
+        },
+        "ingestPort": 0,
+        "maxBitrate": 0,
+        "maxLatency": 0,
+        "maxSyncBuffer": 0,
+        "mediaStreamSourceConfigurations": [
+          {
+            "EncodingName": {},
+            "InputConfigurations": {},
+            "MediaStreamName": {}
+          }
+        ],
+        "minLatency": 0,
+        "protocol": "zixi-push",
+        "senderControlPort": 0,
+        "senderIpAddress": "",
+        "sourceListenerAddress": "",
+        "sourceListenerPort": 0,
+        "streamId": "",
+        "vpcInterfaceName": "",
+        "whitelistCidr": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/flows/{flowArn}/source/{sourceArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/source/{{SOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/flows/{flowArn}/vpcInterfaces/{vpcInterfaceName}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/vpcInterfaces/{{VPC_INTERFACE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/flows/{flowArn}/entitlements/{entitlementArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/entitlements/{{ENTITLEMENT_ARN}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "encryption": {
+          "Algorithm": {},
+          "ConstantInitializationVector": {},
+          "DeviceId": {},
+          "KeyType": {},
+          "Region": {},
+          "ResourceId": {},
+          "RoleArn": {},
+          "SecretArn": {},
+          "Url": {}
+        },
+        "entitlementStatus": "ENABLED",
+        "subscribers": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/flows/{flowArn}/entitlements/{entitlementArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/{{FLOW_ARN}}/entitlements/{{ENTITLEMENT_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/flows/start/{flowArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/start/{{FLOW_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/flows/stop/{flowArn}",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/flows/stop/{{FLOW_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "desiredState": "ACTIVE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIACONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/bridges/{bridgeArn}/state",
+      "note": "Replace {{AWS_MEDIACONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediaconnect.{{REGION}}.amazonaws.com/v1/bridges/{{BRIDGE_ARN}}/state"
+    }
+  ]
+}

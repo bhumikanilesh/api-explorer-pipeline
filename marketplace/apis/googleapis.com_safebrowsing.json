@@ -1,0 +1,174 @@
+{
+  "id": "googleapis.com_safebrowsing",
+  "info": {
+    "base_url": "https://safebrowsing.googleapis.com/",
+    "description": "Finds the threat entries that match the Safe Browsing lists.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Safe Browsing API",
+    "version": "v4"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v4/encodedFullHashes/{encodedRequest}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://safebrowsing.googleapis.com//v4/encodedFullHashes/{{ENCODED_REQUEST}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v4/encodedUpdates/{encodedRequest}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://safebrowsing.googleapis.com//v4/encodedUpdates/{{ENCODED_REQUEST}}"
+    },
+    {
+      "body": {
+        "apiClient": {
+          "clientId": "",
+          "clientVersion": ""
+        },
+        "client": {
+          "clientId": "",
+          "clientVersion": ""
+        },
+        "clientStates": [
+          ""
+        ],
+        "threatInfo": {
+          "platformTypes": [
+            "PLATFORM_TYPE_UNSPECIFIED"
+          ],
+          "threatEntries": [
+            {
+              "digest": "",
+              "hash": "",
+              "url": ""
+            }
+          ],
+          "threatEntryTypes": [
+            "THREAT_ENTRY_TYPE_UNSPECIFIED"
+          ],
+          "threatTypes": [
+            "THREAT_TYPE_UNSPECIFIED"
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v4/fullHashes:find",
+      "url": "https://safebrowsing.googleapis.com//v4/fullHashes:find"
+    },
+    {
+      "body": {
+        "clientInfo": {
+          "clientId": "",
+          "clientVersion": ""
+        },
+        "entry": {
+          "digest": "",
+          "hash": "",
+          "url": ""
+        },
+        "platformType": "PLATFORM_TYPE_UNSPECIFIED",
+        "resources": [
+          {
+            "referrer": "",
+            "remoteIp": "",
+            "type": "THREAT_SOURCE_TYPE_UNSPECIFIED",
+            "url": ""
+          }
+        ],
+        "threatType": "THREAT_TYPE_UNSPECIFIED",
+        "userInfo": {
+          "regionCode": "",
+          "userId": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v4/threatHits",
+      "url": "https://safebrowsing.googleapis.com//v4/threatHits"
+    },
+    {
+      "body": {
+        "client": {
+          "clientId": "",
+          "clientVersion": ""
+        },
+        "listUpdateRequests": [
+          {
+            "constraints": {
+              "deviceLocation": "",
+              "language": "",
+              "maxDatabaseEntries": 0,
+              "maxUpdateEntries": 0,
+              "region": "",
+              "supportedCompressions": [
+                "COMPRESSION_TYPE_UNSPECIFIED"
+              ]
+            },
+            "platformType": "PLATFORM_TYPE_UNSPECIFIED",
+            "state": "",
+            "threatEntryType": "THREAT_ENTRY_TYPE_UNSPECIFIED",
+            "threatType": "THREAT_TYPE_UNSPECIFIED"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v4/threatListUpdates:fetch",
+      "url": "https://safebrowsing.googleapis.com//v4/threatListUpdates:fetch"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v4/threatLists",
+      "url": "https://safebrowsing.googleapis.com//v4/threatLists"
+    },
+    {
+      "body": {
+        "client": {
+          "clientId": "",
+          "clientVersion": ""
+        },
+        "threatInfo": {
+          "platformTypes": [
+            "PLATFORM_TYPE_UNSPECIFIED"
+          ],
+          "threatEntries": [
+            {
+              "digest": "",
+              "hash": "",
+              "url": ""
+            }
+          ],
+          "threatEntryTypes": [
+            "THREAT_ENTRY_TYPE_UNSPECIFIED"
+          ],
+          "threatTypes": [
+            "THREAT_TYPE_UNSPECIFIED"
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v4/threatMatches:find",
+      "url": "https://safebrowsing.googleapis.com//v4/threatMatches:find"
+    }
+  ]
+}

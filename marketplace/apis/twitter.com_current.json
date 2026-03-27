@@ -1,0 +1,604 @@
+{
+  "id": "twitter.com_current",
+  "info": {
+    "base_url": "https://api.twitter.com",
+    "description": "This endpoint returns information about the requesting User.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Twitter API v2",
+    "version": "2.61"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Compliance Jobs",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/compliance/jobs"
+    },
+    {
+      "body": {
+        "name": "my-job",
+        "resumable": false,
+        "type": "tweets"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create compliance job",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/compliance/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Compliance Job",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/compliance/jobs/{{ID}}"
+    },
+    {
+      "body": {
+        "conversation_type": "Group",
+        "message": {
+          "attachments": [
+            {
+              "media_id": {}
+            }
+          ],
+          "text": ""
+        },
+        "participant_ids": [
+          "2244994945"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new DM Conversation",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/dm_conversations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get DM Events for a DM Conversation",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/dm_conversations/with/{{PARTICIPANT_ID}}/dm_events"
+    },
+    {
+      "body": {
+        "attachments": [
+          {
+            "media_id": "1146654567674912769"
+          }
+        ],
+        "text": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send a new message to a user",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/dm_conversations/with/{{PARTICIPANT_ID}}/messages"
+    },
+    {
+      "body": {
+        "attachments": [
+          {
+            "media_id": "1146654567674912769"
+          }
+        ],
+        "text": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send a new message to a DM Conversation",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/dm_conversations/{{DM_CONVERSATION_ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get DM Events for a DM Conversation",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/dm_conversations/{{ID}}/dm_events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get recent DM Events",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/dm_events"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "private": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create List",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/lists"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete List",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/lists/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List lookup by List ID.",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/lists/{{ID}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "private": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update List.",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/lists/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns User objects that follow a List by the provided List ID",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/lists/{{ID}}/followers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns User objects that are members of a List by the provided List ID.",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/lists/{{ID}}/members"
+    },
+    {
+      "body": {
+        "user_id": "2244994945"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a List member",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/lists/{{ID}}/members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a List member",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/lists/{{ID}}/members/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Tweets timeline by List ID.",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/lists/{{ID}}/tweets"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns the OpenAPI Specification document.",
+      "url": "https://api.twitter.com/2/openapi.json"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Space lookup up Space IDs",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/spaces"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Space lookup by their creators",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/spaces/by/creator_ids"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Search for Spaces",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/spaces/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Space lookup by Space ID",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/spaces/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the list of Users who purchased a ticket to the given space",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/spaces/{{ID}}/buyers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Tweets from a Space.",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/spaces/{{ID}}/tweets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Tweet lookup by Tweet IDs",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets"
+    },
+    {
+      "body": {
+        "card_uri": "",
+        "direct_message_deep_link": "",
+        "for_super_followers_only": false,
+        "geo": {
+          "place_id": ""
+        },
+        "media": {
+          "media_ids": [
+            "1146654567674912769"
+          ],
+          "tagged_user_ids": [
+            "2244994945"
+          ]
+        },
+        "nullcast": false,
+        "poll": {
+          "duration_minutes": 0,
+          "options": [
+            ""
+          ],
+          "reply_settings": "following"
+        },
+        "quote_tweet_id": "1346889436626259968",
+        "reply": {
+          "exclude_reply_user_ids": [
+            "2244994945"
+          ],
+          "in_reply_to_tweet_id": "1346889436626259968"
+        },
+        "reply_settings": "following",
+        "text": "Learn how to use the user Tweet timeline and user mention timeline endpoints in the Twitter API v2 to explore Tweet\\u2026 https:\\/\\/t.co\\/56a0vZUx7i"
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creation of a Tweet",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Tweets Compliance stream",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/compliance/stream"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Full archive search counts",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/counts/all"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Recent search counts",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/counts/recent"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Firehose stream",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/firehose/stream"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Tweets Label stream",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/label/stream"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Sample stream",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/sample/stream"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Sample 10% stream",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/sample10/stream"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Full-archive search",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/search/all"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Recent search",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/search/recent"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Filtered stream",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/search/stream"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Rules lookup",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/search/stream/rules"
+    },
+    {
+      "body": {
+        "add": [
+          {
+            "tag": "Non-retweeted coffee Tweets",
+            "value": "coffee -is:retweet"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add/Delete rules",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/tweets/search/stream/rules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Tweet delete by Tweet ID",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/tweets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Tweet lookup by Tweet ID",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/tweets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns User objects that have liked the provided Tweet ID",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/tweets/{{ID}}/liking_users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Tweets that quote a Tweet.",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/tweets/{{ID}}/quote_tweets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns User objects that have retweeted the provided Tweet ID",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/tweets/{{ID}}/retweeted_by"
+    },
+    {
+      "body": {
+        "hidden": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Hide replies",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/tweets/{{TWEET_ID}}/hidden"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "User lookup by IDs",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "User lookup by usernames",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/users/by"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "User lookup by username",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twitter.com/2/users/by/username/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Users Compliance stream",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/users/compliance/stream"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TWITTER_API_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "User lookup me",
+      "note": "Replace {{TWITTER_API_V2_API_KEY}} with your API key",
+      "url": "https://api.twitter.com/2/users/me"
+    }
+  ]
+}

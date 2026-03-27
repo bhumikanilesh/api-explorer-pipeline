@@ -1,0 +1,424 @@
+{
+  "id": "amazonaws.com_elasticfilesystem",
+  "info": {
+    "base_url": "http://elasticfilesystem.{region}.amazonaws.com",
+    "description": "Removes tags from an EFS resource. You can remove tags from EFS file systems and access points using this API operation. This operation requires permissions for the elasticfilesystem:UntagResource...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Amazon Elastic File System",
+    "version": "2015-02-01"
+  },
+  "requests": [
+    {
+      "body": {
+        "ClientToken": "",
+        "FileSystemId": "",
+        "PosixUser": {
+          "Gid": {},
+          "SecondaryGids": {},
+          "Uid": {}
+        },
+        "RootDirectory": {
+          "CreationInfo": {
+            "OwnerGid": {},
+            "OwnerUid": {},
+            "Permissions": {}
+          },
+          "Path": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2015-02-01/access-points",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/access-points"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/access-points",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/access-points"
+    },
+    {
+      "body": {
+        "AvailabilityZoneName": "",
+        "Backup": false,
+        "CreationToken": "",
+        "Encrypted": false,
+        "KmsKeyId": "",
+        "PerformanceMode": "generalPurpose",
+        "ProvisionedThroughputInMibps": 0.0,
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "ThroughputMode": "bursting"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2015-02-01/file-systems",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/file-systems",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems"
+    },
+    {
+      "body": {
+        "FileSystemId": "",
+        "IpAddress": "",
+        "SecurityGroups": [
+          ""
+        ],
+        "SubnetId": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2015-02-01/mount-targets",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/mount-targets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/mount-targets",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/mount-targets"
+    },
+    {
+      "body": {
+        "Destinations": [
+          {
+            "AvailabilityZoneName": {},
+            "KmsKeyId": {},
+            "Region": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2015-02-01/file-systems/{SourceFileSystemId}/replication-configuration",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{SOURCE_FILE_SYSTEM_ID}}/replication-configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2015-02-01/file-systems/{SourceFileSystemId}/replication-configuration",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{SOURCE_FILE_SYSTEM_ID}}/replication-configuration"
+    },
+    {
+      "body": {
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2015-02-01/create-tags/{FileSystemId}",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/create-tags/{{FILE_SYSTEM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2015-02-01/access-points/{AccessPointId}",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/access-points/{{ACCESS_POINT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2015-02-01/file-systems/{FileSystemId}",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}"
+    },
+    {
+      "body": {
+        "ProvisionedThroughputInMibps": 0.0,
+        "ThroughputMode": "bursting"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /2015-02-01/file-systems/{FileSystemId}",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2015-02-01/file-systems/{FileSystemId}/policy",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}/policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/file-systems/{FileSystemId}/policy",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}/policy"
+    },
+    {
+      "body": {
+        "BypassPolicyLockoutSafetyCheck": false,
+        "Policy": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /2015-02-01/file-systems/{FileSystemId}/policy",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}/policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2015-02-01/mount-targets/{MountTargetId}",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/mount-targets/{{MOUNT_TARGET_ID}}"
+    },
+    {
+      "body": {
+        "TagKeys": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2015-02-01/delete-tags/{FileSystemId}",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/delete-tags/{{FILE_SYSTEM_ID}}"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/account-preferences",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/account-preferences"
+    },
+    {
+      "body": {
+        "ResourceIdType": "LONG_ID"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /2015-02-01/account-preferences",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/account-preferences"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/file-systems/{FileSystemId}/backup-policy",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}/backup-policy"
+    },
+    {
+      "body": {
+        "BackupPolicy": {
+          "Status": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /2015-02-01/file-systems/{FileSystemId}/backup-policy",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}/backup-policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/file-systems/{FileSystemId}/lifecycle-configuration",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}/lifecycle-configuration"
+    },
+    {
+      "body": {
+        "LifecyclePolicies": [
+          {
+            "TransitionToIA": {},
+            "TransitionToPrimaryStorageClass": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /2015-02-01/file-systems/{FileSystemId}/lifecycle-configuration",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/{{FILE_SYSTEM_ID}}/lifecycle-configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/mount-targets/{MountTargetId}/security-groups",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/mount-targets/{{MOUNT_TARGET_ID}}/security-groups"
+    },
+    {
+      "body": {
+        "SecurityGroups": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /2015-02-01/mount-targets/{MountTargetId}/security-groups",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/mount-targets/{{MOUNT_TARGET_ID}}/security-groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/file-systems/replication-configurations",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/file-systems/replication-configurations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/tags/{FileSystemId}/",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/tags/{{FILE_SYSTEM_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /2015-02-01/resource-tags/{ResourceId}",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/resource-tags/{{RESOURCE_ID}}"
+    },
+    {
+      "body": {
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /2015-02-01/resource-tags/{ResourceId}",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/resource-tags/{{RESOURCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /2015-02-01/resource-tags/{ResourceId}#tagKeys",
+      "note": "Replace {{AMAZON_ELASTIC_FILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://elasticfilesystem.{{REGION}}.amazonaws.com/2015-02-01/resource-tags/{{RESOURCE_ID}}#tagKeys"
+    }
+  ]
+}

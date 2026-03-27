@@ -1,0 +1,342 @@
+{
+  "id": "azure.com_timeseriesinsights",
+  "info": {
+    "base_url": "https://azure.local",
+    "description": "Executes a batch get, create, update, delete operation on multiple time series types.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "TimeSeriesInsightsClient",
+    "version": "2018-11-01-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /availability",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/availability"
+    },
+    {
+      "body": {
+        "searchSpan": {
+          "from": "",
+          "to": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /eventSchema",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/eventSchema"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /timeseries/hierarchies",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/hierarchies"
+    },
+    {
+      "body": {
+        "delete": {
+          "hierarchyIds": [
+            ""
+          ],
+          "names": [
+            ""
+          ]
+        },
+        "get": {
+          "hierarchyIds": [
+            ""
+          ],
+          "names": [
+            ""
+          ]
+        },
+        "put": [
+          {
+            "id": "",
+            "name": "",
+            "source": {
+              "instanceFieldNames": [
+                ""
+              ]
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /timeseries/hierarchies/$batch",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/hierarchies/$batch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /timeseries/instances",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/instances"
+    },
+    {
+      "body": {
+        "delete": {
+          "names": [
+            ""
+          ],
+          "timeSeriesIds": [
+            [
+              {}
+            ]
+          ]
+        },
+        "get": {
+          "names": [
+            ""
+          ],
+          "timeSeriesIds": [
+            [
+              {}
+            ]
+          ]
+        },
+        "put": [
+          {
+            "description": "",
+            "hierarchyIds": [
+              ""
+            ],
+            "instanceFields": {},
+            "name": "",
+            "timeSeriesId": [
+              {}
+            ],
+            "typeId": ""
+          }
+        ],
+        "update": [
+          {
+            "description": "",
+            "hierarchyIds": [
+              ""
+            ],
+            "instanceFields": {},
+            "name": "",
+            "timeSeriesId": [
+              {}
+            ],
+            "typeId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /timeseries/instances/$batch",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/instances/$batch"
+    },
+    {
+      "body": {
+        "hierarchies": {
+          "expand": {
+            "kind": "UntilChildren"
+          },
+          "pageSize": 0,
+          "sort": {
+            "by": "CumulativeInstanceCount"
+          }
+        },
+        "instances": {
+          "highlights": false,
+          "pageSize": 0,
+          "recursive": false,
+          "sort": {
+            "by": "Rank"
+          }
+        },
+        "path": [
+          ""
+        ],
+        "searchString": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /timeseries/instances/search",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/instances/search"
+    },
+    {
+      "body": {
+        "searchString": "",
+        "take": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /timeseries/instances/suggest",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/instances/suggest"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /timeseries/modelSettings",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/modelSettings"
+    },
+    {
+      "body": {
+        "defaultTypeId": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /timeseries/modelSettings",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/modelSettings"
+    },
+    {
+      "body": {
+        "aggregateSeries": {
+          "filter": {
+            "tsx": ""
+          },
+          "inlineVariables": {},
+          "interval": "",
+          "projectedVariables": [
+            ""
+          ],
+          "searchSpan": {
+            "from": "",
+            "to": ""
+          },
+          "timeSeriesId": [
+            {}
+          ]
+        },
+        "getEvents": {
+          "filter": {
+            "tsx": ""
+          },
+          "projectedProperties": [
+            {
+              "name": "",
+              "type": "Bool"
+            }
+          ],
+          "searchSpan": {
+            "from": "",
+            "to": ""
+          },
+          "take": 0,
+          "timeSeriesId": [
+            {}
+          ]
+        },
+        "getSeries": {
+          "filter": {
+            "tsx": ""
+          },
+          "inlineVariables": {},
+          "projectedVariables": [
+            ""
+          ],
+          "searchSpan": {
+            "from": "",
+            "to": ""
+          },
+          "take": 0,
+          "timeSeriesId": [
+            {}
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /timeseries/query",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/query"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /timeseries/types",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/types"
+    },
+    {
+      "body": {
+        "delete": {
+          "names": [
+            ""
+          ],
+          "typeIds": [
+            ""
+          ]
+        },
+        "get": {
+          "names": [
+            ""
+          ],
+          "typeIds": [
+            ""
+          ]
+        },
+        "put": [
+          {
+            "description": "",
+            "id": "",
+            "name": "",
+            "variables": {}
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{TIMESERIESINSIGHTSCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /timeseries/types/$batch",
+      "note": "Replace {{TIMESERIESINSIGHTSCLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/types/$batch"
+    }
+  ]
+}

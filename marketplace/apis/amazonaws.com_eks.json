@@ -1,0 +1,574 @@
+{
+  "id": "amazonaws.com_eks",
+  "info": {
+    "base_url": "http://eks.{region}.amazonaws.com",
+    "description": "Updates the Kubernetes version or AMI version of an Amazon EKS managed node group. You can update a node group using a launch template only if the node group was originally deployed with a launch...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation"
+    ],
+    "title": "Amazon Elastic Kubernetes Service",
+    "version": "2017-11-01"
+  },
+  "requests": [
+    {
+      "body": {
+        "clientRequestToken": "",
+        "encryptionConfig": [
+          {
+            "provider": {
+              "keyArn": {}
+            },
+            "resources": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/encryption-config/associate",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/encryption-config/associate"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "oidc": {
+          "clientId": {},
+          "groupsClaim": {},
+          "groupsPrefix": {},
+          "identityProviderConfigName": {},
+          "issuerUrl": {},
+          "requiredClaims": {},
+          "usernameClaim": {},
+          "usernamePrefix": {}
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/identity-provider-configs/associate",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/identity-provider-configs/associate"
+    },
+    {
+      "body": {
+        "addonName": "",
+        "addonVersion": "",
+        "clientRequestToken": "",
+        "configurationValues": "",
+        "resolveConflicts": "OVERWRITE",
+        "serviceAccountRoleArn": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/addons",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/addons"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/addons",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/addons"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "encryptionConfig": [
+          {
+            "provider": {
+              "keyArn": {}
+            },
+            "resources": {}
+          }
+        ],
+        "kubernetesNetworkConfig": {
+          "ipFamily": {},
+          "serviceIpv4Cidr": {}
+        },
+        "logging": {
+          "clusterLogging": {}
+        },
+        "name": "",
+        "outpostConfig": {
+          "controlPlaneInstanceType": {},
+          "controlPlanePlacement": {
+            "groupName": {}
+          },
+          "outpostArns": {}
+        },
+        "resourcesVpcConfig": {
+          "endpointPrivateAccess": {},
+          "endpointPublicAccess": {},
+          "publicAccessCidrs": {},
+          "securityGroupIds": {},
+          "subnetIds": {}
+        },
+        "roleArn": "",
+        "tags": {},
+        "version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "fargateProfileName": "",
+        "podExecutionRoleArn": "",
+        "selectors": [
+          {
+            "labels": {},
+            "namespace": {}
+          }
+        ],
+        "subnets": [
+          ""
+        ],
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/fargate-profiles",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/fargate-profiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/fargate-profiles",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/fargate-profiles"
+    },
+    {
+      "body": {
+        "amiType": "AL2_x86_64",
+        "capacityType": "ON_DEMAND",
+        "clientRequestToken": "",
+        "diskSize": 0,
+        "instanceTypes": [
+          ""
+        ],
+        "labels": {},
+        "launchTemplate": {
+          "id": {},
+          "name": {},
+          "version": {}
+        },
+        "nodeRole": "",
+        "nodegroupName": "",
+        "releaseVersion": "",
+        "remoteAccess": {
+          "ec2SshKey": {},
+          "sourceSecurityGroups": {}
+        },
+        "scalingConfig": {
+          "desiredSize": {},
+          "maxSize": {},
+          "minSize": {}
+        },
+        "subnets": [
+          ""
+        ],
+        "tags": {},
+        "taints": [
+          {
+            "effect": {},
+            "key": {},
+            "value": {}
+          }
+        ],
+        "updateConfig": {
+          "maxUnavailable": {},
+          "maxUnavailablePercentage": {}
+        },
+        "version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/node-groups",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/node-groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/node-groups",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/node-groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /clusters/{name}/addons/{addonName}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/addons/{{ADDON_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/addons/{addonName}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/addons/{{ADDON_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /clusters/{name}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /clusters/{name}/fargate-profiles/{fargateProfileName}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/fargate-profiles/{{FARGATE_PROFILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/fargate-profiles/{fargateProfileName}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/fargate-profiles/{{FARGATE_PROFILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /clusters/{name}/node-groups/{nodegroupName}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/node-groups/{{NODEGROUP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/node-groups/{nodegroupName}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/node-groups/{{NODEGROUP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /cluster-registrations/{name}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/cluster-registrations/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /addons/configuration-schemas#addonName&addonVersion",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/addons/configuration-schemas#addonName&addonVersion"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /addons/supported-versions",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/addons/supported-versions"
+    },
+    {
+      "body": {
+        "identityProviderConfig": {
+          "name": {},
+          "type": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/identity-provider-configs/describe",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/identity-provider-configs/describe"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/updates/{updateId}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/updates/{{UPDATE_ID}}"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "identityProviderConfig": {
+          "name": {},
+          "type": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/identity-provider-configs/disassociate",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/identity-provider-configs/disassociate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/identity-provider-configs",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/identity-provider-configs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /clusters/{name}/updates",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/updates"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/updates",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/updates"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "connectorConfig": {
+          "provider": {},
+          "roleArn": {}
+        },
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /cluster-registrations",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/cluster-registrations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "addonVersion": "",
+        "clientRequestToken": "",
+        "configurationValues": "",
+        "resolveConflicts": "OVERWRITE",
+        "serviceAccountRoleArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/addons/{addonName}/update",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/addons/{{ADDON_NAME}}/update"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "logging": {
+          "clusterLogging": {}
+        },
+        "resourcesVpcConfig": {
+          "endpointPrivateAccess": {},
+          "endpointPublicAccess": {},
+          "publicAccessCidrs": {},
+          "securityGroupIds": {},
+          "subnetIds": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/update-config",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/update-config"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "labels": {
+          "addOrUpdateLabels": {},
+          "removeLabels": {}
+        },
+        "scalingConfig": {
+          "desiredSize": {},
+          "maxSize": {},
+          "minSize": {}
+        },
+        "taints": {
+          "addOrUpdateTaints": {},
+          "removeTaints": {}
+        },
+        "updateConfig": {
+          "maxUnavailable": {},
+          "maxUnavailablePercentage": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/node-groups/{nodegroupName}/update-config",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/node-groups/{{NODEGROUP_NAME}}/update-config"
+    },
+    {
+      "body": {
+        "clientRequestToken": "",
+        "force": false,
+        "launchTemplate": {
+          "id": {},
+          "name": {},
+          "version": {}
+        },
+        "releaseVersion": "",
+        "version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_KUBERNETES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /clusters/{name}/node-groups/{nodegroupName}/update-version",
+      "note": "Replace {{AMAZON_ELASTIC_KUBERNETES_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://eks.{{REGION}}.amazonaws.com/clusters/{{NAME}}/node-groups/{{NODEGROUP_NAME}}/update-version"
+    }
+  ]
+}

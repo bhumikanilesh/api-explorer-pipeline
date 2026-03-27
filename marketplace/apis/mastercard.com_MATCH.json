@@ -1,0 +1,226 @@
+{
+  "id": "mastercard.com_MATCH",
+  "info": {
+    "base_url": "https://api.mastercard.com",
+    "description": "Returns information about Merchants, URLs and up to five principal owners, that have been terminated by an acquiring bank from a previous inquiry. The Inquiry History Results resource displays the...",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "MATCH API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "AddMerchantRequest": {
+          "AcquirerId": 1996,
+          "Merchant": {
+            "Address": {
+              "City": "DALLAS",
+              "Country": "USA",
+              "CountrySubdivision": "IL",
+              "Line1": "42 ELM AVENUE",
+              "Line2": "SUITE 201",
+              "PostalCode": "66579",
+              "Province": ""
+            },
+            "AltPhoneNumber": "6367558968",
+            "CATFlag": "Y",
+            "Comments": "Added for reasons of fraud",
+            "CountrySubdivisionTaxId": "*****",
+            "DateClosed": "10/12/2014",
+            "DateOpened": "12/31/2013",
+            "DoingBusinessAsName": "BAIT R US",
+            "MerchantCategory": "0742",
+            "MerchantId": "@random-string[14]@",
+            "Name": "THE BAIT SHOP",
+            "NationalTaxId": "*****",
+            "PhoneNumber": "6367558963",
+            "Principal": {
+              "Address": {
+                "City": "DALLAS",
+                "Country": "USA",
+                "CountrySubdivision": "IL",
+                "Line1": "42 ELM AVENUE",
+                "Line2": "SUITE 201",
+                "PostalCode": "66579",
+                "Province": ""
+              },
+              "AltPhoneNumber": "3165557625",
+              "DriversLicense": {
+                "Country": "USA",
+                "CountrySubdivision": "IL",
+                "Number": "M15698025"
+              },
+              "FirstName": "DAVID",
+              "LastName": "SMITH",
+              "MiddleInitial": "P",
+              "NationalId": "541022104",
+              "PhoneNumber": "3165557625",
+              "SearchCriteria": {
+                "Country": [
+                  {}
+                ],
+                "MinPossibleMatchCount": "3",
+                "Region": [
+                  {}
+                ],
+                "SearchAll": "N"
+              }
+            },
+            "ReasonCode": "13",
+            "ServiceProvDBA": "XYZ FINANCIAL SERVICE",
+            "ServiceProvLegal": "XYZ FINANCIAL SERVICE INCORPORATED",
+            "Url": [
+              "www.testmerchant.com "
+            ]
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Used by Acquirers to add a terminated a merchant in the MATCH system. Merchant information, and up to five principal owners per merchant, can be provided by an acquiring bank as part of the listing.",
+      "url": "https://api.mastercard.com/fraud/merchant/v3/add-merchant"
+    },
+    {
+      "body": {
+        "ContactRequest": {
+          "AcquirerId": "12086"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Returns the contact information for the acquirer id requested. When MATCH returns a possible merchant match, this resource assists users by retrieving the contact information associated with the Acquirer ID/ICA that added the merchant to MATCH.",
+      "url": "https://api.mastercard.com/fraud/merchant/v3/common/contact-details"
+    },
+    {
+      "body": {
+        "RetroInquiryRequest": {
+          "InquiryReferenceNumber": "19962014090300001"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Returns detailed information about Merchants, URLs and up to five principal owners, that have been terminated by an acquiring bank after the inquiry was made.  This MATCH resource assists acquirer's ability to consider the merchants terminated after the inquiry was made. If an initial inquiry does not result in a possible match, it is still possible that the merchant listing could appear sometime in the next 360 days. This may occur when another acquirer enters the merchant into the MATCH database. The system will automatically continue to search the MATCH system for 360 days. To view these notifications, acquirers must use the Retroactive Inquiry Summary service. This resource can be used to obtain detailed information, such as, if a Merchant or individual has been terminated by another acquirer after an inquiry was made, the reason for termination, and the history of fraudulent or risky business practices that led to that termination.",
+      "url": "https://api.mastercard.com/fraud/merchant/v3/retro/retro-inquiry-details"
+    },
+    {
+      "body": {
+        "RetroRequest": {
+          "AcquirerId": "1996"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Returns the summary of Retro matches for the given Acquirer Id. This resource will return the summary of Retroactive Inquiry matches for the given Acquirer ID/ICA. If an initial inquiry does not result in a possible match, it is still possible that the merchant listing could appear sometime in the next 360 days. This may occur when another acquirer enters the merchant into the MATCH database. The system will automatically continue to search the MATCH system for 360 days. To view these notifications, acquirers must use the Retroactive Inquiry service.",
+      "url": "https://api.mastercard.com/fraud/merchant/v3/retro/retro-list"
+    },
+    {
+      "body": {
+        "TerminationInquiryRequest": {
+          "AcquirerId": "1996",
+          "Merchant": {
+            "AddedByAcquirerID": "1234",
+            "AddedOnDate": "10/13/2015",
+            "Address": {
+              "City": "DALLAS",
+              "Country": "USA",
+              "CountrySubdivision": "IL",
+              "Line1": "42 ELM AVENUE",
+              "Line2": "SUITE 201",
+              "PostalCode": "66579",
+              "Province": ""
+            },
+            "AltPhoneNumber": "3165557625",
+            "CountrySubdivisionTaxId": "492321030",
+            "DoingBusinessAsName": "BAIT R US",
+            "Name": "THE BAIT SHOP",
+            "NationalTaxId": "888596927",
+            "PhoneNumber": "3165557625",
+            "Principal": [
+              {
+                "Address": {
+                  "City": {},
+                  "Country": {},
+                  "CountrySubdivision": {},
+                  "Line1": {},
+                  "Line2": {},
+                  "PostalCode": {},
+                  "Province": {}
+                },
+                "AltPhoneNumber": "3165557625",
+                "DriversLicense": {
+                  "Country": {},
+                  "CountrySubdivision": {},
+                  "Number": {}
+                },
+                "FirstName": "DAVID",
+                "LastName": "SMITH",
+                "MiddleInitial": "P",
+                "NationalId": "541022104",
+                "PhoneNumber": "3165557625",
+                "SearchCriteria": {
+                  "Country": {},
+                  "MinPossibleMatchCount": {},
+                  "Region": {},
+                  "SearchAll": {}
+                }
+              }
+            ],
+            "SearchCriteria": {
+              "Country": [
+                "USA"
+              ],
+              "MinPossibleMatchCount": "3",
+              "Region": [
+                "A"
+              ],
+              "SearchAll": "N"
+            },
+            "ServiceProvDBA": "XYZ FINANCIAL SERVICE",
+            "ServiceProvLegal": "XYZ FINANCIAL SERVICE INCORPORATED",
+            "TerminationReasonCode": "13",
+            "Url": "WWW.TESTMERCHANT.COM",
+            "UrlGroup": [
+              {
+                "CloseMatchUrls": [
+                  {}
+                ],
+                "ExactMatchUrls": [
+                  {}
+                ],
+                "NoMatchUrls": {
+                  "Url": {}
+                }
+              }
+            ]
+          },
+          "TransactionReferenceNumber": "12345"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Returns information on merchants that have been terminated and merchants that have inquired upon. Provides the acquiring bank with information, such as, if a Merchant or individual has been terminated by another acquirer already, the reason for termination, the history of fraudulent or risky business practices that led to that termination and the inquiry that was made already on the Merchant or individual by own or another acquiring bank (if opted).",
+      "url": "https://api.mastercard.com/fraud/merchant/v3/termination-inquiry"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns information about Merchants, URLs and up to five principal owners, that have been terminated by an acquiring bank from a previous inquiry. The Inquiry History Results resource displays the inquiry with the option to view either; Possible Merchant Matches or Possible Inquiry Matches.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mastercard.com/fraud/merchant/v3/termination-inquiry/{{I_R_N}}"
+    }
+  ]
+}

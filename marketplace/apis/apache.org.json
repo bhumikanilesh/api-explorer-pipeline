@@ -1,0 +1,636 @@
+{
+  "id": "apache.org",
+  "info": {
+    "base_url": "/api/v1",
+    "description": "Get a list of permissions.\n\n*New in version 2.1.0*",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "image-generation"
+    ],
+    "title": "Airflow API (Stable)",
+    "version": "2.5.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get current configuration",
+      "url": "/api/v1/config"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List connections",
+      "url": "/api/v1/connections"
+    },
+    {
+      "body": {
+        "conn_type": "",
+        "connection_id": "",
+        "description": "",
+        "extra": "",
+        "host": "",
+        "login": "",
+        "password": "",
+        "port": 0,
+        "schema": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a connection",
+      "url": "/api/v1/connections"
+    },
+    {
+      "body": {
+        "conn_type": "",
+        "connection_id": "",
+        "description": "",
+        "extra": "",
+        "host": "",
+        "login": "",
+        "password": "",
+        "port": 0,
+        "schema": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Test a connection",
+      "url": "/api/v1/connections/test"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a connection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a connection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {
+        "conn_type": "",
+        "connection_id": "",
+        "description": "",
+        "extra": "",
+        "host": "",
+        "login": "",
+        "password": "",
+        "port": 0,
+        "schema": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a connection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a source code",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dagSources/{{FILE_TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List dag warnings",
+      "url": "/api/v1/dagWarnings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List DAGs",
+      "url": "/api/v1/dags"
+    },
+    {
+      "body": {
+        "dag_id": "",
+        "default_view": "",
+        "description": "",
+        "file_token": "",
+        "fileloc": "",
+        "has_import_errors": false,
+        "has_task_concurrency_limits": false,
+        "is_active": false,
+        "is_paused": false,
+        "is_subdag": false,
+        "last_expired": "",
+        "last_parsed_time": "",
+        "last_pickled": "",
+        "max_active_runs": 0,
+        "max_active_tasks": 0,
+        "next_dagrun": "",
+        "next_dagrun_create_after": "",
+        "next_dagrun_data_interval_end": "",
+        "next_dagrun_data_interval_start": "",
+        "owners": [
+          ""
+        ],
+        "pickle_id": "",
+        "root_dag_id": "",
+        "schedule_interval": {
+          "__type": "",
+          "days": 0,
+          "microseconds": 0,
+          "seconds": 0
+        },
+        "scheduler_lock": false,
+        "tags": [
+          {
+            "name": ""
+          }
+        ],
+        "timetable_description": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update DAGs",
+      "url": "/api/v1/dags"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a DAG",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get basic information about a DAG",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}"
+    },
+    {
+      "body": {
+        "dag_id": "",
+        "default_view": "",
+        "description": "",
+        "file_token": "",
+        "fileloc": "",
+        "has_import_errors": false,
+        "has_task_concurrency_limits": false,
+        "is_active": false,
+        "is_paused": false,
+        "is_subdag": false,
+        "last_expired": "",
+        "last_parsed_time": "",
+        "last_pickled": "",
+        "max_active_runs": 0,
+        "max_active_tasks": 0,
+        "next_dagrun": "",
+        "next_dagrun_create_after": "",
+        "next_dagrun_data_interval_end": "",
+        "next_dagrun_data_interval_start": "",
+        "owners": [
+          ""
+        ],
+        "pickle_id": "",
+        "root_dag_id": "",
+        "schedule_interval": {
+          "__type": "",
+          "days": 0,
+          "microseconds": 0,
+          "seconds": 0
+        },
+        "scheduler_lock": false,
+        "tags": [
+          {
+            "name": ""
+          }
+        ],
+        "timetable_description": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a DAG",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}"
+    },
+    {
+      "body": {
+        "dag_run_id": "",
+        "dry_run": true,
+        "end_date": "",
+        "include_downstream": false,
+        "include_future": false,
+        "include_parentdag": false,
+        "include_past": false,
+        "include_subdags": false,
+        "include_upstream": false,
+        "only_failed": true,
+        "only_running": false,
+        "reset_dag_runs": false,
+        "start_date": "",
+        "task_ids": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Clear a set of task instances",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/clearTaskInstances"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List DAG runs",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns"
+    },
+    {
+      "body": {
+        "conf": {},
+        "dag_id": "",
+        "dag_run_id": "",
+        "data_interval_end": "",
+        "data_interval_start": "",
+        "end_date": "",
+        "execution_date": "",
+        "external_trigger": true,
+        "last_scheduling_decision": "",
+        "logical_date": "",
+        "note": "",
+        "run_type": "backfill",
+        "start_date": "",
+        "state": "queued"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Trigger a new DAG run",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a DAG run",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a DAG run",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}"
+    },
+    {
+      "body": {
+        "state": "success"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Modify a DAG run",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}"
+    },
+    {
+      "body": {
+        "dry_run": true
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Clear a DAG run",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/clear"
+    },
+    {
+      "body": {
+        "note": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update the DagRun note.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/setNote"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List task instances",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a task instance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}"
+    },
+    {
+      "body": {
+        "dry_run": false,
+        "new_state": "success"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates the state of a task instance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List extra links",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/links"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List mapped task instances",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/listMapped"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get logs",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/logs/{{TASK_TRY_NUMBER}}"
+    },
+    {
+      "body": {
+        "note": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update the TaskInstance note.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/setNote"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List XCom entries",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/xcomEntries"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an XCom entry",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/xcomEntries/{{XCOM_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a mapped task instance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/{{MAP_INDEX}}"
+    },
+    {
+      "body": {
+        "dry_run": false,
+        "new_state": "success"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates the state of a mapped task instance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/{{MAP_INDEX}}"
+    },
+    {
+      "body": {
+        "note": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update the TaskInstance note.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/taskInstances/{{TASK_ID}}/{{MAP_INDEX}}/setNote"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get dataset events for a DAG run",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/dagRuns/{{DAG_RUN_ID}}/upstreamDatasetEvents"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a simplified representation of DAG",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/details"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get tasks for DAG",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/tasks"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get simplified representation of a task",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/tasks/{{TASK_ID}}"
+    },
+    {
+      "body": {
+        "dag_run_id": "",
+        "dry_run": true,
+        "execution_date": "",
+        "include_downstream": false,
+        "include_future": false,
+        "include_past": false,
+        "include_upstream": false,
+        "new_state": "success",
+        "task_id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Set a state of task instances",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/dags/{{DAG_ID}}/updateTaskInstancesState"
+    },
+    {
+      "body": {
+        "dag_ids": [
+          ""
+        ],
+        "end_date_gte": "",
+        "end_date_lte": "",
+        "execution_date_gte": "",
+        "execution_date_lte": "",
+        "order_by": "",
+        "page_limit": 100,
+        "page_offset": 0,
+        "start_date_gte": "",
+        "start_date_lte": "",
+        "states": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List DAG runs (batch)",
+      "url": "/api/v1/dags/~/dagRuns/list"
+    },
+    {
+      "body": {
+        "dag_ids": [
+          ""
+        ],
+        "duration_gte": 0.0,
+        "duration_lte": 0.0,
+        "end_date_gte": "",
+        "end_date_lte": "",
+        "execution_date_gte": "",
+        "execution_date_lte": "",
+        "pool": [
+          ""
+        ],
+        "queue": [
+          ""
+        ],
+        "start_date_gte": "",
+        "start_date_lte": "",
+        "state": [
+          "success"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List task instances (batch)",
+      "url": "/api/v1/dags/~/dagRuns/~/taskInstances/list"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List datasets",
+      "url": "/api/v1/datasets"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get dataset events",
+      "url": "/api/v1/datasets/events"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a dataset",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/datasets/{{URI}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List log entries",
+      "url": "/api/v1/eventLogs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a log entry",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/eventLogs/{{EVENT_LOG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get instance status",
+      "url": "/api/v1/health"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List import errors",
+      "url": "/api/v1/importErrors"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an import error",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/importErrors/{{IMPORT_ERROR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List permissions",
+      "url": "/api/v1/permissions"
+    }
+  ]
+}

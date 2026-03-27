@@ -1,0 +1,601 @@
+{
+  "id": "discourse.local",
+  "info": {
+    "base_url": "http://discourse.local",
+    "description": "Discourse API Documentation provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Discourse API Documentation",
+    "version": "latest"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List backups",
+      "url": "http://discourse.local/admin/backups.json"
+    },
+    {
+      "body": {
+        "with_uploads": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create backup",
+      "url": "http://discourse.local/admin/backups.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Download backup",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/backups/{{FILENAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Send download backup email",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/backups/{{FILENAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List badges",
+      "url": "http://discourse.local/admin/badges.json"
+    },
+    {
+      "body": {
+        "badge_type_id": 0,
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create badge",
+      "url": "http://discourse.local/admin/badges.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete badge",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/badges/{{ID}}.json"
+    },
+    {
+      "body": {
+        "badge_type_id": 0,
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update badge",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/badges/{{ID}}.json"
+    },
+    {
+      "body": {
+        "group": {
+          "automatic_membership_email_domains": "",
+          "bio_raw": "",
+          "default_notification_level": 0,
+          "flair_bg_color": "",
+          "flair_icon": "",
+          "flair_upload_id": 0,
+          "full_name": "",
+          "muted_category_ids": [
+            0
+          ],
+          "name": "",
+          "owner_usernames": "",
+          "primary_group": false,
+          "public_admission": false,
+          "public_exit": false,
+          "regular_category_ids": [
+            0
+          ],
+          "tracking_category_ids": [
+            0
+          ],
+          "usernames": "",
+          "visibility_level": 0,
+          "watching_category_ids": [
+            0
+          ],
+          "watching_first_post_category_ids": [
+            0
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a group",
+      "url": "http://discourse.local/admin/groups.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/groups/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of users",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/users/list/{{FLAG}}.json"
+    },
+    {
+      "body": {
+        "block_email": false,
+        "block_ip": false,
+        "block_urls": false,
+        "delete_posts": false
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/users/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a user by id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/users/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Anonymize a user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/users/{{ID}}/anonymize.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Log a user out",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/users/{{ID}}/log_out.json"
+    },
+    {
+      "body": {
+        "message": "",
+        "post_action": "",
+        "reason": "",
+        "silenced_till": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Silence a user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/users/{{ID}}/silence.json"
+    },
+    {
+      "body": {
+        "message": "",
+        "post_action": "",
+        "reason": "",
+        "suspend_until": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Suspend a user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/admin/users/{{ID}}/suspend.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Show category",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/c/{{ID}}/show.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List topics",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/c/{{SLUG}}/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieves a list of categories",
+      "url": "http://discourse.local/categories.json"
+    },
+    {
+      "body": {
+        "allow_badges": false,
+        "color": "",
+        "form_template_ids": [
+          {}
+        ],
+        "name": "",
+        "parent_category_id": 0,
+        "permissions": {
+          "everyone": 0,
+          "staff": 0
+        },
+        "search_priority": 0,
+        "slug": "",
+        "text_color": "",
+        "topic_featured_links_allowed": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a category",
+      "url": "http://discourse.local/categories.json"
+    },
+    {
+      "body": {
+        "allow_badges": false,
+        "color": "",
+        "form_template_ids": [
+          {}
+        ],
+        "name": "",
+        "parent_category_id": 0,
+        "permissions": {
+          "everyone": 0,
+          "staff": 0
+        },
+        "search_priority": 0,
+        "slug": "",
+        "text_color": "",
+        "topic_featured_links_allowed": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates a category",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/categories/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a public list of users",
+      "url": "http://discourse.local/directory_items.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List groups",
+      "url": "http://discourse.local/groups.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/groups/{{ID}}.json"
+    },
+    {
+      "body": {
+        "group": {
+          "automatic_membership_email_domains": "",
+          "bio_raw": "",
+          "default_notification_level": 0,
+          "flair_bg_color": "",
+          "flair_icon": "",
+          "flair_upload_id": 0,
+          "full_name": "",
+          "muted_category_ids": [
+            0
+          ],
+          "name": "",
+          "owner_usernames": "",
+          "primary_group": false,
+          "public_admission": false,
+          "public_exit": false,
+          "regular_category_ids": [
+            0
+          ],
+          "tracking_category_ids": [
+            0
+          ],
+          "usernames": "",
+          "visibility_level": 0,
+          "watching_category_ids": [
+            0
+          ],
+          "watching_first_post_category_ids": [
+            0
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/groups/{{ID}}.json"
+    },
+    {
+      "body": {
+        "usernames": ""
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove group members",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/groups/{{ID}}/members.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List group members",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/groups/{{ID}}/members.json"
+    },
+    {
+      "body": {
+        "usernames": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Add group members",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/groups/{{ID}}/members.json"
+    },
+    {
+      "body": {
+        "custom_message": "",
+        "email": "",
+        "expires_at": "",
+        "group_id": 0,
+        "group_names": "",
+        "max_redemptions_allowed": 1,
+        "skip_email": false,
+        "topic_id": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an invite",
+      "url": "http://discourse.local/invites.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the latest topics",
+      "url": "http://discourse.local/latest.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the notifications that belong to the current user",
+      "url": "http://discourse.local/notifications.json"
+    },
+    {
+      "body": {
+        "id": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Mark notifications as read",
+      "url": "http://discourse.local/notifications/mark-read.json"
+    },
+    {
+      "body": {
+        "flag_topic": false,
+        "id": 0,
+        "post_action_type_id": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Like a post and other actions",
+      "url": "http://discourse.local/post_actions.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List latest posts across topics",
+      "url": "http://discourse.local/posts.json"
+    },
+    {
+      "body": {
+        "archetype": "",
+        "category": 0,
+        "created_at": "",
+        "embed_url": "",
+        "external_id": "",
+        "raw": "",
+        "target_recipients": "",
+        "target_usernames": "",
+        "title": "",
+        "topic_id": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a new topic, a new post, or a private message",
+      "url": "http://discourse.local/posts.json"
+    },
+    {
+      "body": {
+        "force_destroy": false
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "delete a single post",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/posts/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a single post",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/posts/{{ID}}.json"
+    },
+    {
+      "body": {
+        "post": {
+          "edit_reason": "",
+          "raw": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a single post",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/posts/{{ID}}.json"
+    },
+    {
+      "body": {
+        "locked": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Lock a post from being edited",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/posts/{{ID}}/locked.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List replies to a post",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/posts/{{ID}}/replies.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Search for a term",
+      "url": "http://discourse.local/search.json"
+    },
+    {
+      "body": {
+        "login": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send password reset email",
+      "url": "http://discourse.local/session/forgot_password.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get site info",
+      "url": "http://discourse.local/site.json"
+    },
+    {
+      "body": {
+        "topic": {
+          "category_id": 0,
+          "title": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a topic",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/t/-/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get topic by external_id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/t/external_id/{{EXTERNAL_ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove a topic",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/t/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a single topic",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/t/{{ID}}.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Bookmark topic",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/t/{{ID}}/bookmark.json"
+    },
+    {
+      "body": {
+        "timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update topic timestamp",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://discourse.local/t/{{ID}}/change-timestamp.json"
+    }
+  ]
+}

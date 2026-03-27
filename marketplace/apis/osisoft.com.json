@@ -1,0 +1,759 @@
+{
+  "id": "osisoft.com",
+  "info": {
+    "base_url": "https://devdata.osisoft.com/piwebapi",
+    "description": "PI Web API 2018 SP1 Swagger Spec provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "PI Web API 2018 SP1 Swagger Spec",
+    "version": "1.11.1.5383"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get top level links for this PI System Web API instance.",
+      "url": "https://devdata.osisoft.com/piwebapi/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an Analysis by path.",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve analyses based on the specified conditions. By default, returns all analyses.",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an Analysis.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an Analysis.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}"
+    },
+    {
+      "body": {
+        "AnalysisRulePlugInName": "PerformanceEquation",
+        "AutoCreated": false,
+        "CategoryNames": [
+          "MyAnalysisCategory"
+        ],
+        "Description": "",
+        "GroupId": 0,
+        "HasNotification": false,
+        "HasTarget": true,
+        "HasTemplate": false,
+        "Id": "11853358-94bf-11e7-8443-00155d84c200",
+        "IsConfigured": false,
+        "IsTimeRuleDefinedByTemplate": false,
+        "Links": {
+          "AnalysisRule": "",
+          "AnalysisRulePlugIn": "",
+          "Categories": "",
+          "Database": "",
+          "Security": "",
+          "SecurityEntries": "",
+          "Self": "",
+          "Target": "",
+          "Template": "",
+          "TimeRule": "",
+          "TimeRulePlugIn": ""
+        },
+        "MaximumQueueSize": 0,
+        "Name": "MyAnalysis",
+        "OutputTime": "",
+        "Path": "\\\\MyAssetServer\\MyDatabase\\MyElement\\Analyses[MyAnalysis]",
+        "Priority": "High",
+        "PublishResults": false,
+        "Status": "Disabled",
+        "TargetWebId": "I1ETDqD5loBNH0erqeqJodtALAjFPVfUpY-02A8uioGDSgIg",
+        "TemplateName": "",
+        "TimeRulePlugInName": "Periodic",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        },
+        "WebId": "I1XsDqD5loBNH0erqeqJodtALAWDOFEb-U5xGEQwAVXYTCAA"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an Analysis.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an Analysis' categories.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}/categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the security information of the specified security item associated with the Analysis for a specified user.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}/security"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the security entries associated with the analysis based on the specified criteria. By default, all security entries for this analysis are returned.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}/securityentries"
+    },
+    {
+      "body": {
+        "AllowRights": [
+          "Read",
+          "ReadData"
+        ],
+        "DenyRights": [
+          "Write",
+          "Execute",
+          "Admin"
+        ],
+        "Links": {
+          "SecurableObject": "",
+          "SecurityIdentity": "",
+          "Self": ""
+        },
+        "Name": "domain\\user1",
+        "SecurityIdentityName": "domain\\user1",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a security entry owned by the analysis.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}/securityentries"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a security entry owned by the analysis.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the security entry associated with the analysis with the specified name.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {
+        "AllowRights": [
+          "Read",
+          "ReadData"
+        ],
+        "DenyRights": [
+          "Write",
+          "Execute",
+          "Admin"
+        ],
+        "Links": {
+          "SecurableObject": "",
+          "SecurityIdentity": "",
+          "Self": ""
+        },
+        "Name": "domain\\user1",
+        "SecurityIdentityName": "domain\\user1",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a security entry owned by the analysis.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analyses/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an analysis category by path.",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an analysis category.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an analysis category.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}"
+    },
+    {
+      "body": {
+        "Description": "Relative energy use per ton of process feed.",
+        "Id": "f9364aa2-0e4a-4854-9b85-35900a4d4c0f",
+        "Links": {
+          "Database": "",
+          "Security": "",
+          "SecurityEntries": "",
+          "Self": ""
+        },
+        "Name": "CategoryName",
+        "Path": "\\\\MyAssetServer\\Database\\CategoriesAnalysis[CategoryName]",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        },
+        "WebId": "I1XCDqD5loBNH0erqeqJodtALAoko2-UoOVEibhTWQCk1MDw"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an analysis category by replacing items in its definition.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the security information of the specified security item associated with the analysis category for a specified user.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}/security"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the security entries associated with the analysis category based on the specified criteria. By default, all security entries for this analysis category are returned.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}/securityentries"
+    },
+    {
+      "body": {
+        "AllowRights": [
+          "Read",
+          "ReadData"
+        ],
+        "DenyRights": [
+          "Write",
+          "Execute",
+          "Admin"
+        ],
+        "Links": {
+          "SecurableObject": "",
+          "SecurityIdentity": "",
+          "Self": ""
+        },
+        "Name": "domain\\user1",
+        "SecurityIdentityName": "domain\\user1",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a security entry owned by the analysis category.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}/securityentries"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a security entry owned by the analysis category.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the security entry associated with the analysis category with the specified name.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {
+        "AllowRights": [
+          "Read",
+          "ReadData"
+        ],
+        "DenyRights": [
+          "Write",
+          "Execute",
+          "Admin"
+        ],
+        "Links": {
+          "SecurableObject": "",
+          "SecurityIdentity": "",
+          "Self": ""
+        },
+        "Name": "domain\\user1",
+        "SecurityIdentityName": "domain\\user1",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a security entry owned by the analysis category.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysiscategories/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an Analysis Rule Plug-in by path.",
+      "url": "https://devdata.osisoft.com/piwebapi/analysisruleplugins"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an Analysis Rule Plug-in.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysisruleplugins/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an Analysis Rule by path.",
+      "url": "https://devdata.osisoft.com/piwebapi/analysisrules"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an Analysis Rule.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysisrules/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an Analysis Rule.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysisrules/{{WEB_ID}}"
+    },
+    {
+      "body": {
+        "ConfigString": "a := TagVal('sinusoid'); b := Pow(a, 2); c := a + b;",
+        "Description": "Runs a performance equation.",
+        "DisplayString": "a := TagVal('sinusoid'); b := Pow(a, 2); c := a + b;",
+        "EditorType": "OSIsoft.AF.Analysis.AnalysisRule.PEAnalysisRuleEditor",
+        "HasChildren": false,
+        "Id": "ca9d257f-94c2-11e7-8443-00155d84c200",
+        "IsConfigured": false,
+        "IsInitializing": false,
+        "Links": {
+          "Analysis": "",
+          "AnalysisRules": "",
+          "AnalysisTemplate": "",
+          "Parent": "",
+          "PlugIn": "",
+          "Self": ""
+        },
+        "Name": "PerformanceEquation",
+        "Path": "\\\\MyAssetServer\\MyDatabase\\MyElement\\Analyses[MyAnalysis]\\AnalysisRule",
+        "PlugInName": "PerformanceEquation",
+        "SupportedBehaviors": [
+          "SupportsRunningCase",
+          "SupportStatePassing",
+          "OutputCorrectAfterSkipping"
+        ],
+        "VariableMapping": "b||Attribute1;c||Attribute2",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        },
+        "WebId": "I1XRXDqD5loBNH0erqeqJodtALAfyWdysKU5xGEQwAVXYTCAAfyWdysKU5xGEQwAVXYTCAA"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an Analysis Rule by replacing items in its definition.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysisrules/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the child Analysis Rules of the Analysis Rule.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysisrules/{{WEB_ID}}/analysisrules"
+    },
+    {
+      "body": {
+        "ConfigString": "a := TagVal('sinusoid'); b := Pow(a, 2); c := a + b;",
+        "Description": "Runs a performance equation.",
+        "DisplayString": "a := TagVal('sinusoid'); b := Pow(a, 2); c := a + b;",
+        "EditorType": "OSIsoft.AF.Analysis.AnalysisRule.PEAnalysisRuleEditor",
+        "HasChildren": false,
+        "Id": "ca9d257f-94c2-11e7-8443-00155d84c200",
+        "IsConfigured": false,
+        "IsInitializing": false,
+        "Links": {
+          "Analysis": "",
+          "AnalysisRules": "",
+          "AnalysisTemplate": "",
+          "Parent": "",
+          "PlugIn": "",
+          "Self": ""
+        },
+        "Name": "PerformanceEquation",
+        "Path": "\\\\MyAssetServer\\MyDatabase\\MyElement\\Analyses[MyAnalysis]\\AnalysisRule",
+        "PlugInName": "PerformanceEquation",
+        "SupportedBehaviors": [
+          "SupportsRunningCase",
+          "SupportStatePassing",
+          "OutputCorrectAfterSkipping"
+        ],
+        "VariableMapping": "b||Attribute1;c||Attribute2",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        },
+        "WebId": "I1XRXDqD5loBNH0erqeqJodtALAfyWdysKU5xGEQwAVXYTCAAfyWdysKU5xGEQwAVXYTCAA"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new Analysis Rule as a child of an existing Analysis Rule.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysisrules/{{WEB_ID}}/analysisrules"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an analysis template by path.",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Create an Analysis template based upon a specified Analysis.",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve analysis templates based on the specified conditions. By default, returns all analysis templates.",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an analysis template.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an analysis template.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}"
+    },
+    {
+      "body": {
+        "AnalysisRulePlugInName": "PerformanceEquation",
+        "CategoryNames": [
+          "MyAnalysisCategory"
+        ],
+        "CreateEnabled": true,
+        "Description": "",
+        "GroupId": 0,
+        "HasNotificationTemplate": false,
+        "HasTarget": false,
+        "Id": "612d9811-3f06-4e27-989c-42e5e5c00b88",
+        "Links": {
+          "AnalysisRule": "",
+          "AnalysisRulePlugIn": "",
+          "Categories": "",
+          "Database": "",
+          "Security": "",
+          "SecurityEntries": "",
+          "Self": "",
+          "Target": "",
+          "TimeRule": "",
+          "TimeRulePlugIn": ""
+        },
+        "Name": "MyAnalysisTemplate",
+        "OutputTime": "",
+        "Path": "\\\\MyAssetServer\\MyDatabase\\AnalysisTemplates[MyAnalysisTemplate]",
+        "TargetName": "MyElementTemplate",
+        "TimeRulePlugInName": "Periodic",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        },
+        "WebId": "I1XTG_auSSsvuECG8ad_p8b25QEZgtYQY_J06YnELl5cALiA"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an analysis template by replacing items in its definition.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an analysis template's categories.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}/categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the security information of the specified security item associated with the analysis template for a specified user.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}/security"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the security entries associated with the analysis template based on the specified criteria. By default, all security entries for this analysis template are returned.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}/securityentries"
+    },
+    {
+      "body": {
+        "AllowRights": [
+          "Read",
+          "ReadData"
+        ],
+        "DenyRights": [
+          "Write",
+          "Execute",
+          "Admin"
+        ],
+        "Links": {
+          "SecurableObject": "",
+          "SecurityIdentity": "",
+          "Self": ""
+        },
+        "Name": "domain\\user1",
+        "SecurityIdentityName": "domain\\user1",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a security entry owned by the analysis template.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}/securityentries"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a security entry owned by the analysis template.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the security entry associated with the analysis template with the specified name.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {
+        "AllowRights": [
+          "Read",
+          "ReadData"
+        ],
+        "DenyRights": [
+          "Write",
+          "Execute",
+          "Admin"
+        ],
+        "Links": {
+          "SecurableObject": "",
+          "SecurityIdentity": "",
+          "Self": ""
+        },
+        "Name": "domain\\user1",
+        "SecurityIdentityName": "domain\\user1",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a security entry owned by the analysis template.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/analysistemplates/{{WEB_ID}}/securityentries/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an Asset Database by path.",
+      "url": "https://devdata.osisoft.com/piwebapi/assetdatabases"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an asset database.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/assetdatabases/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an Asset Database.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/assetdatabases/{{WEB_ID}}"
+    },
+    {
+      "body": {
+        "Description": "PI BI Project Asset Model",
+        "ExtendedProperties": {},
+        "Id": "a3a5ebaa-37ae-42dc-9d1e-b6bb7ec98bd2",
+        "Links": {
+          "AnalysisCategories": "",
+          "AnalysisTemplates": "",
+          "AssetServer": "",
+          "AttributeCategories": "",
+          "ElementCategories": "",
+          "ElementTemplates": "",
+          "Elements": "",
+          "EnumerationSets": "",
+          "EventFrames": "",
+          "Security": "",
+          "SecurityEntries": "",
+          "Self": "",
+          "TableCategories": "",
+          "Tables": ""
+        },
+        "Name": "MyDatabase",
+        "Path": "\\\\MyAssetServer\\MyDatabase",
+        "WebException": {
+          "Errors": [
+            "An error has occurred."
+          ],
+          "StatusCode": 500
+        },
+        "WebId": "I1RDDqD5loBNH0erqeqJodtALAquulo6433EKdHra7fsmL0g"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an asset database by replacing items in its definition.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/assetdatabases/{{WEB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve analyses based on the specified conditions.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/assetdatabases/{{WEB_ID}}/analyses"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve analysis categories for a given Asset Database.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://devdata.osisoft.com/piwebapi/assetdatabases/{{WEB_ID}}/analysiscategories"
+    }
+  ]
+}

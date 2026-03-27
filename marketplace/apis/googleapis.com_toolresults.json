@@ -1,0 +1,923 @@
+{
+  "id": "googleapis.com_toolresults",
+  "info": {
+    "base_url": "https://toolresults.googleapis.com/",
+    "description": "Lists accessibility clusters for a given Step May return any of the following canonical error codes: - PERMISSION_DENIED - if the user is not authorized to read project - INVALID_ARGUMENT - if the...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation"
+    ],
+    "title": "Cloud Tool Results API",
+    "version": "v1beta3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories"
+    },
+    {
+      "body": {
+        "displayName": "",
+        "historyId": "",
+        "name": "",
+        "testPlatform": "unknownPlatform"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /toolresults/v1beta3/projects/{projectId}/histories",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions"
+    },
+    {
+      "body": {
+        "completionTime": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "creationTime": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "dimensionDefinitions": [
+          {}
+        ],
+        "executionId": "",
+        "outcome": {
+          "failureDetail": {
+            "crashed": false,
+            "deviceOutOfMemory": false,
+            "failedRoboscript": false,
+            "notInstalled": false,
+            "otherNativeCrash": false,
+            "timedOut": false,
+            "unableToCrawl": false
+          },
+          "inconclusiveDetail": {
+            "abortedByUser": false,
+            "hasErrorLogs": false,
+            "infrastructureFailure": false
+          },
+          "skippedDetail": {
+            "incompatibleAppVersion": false,
+            "incompatibleArchitecture": false,
+            "incompatibleDevice": false
+          },
+          "successDetail": {
+            "otherNativeCrash": false
+          },
+          "summary": "unset"
+        },
+        "specification": {
+          "androidTest": {
+            "androidAppInfo": {
+              "name": "",
+              "packageName": "",
+              "versionCode": "",
+              "versionName": ""
+            },
+            "androidInstrumentationTest": {
+              "testPackageId": "",
+              "testRunnerClass": "",
+              "testTargets": [
+                ""
+              ],
+              "useOrchestrator": false
+            },
+            "androidRoboTest": {
+              "appInitialActivity": "",
+              "bootstrapPackageId": "",
+              "bootstrapRunnerClass": "",
+              "maxDepth": 0,
+              "maxSteps": 0
+            },
+            "androidTestLoop": {},
+            "testTimeout": {
+              "nanos": 0,
+              "seconds": ""
+            }
+          },
+          "iosTest": {
+            "iosAppInfo": {
+              "name": ""
+            },
+            "iosRoboTest": {},
+            "iosTestLoop": {
+              "bundleId": ""
+            },
+            "iosXcTest": {
+              "bundleId": "",
+              "xcodeVersion": ""
+            },
+            "testTimeout": {
+              "nanos": 0,
+              "seconds": ""
+            }
+          }
+        },
+        "state": "unknownState",
+        "testExecutionMatrixId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}"
+    },
+    {
+      "body": {
+        "completionTime": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "creationTime": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "dimensionDefinitions": [
+          {}
+        ],
+        "executionId": "",
+        "outcome": {
+          "failureDetail": {
+            "crashed": false,
+            "deviceOutOfMemory": false,
+            "failedRoboscript": false,
+            "notInstalled": false,
+            "otherNativeCrash": false,
+            "timedOut": false,
+            "unableToCrawl": false
+          },
+          "inconclusiveDetail": {
+            "abortedByUser": false,
+            "hasErrorLogs": false,
+            "infrastructureFailure": false
+          },
+          "skippedDetail": {
+            "incompatibleAppVersion": false,
+            "incompatibleArchitecture": false,
+            "incompatibleDevice": false
+          },
+          "successDetail": {
+            "otherNativeCrash": false
+          },
+          "summary": "unset"
+        },
+        "specification": {
+          "androidTest": {
+            "androidAppInfo": {
+              "name": "",
+              "packageName": "",
+              "versionCode": "",
+              "versionName": ""
+            },
+            "androidInstrumentationTest": {
+              "testPackageId": "",
+              "testRunnerClass": "",
+              "testTargets": [
+                ""
+              ],
+              "useOrchestrator": false
+            },
+            "androidRoboTest": {
+              "appInitialActivity": "",
+              "bootstrapPackageId": "",
+              "bootstrapRunnerClass": "",
+              "maxDepth": 0,
+              "maxSteps": 0
+            },
+            "androidTestLoop": {},
+            "testTimeout": {
+              "nanos": 0,
+              "seconds": ""
+            }
+          },
+          "iosTest": {
+            "iosAppInfo": {
+              "name": ""
+            },
+            "iosRoboTest": {},
+            "iosTestLoop": {
+              "bundleId": ""
+            },
+            "iosXcTest": {
+              "bundleId": "",
+              "xcodeVersion": ""
+            },
+            "testTimeout": {
+              "nanos": 0,
+              "seconds": ""
+            }
+          }
+        },
+        "state": "unknownState",
+        "testExecutionMatrixId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/clusters",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/clusters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/clusters/{clusterId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/clusters/{{CLUSTER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/environments",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/environments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/environments/{environmentId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps"
+    },
+    {
+      "body": {
+        "completionTime": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "creationTime": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "description": "",
+        "deviceUsageDuration": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "dimensionValue": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ],
+        "hasImages": false,
+        "labels": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ],
+        "multiStep": {
+          "multistepNumber": 0,
+          "primaryStep": {
+            "individualOutcome": [
+              {
+                "multistepNumber": 0,
+                "outcomeSummary": "unset",
+                "runDuration": {
+                  "nanos": {},
+                  "seconds": {}
+                },
+                "stepId": ""
+              }
+            ],
+            "rollUp": "unset"
+          },
+          "primaryStepId": ""
+        },
+        "name": "",
+        "outcome": {
+          "failureDetail": {
+            "crashed": false,
+            "deviceOutOfMemory": false,
+            "failedRoboscript": false,
+            "notInstalled": false,
+            "otherNativeCrash": false,
+            "timedOut": false,
+            "unableToCrawl": false
+          },
+          "inconclusiveDetail": {
+            "abortedByUser": false,
+            "hasErrorLogs": false,
+            "infrastructureFailure": false
+          },
+          "skippedDetail": {
+            "incompatibleAppVersion": false,
+            "incompatibleArchitecture": false,
+            "incompatibleDevice": false
+          },
+          "successDetail": {
+            "otherNativeCrash": false
+          },
+          "summary": "unset"
+        },
+        "runDuration": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "state": "unknownState",
+        "stepId": "",
+        "testExecutionStep": {
+          "testIssues": [
+            {
+              "category": "unspecifiedCategory",
+              "errorMessage": "",
+              "severity": "unspecifiedSeverity",
+              "stackTrace": {
+                "exception": ""
+              },
+              "type": "unspecifiedType",
+              "warning": {
+                "typeUrl": "",
+                "value": ""
+              }
+            }
+          ],
+          "testSuiteOverviews": [
+            {
+              "elapsedTime": {
+                "nanos": 0,
+                "seconds": ""
+              },
+              "errorCount": 0,
+              "failureCount": 0,
+              "flakyCount": 0,
+              "name": "",
+              "skippedCount": 0,
+              "totalCount": 0,
+              "xmlSource": {
+                "fileUri": ""
+              }
+            }
+          ],
+          "testTiming": {
+            "testProcessDuration": {
+              "nanos": 0,
+              "seconds": ""
+            }
+          },
+          "toolExecution": {
+            "commandLineArguments": [
+              ""
+            ],
+            "exitCode": {
+              "number": 0
+            },
+            "toolLogs": [
+              {
+                "fileUri": ""
+              }
+            ],
+            "toolOutputs": [
+              {
+                "creationTime": {
+                  "nanos": {},
+                  "seconds": {}
+                },
+                "output": {
+                  "fileUri": {}
+                },
+                "testCase": {
+                  "className": {},
+                  "name": {},
+                  "testSuiteName": {}
+                }
+              }
+            ]
+          }
+        },
+        "toolExecutionStep": {
+          "toolExecution": {
+            "commandLineArguments": [
+              ""
+            ],
+            "exitCode": {
+              "number": 0
+            },
+            "toolLogs": [
+              {
+                "fileUri": ""
+              }
+            ],
+            "toolOutputs": [
+              {
+                "creationTime": {
+                  "nanos": {},
+                  "seconds": {}
+                },
+                "output": {
+                  "fileUri": {}
+                },
+                "testCase": {
+                  "className": {},
+                  "name": {},
+                  "testSuiteName": {}
+                }
+              }
+            ]
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}"
+    },
+    {
+      "body": {
+        "completionTime": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "creationTime": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "description": "",
+        "deviceUsageDuration": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "dimensionValue": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ],
+        "hasImages": false,
+        "labels": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ],
+        "multiStep": {
+          "multistepNumber": 0,
+          "primaryStep": {
+            "individualOutcome": [
+              {
+                "multistepNumber": 0,
+                "outcomeSummary": "unset",
+                "runDuration": {
+                  "nanos": {},
+                  "seconds": {}
+                },
+                "stepId": ""
+              }
+            ],
+            "rollUp": "unset"
+          },
+          "primaryStepId": ""
+        },
+        "name": "",
+        "outcome": {
+          "failureDetail": {
+            "crashed": false,
+            "deviceOutOfMemory": false,
+            "failedRoboscript": false,
+            "notInstalled": false,
+            "otherNativeCrash": false,
+            "timedOut": false,
+            "unableToCrawl": false
+          },
+          "inconclusiveDetail": {
+            "abortedByUser": false,
+            "hasErrorLogs": false,
+            "infrastructureFailure": false
+          },
+          "skippedDetail": {
+            "incompatibleAppVersion": false,
+            "incompatibleArchitecture": false,
+            "incompatibleDevice": false
+          },
+          "successDetail": {
+            "otherNativeCrash": false
+          },
+          "summary": "unset"
+        },
+        "runDuration": {
+          "nanos": 0,
+          "seconds": ""
+        },
+        "state": "unknownState",
+        "stepId": "",
+        "testExecutionStep": {
+          "testIssues": [
+            {
+              "category": "unspecifiedCategory",
+              "errorMessage": "",
+              "severity": "unspecifiedSeverity",
+              "stackTrace": {
+                "exception": ""
+              },
+              "type": "unspecifiedType",
+              "warning": {
+                "typeUrl": "",
+                "value": ""
+              }
+            }
+          ],
+          "testSuiteOverviews": [
+            {
+              "elapsedTime": {
+                "nanos": 0,
+                "seconds": ""
+              },
+              "errorCount": 0,
+              "failureCount": 0,
+              "flakyCount": 0,
+              "name": "",
+              "skippedCount": 0,
+              "totalCount": 0,
+              "xmlSource": {
+                "fileUri": ""
+              }
+            }
+          ],
+          "testTiming": {
+            "testProcessDuration": {
+              "nanos": 0,
+              "seconds": ""
+            }
+          },
+          "toolExecution": {
+            "commandLineArguments": [
+              ""
+            ],
+            "exitCode": {
+              "number": 0
+            },
+            "toolLogs": [
+              {
+                "fileUri": ""
+              }
+            ],
+            "toolOutputs": [
+              {
+                "creationTime": {
+                  "nanos": {},
+                  "seconds": {}
+                },
+                "output": {
+                  "fileUri": {}
+                },
+                "testCase": {
+                  "className": {},
+                  "name": {},
+                  "testSuiteName": {}
+                }
+              }
+            ]
+          }
+        },
+        "toolExecutionStep": {
+          "toolExecution": {
+            "commandLineArguments": [
+              ""
+            ],
+            "exitCode": {
+              "number": 0
+            },
+            "toolLogs": [
+              {
+                "fileUri": ""
+              }
+            ],
+            "toolOutputs": [
+              {
+                "creationTime": {
+                  "nanos": {},
+                  "seconds": {}
+                },
+                "output": {
+                  "fileUri": {}
+                },
+                "testCase": {
+                  "className": {},
+                  "name": {},
+                  "testSuiteName": {}
+                }
+              }
+            ]
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/perfMetricsSummary",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/perfMetricsSummary"
+    },
+    {
+      "body": {
+        "appStartTime": {
+          "fullyDrawnTime": {
+            "nanos": 0,
+            "seconds": ""
+          },
+          "initialDisplayTime": {
+            "nanos": 0,
+            "seconds": ""
+          }
+        },
+        "executionId": "",
+        "graphicsStats": {
+          "buckets": [
+            {
+              "frameCount": "",
+              "renderMillis": ""
+            }
+          ],
+          "highInputLatencyCount": "",
+          "jankyFrames": "",
+          "missedVsyncCount": "",
+          "p50Millis": "",
+          "p90Millis": "",
+          "p95Millis": "",
+          "p99Millis": "",
+          "slowBitmapUploadCount": "",
+          "slowDrawCount": "",
+          "slowUiThreadCount": "",
+          "totalFrames": ""
+        },
+        "historyId": "",
+        "perfEnvironment": {
+          "cpuInfo": {
+            "cpuProcessor": "",
+            "cpuSpeedInGhz": 0.0,
+            "numberOfCores": 0
+          },
+          "memoryInfo": {
+            "memoryCapInKibibyte": "",
+            "memoryTotalInKibibyte": ""
+          }
+        },
+        "perfMetrics": [
+          "perfMetricTypeUnspecified"
+        ],
+        "projectId": "",
+        "stepId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/perfMetricsSummary",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/perfMetricsSummary"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/perfSampleSeries",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/perfSampleSeries"
+    },
+    {
+      "body": {
+        "basicPerfSampleSeries": {
+          "perfMetricType": "perfMetricTypeUnspecified",
+          "perfUnit": "perfUnitUnspecified",
+          "sampleSeriesLabel": "sampleSeriesTypeUnspecified"
+        },
+        "executionId": "",
+        "historyId": "",
+        "projectId": "",
+        "sampleSeriesId": "",
+        "stepId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/perfSampleSeries",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/perfSampleSeries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/perfSampleSeries/{sampleSeriesId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/perfSampleSeries/{{SAMPLE_SERIES_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/perfSampleSeries/{sampleSeriesId}/samples",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/perfSampleSeries/{{SAMPLE_SERIES_ID}}/samples"
+    },
+    {
+      "body": {
+        "perfSamples": [
+          {
+            "sampleTime": {
+              "nanos": 0,
+              "seconds": ""
+            },
+            "value": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/perfSampleSeries/{sampleSeriesId}/samples:batchCreate",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/perfSampleSeries/{{SAMPLE_SERIES_ID}}/samples:batchCreate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/testCases",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/testCases"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/testCases/{testCaseId}",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/testCases/{{TEST_CASE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}/thumbnails",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}/thumbnails"
+    },
+    {
+      "body": {
+        "xunitXmlFiles": [
+          {
+            "fileUri": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /toolresults/v1beta3/projects/{projectId}/histories/{historyId}/executions/{executionId}/steps/{stepId}:publishXunitXmlFiles",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/histories/{{HISTORY_ID}}/executions/{{EXECUTION_ID}}/steps/{{STEP_ID}}:publishXunitXmlFiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/projects/{projectId}/settings",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /toolresults/v1beta3/projects/{projectId}:initializeSettings",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/projects/{{PROJECT_ID}}:initializeSettings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_TOOL_RESULTS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /toolresults/v1beta3/{name}:accessibilityClusters",
+      "note": "Replace {{CLOUD_TOOL_RESULTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://toolresults.googleapis.com//toolresults/v1beta3/{{NAME}}:accessibilityClusters"
+    }
+  ]
+}

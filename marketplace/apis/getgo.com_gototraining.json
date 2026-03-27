@@ -1,0 +1,250 @@
+{
+  "id": "getgo.com_gototraining",
+  "info": {
+    "base_url": "https://api.getgo.com/G2T/rest",
+    "description": "Returns a URL that can be used to start a training. When this URL is opened in a web browser, the GoToTraining client will be downloaded and launched and the training will start. A login of the...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "GoToTraining",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "DEPRECATED: Get Organizers",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/accounts/{{ACCOUNT_KEY}}/organizers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Trainings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "organizers": [
+          0
+        ],
+        "registrationSettings": {
+          "disableConfirmationEmail": false,
+          "disableWebRegistration": false
+        },
+        "timeZone": "",
+        "times": [
+          {
+            "endDate": "",
+            "startDate": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Training",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Training",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Training",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Management URL for Training",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/manageUrl"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Training Name and Description",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/nameDescription"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Training Organizers",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/organizers"
+    },
+    {
+      "body": {
+        "notifyOrganizers": false,
+        "organizers": [
+          0
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Training Organizers",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/organizers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Training Registrants",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/registrants"
+    },
+    {
+      "body": {
+        "email": "",
+        "givenName": "",
+        "surname": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register for Training",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/registrants"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Cancel Registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/registrants/{{REGISTRANT_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Registrant",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/registrants/{{REGISTRANT_KEY}}"
+    },
+    {
+      "body": {
+        "disableConfirmationEmail": false,
+        "disableWebRegistration": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Training Registration Settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/registrationSettings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Start Url",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/startUrl"
+    },
+    {
+      "body": {
+        "notifyRegistrants": false,
+        "notifyTrainers": false,
+        "timeZone": "",
+        "times": [
+          {
+            "endDate": "",
+            "startDate": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Training Times",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}/times"
+    },
+    {
+      "body": {
+        "endDate": "",
+        "startDate": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get Sessions by Date Range",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/reports/organizers/{{ORGANIZER_KEY}}/sessions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Attendance Details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/reports/organizers/{{ORGANIZER_KEY}}/sessions/{{SESSION_KEY}}/attendees"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Sessions By Training",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/reports/organizers/{{ORGANIZER_KEY}}/trainings/{{TRAINING_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Online Recordings for Training",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/trainings/{{TRAINING_KEY}}/recordings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Download for Online Recordings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/trainings/{{TRAINING_KEY}}/recordings/{{RECORDING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Start Training",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.getgo.com/G2T/rest/trainings/{{TRAINING_KEY}}/start"
+    }
+  ]
+}

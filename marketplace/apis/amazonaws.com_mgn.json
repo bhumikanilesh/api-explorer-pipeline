@@ -1,0 +1,815 @@
+{
+  "id": "amazonaws.com_mgn",
+  "info": {
+    "base_url": "http://mgn.{region}.amazonaws.com",
+    "description": "Launches a Test Instance for specific Source Servers. This command starts a LAUNCH job whose initiatedBy property is StartTest and changes the SourceServer.lifeCycle.state property to TESTING.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Application Migration Service",
+    "version": "2020-02-26"
+  },
+  "requests": [
+    {
+      "body": {
+        "applicationID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ArchiveApplication",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ArchiveApplication"
+    },
+    {
+      "body": {
+        "waveID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ArchiveWave",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ArchiveWave"
+    },
+    {
+      "body": {
+        "applicationIDs": [
+          ""
+        ],
+        "waveID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /AssociateApplications",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/AssociateApplications"
+    },
+    {
+      "body": {
+        "applicationID": "",
+        "sourceServerIDs": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /AssociateSourceServers",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/AssociateSourceServers"
+    },
+    {
+      "body": {
+        "lifeCycle": {
+          "state": {}
+        },
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ChangeServerLifeCycleState",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ChangeServerLifeCycleState"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateApplication",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/CreateApplication"
+    },
+    {
+      "body": {
+        "associatePublicIpAddress": false,
+        "bootMode": "LEGACY_BIOS",
+        "copyPrivateIp": false,
+        "copyTags": false,
+        "enableMapAutoTagging": false,
+        "largeVolumeConf": {
+          "iops": {},
+          "throughput": {},
+          "volumeType": {}
+        },
+        "launchDisposition": "STOPPED",
+        "licensing": {
+          "osByol": {}
+        },
+        "mapAutoTaggingMpeID": "",
+        "postLaunchActions": {
+          "cloudWatchLogGroupName": {},
+          "deployment": {},
+          "s3LogBucket": {},
+          "s3OutputKeyPrefix": {},
+          "ssmDocuments": {}
+        },
+        "smallVolumeConf": {
+          "iops": {},
+          "throughput": {},
+          "volumeType": {}
+        },
+        "smallVolumeMaxSize": 0,
+        "tags": {},
+        "targetInstanceTypeRightSizingMethod": "NONE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateLaunchConfigurationTemplate",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/CreateLaunchConfigurationTemplate"
+    },
+    {
+      "body": {
+        "associateDefaultSecurityGroup": false,
+        "bandwidthThrottling": 0,
+        "createPublicIP": false,
+        "dataPlaneRouting": "PRIVATE_IP",
+        "defaultLargeStagingDiskType": "GP2",
+        "ebsEncryption": "DEFAULT",
+        "ebsEncryptionKeyArn": "",
+        "replicationServerInstanceType": "",
+        "replicationServersSecurityGroupsIDs": [
+          ""
+        ],
+        "stagingAreaSubnetId": "",
+        "stagingAreaTags": {},
+        "tags": {},
+        "useDedicatedReplicationServer": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateReplicationConfigurationTemplate",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/CreateReplicationConfigurationTemplate"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateWave",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/CreateWave"
+    },
+    {
+      "body": {
+        "applicationID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteApplication",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DeleteApplication"
+    },
+    {
+      "body": {
+        "jobID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteJob",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DeleteJob"
+    },
+    {
+      "body": {
+        "launchConfigurationTemplateID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteLaunchConfigurationTemplate",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DeleteLaunchConfigurationTemplate"
+    },
+    {
+      "body": {
+        "replicationConfigurationTemplateID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteReplicationConfigurationTemplate",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DeleteReplicationConfigurationTemplate"
+    },
+    {
+      "body": {
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteSourceServer",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DeleteSourceServer"
+    },
+    {
+      "body": {
+        "vcenterClientID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteVcenterClient",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DeleteVcenterClient"
+    },
+    {
+      "body": {
+        "waveID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteWave",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DeleteWave"
+    },
+    {
+      "body": {
+        "jobID": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeJobLogItems",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DescribeJobLogItems"
+    },
+    {
+      "body": {
+        "filters": {
+          "fromDate": {},
+          "jobIDs": {},
+          "toDate": {}
+        },
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeJobs",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DescribeJobs"
+    },
+    {
+      "body": {
+        "launchConfigurationTemplateIDs": [
+          ""
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeLaunchConfigurationTemplates",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DescribeLaunchConfigurationTemplates"
+    },
+    {
+      "body": {
+        "maxResults": 0,
+        "nextToken": "",
+        "replicationConfigurationTemplateIDs": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeReplicationConfigurationTemplates",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DescribeReplicationConfigurationTemplates"
+    },
+    {
+      "body": {
+        "filters": {
+          "applicationIDs": {},
+          "isArchived": {},
+          "lifeCycleStates": {},
+          "replicationTypes": {},
+          "sourceServerIDs": {}
+        },
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeSourceServers",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DescribeSourceServers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /DescribeVcenterClients",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DescribeVcenterClients"
+    },
+    {
+      "body": {
+        "applicationIDs": [
+          ""
+        ],
+        "waveID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DisassociateApplications",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DisassociateApplications"
+    },
+    {
+      "body": {
+        "applicationID": "",
+        "sourceServerIDs": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DisassociateSourceServers",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DisassociateSourceServers"
+    },
+    {
+      "body": {
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DisconnectFromService",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/DisconnectFromService"
+    },
+    {
+      "body": {
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /FinalizeCutover",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/FinalizeCutover"
+    },
+    {
+      "body": {
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetLaunchConfiguration",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/GetLaunchConfiguration"
+    },
+    {
+      "body": {
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetReplicationConfiguration",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/GetReplicationConfiguration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /InitializeService",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/InitializeService"
+    },
+    {
+      "body": {
+        "filters": {
+          "applicationIDs": {},
+          "isArchived": {},
+          "waveIDs": {}
+        },
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListApplications",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ListApplications"
+    },
+    {
+      "body": {
+        "exportID": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListExportErrors",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ListExportErrors"
+    },
+    {
+      "body": {
+        "filters": {
+          "exportIDs": {}
+        },
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListExports",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ListExports"
+    },
+    {
+      "body": {
+        "importID": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImportErrors",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ListImportErrors"
+    },
+    {
+      "body": {
+        "filters": {
+          "importIDs": {}
+        },
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListImports",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ListImports"
+    },
+    {
+      "body": {
+        "filters": {
+          "actionIDs": {}
+        },
+        "maxResults": 0,
+        "nextToken": "",
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListSourceServerActions",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ListSourceServerActions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "filters": {
+          "actionIDs": {}
+        },
+        "launchConfigurationTemplateID": "",
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListTemplateActions",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ListTemplateActions"
+    },
+    {
+      "body": {
+        "filters": {
+          "isArchived": {},
+          "waveIDs": {}
+        },
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListWaves",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/ListWaves"
+    },
+    {
+      "body": {
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /MarkAsArchived",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/MarkAsArchived"
+    },
+    {
+      "body": {
+        "actionID": "",
+        "actionName": "",
+        "active": false,
+        "category": "DISASTER_RECOVERY",
+        "description": "",
+        "documentIdentifier": "",
+        "documentVersion": "",
+        "externalParameters": {},
+        "mustSucceedForCutover": false,
+        "order": 0,
+        "parameters": {},
+        "sourceServerID": "",
+        "timeoutSeconds": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /PutSourceServerAction",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/PutSourceServerAction"
+    },
+    {
+      "body": {
+        "actionID": "",
+        "actionName": "",
+        "active": false,
+        "category": "DISASTER_RECOVERY",
+        "description": "",
+        "documentIdentifier": "",
+        "documentVersion": "",
+        "externalParameters": {},
+        "launchConfigurationTemplateID": "",
+        "mustSucceedForCutover": false,
+        "operatingSystem": "",
+        "order": 0,
+        "parameters": {},
+        "timeoutSeconds": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /PutTemplateAction",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/PutTemplateAction"
+    },
+    {
+      "body": {
+        "actionID": "",
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /RemoveSourceServerAction",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/RemoveSourceServerAction"
+    },
+    {
+      "body": {
+        "actionID": "",
+        "launchConfigurationTemplateID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /RemoveTemplateAction",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/RemoveTemplateAction"
+    },
+    {
+      "body": {
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /RetryDataReplication",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/RetryDataReplication"
+    },
+    {
+      "body": {
+        "sourceServerIDs": [
+          ""
+        ],
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /StartCutover",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/StartCutover"
+    },
+    {
+      "body": {
+        "s3Bucket": "",
+        "s3BucketOwner": "",
+        "s3Key": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /StartExport",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/StartExport"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "s3BucketSource": {
+          "s3Bucket": {},
+          "s3BucketOwner": {},
+          "s3Key": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /StartImport",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/StartImport"
+    },
+    {
+      "body": {
+        "sourceServerID": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /StartReplication",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/StartReplication"
+    },
+    {
+      "body": {
+        "sourceServerIDs": [
+          ""
+        ],
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APPLICATION_MIGRATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /StartTest",
+      "note": "Replace {{APPLICATION_MIGRATION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mgn.{{REGION}}.amazonaws.com/StartTest"
+    }
+  ]
+}

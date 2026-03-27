@@ -1,0 +1,664 @@
+{
+  "id": "amazonaws.com_backup",
+  "info": {
+    "base_url": "http://backup.{region}.amazonaws.com",
+    "description": "Returns a valid JSON document specifying a backup plan or an error.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Backup",
+    "version": "2018-11-15"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /legal-holds/{legalHoldId}#cancelDescription",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/legal-holds/{{LEGAL_HOLD_ID}}#cancelDescription"
+    },
+    {
+      "body": {
+        "BackupPlan": {
+          "AdvancedBackupSettings": {},
+          "BackupPlanName": {},
+          "Rules": {}
+        },
+        "BackupPlanTags": {},
+        "CreatorRequestId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /backup/plans/",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup/plans/",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/"
+    },
+    {
+      "body": {
+        "BackupSelection": {
+          "Conditions": {
+            "StringEquals": {},
+            "StringLike": {},
+            "StringNotEquals": {},
+            "StringNotLike": {}
+          },
+          "IamRoleArn": {},
+          "ListOfTags": {},
+          "NotResources": {},
+          "Resources": {},
+          "SelectionName": {}
+        },
+        "CreatorRequestId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /backup/plans/{backupPlanId}/selections/",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/{{BACKUP_PLAN_ID}}/selections/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup/plans/{backupPlanId}/selections/",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/{{BACKUP_PLAN_ID}}/selections/"
+    },
+    {
+      "body": {
+        "BackupVaultTags": {},
+        "CreatorRequestId": "",
+        "EncryptionKeyArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /backup-vaults/{backupVaultName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /backup-vaults/{backupVaultName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup-vaults/{backupVaultName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}"
+    },
+    {
+      "body": {
+        "FrameworkControls": [
+          {
+            "ControlInputParameters": {},
+            "ControlName": {},
+            "ControlScope": {
+              "ComplianceResourceIds": {},
+              "ComplianceResourceTypes": {},
+              "Tags": {}
+            }
+          }
+        ],
+        "FrameworkDescription": "",
+        "FrameworkName": "",
+        "FrameworkTags": {},
+        "IdempotencyToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /audit/frameworks",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/frameworks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /audit/frameworks",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/frameworks"
+    },
+    {
+      "body": {
+        "Description": "",
+        "IdempotencyToken": "",
+        "RecoveryPointSelection": {
+          "DateRange": {
+            "FromDate": {},
+            "ToDate": {}
+          },
+          "ResourceIdentifiers": {},
+          "VaultNames": {}
+        },
+        "Tags": {},
+        "Title": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /legal-holds/",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/legal-holds/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /legal-holds/",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/legal-holds/"
+    },
+    {
+      "body": {
+        "IdempotencyToken": "",
+        "ReportDeliveryChannel": {
+          "Formats": {},
+          "S3BucketName": {},
+          "S3KeyPrefix": {}
+        },
+        "ReportPlanDescription": "",
+        "ReportPlanName": "",
+        "ReportPlanTags": {},
+        "ReportSetting": {
+          "Accounts": {},
+          "FrameworkArns": {},
+          "NumberOfFrameworks": {},
+          "OrganizationUnits": {},
+          "Regions": {},
+          "ReportTemplate": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /audit/report-plans",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/report-plans"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /audit/report-plans",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/report-plans"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /backup/plans/{backupPlanId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/{{BACKUP_PLAN_ID}}"
+    },
+    {
+      "body": {
+        "BackupPlan": {
+          "AdvancedBackupSettings": {},
+          "BackupPlanName": {},
+          "Rules": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /backup/plans/{backupPlanId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/{{BACKUP_PLAN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /backup/plans/{backupPlanId}/selections/{selectionId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/{{BACKUP_PLAN_ID}}/selections/{{SELECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup/plans/{backupPlanId}/selections/{selectionId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/{{BACKUP_PLAN_ID}}/selections/{{SELECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /backup-vaults/{backupVaultName}/access-policy",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/access-policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup-vaults/{backupVaultName}/access-policy",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/access-policy"
+    },
+    {
+      "body": {
+        "Policy": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /backup-vaults/{backupVaultName}/access-policy",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/access-policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /backup-vaults/{backupVaultName}/vault-lock",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/vault-lock"
+    },
+    {
+      "body": {
+        "ChangeableForDays": 0,
+        "MaxRetentionDays": 0,
+        "MinRetentionDays": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /backup-vaults/{backupVaultName}/vault-lock",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/vault-lock"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /backup-vaults/{backupVaultName}/notification-configuration",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/notification-configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup-vaults/{backupVaultName}/notification-configuration",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/notification-configuration"
+    },
+    {
+      "body": {
+        "BackupVaultEvents": [
+          "BACKUP_JOB_STARTED"
+        ],
+        "SNSTopicArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /backup-vaults/{backupVaultName}/notification-configuration",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/notification-configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /audit/frameworks/{frameworkName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/frameworks/{{FRAMEWORK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /audit/frameworks/{frameworkName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/frameworks/{{FRAMEWORK_NAME}}"
+    },
+    {
+      "body": {
+        "FrameworkControls": [
+          {
+            "ControlInputParameters": {},
+            "ControlName": {},
+            "ControlScope": {
+              "ComplianceResourceIds": {},
+              "ComplianceResourceTypes": {},
+              "Tags": {}
+            }
+          }
+        ],
+        "FrameworkDescription": "",
+        "IdempotencyToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /audit/frameworks/{frameworkName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/frameworks/{{FRAMEWORK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /backup-vaults/{backupVaultName}/recovery-points/{recoveryPointArn}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/recovery-points/{{RECOVERY_POINT_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup-vaults/{backupVaultName}/recovery-points/{recoveryPointArn}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/recovery-points/{{RECOVERY_POINT_ARN}}"
+    },
+    {
+      "body": {
+        "Lifecycle": {
+          "DeleteAfterDays": {},
+          "MoveToColdStorageAfterDays": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /backup-vaults/{backupVaultName}/recovery-points/{recoveryPointArn}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/recovery-points/{{RECOVERY_POINT_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /audit/report-plans/{reportPlanName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/report-plans/{{REPORT_PLAN_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /audit/report-plans/{reportPlanName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/report-plans/{{REPORT_PLAN_NAME}}"
+    },
+    {
+      "body": {
+        "IdempotencyToken": "",
+        "ReportDeliveryChannel": {
+          "Formats": {},
+          "S3BucketName": {},
+          "S3KeyPrefix": {}
+        },
+        "ReportPlanDescription": "",
+        "ReportSetting": {
+          "Accounts": {},
+          "FrameworkArns": {},
+          "NumberOfFrameworks": {},
+          "OrganizationUnits": {},
+          "Regions": {},
+          "ReportTemplate": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /audit/report-plans/{reportPlanName}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/report-plans/{{REPORT_PLAN_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup-jobs/{backupJobId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-jobs/{{BACKUP_JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /backup-jobs/{backupJobId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-jobs/{{BACKUP_JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /copy-jobs/{copyJobId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/copy-jobs/{{COPY_JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-settings",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/global-settings"
+    },
+    {
+      "body": {
+        "GlobalSettings": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /global-settings",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/global-settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /resources/{resourceArn}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/resources/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /account-settings",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/account-settings"
+    },
+    {
+      "body": {
+        "ResourceTypeManagementPreference": {},
+        "ResourceTypeOptInPreference": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /account-settings",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/account-settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /audit/report-jobs/{reportJobId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/audit/report-jobs/{{REPORT_JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /restore-jobs/{restoreJobId}",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/restore-jobs/{{RESTORE_JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /backup-vaults/{backupVaultName}/recovery-points/{recoveryPointArn}/disassociate",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/recovery-points/{{RECOVERY_POINT_ARN}}/disassociate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /backup-vaults/{backupVaultName}/recovery-points/{recoveryPointArn}/parentAssociation",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup-vaults/{{BACKUP_VAULT_NAME}}/recovery-points/{{RECOVERY_POINT_ARN}}/parentAssociation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup/plans/{backupPlanId}/toTemplate/",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/{{BACKUP_PLAN_ID}}/toTemplate/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /backup/plans/{backupPlanId}/",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/plans/{{BACKUP_PLAN_ID}}/"
+    },
+    {
+      "body": {
+        "BackupPlanTemplateJson": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BACKUP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /backup/template/json/toPlan",
+      "note": "Replace {{AWS_BACKUP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://backup.{{REGION}}.amazonaws.com/backup/template/json/toPlan"
+    }
+  ]
+}

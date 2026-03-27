@@ -1,0 +1,518 @@
+{
+  "id": "openchannel.io_market",
+  "info": {
+    "base_url": "https://market.openchannel.io/v2",
+    "description": "Return a timeseries nested array containing date and value. Example: [[1406520000000,2],[1406606400000,34],[1406692800000,245],...]",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "OpenChannel Market API",
+    "version": "2.0.24"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a paginated list of APPROVED or SUSPENDED apps",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/apps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Adds a new app for this developer",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/apps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a single APPROVED or SUSPENDED app",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/bySafeName/{{SAFE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Searches through the text of fields to find APPROVED or SUSPENDED apps",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/apps/textSearch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a paginated list of AppVersions",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/apps/versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Removes app and all versions",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a single APPROVED or SUSPENDED app",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Change the live app to another, previously approved version",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}/live"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Publishes the current working version of the app to the marketplace",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}/publish"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Removes AppVersion",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}/versions/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a single AppVersion",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}/versions/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "PATCH",
+      "name": "Updates the app fields or creates a new version",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}/versions/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Updates the app or creates a new version",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}/versions/{{VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Allows a developer or administrator to change the status of apps",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/apps/{{APP_ID}}/versions/{{VERSION}}/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Adds a payment for an app on behalf of a user",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/custom-gateway/payment/{{OWNERSHIP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Fully or partially refund payment for an app on behalf of a user",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/custom-gateway/refund/{{OWNERSHIP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a paginated list of developerAccounts",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/developerAccounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Removes the developer account",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/developerAccounts/{{DEVELOPER_ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a single developer account",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/developerAccounts/{{DEVELOPER_ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "PATCH",
+      "name": "Updates the developer account fields",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/developerAccounts/{{DEVELOPER_ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Updates the developer account or adds the developer account if it doesn't exist",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/developerAccounts/{{DEVELOPER_ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a paginated list of developers",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/developers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Removes a single developer",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/developers/{{DEVELOPER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a single developer",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/developers/{{DEVELOPER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "PATCH",
+      "name": "Updates the developer fields",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/developers/{{DEVELOPER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Updates the developer record or adds the developer if it doesn't exist",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/developers/{{DEVELOPER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns an event",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/events/{{EVENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a paginated list of files",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://market.openchannel.io/v2/files"
+    },
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Uploads a file.",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://market.openchannel.io/v2/files"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the details for a file.",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://market.openchannel.io/v2/files/byIdOrUrl"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "A signed URL for downloading a private file can be returned by providing the fileId.",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://market.openchannel.io/v2/files/download"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Uploads a file from a URL",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://market.openchannel.io/v2/files/url"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns the current marketplace",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/markets/this"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns a paginated list of app licenses",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/ownership"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Aquires an app license for a user (installs app)",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/ownership/install"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Uninstalls a license for a particular user and app (uninstalls app)",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/ownership/uninstall/{{OWNERSHIP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns an ownership record",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/ownership/{{OWNERSHIP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "PATCH",
+      "name": "Updates ownership fields",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/ownership/{{OWNERSHIP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Updates an ownership record",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/ownership/{{OWNERSHIP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Removes permission that allows the app to access this user's data",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/permission/apps/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Returns permission that allows the app to access this user's data",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/permission/apps/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Adds permission to allow the app to access this user's data",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/permission/apps/{{APP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Find reviews for a particular App and marketplace. Results are automatically paginated when limit is set",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/reviews"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Post a review from a User and returns the new post",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key",
+      "url": "https://market.openchannel.io/v2/reviews"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a review",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/reviews/{{REVIEW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Find a Review within a particular App and marketplace",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/reviews/{{REVIEW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "PATCH",
+      "name": "Update a review fields",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/reviews/{{REVIEW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Update a review from a User and returns the new post",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/reviews/{{REVIEW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Increments a statistics field",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/stats/increment/{{FIELD}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPENCHANNEL_MARKET_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Return a timeseries for a particular field",
+      "note": "Replace {{OPENCHANNEL_MARKET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://market.openchannel.io/v2/stats/series/{{PERIOD}}/{{FIELDS}}"
+    }
+  ]
+}

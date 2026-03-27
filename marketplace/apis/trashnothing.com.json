@@ -1,0 +1,593 @@
+{
+  "id": "trashnothing.com",
+  "info": {
+    "base_url": "https://trashnothing.com/api/v1.3",
+    "description": "Records every time a user views the full story (and not just a preview or snippet),",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "trash nothing",
+    "version": "1.3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List conversations",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/conversations"
+    },
+    {
+      "body": {
+        "message_id": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Archive all conversations",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/conversations/archive-all"
+    },
+    {
+      "body": {
+        "message_id": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Mark all conversations as read",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/conversations/mark-all-read"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Search conversations",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/conversations/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete conversation",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Archive conversation",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}/archive"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Block conversation",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}/block"
+    },
+    {
+      "body": {
+        "message_id": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Mark conversation as read",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}/mark-read"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List conversation messages",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}/messages"
+    },
+    {
+      "body": {
+        "content": "",
+        "device_pixel_ratio": 1,
+        "photo_ids": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reply to conversation",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}/reply"
+    },
+    {
+      "body": {
+        "reason": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Report conversation",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}/report"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Unarchive conversation",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}/unarchive"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Unblock conversation",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/conversations/{{CONVERSATION_ID}}/unblock"
+    },
+    {
+      "body": {
+        "message": "",
+        "meta": "",
+        "subject": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send feedback",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/feedback"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Search groups",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve multiple groups",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/groups/multiple"
+    },
+    {
+      "body": {
+        "group_ids": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Join groups",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/groups/subscribe"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a group",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Submit group answers",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/groups/{{GROUP_ID}}/answers"
+    },
+    {
+      "body": {
+        "message": "",
+        "subject": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Contact group moderators",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/groups/{{GROUP_ID}}/contact"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Leave a group",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/groups/{{GROUP_ID}}/unsubscribe"
+    },
+    {
+      "body": {
+        "device_pixel_ratio": 1,
+        "photo": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a photo",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/photos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve multiple photos",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/photos/multiple"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a photo",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/photos/{{PHOTO_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Rotate a photo",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/photos/{{PHOTO_ID}}/rotate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List posts",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/posts"
+    },
+    {
+      "body": {
+        "content": "",
+        "expires_in": "",
+        "fair_offer": 0,
+        "group_ids": "",
+        "latitude": 0.0,
+        "location": "",
+        "longitude": 0.0,
+        "photo_ids": "",
+        "preferences": "",
+        "repost": "",
+        "reselling": "",
+        "session": "",
+        "title": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Submit a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/posts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List all posts",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/posts/all"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List all post changes",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/posts/all/changes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve multiple posts",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/posts/multiple"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Search posts",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/posts/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}"
+    },
+    {
+      "body": {
+        "content": "",
+        "expires_in": "",
+        "fair_offer": 0,
+        "latitude": 0.0,
+        "location": "",
+        "longitude": 0.0,
+        "photo_ids": "",
+        "preferences": "",
+        "reselling": "",
+        "session": "",
+        "title": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a post bookmark",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/bookmark"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Bookmark a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/bookmark"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve post display data",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/display"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Promise an offer post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/promise"
+    },
+    {
+      "body": {
+        "message": "",
+        "photo_ids": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reply to a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/reply"
+    },
+    {
+      "body": {
+        "details": "",
+        "reason": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Report a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/report"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Satisfy a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/satisfy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Share a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/share"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Unpromise an offer post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/unpromise"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Withdraw a post",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/posts/{{POST_ID}}/withdraw"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List stories",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/stories"
+    },
+    {
+      "body": {
+        "content": "",
+        "device_pixel_ratio": 1,
+        "photo_ids": "",
+        "sharing": "",
+        "title": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Submit a story",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key",
+      "url": "https://trashnothing.com/api/v1.3/stories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a story",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/stories/{{STORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Like a story",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/stories/{{STORY_ID}}/like"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Unlike a story",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/stories/{{STORY_ID}}/unlike"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRASH_NOTHING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Record story viewed",
+      "note": "Replace {{TRASH_NOTHING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://trashnothing.com/api/v1.3/stories/{{STORY_ID}}/viewed"
+    }
+  ]
+}

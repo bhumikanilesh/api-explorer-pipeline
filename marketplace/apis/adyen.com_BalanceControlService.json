@@ -1,0 +1,36 @@
+{
+  "id": "adyen.com_BalanceControlService",
+  "info": {
+    "base_url": "https://pal-test.adyen.com/pal/servlet/BalanceControl/v1",
+    "description": "Starts a balance transfer request between merchant accounts. The following conditions must be met before you can successfully transfer balances:\n\n* The source and destination merchant accounts must...",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "Adyen Balance Control API",
+    "version": "1"
+  },
+  "requests": [
+    {
+      "body": {
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "description": "",
+        "fromMerchant": "",
+        "reference": "",
+        "toMerchant": "",
+        "type": "tax"
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_BALANCE_CONTROL_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start a balance transfer",
+      "note": "Replace {{ADYEN_BALANCE_CONTROL_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/BalanceControl/v1/balanceTransfer"
+    }
+  ]
+}

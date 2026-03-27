@@ -1,0 +1,86 @@
+{
+  "id": "gov.bc.ca_geomark",
+  "info": {
+    "base_url": "https://apps.gov.bc.ca/pub/geomark",
+    "description": "The geomark point resource returns a single spatial feature with a single Point and the geomark attribution.  The point geometry will be created from the first geometry part of the Geomark. Point...",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "GeoMark Web Service REST API",
+    "version": "4.1.2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Create a new geomark by copying the geometries from one or more existing geomarks from the current server.",
+      "url": "https://apps.gov.bc.ca/pub/geomark/geomarks/copy"
+    },
+    {
+      "body": {
+        "allowOverlap": false,
+        "body": "",
+        "bufferCap": "ROUND",
+        "bufferJoin": "ROUND",
+        "bufferMetres": 0,
+        "bufferMitreLimit": 5,
+        "bufferSegments": 8,
+        "callback": "",
+        "failureRedirectUrl": "",
+        "format": "json",
+        "multiple": false,
+        "redirectUrl": "",
+        "resultFormat": "json",
+        "srid": 4326
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new geomark",
+      "url": "https://apps.gov.bc.ca/pub/geomark/geomarks/new"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get information about a particular geomark",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://apps.gov.bc.ca/pub/geomark/geomarks/{{GEOMARK_ID}}.{{FILE_FORMAT_EXTENSION}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the bounding box of the geomark",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://apps.gov.bc.ca/pub/geomark/geomarks/{{GEOMARK_ID}}/boundingBox.{{FILE_FORMAT_EXTENSION}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the feature and attribution of the geomark",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://apps.gov.bc.ca/pub/geomark/geomarks/{{GEOMARK_ID}}/feature.{{FILE_FORMAT_EXTENSION}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the individual geometries within a multi-part geometry",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://apps.gov.bc.ca/pub/geomark/geomarks/{{GEOMARK_ID}}/parts.{{FILE_FORMAT_EXTENSION}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a single spatial point representative of the geomark.",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://apps.gov.bc.ca/pub/geomark/geomarks/{{GEOMARK_ID}}/point.{{FILE_FORMAT_EXTENSION}}"
+    }
+  ]
+}

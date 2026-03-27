@@ -1,0 +1,590 @@
+{
+  "id": "twilio.com_twilio_sync_v1",
+  "info": {
+    "base_url": "https://sync.twilio.com",
+    "description": "Twilio - Sync provides Communication capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "communication"
+    ],
+    "title": "Twilio - Sync",
+    "version": "1.42.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key",
+      "url": "https://sync.twilio.com/v1/Services"
+    },
+    {
+      "body": {
+        "AclEnabled": false,
+        "FriendlyName": "",
+        "ReachabilityDebouncingEnabled": false,
+        "ReachabilityDebouncingWindow": 0,
+        "ReachabilityWebhooksEnabled": false,
+        "WebhookUrl": "",
+        "WebhooksFromRestEnabled": false
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key",
+      "url": "https://sync.twilio.com/v1/Services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Documents",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents"
+    },
+    {
+      "body": {
+        "Data": {},
+        "Ttl": 0,
+        "UniqueName": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Documents",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents/{{DOCUMENT_SID}}/Permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents/{{DOCUMENT_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents/{{DOCUMENT_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {
+        "Manage": false,
+        "Read": false,
+        "Write": false
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents/{{DOCUMENT_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Documents/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Documents/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents/{{SID}}"
+    },
+    {
+      "body": {
+        "Data": {},
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Documents/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Documents/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Lists",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists"
+    },
+    {
+      "body": {
+        "CollectionTtl": 0,
+        "Ttl": 0,
+        "UniqueName": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Lists",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Lists/{ListSid}/Items",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Items"
+    },
+    {
+      "body": {
+        "CollectionTtl": 0,
+        "Data": {},
+        "ItemTtl": 0,
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Lists/{ListSid}/Items",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Items"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Items/{{INDEX}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Items/{{INDEX}}"
+    },
+    {
+      "body": {
+        "CollectionTtl": 0,
+        "Data": {},
+        "ItemTtl": 0,
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Items/{{INDEX}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Lists/{ListSid}/Permissions",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Lists/{ListSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Lists/{ListSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {
+        "Manage": false,
+        "Read": false,
+        "Write": false
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Lists/{ListSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{LIST_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Lists/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Lists/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{SID}}"
+    },
+    {
+      "body": {
+        "CollectionTtl": 0,
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Lists/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Lists/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Maps",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps"
+    },
+    {
+      "body": {
+        "CollectionTtl": 0,
+        "Ttl": 0,
+        "UniqueName": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Maps",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Maps/{MapSid}/Items",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Items"
+    },
+    {
+      "body": {
+        "CollectionTtl": 0,
+        "Data": {},
+        "ItemTtl": 0,
+        "Key": "",
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Maps/{MapSid}/Items",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Items"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Items/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Items/{{KEY}}"
+    },
+    {
+      "body": {
+        "CollectionTtl": 0,
+        "Data": {},
+        "ItemTtl": 0,
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Items/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Maps/{MapSid}/Permissions",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Maps/{MapSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Maps/{MapSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {
+        "Manage": false,
+        "Read": false,
+        "Write": false
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Maps/{MapSid}/Permissions/{Identity}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{MAP_SID}}/Permissions/{{IDENTITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Maps/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Maps/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{SID}}"
+    },
+    {
+      "body": {
+        "CollectionTtl": 0,
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Maps/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Maps/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Streams",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Streams"
+    },
+    {
+      "body": {
+        "Ttl": 0,
+        "UniqueName": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Streams",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Streams"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Streams/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Streams/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Streams/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Streams/{{SID}}"
+    },
+    {
+      "body": {
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Streams/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Streams/{{SID}}"
+    },
+    {
+      "body": {
+        "Data": {}
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Streams/{StreamSid}/Messages",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SERVICE_SID}}/Streams/{{STREAM_SID}}/Messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SID}}"
+    },
+    {
+      "body": {
+        "AclEnabled": false,
+        "FriendlyName": "",
+        "ReachabilityDebouncingEnabled": false,
+        "ReachabilityDebouncingWindow": 0,
+        "ReachabilityWebhooksEnabled": false,
+        "WebhookUrl": "",
+        "WebhooksFromRestEnabled": false
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_SYNC_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{Sid}",
+      "note": "Replace {{TWILIO__SYNC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sync.twilio.com/v1/Services/{{SID}}"
+    }
+  ]
+}

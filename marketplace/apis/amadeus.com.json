@@ -1,0 +1,87 @@
+{
+  "id": "amadeus.com",
+  "info": {
+    "base_url": "https://test.api.amadeus.com/v2",
+    "description": "Flight Offers Search provides Embeddings & Search capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "Flight Offers Search",
+    "version": "2.2.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Return list of Flight Offers based on searching criteria.",
+      "url": "https://test.api.amadeus.com/v2/shopping/flight-offers"
+    },
+    {
+      "body": {
+        "currencyCode": "USD",
+        "originDestinations": [
+          {
+            "departureDateTimeRange": {
+              "date": "2020-08-01",
+              "time": "10:00:00"
+            },
+            "destinationLocationCode": "MAD",
+            "id": "1",
+            "originLocationCode": "RIO"
+          },
+          {
+            "departureDateTimeRange": {
+              "date": "2020-08-05",
+              "time": "17:00:00"
+            },
+            "destinationLocationCode": "RIO",
+            "id": "2",
+            "originLocationCode": "MAD"
+          }
+        ],
+        "searchCriteria": {
+          "flightFilters": {
+            "cabinRestrictions": [
+              {
+                "cabin": "BUSINESS",
+                "coverage": "MOST_SEGMENTS",
+                "originDestinationIds": [
+                  "1"
+                ]
+              }
+            ],
+            "carrierRestrictions": {
+              "excludedCarrierCodes": [
+                "AA",
+                "TP",
+                "AZ"
+              ]
+            }
+          },
+          "maxFlightOffers": 2
+        },
+        "sources": [
+          "GDS"
+        ],
+        "travelers": [
+          {
+            "id": "1",
+            "travelerType": "ADULT"
+          },
+          {
+            "id": "2",
+            "travelerType": "CHILD"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Return list of Flight Offers based on posted searching criteria.",
+      "url": "https://test.api.amadeus.com/v2/shopping/flight-offers"
+    }
+  ]
+}

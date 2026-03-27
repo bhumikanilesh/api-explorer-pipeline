@@ -1,0 +1,411 @@
+{
+  "id": "google.home",
+  "info": {
+    "base_url": "http://example.com/setup",
+    "description": "This can only set new equalizer values. To get already set values, use /setup/eureka_info.\n\nThe body is mandatory. It can either contain `low_shelf` or `high_shelf` or both.\n\n`low_shelf.gain_db` and...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Google Home",
+    "version": "2.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Legal Notice",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/NOTICE.html.gz"
+    },
+    {
+      "body": {
+        "endpoint_enabled": false,
+        "hotword_enabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Accessibility",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/assistant/a11y_mode"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Alarms and Timers",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/assistant/alarms"
+    },
+    {
+      "body": {
+        "ids": [
+          "timer/xxx",
+          "alarm/xxx"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Delete Alarms and Timers",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/assistant/alarms/delete"
+    },
+    {
+      "body": {
+        "volume": 1
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Alarm Volume",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/assistant/alarms/volume"
+    },
+    {
+      "body": {
+        "play_ready_message": true,
+        "user_id": "xxxxx"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Check Ready Status",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/assistant/check_ready_status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Do Not Disturb",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/assistant/notifications"
+    },
+    {
+      "body": {
+        "demo_to_user": true,
+        "do_not_disturb": true,
+        "enabled": false,
+        "led_brightness": 0.44999998807907104,
+        "volume": 0.46000000834465027,
+        "windows": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "length_hours": 8,
+            "start_hour": 22
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Night Mode settings",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/assistant/set_night_mode_params"
+    },
+    {
+      "body": {
+        "bond": false,
+        "mac_address": "xx:xx:xx:xx:xx:xx"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Forget paired device",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/bluetooth/bond"
+    },
+    {
+      "body": {
+        "connect": true,
+        "mac_address": "54:13:79:49:19:22",
+        "profile": 2
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Pair with Speaker",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/bluetooth/connect"
+    },
+    {
+      "body": {
+        "enable_discovery": true
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Change Discoverability",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/bluetooth/discovery"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Paired Devices",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/bluetooth/get_bonded"
+    },
+    {
+      "body": {
+        "clear_results": true,
+        "enable": true,
+        "timeout": 60
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Scan for devices",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/bluetooth/scan"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Scan Results",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/bluetooth/scan_results"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Status",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/bluetooth/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Saved Networks",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/configured_networks"
+    },
+    {
+      "body": {
+        "bssid": "5c:0a:xx:xx:xx:xx",
+        "enc_passwd": "xxxxxfPY=",
+        "signal_level": -42,
+        "ssid": "myotherssid",
+        "wpa_auth": 7,
+        "wpa_cipher": 4
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Connect to Wi-Fi Network",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/connect_wifi"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Eureka Info",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/eureka_info"
+    },
+    {
+      "body": {
+        "wpa_id": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Forget Wi-Fi Network",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/forget_wifi"
+    },
+    {
+      "body": {
+        "app_id": "E8C28D3C"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "App Device ID",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/get_app_device_id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Chromecast Icon",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/icon.png"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Offer",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/offer"
+    },
+    {
+      "body": {
+        "params": "now"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reboot and Factory Reset",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/reboot"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Wi-Fi Scan Results",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/scan_results"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Scan for Networks",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/scan_wifi"
+    },
+    {
+      "body": {
+        "name": "Living Room",
+        "opt_in": {
+          "opencast": true,
+          "preview_channel": true,
+          "remote_ducking": true,
+          "stats": true
+        },
+        "settings": {
+          "control_notifications": 2
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Set Eureka Info",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/set_eureka_info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Locales",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/supported_locales"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Timezones",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/supported_timezones"
+    },
+    {
+      "body": {
+        "url": "https://storage.googleapis.com/reliability-speedtest/random.txt"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Test Internet Download Speed",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/test_internet_download_speed"
+    },
+    {
+      "body": {
+        "high_shelf": {
+          "gain_db": 0
+        },
+        "low_shelf": {
+          "gain_db": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GOOGLE_HOME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Set Equalizer Values",
+      "note": "Replace {{GOOGLE_HOME_API_KEY}} with your API key",
+      "url": "http://example.com/setup/user_eq/set_equalizer"
+    }
+  ]
+}

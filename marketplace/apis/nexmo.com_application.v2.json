@@ -1,0 +1,251 @@
+{
+  "id": "nexmo.com_application.v2",
+  "info": {
+    "base_url": "https://api.nexmo.com/v2/applications",
+    "description": "Application API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Application API",
+    "version": "2.1.4"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{APPLICATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List available applications",
+      "note": "Replace {{APPLICATION_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v2/applications/"
+    },
+    {
+      "body": {
+        "capabilities": {
+          "meetings": {
+            "webhooks": {
+              "recording_changed": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              },
+              "room_changed": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              },
+              "session_changed": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              }
+            }
+          },
+          "messages": {
+            "version": "",
+            "webhooks": {
+              "inbound_url": {
+                "address": "https://example.com/webhooks/inbound",
+                "http_method": "POST"
+              },
+              "status_url": {
+                "address": "https://example.com/webhooks/status",
+                "http_method": "POST"
+              }
+            }
+          },
+          "rtc": {
+            "leg_persistence_time": 5,
+            "signed_callbacks": true,
+            "webhooks": {
+              "event_url": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              }
+            }
+          },
+          "vbc": {},
+          "verify": {
+            "version": "v2",
+            "webhooks": {
+              "status_url": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              }
+            }
+          },
+          "voice": {
+            "conversation_ttl": 30,
+            "payments": {
+              "gateways": [
+                {
+                  "credential": {},
+                  "mode": {},
+                  "type": {}
+                }
+              ]
+            },
+            "signed_callbacks": true,
+            "webhooks": {
+              "answer_url": {
+                "address": "https://example.com/webhooks/answer",
+                "connection_timeout": 500,
+                "http_method": "POST",
+                "socket_timeout": 3000
+              },
+              "event_url": {
+                "address": "https://example.com/webhooks/event",
+                "connection_timeout": 500,
+                "http_method": "POST",
+                "socket_timeout": 3000
+              },
+              "fallback_answer_url": {
+                "address": "https://fallback.example.com/webhooks/answer",
+                "connection_timeout": 500,
+                "http_method": "POST",
+                "socket_timeout": 3000
+              }
+            }
+          }
+        },
+        "keys": {
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCA\nKOxjsU4pf/sMFi9N0jqcSLcjxu33G\nd/vynKnlw9SENi+UZR44GdjGdmfm1\ntL1eA7IBh2HNnkYXnAwYzKJoa4eO3\n0kYWekeIZawIwe/g9faFgkev+1xsO\nOUNhPx2LhuLmgwWSRS4L5W851Xe3f\nUQIDAQAB\n-----END PUBLIC KEY-----\n"
+        },
+        "name": "Demo Application",
+        "privacy": {
+          "improve_ai": true
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{APPLICATION_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an application",
+      "note": "Replace {{APPLICATION_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v2/applications/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{APPLICATION_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an application",
+      "note": "Replace {{APPLICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v2/applications/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{APPLICATION_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get an application",
+      "note": "Replace {{APPLICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v2/applications/{{ID}}"
+    },
+    {
+      "body": {
+        "capabilities": {
+          "meetings": {
+            "webhooks": {
+              "recording_changed": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              },
+              "room_changed": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              },
+              "session_changed": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              }
+            }
+          },
+          "messages": {
+            "version": "",
+            "webhooks": {
+              "inbound_url": {
+                "address": "https://example.com/webhooks/inbound",
+                "http_method": "POST"
+              },
+              "status_url": {
+                "address": "https://example.com/webhooks/status",
+                "http_method": "POST"
+              }
+            }
+          },
+          "rtc": {
+            "leg_persistence_time": 5,
+            "signed_callbacks": true,
+            "webhooks": {
+              "event_url": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              }
+            }
+          },
+          "vbc": {},
+          "verify": {
+            "version": "v2",
+            "webhooks": {
+              "status_url": {
+                "address": "https://example.com/webhooks/event",
+                "http_method": "POST"
+              }
+            }
+          },
+          "voice": {
+            "conversation_ttl": 30,
+            "payments": {
+              "gateways": [
+                {
+                  "credential": {},
+                  "mode": {},
+                  "type": {}
+                }
+              ]
+            },
+            "signed_callbacks": true,
+            "webhooks": {
+              "answer_url": {
+                "address": "https://example.com/webhooks/answer",
+                "connection_timeout": 500,
+                "http_method": "POST",
+                "socket_timeout": 3000
+              },
+              "event_url": {
+                "address": "https://example.com/webhooks/event",
+                "connection_timeout": 500,
+                "http_method": "POST",
+                "socket_timeout": 3000
+              },
+              "fallback_answer_url": {
+                "address": "https://fallback.example.com/webhooks/answer",
+                "connection_timeout": 500,
+                "http_method": "POST",
+                "socket_timeout": 3000
+              }
+            }
+          }
+        },
+        "keys": {
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCA\nKOxjsU4pf/sMFi9N0jqcSLcjxu33G\nd/vynKnlw9SENi+UZR44GdjGdmfm1\ntL1eA7IBh2HNnkYXnAwYzKJoa4eO3\n0kYWekeIZawIwe/g9faFgkev+1xsO\nOUNhPx2LhuLmgwWSRS4L5W851Xe3f\nUQIDAQAB\n-----END PUBLIC KEY-----\n"
+        },
+        "name": "Demo Application",
+        "privacy": {
+          "improve_ai": true
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{APPLICATION_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an application",
+      "note": "Replace {{APPLICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v2/applications/{{ID}}"
+    }
+  ]
+}

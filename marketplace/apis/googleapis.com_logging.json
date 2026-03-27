@@ -1,0 +1,804 @@
+{
+  "id": "googleapis.com_logging",
+  "info": {
+    "base_url": "https://logging.googleapis.com/",
+    "description": "Updates a sink. This method replaces the following fields in the existing sink with values from the new sink: destination, and filter.The updated sink might also have a new writer_identity; see the...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Cloud Logging API",
+    "version": "v2"
+  },
+  "requests": [
+    {
+      "body": {
+        "destination": "",
+        "filter": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/entries:copy",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key",
+      "url": "https://logging.googleapis.com//v2/entries:copy"
+    },
+    {
+      "body": {
+        "filter": "",
+        "orderBy": "",
+        "pageSize": 0,
+        "pageToken": "",
+        "projectIds": [
+          ""
+        ],
+        "resourceNames": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/entries:list",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key",
+      "url": "https://logging.googleapis.com//v2/entries:list"
+    },
+    {
+      "body": {
+        "bufferWindow": "",
+        "filter": "",
+        "resourceNames": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/entries:tail",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key",
+      "url": "https://logging.googleapis.com//v2/entries:tail"
+    },
+    {
+      "body": {
+        "dryRun": false,
+        "entries": [
+          {
+            "httpRequest": {
+              "cacheFillBytes": "",
+              "cacheHit": false,
+              "cacheLookup": false,
+              "cacheValidatedWithOriginServer": false,
+              "latency": "",
+              "protocol": "",
+              "referer": "",
+              "remoteIp": "",
+              "requestMethod": "",
+              "requestSize": "",
+              "requestUrl": "",
+              "responseSize": "",
+              "serverIp": "",
+              "status": 0,
+              "userAgent": ""
+            },
+            "insertId": "",
+            "jsonPayload": {},
+            "labels": {},
+            "logName": "",
+            "metadata": {
+              "systemLabels": {},
+              "userLabels": {}
+            },
+            "operation": {
+              "first": false,
+              "id": "",
+              "last": false,
+              "producer": ""
+            },
+            "protoPayload": {},
+            "receiveTimestamp": "",
+            "resource": {
+              "labels": {},
+              "type": ""
+            },
+            "severity": "DEFAULT",
+            "sourceLocation": {
+              "file": "",
+              "function": "",
+              "line": ""
+            },
+            "spanId": "",
+            "split": {
+              "index": 0,
+              "totalSplits": 0,
+              "uid": ""
+            },
+            "textPayload": "",
+            "timestamp": "",
+            "trace": "",
+            "traceSampled": false
+          }
+        ],
+        "labels": {},
+        "logName": "",
+        "partialSuccess": false,
+        "resource": {
+          "labels": {},
+          "type": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/entries:write",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key",
+      "url": "https://logging.googleapis.com//v2/entries:write"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/monitoredResourceDescriptors",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key",
+      "url": "https://logging.googleapis.com//v2/monitoredResourceDescriptors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v2/{logName}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{LOG_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v2/{metricName}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{METRIC_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{metricName}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{METRIC_NAME}}"
+    },
+    {
+      "body": {
+        "bucketName": "",
+        "bucketOptions": {
+          "explicitBuckets": {
+            "bounds": [
+              0.0
+            ]
+          },
+          "exponentialBuckets": {
+            "growthFactor": 0.0,
+            "numFiniteBuckets": 0,
+            "scale": 0.0
+          },
+          "linearBuckets": {
+            "numFiniteBuckets": 0,
+            "offset": 0.0,
+            "width": 0.0
+          }
+        },
+        "createTime": "",
+        "description": "",
+        "disabled": false,
+        "filter": "",
+        "labelExtractors": {},
+        "metricDescriptor": {
+          "description": "",
+          "displayName": "",
+          "labels": [
+            {
+              "description": "",
+              "key": "",
+              "valueType": "STRING"
+            }
+          ],
+          "launchStage": "LAUNCH_STAGE_UNSPECIFIED",
+          "metadata": {
+            "ingestDelay": "",
+            "launchStage": "LAUNCH_STAGE_UNSPECIFIED",
+            "samplePeriod": ""
+          },
+          "metricKind": "METRIC_KIND_UNSPECIFIED",
+          "monitoredResourceTypes": [
+            ""
+          ],
+          "name": "",
+          "type": "",
+          "unit": "",
+          "valueType": "VALUE_TYPE_UNSPECIFIED"
+        },
+        "name": "",
+        "updateTime": "",
+        "valueExtractor": "",
+        "version": "V2"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /v2/{metricName}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{METRIC_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v2/{name}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{name}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "description": "",
+        "filter": "",
+        "name": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v2/{name}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{name}/cmekSettings",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}/cmekSettings"
+    },
+    {
+      "body": {
+        "kmsKeyName": "",
+        "kmsKeyVersionName": "",
+        "name": "",
+        "serviceAccountId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v2/{name}/cmekSettings",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}/cmekSettings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{name}/locations",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{name}/operations",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{name}/settings",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}/settings"
+    },
+    {
+      "body": {
+        "disableDefaultSink": false,
+        "kmsKeyName": "",
+        "kmsServiceAccountId": "",
+        "name": "",
+        "storageLocation": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v2/{name}/settings",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v2/{name}:cancel",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}:cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v2/{name}:undelete",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}:undelete"
+    },
+    {
+      "body": {
+        "analyticsEnabled": false,
+        "cmekSettings": {
+          "kmsKeyName": "",
+          "kmsKeyVersionName": "",
+          "name": "",
+          "serviceAccountId": ""
+        },
+        "createTime": "",
+        "description": "",
+        "indexConfigs": [
+          {
+            "createTime": "",
+            "fieldPath": "",
+            "type": "INDEX_TYPE_UNSPECIFIED"
+          }
+        ],
+        "lifecycleState": "LIFECYCLE_STATE_UNSPECIFIED",
+        "locked": false,
+        "name": "",
+        "restrictedFields": [
+          ""
+        ],
+        "retentionDays": 0,
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/{name}:updateAsync",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{NAME}}:updateAsync"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{parent}/buckets",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/buckets"
+    },
+    {
+      "body": {
+        "analyticsEnabled": false,
+        "cmekSettings": {
+          "kmsKeyName": "",
+          "kmsKeyVersionName": "",
+          "name": "",
+          "serviceAccountId": ""
+        },
+        "createTime": "",
+        "description": "",
+        "indexConfigs": [
+          {
+            "createTime": "",
+            "fieldPath": "",
+            "type": "INDEX_TYPE_UNSPECIFIED"
+          }
+        ],
+        "lifecycleState": "LIFECYCLE_STATE_UNSPECIFIED",
+        "locked": false,
+        "name": "",
+        "restrictedFields": [
+          ""
+        ],
+        "retentionDays": 0,
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/{parent}/buckets",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/buckets"
+    },
+    {
+      "body": {
+        "analyticsEnabled": false,
+        "cmekSettings": {
+          "kmsKeyName": "",
+          "kmsKeyVersionName": "",
+          "name": "",
+          "serviceAccountId": ""
+        },
+        "createTime": "",
+        "description": "",
+        "indexConfigs": [
+          {
+            "createTime": "",
+            "fieldPath": "",
+            "type": "INDEX_TYPE_UNSPECIFIED"
+          }
+        ],
+        "lifecycleState": "LIFECYCLE_STATE_UNSPECIFIED",
+        "locked": false,
+        "name": "",
+        "restrictedFields": [
+          ""
+        ],
+        "retentionDays": 0,
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/{parent}/buckets:createAsync",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/buckets:createAsync"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{parent}/exclusions",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/exclusions"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "description": "",
+        "disabled": false,
+        "filter": "",
+        "name": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/{parent}/exclusions",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/exclusions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{parent}/links",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/links"
+    },
+    {
+      "body": {
+        "bigqueryDataset": {
+          "datasetId": ""
+        },
+        "createTime": "",
+        "description": "",
+        "lifecycleState": "LIFECYCLE_STATE_UNSPECIFIED",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/{parent}/links",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/links"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{parent}/logs",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/logs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{parent}/metrics",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/metrics"
+    },
+    {
+      "body": {
+        "bucketName": "",
+        "bucketOptions": {
+          "explicitBuckets": {
+            "bounds": [
+              0.0
+            ]
+          },
+          "exponentialBuckets": {
+            "growthFactor": 0.0,
+            "numFiniteBuckets": 0,
+            "scale": 0.0
+          },
+          "linearBuckets": {
+            "numFiniteBuckets": 0,
+            "offset": 0.0,
+            "width": 0.0
+          }
+        },
+        "createTime": "",
+        "description": "",
+        "disabled": false,
+        "filter": "",
+        "labelExtractors": {},
+        "metricDescriptor": {
+          "description": "",
+          "displayName": "",
+          "labels": [
+            {
+              "description": "",
+              "key": "",
+              "valueType": "STRING"
+            }
+          ],
+          "launchStage": "LAUNCH_STAGE_UNSPECIFIED",
+          "metadata": {
+            "ingestDelay": "",
+            "launchStage": "LAUNCH_STAGE_UNSPECIFIED",
+            "samplePeriod": ""
+          },
+          "metricKind": "METRIC_KIND_UNSPECIFIED",
+          "monitoredResourceTypes": [
+            ""
+          ],
+          "name": "",
+          "type": "",
+          "unit": "",
+          "valueType": "VALUE_TYPE_UNSPECIFIED"
+        },
+        "name": "",
+        "updateTime": "",
+        "valueExtractor": "",
+        "version": "V2"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/{parent}/metrics",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/metrics"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{parent}/sinks",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/sinks"
+    },
+    {
+      "body": {
+        "bigqueryOptions": {
+          "usePartitionedTables": false,
+          "usesTimestampColumnPartitioning": false
+        },
+        "createTime": "",
+        "description": "",
+        "destination": "",
+        "disabled": false,
+        "exclusions": [
+          {
+            "createTime": "",
+            "description": "",
+            "disabled": false,
+            "filter": "",
+            "name": "",
+            "updateTime": ""
+          }
+        ],
+        "filter": "",
+        "includeChildren": false,
+        "name": "",
+        "outputVersionFormat": "VERSION_FORMAT_UNSPECIFIED",
+        "updateTime": "",
+        "writerIdentity": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/{parent}/sinks",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/sinks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{parent}/views",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/views"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "description": "",
+        "filter": "",
+        "name": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/{parent}/views",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{PARENT}}/views"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v2/{sinkName}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{SINK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v2/{sinkName}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{SINK_NAME}}"
+    },
+    {
+      "body": {
+        "bigqueryOptions": {
+          "usePartitionedTables": false,
+          "usesTimestampColumnPartitioning": false
+        },
+        "createTime": "",
+        "description": "",
+        "destination": "",
+        "disabled": false,
+        "exclusions": [
+          {
+            "createTime": "",
+            "description": "",
+            "disabled": false,
+            "filter": "",
+            "name": "",
+            "updateTime": ""
+          }
+        ],
+        "filter": "",
+        "includeChildren": false,
+        "name": "",
+        "outputVersionFormat": "VERSION_FORMAT_UNSPECIFIED",
+        "updateTime": "",
+        "writerIdentity": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v2/{sinkName}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{SINK_NAME}}"
+    },
+    {
+      "body": {
+        "bigqueryOptions": {
+          "usePartitionedTables": false,
+          "usesTimestampColumnPartitioning": false
+        },
+        "createTime": "",
+        "description": "",
+        "destination": "",
+        "disabled": false,
+        "exclusions": [
+          {
+            "createTime": "",
+            "description": "",
+            "disabled": false,
+            "filter": "",
+            "name": "",
+            "updateTime": ""
+          }
+        ],
+        "filter": "",
+        "includeChildren": false,
+        "name": "",
+        "outputVersionFormat": "VERSION_FORMAT_UNSPECIFIED",
+        "updateTime": "",
+        "writerIdentity": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_LOGGING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /v2/{sinkName}",
+      "note": "Replace {{CLOUD_LOGGING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://logging.googleapis.com//v2/{{SINK_NAME}}"
+    }
+  ]
+}

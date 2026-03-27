@@ -1,0 +1,676 @@
+{
+  "id": "amazonaws.com_network-firewall",
+  "info": {
+    "base_url": "http://network-firewall.{region}.amazonaws.com",
+    "description": "Updates the TLS inspection configuration settings for the specified TLS inspection configuration. You use a TLS inspection configuration by reference in one or more firewall policies. When you modify...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Network Firewall",
+    "version": "2020-11-12"
+  },
+  "requests": [
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {},
+        "FirewallPolicyArn": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.AssociateFirewallPolicy",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.AssociateFirewallPolicy"
+    },
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {},
+        "SubnetMappings": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.AssociateSubnets",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.AssociateSubnets"
+    },
+    {
+      "body": {
+        "DeleteProtection": {},
+        "Description": {},
+        "EncryptionConfiguration": {
+          "KeyId": {},
+          "Type": {}
+        },
+        "FirewallName": {},
+        "FirewallPolicyArn": {},
+        "FirewallPolicyChangeProtection": {},
+        "SubnetChangeProtection": {},
+        "SubnetMappings": {},
+        "Tags": {},
+        "VpcId": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.CreateFirewall",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.CreateFirewall"
+    },
+    {
+      "body": {
+        "Description": {},
+        "DryRun": {},
+        "EncryptionConfiguration": {
+          "KeyId": {},
+          "Type": {}
+        },
+        "FirewallPolicy": {
+          "StatefulDefaultActions": {},
+          "StatefulEngineOptions": {
+            "RuleOrder": {},
+            "StreamExceptionPolicy": {}
+          },
+          "StatefulRuleGroupReferences": {},
+          "StatelessCustomActions": {},
+          "StatelessDefaultActions": {},
+          "StatelessFragmentDefaultActions": {},
+          "StatelessRuleGroupReferences": {},
+          "TLSInspectionConfigurationArn": {}
+        },
+        "FirewallPolicyName": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.CreateFirewallPolicy",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.CreateFirewallPolicy"
+    },
+    {
+      "body": {
+        "Capacity": {},
+        "Description": {},
+        "DryRun": {},
+        "EncryptionConfiguration": {
+          "KeyId": {},
+          "Type": {}
+        },
+        "RuleGroup": {
+          "ReferenceSets": {
+            "IPSetReferences": {}
+          },
+          "RuleVariables": {
+            "IPSets": {},
+            "PortSets": {}
+          },
+          "RulesSource": {
+            "RulesSourceList": {},
+            "RulesString": {},
+            "StatefulRules": {},
+            "StatelessRulesAndCustomActions": {}
+          },
+          "StatefulRuleOptions": {
+            "RuleOrder": {}
+          }
+        },
+        "RuleGroupName": {},
+        "Rules": {},
+        "SourceMetadata": {
+          "SourceArn": {},
+          "SourceUpdateToken": {}
+        },
+        "Tags": {},
+        "Type": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.CreateRuleGroup",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.CreateRuleGroup"
+    },
+    {
+      "body": {
+        "Description": {},
+        "EncryptionConfiguration": {
+          "KeyId": {},
+          "Type": {}
+        },
+        "TLSInspectionConfiguration": {
+          "ServerCertificateConfigurations": {}
+        },
+        "TLSInspectionConfigurationName": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.CreateTLSInspectionConfiguration",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.CreateTLSInspectionConfiguration"
+    },
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DeleteFirewall",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DeleteFirewall"
+    },
+    {
+      "body": {
+        "FirewallPolicyArn": {},
+        "FirewallPolicyName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DeleteFirewallPolicy",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DeleteFirewallPolicy"
+    },
+    {
+      "body": {
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DeleteResourcePolicy",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DeleteResourcePolicy"
+    },
+    {
+      "body": {
+        "RuleGroupArn": {},
+        "RuleGroupName": {},
+        "Type": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DeleteRuleGroup",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DeleteRuleGroup"
+    },
+    {
+      "body": {
+        "TLSInspectionConfigurationArn": {},
+        "TLSInspectionConfigurationName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DeleteTLSInspectionConfiguration",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DeleteTLSInspectionConfiguration"
+    },
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DescribeFirewall",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DescribeFirewall"
+    },
+    {
+      "body": {
+        "FirewallPolicyArn": {},
+        "FirewallPolicyName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DescribeFirewallPolicy",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DescribeFirewallPolicy"
+    },
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DescribeLoggingConfiguration",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DescribeLoggingConfiguration"
+    },
+    {
+      "body": {
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DescribeResourcePolicy",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DescribeResourcePolicy"
+    },
+    {
+      "body": {
+        "RuleGroupArn": {},
+        "RuleGroupName": {},
+        "Type": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DescribeRuleGroup",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DescribeRuleGroup"
+    },
+    {
+      "body": {
+        "RuleGroupArn": {},
+        "RuleGroupName": {},
+        "Type": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DescribeRuleGroupMetadata",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DescribeRuleGroupMetadata"
+    },
+    {
+      "body": {
+        "TLSInspectionConfigurationArn": {},
+        "TLSInspectionConfigurationName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DescribeTLSInspectionConfiguration",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DescribeTLSInspectionConfiguration"
+    },
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {},
+        "SubnetIds": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.DisassociateSubnets",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.DisassociateSubnets"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.ListFirewallPolicies",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.ListFirewallPolicies"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {},
+        "VpcIds": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.ListFirewalls",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.ListFirewalls"
+    },
+    {
+      "body": {
+        "ManagedType": {},
+        "MaxResults": {},
+        "NextToken": {},
+        "Scope": {},
+        "Type": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.ListRuleGroups",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.ListRuleGroups"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.ListTLSInspectionConfigurations",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.ListTLSInspectionConfigurations"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {},
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.ListTagsForResource",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.ListTagsForResource"
+    },
+    {
+      "body": {
+        "Policy": {},
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.PutResourcePolicy",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.PutResourcePolicy"
+    },
+    {
+      "body": {
+        "ResourceArn": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.TagResource",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.TagResource"
+    },
+    {
+      "body": {
+        "ResourceArn": {},
+        "TagKeys": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UntagResource",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UntagResource"
+    },
+    {
+      "body": {
+        "DeleteProtection": {},
+        "FirewallArn": {},
+        "FirewallName": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallDeleteProtection",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallDeleteProtection"
+    },
+    {
+      "body": {
+        "Description": {},
+        "FirewallArn": {},
+        "FirewallName": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallDescription",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallDescription"
+    },
+    {
+      "body": {
+        "EncryptionConfiguration": {
+          "KeyId": {},
+          "Type": {}
+        },
+        "FirewallArn": {},
+        "FirewallName": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallEncryptionConfiguration",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallEncryptionConfiguration"
+    },
+    {
+      "body": {
+        "Description": {},
+        "DryRun": {},
+        "EncryptionConfiguration": {
+          "KeyId": {},
+          "Type": {}
+        },
+        "FirewallPolicy": {
+          "StatefulDefaultActions": {},
+          "StatefulEngineOptions": {
+            "RuleOrder": {},
+            "StreamExceptionPolicy": {}
+          },
+          "StatefulRuleGroupReferences": {},
+          "StatelessCustomActions": {},
+          "StatelessDefaultActions": {},
+          "StatelessFragmentDefaultActions": {},
+          "StatelessRuleGroupReferences": {},
+          "TLSInspectionConfigurationArn": {}
+        },
+        "FirewallPolicyArn": {},
+        "FirewallPolicyName": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallPolicy",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallPolicy"
+    },
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {},
+        "FirewallPolicyChangeProtection": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallPolicyChangeProtection",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateFirewallPolicyChangeProtection"
+    },
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {},
+        "LoggingConfiguration": {
+          "LogDestinationConfigs": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateLoggingConfiguration",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateLoggingConfiguration"
+    },
+    {
+      "body": {
+        "Description": {},
+        "DryRun": {},
+        "EncryptionConfiguration": {
+          "KeyId": {},
+          "Type": {}
+        },
+        "RuleGroup": {
+          "ReferenceSets": {
+            "IPSetReferences": {}
+          },
+          "RuleVariables": {
+            "IPSets": {},
+            "PortSets": {}
+          },
+          "RulesSource": {
+            "RulesSourceList": {},
+            "RulesString": {},
+            "StatefulRules": {},
+            "StatelessRulesAndCustomActions": {}
+          },
+          "StatefulRuleOptions": {
+            "RuleOrder": {}
+          }
+        },
+        "RuleGroupArn": {},
+        "RuleGroupName": {},
+        "Rules": {},
+        "SourceMetadata": {
+          "SourceArn": {},
+          "SourceUpdateToken": {}
+        },
+        "Type": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateRuleGroup",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateRuleGroup"
+    },
+    {
+      "body": {
+        "FirewallArn": {},
+        "FirewallName": {},
+        "SubnetChangeProtection": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateSubnetChangeProtection",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateSubnetChangeProtection"
+    },
+    {
+      "body": {
+        "Description": {},
+        "EncryptionConfiguration": {
+          "KeyId": {},
+          "Type": {}
+        },
+        "TLSInspectionConfiguration": {
+          "ServerCertificateConfigurations": {}
+        },
+        "TLSInspectionConfigurationArn": {},
+        "TLSInspectionConfigurationName": {},
+        "UpdateToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_FIREWALL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=NetworkFirewall_20201112.UpdateTLSInspectionConfiguration",
+      "note": "Replace {{AWS_NETWORK_FIREWALL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://network-firewall.{{REGION}}.amazonaws.com/#X-Amz-Target=NetworkFirewall_20201112.UpdateTLSInspectionConfiguration"
+    }
+  ]
+}

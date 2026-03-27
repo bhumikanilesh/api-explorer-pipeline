@@ -1,0 +1,300 @@
+{
+  "id": "cloudrf.com",
+  "info": {
+    "base_url": "https://api.cloudrf.com",
+    "description": "The points function tests many transmitters and one receiver and is designed for route analysis. A minimal request needs a transmitters array of (latitude,longitude,altitude) locations, antenna,...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "maps"
+    ],
+    "title": "Cloud-RF API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Delete a calculation from the database.",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/archive/delete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Delete an entire network",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/archive/delete/network"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Export a calculation in a GIS file format",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/archive/export"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List calculations from your archive",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/archive/list"
+    },
+    {
+      "body": {
+        "antenna": {
+          "ant": 1,
+          "azi": 0,
+          "hbw": 0,
+          "pol": "h",
+          "tlt": 0,
+          "txg": 2.15,
+          "txl": 0,
+          "vbw": 0
+        },
+        "environment": {
+          "cll": 2,
+          "clm": 1,
+          "mat": 0.25
+        },
+        "model": {
+          "cli": 6,
+          "ked": 0,
+          "pe": 2,
+          "pm": 1,
+          "rel": 95,
+          "ter": 4
+        },
+        "network": "Testing",
+        "output": {
+          "ber": 0,
+          "col": "RAINBOW.dBm",
+          "mod": 0,
+          "nf": -114,
+          "out": 2,
+          "rad": 5,
+          "res": 10,
+          "units": "metric"
+        },
+        "receiver": {
+          "alt": 0.1,
+          "lat": 0,
+          "lon": 0,
+          "rxg": 2.15,
+          "rxs": -90
+        },
+        "site": "A1",
+        "transmitter": {
+          "alt": 1,
+          "bwi": 0.1,
+          "frq": 868,
+          "lat": 38.916,
+          "lon": 1.448,
+          "txw": 0.1
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a point-to-multipoint heatmap",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/area"
+    },
+    {
+      "body": {
+        "features": [
+          {
+            "geometry": "{'type':'Polygon','coordinates':[[]]}",
+            "properties": "{'height':4,'material':1}",
+            "type": "Feature"
+          }
+        ],
+        "name": "Clutter",
+        "type": "FeatureCollection"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upload clutter data as GeoJSON",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/clutter/add"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find the best server for overlapping coverage",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/interference"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Merge sites into a super layer.",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/mesh"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find the best server for somewhere",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/network"
+    },
+    {
+      "body": {
+        "antenna": {
+          "ant": 1,
+          "azi": 0,
+          "hbw": 0,
+          "pol": "h",
+          "tlt": 0,
+          "txg": 2.15,
+          "txl": 0,
+          "vbw": 0
+        },
+        "environment": {
+          "cll": 2,
+          "clm": 1,
+          "mat": 0.25
+        },
+        "model": {
+          "cli": 6,
+          "ked": 0,
+          "pe": 2,
+          "pm": 1,
+          "rel": 95,
+          "ter": 4
+        },
+        "network": "Testing",
+        "output": {
+          "ber": 0,
+          "col": "RAINBOW.dBm",
+          "mod": 0,
+          "nf": -114,
+          "out": 2,
+          "rad": 5,
+          "res": 10,
+          "units": "metric"
+        },
+        "receiver": {
+          "alt": 0.1,
+          "lat": 0,
+          "lon": 0,
+          "rxg": 2.15,
+          "rxs": -90
+        },
+        "site": "Link",
+        "transmitter": {
+          "alt": 1,
+          "bwi": 0.1,
+          "frq": 868,
+          "lat": 38.916,
+          "lon": 1.448,
+          "txw": 0.1
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Point-to-point path profile analysis (Tx to Rx)",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/path"
+    },
+    {
+      "body": {
+        "antenna": {
+          "ant": 1,
+          "azi": 0,
+          "hbw": 0,
+          "pol": "h",
+          "tlt": 0,
+          "txg": 2.15,
+          "txl": 0,
+          "vbw": 0
+        },
+        "environment": {
+          "cll": 2,
+          "clm": 1,
+          "mat": 0.25
+        },
+        "model": {
+          "cli": 6,
+          "ked": 0,
+          "pe": 2,
+          "pm": 1,
+          "rel": 95,
+          "ter": 4
+        },
+        "network": "Testing",
+        "output": {
+          "ber": 0,
+          "col": "RAINBOW.dBm",
+          "mod": 0,
+          "nf": -114,
+          "out": 2,
+          "rad": 5,
+          "res": 10,
+          "units": "metric"
+        },
+        "points": [
+          {
+            "alt": 1,
+            "lat": 38.916,
+            "lon": 1.411
+          }
+        ],
+        "receiver": {
+          "alt": 0.1,
+          "lat": 0,
+          "lon": 0,
+          "rxg": 2.15,
+          "rxs": -90
+        },
+        "site": "Points",
+        "transmitter": {
+          "alt": 1,
+          "bwi": 0.1,
+          "frq": 868,
+          "lat": 38.916,
+          "lon": 1.448,
+          "txw": 0.1
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CLOUDRF_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Point-to-multipoint path profile analysis (Many Tx, one Rx)",
+      "note": "Replace {{CLOUDRF_API_KEY}} with your API key",
+      "url": "https://api.cloudrf.com/points"
+    }
+  ]
+}

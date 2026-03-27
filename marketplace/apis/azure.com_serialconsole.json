@@ -1,0 +1,55 @@
+{
+  "id": "azure.com_serialconsole",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Enables the Serial Console service for all VMs and VM scale sets in the provided subscription",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "MicrosoftSerialConsoleClient",
+    "version": "2018-05-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSERIALCONSOLECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.SerialConsole/operations",
+      "note": "Replace {{MICROSOFTSERIALCONSOLECLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.SerialConsole/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSERIALCONSOLECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the disabled status for a subscription",
+      "note": "Replace {{MICROSOFTSERIALCONSOLECLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.SerialConsole/consoleServices/{{DEFAULT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSERIALCONSOLECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Disable Serial Console for a subscription",
+      "note": "Replace {{MICROSOFTSERIALCONSOLECLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.SerialConsole/consoleServices/{{DEFAULT}}/disableConsole"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSERIALCONSOLECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Enable Serial Console for a subscription",
+      "note": "Replace {{MICROSOFTSERIALCONSOLECLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.SerialConsole/consoleServices/{{DEFAULT}}/enableConsole"
+    }
+  ]
+}

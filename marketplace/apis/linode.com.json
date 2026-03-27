@@ -1,0 +1,643 @@
+{
+  "id": "linode.com",
+  "info": {
+    "base_url": "https://api.linode.com/v4",
+    "description": "Creates a User on your Account. Once created, a confirmation message containing\npassword creation and login instructions is sent to the User's email address.\n\nThis command can only be accessed by the...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "communication",
+      "maps"
+    ],
+    "title": "Linode API",
+    "version": "4.145.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Account View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account"
+    },
+    {
+      "body": {
+        "active_promotions": [
+          {
+            "credit_monthly_cap": "10.00",
+            "credit_remaining": "50.00",
+            "description": "Receive up to $10 off your services every month for 6 months! Unused credits will expire once this promotion period ends.",
+            "expire_dt": "2018-01-31T23:59:59",
+            "image_url": "https://linode.com/10_a_month_promotion.svg",
+            "service_type": "all",
+            "summary": "$10 off your Linode a month!",
+            "this_month_credit_remaining": "10.00"
+          }
+        ],
+        "active_since": "2018-01-01T00:01:01",
+        "address_1": "123 Main Street",
+        "address_2": "Suite A",
+        "balance": 200,
+        "balance_uninvoiced": 145,
+        "billing_source": "akamai",
+        "capabilities": [
+          "Linodes",
+          "NodeBalancers",
+          "Block Storage",
+          "Object Storage"
+        ],
+        "city": "Philadelphia",
+        "company": "Linode LLC",
+        "country": "US",
+        "credit_card": {
+          "expiry": "11/2022",
+          "last_four": 1111
+        },
+        "email": "john.smith@linode.com",
+        "euuid": "E1AF5EEC-526F-487D-B317EBEB34C87D71",
+        "first_name": "John",
+        "last_name": "Smith",
+        "phone": "215-555-1212",
+        "state": "PA",
+        "tax_id": "ATU99999999",
+        "zip": "19102-1234"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Account Update",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account"
+    },
+    {
+      "body": {
+        "comments": "I'm consolidating multiple accounts into one."
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Account Cancel",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/cancel"
+    },
+    {
+      "body": {
+        "card_number": 4111111111111111,
+        "cvv": "123",
+        "expiry_month": 12,
+        "expiry_year": 2020
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Credit Card Add/Edit",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/credit-card"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Entity Transfers List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/entity-transfers"
+    },
+    {
+      "body": {
+        "entities": {
+          "linodes": [
+            111,
+            222
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Entity Transfer Create",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/entity-transfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Entity Transfer Cancel",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/entity-transfers/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Entity Transfer View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/entity-transfers/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Entity Transfer Accept",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/entity-transfers/{{TOKEN}}/accept"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Events List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Event View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/events/{{EVENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Event Mark as Read",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/events/{{EVENT_ID}}/read"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Event Mark as Seen",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/events/{{EVENT_ID}}/seen"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Invoices List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/invoices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Invoice View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/invoices/{{INVOICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Invoice Items List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/invoices/{{INVOICE_ID}}/items"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "User Logins List All",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/logins"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Login View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/logins/{{LOGIN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Maintenance List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/maintenance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Notifications List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/notifications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "OAuth Clients List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/oauth-clients"
+    },
+    {
+      "body": {
+        "id": "2737bf16b39ab5d7b4a1",
+        "label": "Test_Client_1",
+        "public": false,
+        "redirect_uri": "https://example.org/oauth/callback",
+        "secret": "<REDACTED>",
+        "status": "active",
+        "thumbnail_url": "https://api.linode.com/v4/account/clients/2737bf16b39ab5d7b4a1/thumbnail"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "OAuth Client Create",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/oauth-clients"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "OAuth Client Delete",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/oauth-clients/{{CLIENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "OAuth Client View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/oauth-clients/{{CLIENT_ID}}"
+    },
+    {
+      "body": {
+        "id": "2737bf16b39ab5d7b4a1",
+        "label": "Test_Client_1",
+        "public": false,
+        "redirect_uri": "https://example.org/oauth/callback",
+        "secret": "<REDACTED>",
+        "status": "active",
+        "thumbnail_url": "https://api.linode.com/v4/account/clients/2737bf16b39ab5d7b4a1/thumbnail"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "OAuth Client Update",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/oauth-clients/{{CLIENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "OAuth Client Secret Reset",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/oauth-clients/{{CLIENT_ID}}/reset-secret"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "OAuth Client Thumbnail View",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/oauth-clients/{{CLIENT_ID}}/thumbnail"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "OAuth Client Thumbnail Update",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/oauth-clients/{{CLIENT_ID}}/thumbnail"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Payment Methods List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/payment-methods"
+    },
+    {
+      "body": {
+        "data": {
+          "card_number": 4111111111111111,
+          "cvv": "123",
+          "expiry_month": 12,
+          "expiry_year": 2020
+        },
+        "is_default": true,
+        "type": "credit_card"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Payment Method Add",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/payment-methods"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Payment Method Delete",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/payment-methods/{{PAYMENT_METHOD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Payment Method View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/payment-methods/{{PAYMENT_METHOD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Payment Method Make Default",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/payment-methods/{{PAYMENT_METHOD_ID}}/make-default"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Payments List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/payments"
+    },
+    {
+      "body": {
+        "cvv": "123",
+        "payment_method_id": 123,
+        "usd": "$120.50"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Payment Make",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/payments"
+    },
+    {
+      "body": {
+        "cancel_url": "https://example.org",
+        "redirect_url": "https://example.org",
+        "usd": "120.50"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "PayPal Payment Stage",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/payments/paypal"
+    },
+    {
+      "body": {
+        "payer_id": "ABCDEFGHIJKLM",
+        "payment_id": "PAY-1234567890ABCDEFGHIJKLMN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Staged/Approved PayPal Payment Execute",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/payments/paypal/execute"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Payment View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/payments/{{PAYMENT_ID}}"
+    },
+    {
+      "body": {
+        "promo_code": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Promo Credit Add",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/promo-codes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Service Transfers List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/service-transfers"
+    },
+    {
+      "body": {
+        "entities": {
+          "linodes": [
+            111,
+            222
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Service Transfer Create",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/service-transfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Service Transfer Cancel",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/service-transfers/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Service Transfer View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/service-transfers/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Service Transfer Accept",
+      "note": "Replace {{LINODE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.linode.com/v4/account/service-transfers/{{TOKEN}}/accept"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Account Settings View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/settings"
+    },
+    {
+      "body": {
+        "backups_enabled": true,
+        "longview_subscription": "longview-3",
+        "managed": true,
+        "network_helper": false,
+        "object_storage": "active"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Account Settings Update",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Linode Managed Enable",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/settings/managed-enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Network Utilization View",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/transfer"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Users List",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/users"
+    },
+    {
+      "body": {
+        "email": "example_user@linode.com",
+        "restricted": true,
+        "ssh_keys": [
+          "home-pc",
+          "laptop"
+        ],
+        "tfa_enabled": false,
+        "username": "example_user"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LINODE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "User Create",
+      "note": "Replace {{LINODE_API_KEY}} with your API key",
+      "url": "https://api.linode.com/v4/account/users"
+    }
+  ]
+}

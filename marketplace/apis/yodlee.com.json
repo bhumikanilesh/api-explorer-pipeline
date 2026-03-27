@@ -1,0 +1,591 @@
+{
+  "id": "yodlee.com",
+  "info": {
+    "base_url": "/",
+    "description": "The update transaction categories service is used to update the transaction category namefor a high level category, a system-defined category and a user-defined category.The renamed category can be...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Yodlee Core APIs",
+    "version": "1.1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Accounts",
+      "url": "//accounts"
+    },
+    {
+      "body": {
+        "account": {
+          "accountName": "",
+          "accountNumber": "",
+          "accountType": "",
+          "address": {
+            "address1": "",
+            "address2": "",
+            "address3": "",
+            "city": "",
+            "country": "",
+            "sourceType": "",
+            "state": "",
+            "street": "",
+            "type": "HOME",
+            "zip": ""
+          },
+          "amountDue": {
+            "amount": 0.0,
+            "currency": "AUD"
+          },
+          "balance": {
+            "amount": 0.0,
+            "currency": "AUD"
+          },
+          "dueDate": "",
+          "frequency": "DAILY",
+          "homeValue": {
+            "amount": 0.0,
+            "currency": "AUD"
+          },
+          "includeInNetWorth": "",
+          "memo": "",
+          "nickname": "",
+          "valuationType": "SYSTEM"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add Manual Account",
+      "url": "//accounts"
+    },
+    {
+      "body": {
+        "address": {
+          "address1": "",
+          "address2": "",
+          "address3": "",
+          "city": "",
+          "country": "",
+          "sourceType": "",
+          "state": "",
+          "street": "",
+          "type": "HOME",
+          "zip": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Evaluate Address",
+      "url": "//accounts/evaluateAddress"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Historical Balances",
+      "url": "//accounts/historicalBalances"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Account",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Account Details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "account": {
+          "accountName": "",
+          "accountNumber": "",
+          "accountStatus": "ACTIVE",
+          "address": {
+            "address1": "",
+            "address2": "",
+            "address3": "",
+            "city": "",
+            "country": "",
+            "sourceType": "",
+            "state": "",
+            "street": "",
+            "type": "HOME",
+            "zip": ""
+          },
+          "amountDue": {
+            "amount": 0.0,
+            "currency": "AUD"
+          },
+          "balance": {
+            "amount": 0.0,
+            "currency": "AUD"
+          },
+          "container": "bank",
+          "dueDate": "",
+          "frequency": "DAILY",
+          "homeValue": {
+            "amount": 0.0,
+            "currency": "AUD"
+          },
+          "includeInNetWorth": "",
+          "isEbillEnrolled": "",
+          "memo": "",
+          "nickname": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Account",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get API Keys",
+      "url": "//auth/apiKey"
+    },
+    {
+      "body": {
+        "publicKey": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Generate API Key",
+      "url": "//auth/apiKey"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete API Key",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//auth/apiKey/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Token",
+      "url": "//auth/token"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Generate Access Token",
+      "url": "//auth/token"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Subscribed Events",
+      "url": "//cobrand/config/notifications/events"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Subscription",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cobrand/config/notifications/events/{{EVENT_NAME}}"
+    },
+    {
+      "body": {
+        "event": {
+          "callbackUrl": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Subscribe Event",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cobrand/config/notifications/events/{{EVENT_NAME}}"
+    },
+    {
+      "body": {
+        "event": {
+          "callbackUrl": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Subscription",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cobrand/config/notifications/events/{{EVENT_NAME}}"
+    },
+    {
+      "body": {
+        "cobrand": {
+          "cobrandLogin": "",
+          "cobrandPassword": "",
+          "locale": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cobrand Login",
+      "url": "//cobrand/login"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Cobrand Logout",
+      "url": "//cobrand/logout"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Public Key",
+      "url": "//cobrand/publicKey"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Subscribed Notification Events",
+      "url": "//configs/notifications/events"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Notification Subscription",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//configs/notifications/events/{{EVENT_NAME}}"
+    },
+    {
+      "body": {
+        "event": {
+          "callbackUrl": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Subscribe For Notification Event",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//configs/notifications/events/{{EVENT_NAME}}"
+    },
+    {
+      "body": {
+        "event": {
+          "callbackUrl": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Notification Subscription",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//configs/notifications/events/{{EVENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Public Key",
+      "url": "//configs/publicKey"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Events",
+      "url": "//dataExtracts/events"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get userData",
+      "url": "//dataExtracts/userData"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Holding Summary",
+      "url": "//derived/holdingSummary"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Networth Summary",
+      "url": "//derived/networth"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Transaction Summary",
+      "url": "//derived/transactionSummary"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Documents",
+      "url": "//documents"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Document",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//documents/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Download a Document",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//documents/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Holdings",
+      "url": "//holdings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Asset Classification List",
+      "url": "//holdings/assetClassificationList"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Holding Type List",
+      "url": "//holdings/holdingTypeList"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Security Details",
+      "url": "//holdings/securities"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Provider Accounts",
+      "url": "//providerAccounts"
+    },
+    {
+      "body": {
+        "aggregationSource": "SYSTEM",
+        "consentId": 0,
+        "dataset": [
+          {
+            "attribute": [
+              {
+                "container": [
+                  {}
+                ],
+                "containerAttributes": {
+                  "BANK": {},
+                  "CREDITCARD": {},
+                  "INSURANCE": {},
+                  "INVESTMENT": {},
+                  "LOAN": {}
+                },
+                "fromDate": "",
+                "fromFinYear": "",
+                "name": "BASIC_ACCOUNT_INFO",
+                "toDate": "",
+                "toFinYear": ""
+              }
+            ],
+            "name": "BASIC_AGG_DATA"
+          }
+        ],
+        "datasetName": [
+          "BASIC_AGG_DATA"
+        ],
+        "field": [
+          {
+            "id": "",
+            "image": "",
+            "isOptional": false,
+            "isValueProvided": false,
+            "maxLength": 0,
+            "minLength": 0,
+            "name": "",
+            "option": [
+              {
+                "displayText": "",
+                "isSelected": false,
+                "optionValue": ""
+              }
+            ],
+            "prefix": "",
+            "suffix": "",
+            "type": "text",
+            "value": "",
+            "valueEditable": ""
+          }
+        ],
+        "preferences": {
+          "isAutoRefreshEnabled": false,
+          "isDataExtractsEnabled": false,
+          "linkedProviderAccountId": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Account",
+      "url": "//providerAccounts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get User Profile Details",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "//providerAccounts/profile"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Provider Account",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//providerAccounts/{{PROVIDER_ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Provider Account Details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//providerAccounts/{{PROVIDER_ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "preferences": {
+          "isAutoRefreshEnabled": false,
+          "isDataExtractsEnabled": false,
+          "linkedProviderAccountId": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Preferences",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//providerAccounts/{{PROVIDER_ACCOUNT_ID}}/preferences"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Providers",
+      "url": "//providers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Providers Count",
+      "url": "//providers/count"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Provider Details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//providers/{{PROVIDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Statements",
+      "url": "//statements"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Transactions",
+      "url": "//transactions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Transaction Category List",
+      "url": "//transactions/categories"
+    },
+    {
+      "body": {
+        "categoryName": "",
+        "parentCategoryId": 0,
+        "source": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Category",
+      "url": "//transactions/categories"
+    },
+    {
+      "body": {
+        "categoryName": "",
+        "highLevelCategoryName": "",
+        "id": 0,
+        "source": "SYSTEM"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Category",
+      "url": "//transactions/categories"
+    }
+  ]
+}

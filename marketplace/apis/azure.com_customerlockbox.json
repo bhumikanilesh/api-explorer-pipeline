@@ -1,0 +1,59 @@
+{
+  "id": "azure.com_customerlockbox",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Update Customer Lockbox request approval status API",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Customer Lockbox",
+    "version": "2018-02-28-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CUSTOMER_LOCKBOX_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.CustomerLockbox/operations",
+      "note": "Replace {{CUSTOMER_LOCKBOX_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.CustomerLockbox/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CUSTOMER_LOCKBOX_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.CustomerLockbox/requests",
+      "note": "Replace {{CUSTOMER_LOCKBOX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.CustomerLockbox/requests"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CUSTOMER_LOCKBOX_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.CustomerLockbox/requests/{requestId}",
+      "note": "Replace {{CUSTOMER_LOCKBOX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.CustomerLockbox/requests/{{REQUEST_ID}}"
+    },
+    {
+      "body": {
+        "decision": "Approve",
+        "reason": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CUSTOMER_LOCKBOX_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.CustomerLockbox/requests/{requestId}/UpdateApproval",
+      "note": "Replace {{CUSTOMER_LOCKBOX_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.CustomerLockbox/requests/{{REQUEST_ID}}/UpdateApproval"
+    }
+  ]
+}

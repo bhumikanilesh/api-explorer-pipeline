@@ -1,0 +1,881 @@
+{
+  "id": "twinehealth.com",
+  "info": {
+    "base_url": "https://api.twinehealth.com/pub",
+    "description": "Get a list of reward earnings matching the specified filters.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Fitbit Plus API",
+    "version": "v7.78.1"
+  },
+  "requests": [
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "effective_from": "2017-02-20T11:12:13.000Z",
+            "frequency_goal": {
+              "weeks": {
+                "days": [
+                  0
+                ]
+              }
+            },
+            "metrics": [
+              {
+                "goal": {
+                  "data": {
+                    "diastolic": {
+                      "unit": "mmHg",
+                      "value": 95
+                    },
+                    "systolic": {
+                      "unit": "mmHg",
+                      "value": 150
+                    }
+                  }
+                },
+                "metric_type": "blood_pressure",
+                "unit": "mmHg"
+              }
+            ],
+            "title": "Record Blood Pressure",
+            "type": "blood_pressure"
+          },
+          "relationships": {
+            "bundles": {
+              "data": [
+                {
+                  "id": "58aacf0d076adcef394bac30",
+                  "type": "bundle"
+                }
+              ]
+            },
+            "plan": {
+              "data": {
+                "id": "58aacf0d076adcef394bac35",
+                "type": "patient_plan_summary"
+              }
+            }
+          },
+          "type": "action"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create action",
+      "url": "https://api.twinehealth.com/pub/action"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an action",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/action/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "_thread": "",
+            "adherence": {
+              "complete": 0,
+              "due": 0,
+              "streak": {
+                "count": 0,
+                "updated_at": ""
+              }
+            },
+            "details": {},
+            "effective_from": "",
+            "effective_to": "",
+            "frequency_goal": {
+              "weeks": {
+                "days": [
+                  {}
+                ]
+              }
+            },
+            "identifiers": [
+              {
+                "label": "",
+                "system": "",
+                "value": ""
+              }
+            ],
+            "intake": {},
+            "metric_required": false,
+            "metrics": [
+              {
+                "goal": {},
+                "metric_type": "",
+                "unit": "",
+                "validations": {
+                  "maximum": {},
+                  "minimum": {}
+                }
+              }
+            ],
+            "static_title": "",
+            "title": "",
+            "tracking": false,
+            "type": "other_lifestyle",
+            "windows": [
+              {
+                "_id": "",
+                "title": "",
+                "type": ""
+              }
+            ]
+          },
+          "id": "",
+          "relationships": {
+            "plan": {
+              "data": {
+                "id": "",
+                "type": ""
+              },
+              "links": {}
+            }
+          },
+          "type": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an action",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/action/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "_thread": "",
+            "effective_from": "",
+            "effective_to": "",
+            "title": "",
+            "type": ""
+          },
+          "id": "",
+          "relationships": {
+            "actions": {
+              "data": {
+                "id": "",
+                "type": ""
+              },
+              "links": {}
+            },
+            "plan": {
+              "data": {
+                "id": "",
+                "type": ""
+              },
+              "links": {}
+            }
+          },
+          "type": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create bundle",
+      "url": "https://api.twinehealth.com/pub/bundle"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a bundle",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/bundle/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "_thread": "",
+            "effective_from": "",
+            "effective_to": "",
+            "title": "",
+            "type": ""
+          },
+          "id": "",
+          "relationships": {
+            "actions": {
+              "data": {
+                "id": "",
+                "type": ""
+              },
+              "links": {}
+            },
+            "plan": {
+              "data": {
+                "id": "",
+                "type": ""
+              },
+              "links": {}
+            }
+          },
+          "type": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a bundle",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/bundle/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List calendar events",
+      "url": "https://api.twinehealth.com/pub/calendar_event"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "all_day": true,
+            "attendees": [
+              {
+                "user": "5a0c8e27a9d454cc150997c9"
+              },
+              {
+                "user": "5a0c8e27a9d454cc150997f7"
+              }
+            ],
+            "start_at": "2018-02-20T00:00:00Z",
+            "time_zone": "America/New_York",
+            "title": "Plan Check-In",
+            "type": "plan-check-in"
+          },
+          "relationships": {
+            "owner": {
+              "data": {
+                "id": "5a0c8e27a9d454cc150997f7",
+                "type": "patient"
+              }
+            }
+          },
+          "type": "calendar_event"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create calendar event",
+      "url": "https://api.twinehealth.com/pub/calendar_event"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a calendar event",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/calendar_event/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a calendar event",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/calendar_event/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "all_day": false,
+            "attendees": [
+              {
+                "user": "5a0c8e27a9d454cc150997c9"
+              },
+              {
+                "user": "5a0c8e27a9d454cc150997f7"
+              }
+            ],
+            "completed_at": "2017-11-03T06:17:34.652Z",
+            "completed_by": "5a0c8e27a9d454cc150997c9",
+            "end_at": "2018-02-20T18:00:00Z",
+            "start_at": "2018-02-20T14:00:00Z",
+            "time_zone": "America/New_York",
+            "title": "Telephone Call",
+            "type": "telephone-call"
+          },
+          "id": "42ba7c2da9d45415234345b3",
+          "relationships": {
+            "owner": {
+              "data": {
+                "id": "5a0c8e27a9d454cc150997f7",
+                "type": "patient"
+              }
+            }
+          },
+          "type": "calendar_event"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a calendar event",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/calendar_event/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "attendee": "5ac7e74679f6868274a42e28",
+            "response_status": "accepted"
+          },
+          "relationships": {
+            "calendar_event": {
+              "data": {
+                "id": "5755db2a3db4179179999acf",
+                "type": "calendar_event"
+              }
+            },
+            "user": {
+              "data": {
+                "id": "5a0c8e27a9d454cc150997f7",
+                "type": "user"
+              }
+            }
+          },
+          "type": "calendar_event_response"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create calendar event response",
+      "url": "https://api.twinehealth.com/pub/calendar_event_response"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List coaches",
+      "url": "https://api.twinehealth.com/pub/coach"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a coach",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/coach/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List email histories",
+      "url": "https://api.twinehealth.com/pub/email_history"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an email history",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/email_history/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List groups",
+      "url": "https://api.twinehealth.com/pub/group"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "name": "New Group"
+          },
+          "type": "group"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a group",
+      "url": "https://api.twinehealth.com/pub/group"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/group/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List health profiles",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.twinehealth.com/pub/health_profile"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a health profile",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/health_profile/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List health profile answers",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.twinehealth.com/pub/health_profile_answer"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a health profile answer",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/health_profile_answer/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List health profile questions",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.twinehealth.com/pub/health_profile_question"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a health profile question",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/health_profile_question/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List health question definitions",
+      "url": "https://api.twinehealth.com/pub/health_question_definition"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a health question definition",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/health_question_definition/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "client_id": "95c78ab2-167f-40b8-8bec-8398d4b87454",
+            "client_secret": "35d18dc9-a3dd-4948-b787-063a490b9354",
+            "grant_type": "client_credentials"
+          },
+          "type": "oauth/token"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{FITBIT_PLUS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an oauth token",
+      "note": "Replace {{FITBIT_PLUS_API_KEY}} with your API key",
+      "url": "https://api.twinehealth.com/pub/oauth/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FITBIT_PLUS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the groups for a token",
+      "note": "Replace {{FITBIT_PLUS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/oauth/token/{{ID}}/groups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the organization for a token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/oauth/token/{{ID}}/organization"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an organization",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/organization/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List patients",
+      "url": "https://api.twinehealth.com/pub/patient"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "first_name": "Jack",
+            "last_name": "Frost"
+          },
+          "relationships": {
+            "groups": {
+              "data": [
+                {
+                  "id": "5755db2a3db4179179999acf",
+                  "type": "group"
+                }
+              ]
+            }
+          },
+          "type": "patient"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a patient",
+      "url": "https://api.twinehealth.com/pub/patient"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "first_name": "Jack",
+            "last_name": "Frost"
+          },
+          "relationships": {
+            "groups": {
+              "data": [
+                {
+                  "id": "5755db2a3db4179179999acf",
+                  "type": "group"
+                }
+              ]
+            }
+          },
+          "type": "patient"
+        },
+        "meta": {
+          "query": {
+            "groups": [
+              "5755db2a3db4179179999acf"
+            ],
+            "identifier": {
+              "system": "OtherPlace",
+              "value": "123456"
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Upsert patient",
+      "url": "https://api.twinehealth.com/pub/patient"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a patient",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/patient/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "first_name": "Jonathon"
+          },
+          "id": "5817ead56f5316c0d05ba8bf",
+          "type": "patient"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a patient",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/patient/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List coaches for a patient",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/patient/{{ID}}/coaches"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List groups for a patient",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/patient/{{ID}}/groups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List patient health metrics",
+      "url": "https://api.twinehealth.com/pub/patient_health_metric"
+    },
+    {
+      "body": {
+        "data": {
+          "data": {
+            "attributes": {
+              "code": {
+                "system": "LOINC",
+                "value": "13457-7"
+              },
+              "occurred_at": "2017-03-14T11:00:57.000Z",
+              "type": "ldl_cholesterol",
+              "unit": "mg/dl",
+              "value": 121
+            },
+            "relationships": {
+              "patient": {
+                "data": {
+                  "id": "",
+                  "type": "patient"
+                }
+              }
+            },
+            "type": "patient_health_metric"
+          }
+        },
+        "meta": {
+          "ignore_duplicates": false
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create patient health metrics",
+      "url": "https://api.twinehealth.com/pub/patient_health_metric"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a patient health metric",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/patient_health_metric/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List patient plan summaries",
+      "url": "https://api.twinehealth.com/pub/patient_plan_summary"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the plan summary for a patient",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/patient_plan_summary/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "adherence": {},
+            "critical": {},
+            "effective_from": "",
+            "time_zone": "",
+            "window_notification_times": {
+              "afternoon": 0,
+              "evening": 0,
+              "morning": 0,
+              "night": 0
+            },
+            "window_order": [
+              {
+                "_actions": [
+                  {}
+                ],
+                "type": ""
+              }
+            ]
+          },
+          "id": "57b36e3c04ad8c2224f2af38",
+          "links": {
+            "self": "/patient_plan_summary/57b36e3c04ad8c2224f2af38"
+          },
+          "relationships": {
+            "actions": {
+              "data": [
+                {
+                  "id": {},
+                  "type": {}
+                }
+              ],
+              "links": {
+                "related": ""
+              }
+            },
+            "bundles": {
+              "data": [
+                {
+                  "id": {},
+                  "type": {}
+                }
+              ],
+              "links": {
+                "related": ""
+              }
+            },
+            "current_results": {
+              "data": [
+                {
+                  "id": {},
+                  "type": {}
+                }
+              ],
+              "links": {
+                "related": ""
+              }
+            },
+            "patient": {
+              "data": {
+                "id": "",
+                "type": ""
+              },
+              "links": {
+                "related": ""
+              }
+            }
+          },
+          "type": "patient_plan_summary"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a plan summary",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/patient_plan_summary/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List patient health results",
+      "url": "https://api.twinehealth.com/pub/result"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a patient health result",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/result/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List rewards",
+      "url": "https://api.twinehealth.com/pub/reward"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "_thread": "",
+            "allocated_at": "",
+            "allocated_unit": "",
+            "allocated_value": 0.0,
+            "description": "",
+            "earned_at": "",
+            "earned_value": 0.0,
+            "fulfilled_at": "",
+            "fulfilled_value": 0.0,
+            "target_at": ""
+          },
+          "id": "",
+          "relationships": {
+            "patient": {
+              "data": {
+                "id": "",
+                "type": ""
+              }
+            },
+            "reward_program_activation": {
+              "data": {
+                "id": "",
+                "type": ""
+              }
+            }
+          },
+          "type": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a reward",
+      "url": "https://api.twinehealth.com/pub/reward"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a reward",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.twinehealth.com/pub/reward/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List reward earnings",
+      "url": "https://api.twinehealth.com/pub/reward_earning"
+    }
+  ]
+}

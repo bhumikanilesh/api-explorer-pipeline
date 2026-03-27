@@ -1,0 +1,281 @@
+{
+  "id": "amazonaws.com_mediapackage-vod",
+  "info": {
+    "base_url": "http://mediapackage-vod.{region}.amazonaws.com",
+    "description": "Removes tags from the specified resource. You can specify one or more tags to remove.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Elemental MediaPackage VOD",
+    "version": "2018-11-07"
+  },
+  "requests": [
+    {
+      "body": {
+        "egressAccessLogs": {
+          "LogGroupName": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /packaging_groups/{id}/configure_logs",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_groups/{{ID}}/configure_logs"
+    },
+    {
+      "body": {
+        "id": "",
+        "packagingGroupId": "",
+        "resourceId": "",
+        "sourceArn": "",
+        "sourceRoleArn": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /assets",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/assets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assets",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/assets"
+    },
+    {
+      "body": {
+        "cmafPackage": {
+          "Encryption": {
+            "ConstantInitializationVector": {},
+            "SpekeKeyProvider": {
+              "EncryptionContractConfiguration": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "HlsManifests": {},
+          "IncludeEncoderConfigurationInSegments": {},
+          "SegmentDurationSeconds": {}
+        },
+        "dashPackage": {
+          "DashManifests": {},
+          "Encryption": {
+            "SpekeKeyProvider": {
+              "EncryptionContractConfiguration": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "IncludeEncoderConfigurationInSegments": {},
+          "IncludeIframeOnlyStream": {},
+          "PeriodTriggers": {},
+          "SegmentDurationSeconds": {},
+          "SegmentTemplateFormat": {}
+        },
+        "hlsPackage": {
+          "Encryption": {
+            "ConstantInitializationVector": {},
+            "EncryptionMethod": {},
+            "SpekeKeyProvider": {
+              "EncryptionContractConfiguration": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "HlsManifests": {},
+          "IncludeDvbSubtitles": {},
+          "SegmentDurationSeconds": {},
+          "UseAudioRenditionGroup": {}
+        },
+        "id": "",
+        "mssPackage": {
+          "Encryption": {
+            "SpekeKeyProvider": {
+              "EncryptionContractConfiguration": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "MssManifests": {},
+          "SegmentDurationSeconds": {}
+        },
+        "packagingGroupId": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /packaging_configurations",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_configurations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /packaging_configurations",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_configurations"
+    },
+    {
+      "body": {
+        "authorization": {
+          "CdnIdentifierSecret": {},
+          "SecretsRoleArn": {}
+        },
+        "egressAccessLogs": {
+          "LogGroupName": {}
+        },
+        "id": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /packaging_groups",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /packaging_groups",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /assets/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/assets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assets/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/assets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /packaging_configurations/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_configurations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /packaging_configurations/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_configurations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /packaging_groups/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_groups/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /packaging_groups/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_groups/{{ID}}"
+    },
+    {
+      "body": {
+        "authorization": {
+          "CdnIdentifierSecret": {},
+          "SecretsRoleArn": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /packaging_groups/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/packaging_groups/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resource-arn}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/tags/{{RESOURCE-ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resource-arn}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/tags/{{RESOURCE-ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resource-arn}#tagKeys",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_VOD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage-vod.{{REGION}}.amazonaws.com/tags/{{RESOURCE-ARN}}#tagKeys"
+    }
+  ]
+}

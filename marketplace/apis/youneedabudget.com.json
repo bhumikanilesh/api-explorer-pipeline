@@ -1,0 +1,462 @@
+{
+  "id": "youneedabudget.com",
+  "info": {
+    "base_url": "https://api.youneedabudget.com/v1",
+    "description": "Returns authenticated user information",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "YNAB API Endpoints",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List budgets",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key",
+      "url": "https://api.youneedabudget.com/v1/budgets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single budget",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Account list",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/accounts"
+    },
+    {
+      "body": {
+        "account": {
+          "balance": 0,
+          "name": "",
+          "type": "checking"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a new account",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single account",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List account transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/accounts/{{ACCOUNT_ID}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List categories",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single category",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/categories/{{CATEGORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List category transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/categories/{{CATEGORY_ID}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List budget months",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/months"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single budget month",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/months/{{MONTH}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single category for a specific budget month",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/months/{{MONTH}}/categories/{{CATEGORY_ID}}"
+    },
+    {
+      "body": {
+        "category": {
+          "budgeted": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a category for a specific month",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/months/{{MONTH}}/categories/{{CATEGORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List payee locations",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/payee_locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single payee location",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/payee_locations/{{PAYEE_LOCATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List payees",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/payees"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single payee",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/payees/{{PAYEE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List locations for a payee",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/payees/{{PAYEE_ID}}/payee_locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List payee transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/payees/{{PAYEE_ID}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List scheduled transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/scheduled_transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single scheduled transaction",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/scheduled_transactions/{{SCHEDULED_TRANSACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Budget Settings",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/transactions"
+    },
+    {
+      "body": {
+        "transactions": [
+          {
+            "account_id": "",
+            "amount": 0,
+            "approved": false,
+            "category_id": "",
+            "cleared": "cleared",
+            "date": "",
+            "flag_color": "red",
+            "id": "",
+            "import_id": "",
+            "memo": "",
+            "payee_id": "",
+            "payee_name": "",
+            "subtransactions": [
+              {
+                "amount": {},
+                "category_id": {},
+                "memo": {},
+                "payee_id": {},
+                "payee_name": {}
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update multiple transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/transactions"
+    },
+    {
+      "body": {
+        "transaction": {
+          "account_id": "",
+          "amount": 0,
+          "approved": false,
+          "category_id": "",
+          "cleared": "cleared",
+          "date": "",
+          "flag_color": "red",
+          "import_id": "",
+          "memo": "",
+          "payee_id": "",
+          "payee_name": "",
+          "subtransactions": [
+            {
+              "amount": 0,
+              "category_id": "",
+              "memo": "",
+              "payee_id": "",
+              "payee_name": ""
+            }
+          ]
+        },
+        "transactions": [
+          {
+            "account_id": "",
+            "amount": 0,
+            "approved": false,
+            "category_id": "",
+            "cleared": "cleared",
+            "date": "",
+            "flag_color": "red",
+            "import_id": "",
+            "memo": "",
+            "payee_id": "",
+            "payee_name": "",
+            "subtransactions": [
+              {
+                "amount": {},
+                "category_id": {},
+                "memo": {},
+                "payee_id": {},
+                "payee_name": {}
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a single transaction or multiple transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/transactions"
+    },
+    {
+      "body": {
+        "transactions": [
+          {
+            "account_id": "",
+            "amount": 0,
+            "approved": false,
+            "category_id": "",
+            "cleared": "cleared",
+            "date": "",
+            "flag_color": "red",
+            "import_id": "",
+            "memo": "",
+            "payee_id": "",
+            "payee_name": "",
+            "subtransactions": [
+              {
+                "amount": {},
+                "category_id": {},
+                "memo": {},
+                "payee_id": {},
+                "payee_name": {}
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Bulk create transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/transactions/bulk"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Import transactions",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/transactions/import"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes an existing transaction",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/transactions/{{TRANSACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single transaction",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/transactions/{{TRANSACTION_ID}}"
+    },
+    {
+      "body": {
+        "transaction": {
+          "account_id": "",
+          "amount": 0,
+          "approved": false,
+          "category_id": "",
+          "cleared": "cleared",
+          "date": "",
+          "flag_color": "red",
+          "import_id": "",
+          "memo": "",
+          "payee_id": "",
+          "payee_name": "",
+          "subtransactions": [
+            {
+              "amount": 0,
+              "category_id": "",
+              "memo": "",
+              "payee_id": "",
+              "payee_name": ""
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Updates an existing transaction",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.youneedabudget.com/v1/budgets/{{BUDGET_ID}}/transactions/{{TRANSACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{YNAB_API_ENDPOINTS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "User info",
+      "note": "Replace {{YNAB_API_ENDPOINTS_API_KEY}} with your API key",
+      "url": "https://api.youneedabudget.com/v1/user"
+    }
+  ]
+}

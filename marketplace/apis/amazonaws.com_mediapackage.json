@@ -1,0 +1,476 @@
+{
+  "id": "amazonaws.com_mediapackage",
+  "info": {
+    "base_url": "http://mediapackage.{region}.amazonaws.com",
+    "description": "AWS Elemental MediaPackage provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Elemental MediaPackage",
+    "version": "2017-10-12"
+  },
+  "requests": [
+    {
+      "body": {
+        "egressAccessLogs": {
+          "LogGroupName": {}
+        },
+        "ingressAccessLogs": {
+          "LogGroupName": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channels/{id}/configure_logs",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/channels/{{ID}}/configure_logs"
+    },
+    {
+      "body": {
+        "description": "",
+        "id": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channels",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/channels"
+    },
+    {
+      "body": {
+        "endTime": "",
+        "id": "",
+        "originEndpointId": "",
+        "s3Destination": {
+          "BucketName": {},
+          "ManifestKey": {},
+          "RoleArn": {}
+        },
+        "startTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /harvest_jobs",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/harvest_jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /harvest_jobs",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/harvest_jobs"
+    },
+    {
+      "body": {
+        "authorization": {
+          "CdnIdentifierSecret": {},
+          "SecretsRoleArn": {}
+        },
+        "channelId": "",
+        "cmafPackage": {
+          "Encryption": {
+            "ConstantInitializationVector": {},
+            "EncryptionMethod": {},
+            "KeyRotationIntervalSeconds": {},
+            "SpekeKeyProvider": {
+              "CertificateArn": {},
+              "EncryptionContractConfiguration": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "HlsManifests": {},
+          "SegmentDurationSeconds": {},
+          "SegmentPrefix": {},
+          "StreamSelection": {
+            "MaxVideoBitsPerSecond": {},
+            "MinVideoBitsPerSecond": {},
+            "StreamOrder": {}
+          }
+        },
+        "dashPackage": {
+          "AdTriggers": {},
+          "AdsOnDeliveryRestrictions": {},
+          "Encryption": {
+            "KeyRotationIntervalSeconds": {},
+            "SpekeKeyProvider": {
+              "CertificateArn": {},
+              "EncryptionContractConfiguration": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "IncludeIframeOnlyStream": {},
+          "ManifestLayout": {},
+          "ManifestWindowSeconds": {},
+          "MinBufferTimeSeconds": {},
+          "MinUpdatePeriodSeconds": {},
+          "PeriodTriggers": {},
+          "Profile": {},
+          "SegmentDurationSeconds": {},
+          "SegmentTemplateFormat": {},
+          "StreamSelection": {
+            "MaxVideoBitsPerSecond": {},
+            "MinVideoBitsPerSecond": {},
+            "StreamOrder": {}
+          },
+          "SuggestedPresentationDelaySeconds": {},
+          "UtcTiming": {},
+          "UtcTimingUri": {}
+        },
+        "description": "",
+        "hlsPackage": {
+          "AdMarkers": {},
+          "AdTriggers": {},
+          "AdsOnDeliveryRestrictions": {},
+          "Encryption": {
+            "ConstantInitializationVector": {},
+            "EncryptionMethod": {},
+            "KeyRotationIntervalSeconds": {},
+            "RepeatExtXKey": {},
+            "SpekeKeyProvider": {
+              "CertificateArn": {},
+              "EncryptionContractConfiguration": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "IncludeDvbSubtitles": {},
+          "IncludeIframeOnlyStream": {},
+          "PlaylistType": {},
+          "PlaylistWindowSeconds": {},
+          "ProgramDateTimeIntervalSeconds": {},
+          "SegmentDurationSeconds": {},
+          "StreamSelection": {
+            "MaxVideoBitsPerSecond": {},
+            "MinVideoBitsPerSecond": {},
+            "StreamOrder": {}
+          },
+          "UseAudioRenditionGroup": {}
+        },
+        "id": "",
+        "manifestName": "",
+        "mssPackage": {
+          "Encryption": {
+            "SpekeKeyProvider": {
+              "CertificateArn": {},
+              "EncryptionContractConfiguration": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "ManifestWindowSeconds": {},
+          "SegmentDurationSeconds": {},
+          "StreamSelection": {
+            "MaxVideoBitsPerSecond": {},
+            "MinVideoBitsPerSecond": {},
+            "StreamOrder": {}
+          }
+        },
+        "origination": "ALLOW",
+        "startoverWindowSeconds": 0,
+        "tags": {},
+        "timeDelaySeconds": 0,
+        "whitelist": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /origin_endpoints",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/origin_endpoints"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /origin_endpoints",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/origin_endpoints"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /channels/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/channels/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/channels/{{ID}}"
+    },
+    {
+      "body": {
+        "description": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channels/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/channels/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /origin_endpoints/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/origin_endpoints/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /origin_endpoints/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/origin_endpoints/{{ID}}"
+    },
+    {
+      "body": {
+        "authorization": {
+          "CdnIdentifierSecret": {},
+          "SecretsRoleArn": {}
+        },
+        "cmafPackage": {
+          "Encryption": {
+            "ConstantInitializationVector": {},
+            "EncryptionMethod": {},
+            "KeyRotationIntervalSeconds": {},
+            "SpekeKeyProvider": {
+              "CertificateArn": {},
+              "EncryptionContractConfiguration": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "HlsManifests": {},
+          "SegmentDurationSeconds": {},
+          "SegmentPrefix": {},
+          "StreamSelection": {
+            "MaxVideoBitsPerSecond": {},
+            "MinVideoBitsPerSecond": {},
+            "StreamOrder": {}
+          }
+        },
+        "dashPackage": {
+          "AdTriggers": {},
+          "AdsOnDeliveryRestrictions": {},
+          "Encryption": {
+            "KeyRotationIntervalSeconds": {},
+            "SpekeKeyProvider": {
+              "CertificateArn": {},
+              "EncryptionContractConfiguration": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "IncludeIframeOnlyStream": {},
+          "ManifestLayout": {},
+          "ManifestWindowSeconds": {},
+          "MinBufferTimeSeconds": {},
+          "MinUpdatePeriodSeconds": {},
+          "PeriodTriggers": {},
+          "Profile": {},
+          "SegmentDurationSeconds": {},
+          "SegmentTemplateFormat": {},
+          "StreamSelection": {
+            "MaxVideoBitsPerSecond": {},
+            "MinVideoBitsPerSecond": {},
+            "StreamOrder": {}
+          },
+          "SuggestedPresentationDelaySeconds": {},
+          "UtcTiming": {},
+          "UtcTimingUri": {}
+        },
+        "description": "",
+        "hlsPackage": {
+          "AdMarkers": {},
+          "AdTriggers": {},
+          "AdsOnDeliveryRestrictions": {},
+          "Encryption": {
+            "ConstantInitializationVector": {},
+            "EncryptionMethod": {},
+            "KeyRotationIntervalSeconds": {},
+            "RepeatExtXKey": {},
+            "SpekeKeyProvider": {
+              "CertificateArn": {},
+              "EncryptionContractConfiguration": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "IncludeDvbSubtitles": {},
+          "IncludeIframeOnlyStream": {},
+          "PlaylistType": {},
+          "PlaylistWindowSeconds": {},
+          "ProgramDateTimeIntervalSeconds": {},
+          "SegmentDurationSeconds": {},
+          "StreamSelection": {
+            "MaxVideoBitsPerSecond": {},
+            "MinVideoBitsPerSecond": {},
+            "StreamOrder": {}
+          },
+          "UseAudioRenditionGroup": {}
+        },
+        "manifestName": "",
+        "mssPackage": {
+          "Encryption": {
+            "SpekeKeyProvider": {
+              "CertificateArn": {},
+              "EncryptionContractConfiguration": {},
+              "ResourceId": {},
+              "RoleArn": {},
+              "SystemIds": {},
+              "Url": {}
+            }
+          },
+          "ManifestWindowSeconds": {},
+          "SegmentDurationSeconds": {},
+          "StreamSelection": {
+            "MaxVideoBitsPerSecond": {},
+            "MinVideoBitsPerSecond": {},
+            "StreamOrder": {}
+          }
+        },
+        "origination": "ALLOW",
+        "startoverWindowSeconds": 0,
+        "timeDelaySeconds": 0,
+        "whitelist": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /origin_endpoints/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/origin_endpoints/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /harvest_jobs/{id}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/harvest_jobs/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resource-arn}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/tags/{{RESOURCE-ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resource-arn}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/tags/{{RESOURCE-ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channels/{id}/credentials",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/channels/{{ID}}/credentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channels/{id}/ingest_endpoints/{ingest_endpoint_id}/credentials",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/channels/{{ID}}/ingest_endpoints/{{INGEST_ENDPOINT_ID}}/credentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resource-arn}#tagKeys",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIAPACKAGE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://mediapackage.{{REGION}}.amazonaws.com/tags/{{RESOURCE-ARN}}#tagKeys"
+    }
+  ]
+}

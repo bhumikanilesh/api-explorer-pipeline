@@ -1,0 +1,889 @@
+{
+  "id": "amazonaws.com_databrew",
+  "info": {
+    "base_url": "http://databrew.{region}.amazonaws.com",
+    "description": "Modifies the definition of an existing DataBrew recipe job.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Glue DataBrew",
+    "version": "2017-07-25"
+  },
+  "requests": [
+    {
+      "body": {
+        "RecipeVersions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /recipes/{name}/batchDeleteRecipeVersion",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipes/{{NAME}}/batchDeleteRecipeVersion"
+    },
+    {
+      "body": {
+        "Format": "CSV",
+        "FormatOptions": {
+          "Csv": {
+            "Delimiter": {},
+            "HeaderRow": {}
+          },
+          "Excel": {
+            "HeaderRow": {},
+            "SheetIndexes": {},
+            "SheetNames": {}
+          },
+          "Json": {
+            "MultiLine": {}
+          }
+        },
+        "Input": {
+          "DataCatalogInputDefinition": {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "TableName": {},
+            "TempDirectory": {
+              "Bucket": {},
+              "BucketOwner": {},
+              "Key": {}
+            }
+          },
+          "DatabaseInputDefinition": {
+            "DatabaseTableName": {},
+            "GlueConnectionName": {},
+            "QueryString": {},
+            "TempDirectory": {
+              "Bucket": {},
+              "BucketOwner": {},
+              "Key": {}
+            }
+          },
+          "Metadata": {
+            "SourceArn": {}
+          },
+          "S3InputDefinition": {
+            "Bucket": {},
+            "BucketOwner": {},
+            "Key": {}
+          }
+        },
+        "Name": "",
+        "PathOptions": {
+          "FilesLimit": {
+            "MaxFiles": {},
+            "Order": {},
+            "OrderedBy": {}
+          },
+          "LastModifiedDateCondition": {
+            "Expression": {},
+            "ValuesMap": {}
+          },
+          "Parameters": {}
+        },
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /datasets",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/datasets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/datasets"
+    },
+    {
+      "body": {
+        "Configuration": {
+          "ColumnStatisticsConfigurations": {},
+          "DatasetStatisticsConfiguration": {
+            "IncludedStatistics": {},
+            "Overrides": {}
+          },
+          "EntityDetectorConfiguration": {
+            "AllowedStatistics": {},
+            "EntityTypes": {}
+          },
+          "ProfileColumns": {}
+        },
+        "DatasetName": "",
+        "EncryptionKeyArn": "",
+        "EncryptionMode": "SSE-KMS",
+        "JobSample": {
+          "Mode": {},
+          "Size": {}
+        },
+        "LogSubscription": "ENABLE",
+        "MaxCapacity": 0,
+        "MaxRetries": 0,
+        "Name": "",
+        "OutputLocation": {
+          "Bucket": {},
+          "BucketOwner": {},
+          "Key": {}
+        },
+        "RoleArn": "",
+        "Tags": {},
+        "Timeout": 0,
+        "ValidationConfigurations": [
+          {
+            "RulesetArn": {},
+            "ValidationMode": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /profileJobs",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/profileJobs"
+    },
+    {
+      "body": {
+        "DatasetName": "",
+        "Name": "",
+        "RecipeName": "",
+        "RoleArn": "",
+        "Sample": {
+          "Size": {},
+          "Type": {}
+        },
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /projects",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/projects"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /projects",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/projects"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Name": "",
+        "Steps": [
+          {
+            "Action": {
+              "Operation": {},
+              "Parameters": {}
+            },
+            "ConditionExpressions": {}
+          }
+        ],
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /recipes",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /recipes",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipes"
+    },
+    {
+      "body": {
+        "DataCatalogOutputs": [
+          {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "DatabaseOptions": {
+              "TableName": {},
+              "TempDirectory": {}
+            },
+            "Overwrite": {},
+            "S3Options": {
+              "Location": {}
+            },
+            "TableName": {}
+          }
+        ],
+        "DatabaseOutputs": [
+          {
+            "DatabaseOptions": {
+              "TableName": {},
+              "TempDirectory": {}
+            },
+            "DatabaseOutputMode": {},
+            "GlueConnectionName": {}
+          }
+        ],
+        "DatasetName": "",
+        "EncryptionKeyArn": "",
+        "EncryptionMode": "SSE-KMS",
+        "LogSubscription": "ENABLE",
+        "MaxCapacity": 0,
+        "MaxRetries": 0,
+        "Name": "",
+        "Outputs": [
+          {
+            "CompressionFormat": {},
+            "Format": {},
+            "FormatOptions": {
+              "Csv": {}
+            },
+            "Location": {
+              "Bucket": {},
+              "BucketOwner": {},
+              "Key": {}
+            },
+            "MaxOutputFiles": {},
+            "Overwrite": {},
+            "PartitionColumns": {}
+          }
+        ],
+        "ProjectName": "",
+        "RecipeReference": {
+          "Name": {},
+          "RecipeVersion": {}
+        },
+        "RoleArn": "",
+        "Tags": {},
+        "Timeout": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /recipeJobs",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipeJobs"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Name": "",
+        "Rules": [
+          {
+            "CheckExpression": {},
+            "ColumnSelectors": {},
+            "Disabled": {},
+            "Name": {},
+            "SubstitutionMap": {},
+            "Threshold": {
+              "Type": {},
+              "Unit": {},
+              "Value": {}
+            }
+          }
+        ],
+        "Tags": {},
+        "TargetArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /rulesets",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/rulesets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /rulesets",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/rulesets"
+    },
+    {
+      "body": {
+        "CronExpression": "",
+        "JobNames": [
+          ""
+        ],
+        "Name": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /schedules",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/schedules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /schedules",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/schedules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /datasets/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/datasets/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/datasets/{{NAME}}"
+    },
+    {
+      "body": {
+        "Format": "CSV",
+        "FormatOptions": {
+          "Csv": {
+            "Delimiter": {},
+            "HeaderRow": {}
+          },
+          "Excel": {
+            "HeaderRow": {},
+            "SheetIndexes": {},
+            "SheetNames": {}
+          },
+          "Json": {
+            "MultiLine": {}
+          }
+        },
+        "Input": {
+          "DataCatalogInputDefinition": {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "TableName": {},
+            "TempDirectory": {
+              "Bucket": {},
+              "BucketOwner": {},
+              "Key": {}
+            }
+          },
+          "DatabaseInputDefinition": {
+            "DatabaseTableName": {},
+            "GlueConnectionName": {},
+            "QueryString": {},
+            "TempDirectory": {
+              "Bucket": {},
+              "BucketOwner": {},
+              "Key": {}
+            }
+          },
+          "Metadata": {
+            "SourceArn": {}
+          },
+          "S3InputDefinition": {
+            "Bucket": {},
+            "BucketOwner": {},
+            "Key": {}
+          }
+        },
+        "PathOptions": {
+          "FilesLimit": {
+            "MaxFiles": {},
+            "Order": {},
+            "OrderedBy": {}
+          },
+          "LastModifiedDateCondition": {
+            "Expression": {},
+            "ValuesMap": {}
+          },
+          "Parameters": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /datasets/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/datasets/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /jobs/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/jobs/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /jobs/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/jobs/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /projects/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/projects/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /projects/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/projects/{{NAME}}"
+    },
+    {
+      "body": {
+        "RoleArn": "",
+        "Sample": {
+          "Size": {},
+          "Type": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /projects/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/projects/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /recipes/{name}/recipeVersion/{recipeVersion}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipes/{{NAME}}/recipeVersion/{{RECIPE_VERSION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /rulesets/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/rulesets/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /rulesets/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/rulesets/{{NAME}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Rules": [
+          {
+            "CheckExpression": {},
+            "ColumnSelectors": {},
+            "Disabled": {},
+            "Name": {},
+            "SubstitutionMap": {},
+            "Threshold": {
+              "Type": {},
+              "Unit": {},
+              "Value": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /rulesets/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/rulesets/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /schedules/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/schedules/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /schedules/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/schedules/{{NAME}}"
+    },
+    {
+      "body": {
+        "CronExpression": "",
+        "JobNames": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /schedules/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/schedules/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /jobs/{name}/jobRun/{runId}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/jobs/{{NAME}}/jobRun/{{RUN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /recipes/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipes/{{NAME}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Steps": [
+          {
+            "Action": {
+              "Operation": {},
+              "Parameters": {}
+            },
+            "ConditionExpressions": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /recipes/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipes/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /jobs/{name}/jobRuns",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/jobs/{{NAME}}/jobRuns"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /jobs",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /recipeVersions#name",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipeVersions#name"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{ResourceArn}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{ResourceArn}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "Description": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /recipes/{name}/publishRecipe",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipes/{{NAME}}/publishRecipe"
+    },
+    {
+      "body": {
+        "ClientSessionId": "",
+        "Preview": false,
+        "RecipeStep": {
+          "Action": {
+            "Operation": {},
+            "Parameters": {}
+          },
+          "ConditionExpressions": {}
+        },
+        "StepIndex": 0,
+        "ViewFrame": {
+          "Analytics": {},
+          "ColumnRange": {},
+          "HiddenColumns": {},
+          "RowRange": {},
+          "StartColumnIndex": {},
+          "StartRowIndex": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /projects/{name}/sendProjectSessionAction",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/projects/{{NAME}}/sendProjectSessionAction"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /jobs/{name}/startJobRun",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/jobs/{{NAME}}/startJobRun"
+    },
+    {
+      "body": {
+        "AssumeControl": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /projects/{name}/startProjectSession",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/projects/{{NAME}}/startProjectSession"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /jobs/{name}/jobRun/{runId}/stopJobRun",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/jobs/{{NAME}}/jobRun/{{RUN_ID}}/stopJobRun"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{ResourceArn}#tagKeys",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "Configuration": {
+          "ColumnStatisticsConfigurations": {},
+          "DatasetStatisticsConfiguration": {
+            "IncludedStatistics": {},
+            "Overrides": {}
+          },
+          "EntityDetectorConfiguration": {
+            "AllowedStatistics": {},
+            "EntityTypes": {}
+          },
+          "ProfileColumns": {}
+        },
+        "EncryptionKeyArn": "",
+        "EncryptionMode": "SSE-KMS",
+        "JobSample": {
+          "Mode": {},
+          "Size": {}
+        },
+        "LogSubscription": "ENABLE",
+        "MaxCapacity": 0,
+        "MaxRetries": 0,
+        "OutputLocation": {
+          "Bucket": {},
+          "BucketOwner": {},
+          "Key": {}
+        },
+        "RoleArn": "",
+        "Timeout": 0,
+        "ValidationConfigurations": [
+          {
+            "RulesetArn": {},
+            "ValidationMode": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /profileJobs/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/profileJobs/{{NAME}}"
+    },
+    {
+      "body": {
+        "DataCatalogOutputs": [
+          {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "DatabaseOptions": {
+              "TableName": {},
+              "TempDirectory": {}
+            },
+            "Overwrite": {},
+            "S3Options": {
+              "Location": {}
+            },
+            "TableName": {}
+          }
+        ],
+        "DatabaseOutputs": [
+          {
+            "DatabaseOptions": {
+              "TableName": {},
+              "TempDirectory": {}
+            },
+            "DatabaseOutputMode": {},
+            "GlueConnectionName": {}
+          }
+        ],
+        "EncryptionKeyArn": "",
+        "EncryptionMode": "SSE-KMS",
+        "LogSubscription": "ENABLE",
+        "MaxCapacity": 0,
+        "MaxRetries": 0,
+        "Outputs": [
+          {
+            "CompressionFormat": {},
+            "Format": {},
+            "FormatOptions": {
+              "Csv": {}
+            },
+            "Location": {
+              "Bucket": {},
+              "BucketOwner": {},
+              "Key": {}
+            },
+            "MaxOutputFiles": {},
+            "Overwrite": {},
+            "PartitionColumns": {}
+          }
+        ],
+        "RoleArn": "",
+        "Timeout": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_GLUE_DATABREW_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /recipeJobs/{name}",
+      "note": "Replace {{AWS_GLUE_DATABREW_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://databrew.{{REGION}}.amazonaws.com/recipeJobs/{{NAME}}"
+    }
+  ]
+}

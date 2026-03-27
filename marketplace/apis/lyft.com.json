@@ -1,0 +1,229 @@
+{
+  "id": "lyft.com",
+  "info": {
+    "base_url": "https://api.lyft.com/v1",
+    "description": "Set driver availability for the provided ride_type in the city/region surrounding the specified location",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "maps"
+    ],
+    "title": "Lyft",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Cost estimates",
+      "note": "Replace {{LYFT_API_KEY}} with your API key",
+      "url": "https://api.lyft.com/v1/cost"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Available drivers nearby",
+      "note": "Replace {{LYFT_API_KEY}} with your API key",
+      "url": "https://api.lyft.com/v1/drivers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Pickup ETAs",
+      "note": "Replace {{LYFT_API_KEY}} with your API key",
+      "url": "https://api.lyft.com/v1/eta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "The user's general info",
+      "note": "Replace {{LYFT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.lyft.com/v1/profile"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List rides",
+      "note": "Replace {{LYFT_API_KEY}} with your API key",
+      "url": "https://api.lyft.com/v1/rides"
+    },
+    {
+      "body": {
+        "cost_token": "",
+        "destination": {
+          "address": "123 Main St, Anytown, CA",
+          "lat": 36.9442175,
+          "lng": -123.8679133
+        },
+        "origin": {
+          "address": "123 Main St, Anytown, CA",
+          "lat": 36.9442175,
+          "lng": -123.8679133
+        },
+        "primetime_confirmation_token": "",
+        "ride_type": "lyft"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request a Lyft",
+      "note": "Replace {{LYFT_API_KEY}} with your API key",
+      "url": "https://api.lyft.com/v1/rides"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the ride detail of a given ride ID",
+      "note": "Replace {{LYFT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lyft.com/v1/rides/{{ID}}"
+    },
+    {
+      "body": {
+        "cancel_confirmation_token": "656a91d"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cancel a ongoing requested ride",
+      "note": "Replace {{LYFT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lyft.com/v1/rides/{{ID}}/cancel"
+    },
+    {
+      "body": {
+        "address": "123 Main St, Anytown, CA",
+        "lat": 36.9442175,
+        "lng": -123.8679133
+      },
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update the destination of the ride",
+      "note": "Replace {{LYFT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lyft.com/v1/rides/{{ID}}/destination"
+    },
+    {
+      "body": {
+        "feedback": "Great ride!",
+        "rating": 5,
+        "tip": {
+          "amount": 100,
+          "currency": "USD"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Add the passenger's rating, feedback, and tip",
+      "note": "Replace {{LYFT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lyft.com/v1/rides/{{ID}}/rating"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the receipt of the rides.",
+      "note": "Replace {{LYFT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lyft.com/v1/rides/{{ID}}/receipt"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Types of rides",
+      "note": "Replace {{LYFT_API_KEY}} with your API key",
+      "url": "https://api.lyft.com/v1/ridetypes"
+    },
+    {
+      "body": {
+        "lat": 37.7833,
+        "lng": -122.4167,
+        "primetime_percentage": "25%"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Preset Prime Time percentage",
+      "note": "Replace {{LYFT_API_KEY}} with your API key",
+      "url": "https://api.lyft.com/v1/sandbox/primetime"
+    },
+    {
+      "body": {
+        "status": "lyft"
+      },
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Propagate ride through ride status",
+      "note": "Replace {{LYFT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lyft.com/v1/sandbox/rides/{{ID}}"
+    },
+    {
+      "body": {
+        "lat": 37.7833,
+        "lng": -122.4167,
+        "ride_types": [
+          "lyft",
+          "lyft_line",
+          "lyft_plus"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Preset types of rides for sandbox",
+      "note": "Replace {{LYFT_API_KEY}} with your API key",
+      "url": "https://api.lyft.com/v1/sandbox/ridetypes"
+    },
+    {
+      "body": {
+        "driver_availability": true,
+        "lat": 37.7833,
+        "lng": -122.4167
+      },
+      "headers": {
+        "Authorization": "Bearer {{LYFT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Driver availability for processing ride request",
+      "note": "Replace {{LYFT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.lyft.com/v1/sandbox/ridetypes/{{RIDE_TYPE}}"
+    }
+  ]
+}

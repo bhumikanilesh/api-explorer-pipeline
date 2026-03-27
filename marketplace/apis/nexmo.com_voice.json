@@ -1,0 +1,164 @@
+{
+  "id": "nexmo.com_voice",
+  "info": {
+    "base_url": "https://api.nexmo.com/v1/calls",
+    "description": "Play text to speech into a call",
+    "source": "apis.guru",
+    "tags": [
+      "text-generation",
+      "voice"
+    ],
+    "title": "Voice API",
+    "version": "1.3.10"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get details of your calls",
+      "note": "Replace {{VOICE_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v1/calls/"
+    },
+    {
+      "body": {
+        "event_method": "POST",
+        "event_url": [
+          "https://example.com/event"
+        ],
+        "from": {
+          "number": "14155550100",
+          "type": "phone"
+        },
+        "length_timer": 7200,
+        "machine_detection": "continue",
+        "ncco": [
+          {
+            "action": "talk",
+            "text": "Hello World"
+          }
+        ],
+        "random_from_number": false,
+        "ringing_timer": 60,
+        "to": [
+          {
+            "dtmfAnswer": {},
+            "number": {},
+            "type": {}
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an outbound call",
+      "note": "Replace {{VOICE_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v1/calls/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get detail of a specific call",
+      "note": "Replace {{VOICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v1/calls/{{UUID}}"
+    },
+    {
+      "body": {
+        "action": "transfer",
+        "destination": {
+          "ncco": [
+            {
+              "action": "talk",
+              "text": "Hello World"
+            }
+          ],
+          "type": "ncco"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Modify an in progress call",
+      "note": "Replace {{VOICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v1/calls/{{UUID}}"
+    },
+    {
+      "body": {
+        "digits": 1713
+      },
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Play DTMF tones into a call",
+      "note": "Replace {{VOICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v1/calls/{{UUID}}/dtmf"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Stop playing an audio file into a call",
+      "note": "Replace {{VOICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v1/calls/{{UUID}}/stream"
+    },
+    {
+      "body": {
+        "level": "0.4",
+        "loop": 1,
+        "stream_url": [
+          "https://example.com/waiting.mp3"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Play an audio file into a call",
+      "note": "Replace {{VOICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v1/calls/{{UUID}}/stream"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Stop text to speech in a call",
+      "note": "Replace {{VOICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v1/calls/{{UUID}}/talk"
+    },
+    {
+      "body": {
+        "language": "ar",
+        "level": "0.4",
+        "loop": 1,
+        "premium": false,
+        "style": 0,
+        "text": "Hello. How are you today?",
+        "voice_name": "Aditi"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VOICE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Play text to speech into a call",
+      "note": "Replace {{VOICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v1/calls/{{UUID}}/talk"
+    }
+  ]
+}

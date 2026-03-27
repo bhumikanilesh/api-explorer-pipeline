@@ -1,0 +1,541 @@
+{
+  "id": "linqr.app",
+  "info": {
+    "base_url": "https://run.byvalue.org",
+    "description": "This endpoint allows you to create a QR Code that allows user to quickly connect to a WiFi network. The code contains properly encoded network credentials. After scanning, the device can...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation"
+    ],
+    "title": "LinQR",
+    "version": "2.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "items": [
+          {
+            "data": "https://linqr.app",
+            "image": {
+              "modules": true,
+              "uri": {}
+            },
+            "output": {
+              "filename": "qrcode",
+              "format": {}
+            },
+            "size": {
+              "error_correction": {},
+              "quiet_zone": 4,
+              "width": 200
+            },
+            "style": {
+              "background": {},
+              "inner_eye": {},
+              "module": {},
+              "outer_eye": {}
+            }
+          }
+        ],
+        "output": {
+          "filename": "qrcodes",
+          "format": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "QR Code Batch",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/batch/qrcode"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all images",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/images"
+    },
+    {
+      "body": {
+        "image": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upload image",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/images"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete image",
+      "note": "Replace {{LINQR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://run.byvalue.org/images/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List image",
+      "note": "Replace {{LINQR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://run.byvalue.org/images/{{ID}}"
+    },
+    {
+      "body": {
+        "data": "https://linqr.app",
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Arbitrary data type QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode"
+    },
+    {
+      "body": {
+        "data": {
+          "birthday": "",
+          "cell_phone": "+1-453-5825-364",
+          "city": "Philadelphia",
+          "country": "Japan",
+          "display_name": "John Doe",
+          "email": "",
+          "encoding": "vcard",
+          "fax": "+1-601-5559-098",
+          "first_name": "John",
+          "home_phone": "+1-342-5647-234",
+          "last_name": "Doe",
+          "latitude": 39.97121,
+          "longitude": -75.1605564,
+          "memo": "Some note",
+          "nickname": "JohnD",
+          "organization": "My Organization",
+          "phone": "+1-555-3863-999",
+          "photo": "Base64String...",
+          "po_box": "12",
+          "region": "Philadelphia",
+          "revision": "",
+          "source": "",
+          "street": "Cambridge St",
+          "title": "Assistant",
+          "url": "",
+          "videophone": "+617-403-5552-419",
+          "work_phone": "+1-234-7745-789",
+          "zip_code": "22313"
+        },
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Contact QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode/contact"
+    },
+    {
+      "body": {
+        "data": {
+          "address": "1KXi...",
+          "amount": 0.001,
+          "currency": {},
+          "label": "John Doe",
+          "message": "Some message"
+        },
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cryptocurrency payment QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode/crypto"
+    },
+    {
+      "body": {
+        "data": {
+          "bcc": "",
+          "body": "Example message body for Email QRCode.\n\nRegards,\nLinQR",
+          "cc": "",
+          "subject": "Example subject",
+          "to": ""
+        },
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Email QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode/email"
+    },
+    {
+      "body": {
+        "data": {
+          "format": {},
+          "latitude": 40.689274,
+          "longitude": -74.044586
+        },
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Geolocation QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode/geo"
+    },
+    {
+      "body": {
+        "data": {
+          "phone": "+1-701-5554-303"
+        },
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Telephone QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode/phone"
+    },
+    {
+      "body": {
+        "data": {
+          "message": "Hey! Sent by LinQR",
+          "to": "+1-602-5552-149"
+        },
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "SMS QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode/sms"
+    },
+    {
+      "body": {
+        "data": {},
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Text QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode/text"
+    },
+    {
+      "body": {
+        "data": {
+          "hidden": false,
+          "password": "Pass!&#^@#*@",
+          "security": "WPA",
+          "ssid": "My WiFi network name"
+        },
+        "image": {
+          "modules": true,
+          "uri": {}
+        },
+        "output": {
+          "filename": "qrcode",
+          "format": {}
+        },
+        "size": {
+          "error_correction": {},
+          "quiet_zone": 4,
+          "width": 200
+        },
+        "style": {
+          "background": {
+            "color": "#c2fce6"
+          },
+          "inner_eye": {
+            "color": "black",
+            "shape": "dots"
+          },
+          "module": {
+            "color": "#000",
+            "shape": "horizontal_lines"
+          },
+          "outer_eye": {
+            "color": "rgb(0, 0, 255)",
+            "shape": "lightround"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{LINQR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "WiFi QR Code",
+      "note": "Replace {{LINQR_API_KEY}} with your API key",
+      "url": "https://run.byvalue.org/qrcode/wifi"
+    }
+  ]
+}

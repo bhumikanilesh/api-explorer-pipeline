@@ -1,0 +1,178 @@
+{
+  "id": "azure.com_reservations-quota",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Gets the QuotaRequest details and status by the quota requestId for the resources for the resource provider at a specific location. The requestId is returned as response to the Put requests for...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "maps"
+    ],
+    "title": "Azure Reservation",
+    "version": "2019-07-19-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESERVATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "For the specified subscription, gets the Auto Quota Increase enrollment status.",
+      "note": "Replace {{AZURE_RESERVATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Capacity/autoQuotaIncrease"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "onFailure": {
+            "emailActions": {
+              "value": [
+                {
+                  "emailAddress": {}
+                }
+              ]
+            },
+            "phoneActions": {
+              "value": [
+                {
+                  "phoneNumber": {},
+                  "preferredChannel": {}
+                }
+              ]
+            }
+          },
+          "onSuccess": {
+            "emailActions": {
+              "value": [
+                {
+                  "emailAddress": {}
+                }
+              ]
+            },
+            "phoneActions": {
+              "value": [
+                {
+                  "phoneNumber": {},
+                  "preferredChannel": {}
+                }
+              ]
+            }
+          },
+          "settings": {
+            "autoQuotaIncreaseState": {}
+          },
+          "supportTicketAction": {
+            "alternateEmailAddresses": [
+              ""
+            ],
+            "autoQuotaIncreaseState": {},
+            "country": "",
+            "firstName": "",
+            "lastName": "",
+            "phoneNumber": "",
+            "preferredContactMethod": {},
+            "primaryEmailAddress": "",
+            "severity": {},
+            "supportLanguage": ""
+          }
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESERVATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "For the specified subscription, sets the Auto Quota Increase enrollment properties.",
+      "note": "Replace {{AZURE_RESERVATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Capacity/autoQuotaIncrease"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESERVATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the current quota limit and usages for all the resources by the resource provider at the specified location.",
+      "note": "Replace {{AZURE_RESERVATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Capacity/resourceProviders/{{PROVIDER_ID}}/locations/{{LOCATION}}/serviceLimits"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESERVATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the current quota limit and usages for the resource provider for the specified location for the specific resource in the parameter.",
+      "note": "Replace {{AZURE_RESERVATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Capacity/resourceProviders/{{PROVIDER_ID}}/locations/{{LOCATION}}/serviceLimits/{{RESOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "currentValue": 0,
+        "limit": 0,
+        "name": {
+          "localizedValue": "",
+          "value": ""
+        },
+        "properties": {},
+        "quotaPeriod": "",
+        "resourceType": {},
+        "unit": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESERVATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Submits a Quota Request for a resource provider at the specified location for the specific resource in the parameter.",
+      "note": "Replace {{AZURE_RESERVATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Capacity/resourceProviders/{{PROVIDER_ID}}/locations/{{LOCATION}}/serviceLimits/{{RESOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "currentValue": 0,
+        "limit": 0,
+        "name": {
+          "localizedValue": "",
+          "value": ""
+        },
+        "properties": {},
+        "quotaPeriod": "",
+        "resourceType": {},
+        "unit": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESERVATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Submits a Quota Request for a resource provider at the specified location for the specific resource in the parameter.",
+      "note": "Replace {{AZURE_RESERVATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Capacity/resourceProviders/{{PROVIDER_ID}}/locations/{{LOCATION}}/serviceLimits/{{RESOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESERVATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "For the specified location and resource Provider, gets the quota requests under the subscription over the time\n period of one year ago from now to one year back, based on the filter specified.",
+      "note": "Replace {{AZURE_RESERVATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Capacity/resourceProviders/{{PROVIDER_ID}}/locations/{{LOCATION}}/serviceLimitsRequests"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESERVATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the Quota request status by requestId, for the specified resource provider at specified location.",
+      "note": "Replace {{AZURE_RESERVATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Capacity/resourceProviders/{{PROVIDER_ID}}/locations/{{LOCATION}}/serviceLimitsRequests/{{ID}}"
+    }
+  ]
+}

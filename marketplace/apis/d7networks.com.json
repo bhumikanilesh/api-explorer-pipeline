@@ -1,0 +1,63 @@
+{
+  "id": "d7networks.com",
+  "info": {
+    "base_url": "https://rest-api.d7networks.com/secure",
+    "description": "Send Bulk SMS  to multiple recipients using D7 SMS Gateway",
+    "source": "apis.guru",
+    "tags": [
+      "communication"
+    ],
+    "title": "D7SMS",
+    "version": "1.0.2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{D7SMS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Balance",
+      "note": "Replace {{D7SMS_API_KEY}} with your API key",
+      "url": "https://rest-api.d7networks.com/secure/balance"
+    },
+    {
+      "body": {
+        "content": "Send single SMS Testing",
+        "from": "SignSMS",
+        "to": 971562316353
+      },
+      "headers": {
+        "Authorization": "Basic {{D7SMS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "SendSMS",
+      "note": "Replace {{D7SMS_API_KEY}} with your API key",
+      "url": "https://rest-api.d7networks.com/secure/send"
+    },
+    {
+      "body": {
+        "messages": [
+          {
+            "content": "Same content goes to three numbers",
+            "from": "SignSMS",
+            "to": [
+              "971562316353",
+              "971562316354",
+              "971562316355"
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{D7SMS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Bulk SMS",
+      "note": "Replace {{D7SMS_API_KEY}} with your API key",
+      "url": "https://rest-api.d7networks.com/secure/sendbatch"
+    }
+  ]
+}

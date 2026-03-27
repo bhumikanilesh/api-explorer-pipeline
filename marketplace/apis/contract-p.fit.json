@@ -1,0 +1,891 @@
+{
+  "id": "contract-p.fit",
+  "info": {
+    "base_url": "//cfportal.contract-p.fit/api",
+    "description": "**WARNING** This will completely remove the documents, this is **not recoverable**\n\n**Permission required:** edit_format_settings",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Contract.fit API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /about/release_notes",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/about/release_notes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /about/version",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/about/version"
+    },
+    {
+      "body": {
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Login and retrieve a JWT Token",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/auth"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all API-Key",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/auth/api-key"
+    },
+    {
+      "body": {
+        "active": false,
+        "expire_at": "",
+        "roles": [
+          {
+            "document_id": "",
+            "inbox": "abcdef123456789abcdef123",
+            "role": "abcdef123456789abcdef123"
+          }
+        ],
+        "user": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new API Key",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/auth/api-key"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all API-Keys for this inbox",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/auth/api-key/inbox/{{INBOX_ID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "expire_at": "",
+        "roles": [
+          {
+            "document_id": "",
+            "inbox": "abcdef123456789abcdef123",
+            "role": "abcdef123456789abcdef123"
+          }
+        ],
+        "user": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new API Key on inbox level",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/auth/api-key/inbox/{{INBOX_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an API Key",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/auth/api-key/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get details of an API-Key",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/auth/api-key/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "PATCH",
+      "name": "Edit an API-Key",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/auth/api-key/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Create a new ephemeral token",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/auth/ephemeral"
+    },
+    {
+      "body": {
+        "roles": [
+          {
+            "document_id": "",
+            "inbox": "abcdef123456789abcdef123",
+            "role": "abcdef123456789abcdef123"
+          }
+        ],
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new JWT Token",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/auth/get_JWT"
+    },
+    {
+      "body": {
+        "new_password": "",
+        "token": "",
+        "user_name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reset the user password",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/auth/reset_password"
+    },
+    {
+      "body": {
+        "roles": [
+          {
+            "document_id": "",
+            "inbox": "abcdef123456789abcdef123",
+            "role": "abcdef123456789abcdef123"
+          }
+        ],
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new token",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/auth/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all Connections",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/connections"
+    },
+    {
+      "body": {
+        "event": "document_predict",
+        "integration": "abcdef123456789abcdef123",
+        "routing": [
+          {
+            "and_conditions": {},
+            "target": ""
+          }
+        ],
+        "scope": "abcdef123456789abcdef123",
+        "what": "original"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create connection",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/connections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a connection",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get connection",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {
+        "event": "document_predict",
+        "integration": "abcdef123456789abcdef123",
+        "routing": [
+          {
+            "and_conditions": {},
+            "target": ""
+          }
+        ],
+        "scope": "abcdef123456789abcdef123",
+        "what": "original"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update connection",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all data retention settings",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/data_retention_settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete scoped sampling settings",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/data_retention_settings/{{LEVEL}}/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get scoped data retention settings",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/data_retention_settings/{{LEVEL}}/{{ID}}"
+    },
+    {
+      "body": {
+        "settings": [
+          {
+            "age": 30,
+            "how": "FULL",
+            "what": "ALL"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update scoped data retention settings",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/data_retention_settings/{{LEVEL}}/{{ID}}"
+    },
+    {
+      "body": {
+        "experimental": false,
+        "file": "",
+        "inbox_id": "",
+        "key_value_flag": true
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Upload a new document",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/documents/"
+    },
+    {
+      "body": {
+        "custom": {},
+        "excel": {
+          "add_automation_blockers": false,
+          "add_confidence": false,
+          "add_text": true,
+          "enable_key_value": false,
+          "multiple_value_separator": ";"
+        },
+        "filter": {
+          "end_date": "",
+          "list": [
+            ""
+          ],
+          "start_date": "",
+          "type": "project"
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Generate custom output for documents",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/documents/custom_output"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "POST /documents/enrich",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/documents/enrich"
+    },
+    {
+      "body": {
+        "document_ids": [
+          "abcdef123456789abcdef123"
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /documents/file_query/{data_type}",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/file_query/{{DATA_TYPE}}"
+    },
+    {
+      "body": {
+        "filter": {
+          "_id": {
+            "$oid": "abcdef123456789abcdef123"
+          },
+          "inbox": {
+            "$in": [
+              {
+                "$oid": "abcdef123456789abcdef123"
+              }
+            ]
+          },
+          "timing_fields": {
+            "timeFrom": "",
+            "timeTo": ""
+          },
+          "timings": {
+            "done_time": {
+              "$gt": "",
+              "$gte": "",
+              "$lt": "",
+              "$lte": ""
+            },
+            "feedback_time": {
+              "$gt": "",
+              "$gte": "",
+              "$lt": "",
+              "$lte": ""
+            },
+            "receive_time": {
+              "$gt": "",
+              "$gte": "",
+              "$lt": "",
+              "$lte": ""
+            },
+            "review_start_time": {
+              "$gt": "",
+              "$gte": "",
+              "$lt": "",
+              "$lte": ""
+            },
+            "start_time": {
+              "$gt": "",
+              "$gte": "",
+              "$lt": "",
+              "$lte": ""
+            }
+          }
+        },
+        "type": "inbox"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /documents/query/{query_type}",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/query/{{QUERY_TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the document",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the document",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {
+        "cmp_version_1": "",
+        "cmp_version_2": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /documents/{document_id}/compare_versions",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/compare_versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get custom output formatted document",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/custom_output"
+    },
+    {
+      "body": {
+        "annotations": {
+          "string": [
+            {
+              "gold": "",
+              "text": "",
+              "textual_coord": [
+                0
+              ],
+              "visual_coord": [
+                0
+              ]
+            }
+          ]
+        },
+        "cmp_version": "",
+        "evaluate": true,
+        "lines": {
+          "string": [
+            {
+              "string": {
+                "gold": "",
+                "text": "",
+                "textual_coord": [
+                  {}
+                ],
+                "visual_coord": [
+                  {}
+                ]
+              }
+            }
+          ]
+        },
+        "name": "",
+        "sections": [
+          {
+            "confidence": 0,
+            "document_type": "",
+            "format": "abcdef123456789abcdef123",
+            "page": 0
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Submit a feedback",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/feedback"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get latest version",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/last_version"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get document original file",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/original_file"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /documents/{document_id}/page/{page_range}",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/page/{{PAGE_RANGE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /documents/{document_id}/page_thumbnail/{page_range}",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/page_thumbnail/{{PAGE_RANGE}}"
+    },
+    {
+      "body": {
+        "bottom_right": [
+          0
+        ],
+        "columns": [
+          {
+            "field_name": "",
+            "x_bounds": [
+              0
+            ]
+          }
+        ],
+        "first_row_y_bounds": [
+          0
+        ],
+        "header_bottom_y": 0,
+        "name": "",
+        "top_left": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Process a table-level annotation",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/process_table_annotation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Schedule document reprocessing",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/reprocess"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /documents/{document_id}/reverse/{page_range}",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/reverse/{{PAGE_RANGE}}"
+    },
+    {
+      "body": {
+        "escalate": {
+          "by": "abcdef123456789abcdef123",
+          "since": "",
+          "value": false
+        },
+        "last_version": "",
+        "lock": {
+          "by": "abcdef123456789abcdef123",
+          "since": "",
+          "value": false
+        },
+        "opened_by": {
+          "by": "abcdef123456789abcdef123",
+          "since": "",
+          "value": false
+        },
+        "reject": {
+          "by": "abcdef123456789abcdef123",
+          "since": "",
+          "value": false
+        },
+        "status_data": {
+          "archived": false,
+          "data": false,
+          "escalate": false,
+          "feedback": false,
+          "lock": false,
+          "ready_accepted": false,
+          "ready_attempts": 0,
+          "reject": false,
+          "reject_accepted": false,
+          "reject_attempts": 0,
+          "sampling": false,
+          "submit_accepted": false,
+          "submit_attempts": 0,
+          "success": false
+        },
+        "submitted": {
+          "by": "abcdef123456789abcdef123",
+          "since": "",
+          "value": false
+        },
+        "timings": {
+          "done_time": "",
+          "feedback_time": "",
+          "processing_period": 0.0,
+          "receive_time": "",
+          "start_time": "",
+          "submit_time": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update document status",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/status_data"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the document text",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/text"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the document Workflow",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{DOCUMENT_ID}}/workflow"
+    },
+    {
+      "body": {
+        "experimental": false,
+        "file": "",
+        "key_value_flag": false,
+        "sync": true
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Upload a new doc to the inbox",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{INBOX_ID}}"
+    },
+    {
+      "body": {
+        "document_ids": [
+          "abcdef123456789abcdef123"
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Copy documents to another inbox",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{INBOX_ID}}/copy_inbox"
+    },
+    {
+      "body": {
+        "document_ids": [
+          "abcdef123456789abcdef123"
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Move documents to another inbox",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/documents/{{INBOX_ID}}/move_inbox"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get lists of format",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/formats"
+    },
+    {
+      "body": {
+        "display_name": "",
+        "document_types": [
+          {
+            "display_name": "",
+            "field_name": ""
+          }
+        ],
+        "labels": [
+          {
+            "category": "annotation",
+            "count_in_evaluation": true,
+            "description": "",
+            "display_name": "",
+            "field_name": "",
+            "formula": "",
+            "initialized": true,
+            "is_library": false,
+            "mandatory": true,
+            "mandatory_if": {},
+            "multiple": true,
+            "options": [
+              {
+                "active": false,
+                "display_name": "",
+                "name": ""
+              }
+            ],
+            "scope": "section",
+            "type": "string",
+            "visible": true,
+            "visible_if": {}
+          }
+        ],
+        "name": "",
+        "separators": [
+          {
+            "name": "",
+            "page": 0
+          }
+        ],
+        "table_types": [
+          {
+            "collapsed": false,
+            "columns": [
+              {
+                "category": "annotation",
+                "count_in_evaluation": true,
+                "description": "",
+                "display_name": "",
+                "field_name": "",
+                "formula": "",
+                "initialized": true,
+                "is_library": false,
+                "mandatory": true,
+                "mandatory_if": {},
+                "multiple": true,
+                "options": [
+                  {}
+                ],
+                "scope": "section",
+                "type": "string",
+                "visible": true,
+                "visible_if": {}
+              }
+            ],
+            "contains_line_items": false,
+            "initialized": false,
+            "label": "",
+            "scope": "section"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create format",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/formats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get supported document_types",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key",
+      "url": "//cfportal.contract-p.fit/api/formats/document_types"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONTRACTFIT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the format",
+      "note": "Replace {{CONTRACTFIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//cfportal.contract-p.fit/api/formats/{{FORMAT_ID}}"
+    }
+  ]
+}

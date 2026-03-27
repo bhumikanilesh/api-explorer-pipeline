@@ -1,0 +1,102 @@
+{
+  "id": "adyen.com_TransferService",
+  "info": {
+    "base_url": "https://balanceplatform-api-test.adyen.com/btl/v3",
+    "description": "Starts a request to transfer funds to [balance accounts](https://docs.adyen.com/api-explorer/#/balanceplatform/latest/post/balanceAccounts), [transfer...",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "Transfers API",
+    "version": "3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRANSFERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all transactions",
+      "note": "Replace {{TRANSFERS_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/btl/v3/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TRANSFERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a transaction",
+      "note": "Replace {{TRANSFERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://balanceplatform-api-test.adyen.com/btl/v3/transactions/{{ID}}"
+    },
+    {
+      "body": {
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "balanceAccountId": "",
+        "category": "bank",
+        "counterparty": {
+          "balanceAccountId": "",
+          "bankAccount": {
+            "accountHolder": {
+              "address": {
+                "city": "",
+                "country": "",
+                "line1": "",
+                "line2": "",
+                "postalCode": "",
+                "stateOrProvince": ""
+              },
+              "dateOfBirth": "",
+              "firstName": "",
+              "fullName": "",
+              "lastName": "",
+              "reference": "",
+              "type": "individual"
+            },
+            "accountIdentification": {
+              "accountNumber": "",
+              "bsbCode": "",
+              "type": "auLocal"
+            }
+          },
+          "transferInstrumentId": ""
+        },
+        "description": "",
+        "id": "",
+        "paymentInstrumentId": "",
+        "priority": "crossBorder",
+        "reference": "",
+        "referenceForBeneficiary": "",
+        "ultimateParty": {
+          "address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postalCode": "",
+            "stateOrProvince": ""
+          },
+          "dateOfBirth": "",
+          "firstName": "",
+          "fullName": "",
+          "lastName": "",
+          "reference": "",
+          "type": "individual"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{TRANSFERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Transfer funds",
+      "note": "Replace {{TRANSFERS_API_KEY}} with your API key",
+      "url": "https://balanceplatform-api-test.adyen.com/btl/v3/transfers"
+    }
+  ]
+}

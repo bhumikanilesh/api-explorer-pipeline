@@ -1,0 +1,72 @@
+{
+  "id": "stoplight.io",
+  "info": {
+    "base_url": "https://api.stoplight.io/v1",
+    "description": "Unpublish the documentation associated with the given API version.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Stoplight",
+    "version": "api-v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "specData": {},
+        "url": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Publish Anonymous",
+      "url": "https://api.stoplight.io/v1/versions/publish/anon"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Export",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stoplight.io/v1/versions/{{VERSION_ID}}/export/{{FORMAT}}"
+    },
+    {
+      "body": {
+        "options": {
+          "removeExtraEndpoints": true,
+          "removeExtraModels": true
+        },
+        "url": "http://petstore.swagger.io/v2/swagger.json"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{STOPLIGHT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Import",
+      "note": "Replace {{STOPLIGHT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stoplight.io/v1/versions/{{VERSION_ID}}/import"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{STOPLIGHT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Publish",
+      "note": "Replace {{STOPLIGHT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stoplight.io/v1/versions/{{VERSION_ID}}/publish"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{STOPLIGHT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Unpublish",
+      "note": "Replace {{STOPLIGHT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stoplight.io/v1/versions/{{VERSION_ID}}/unpublish"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "twilio.com_twilio_oauth_v1",
+  "info": {
+    "base_url": "https://oauth.twilio.com",
+    "description": "Retrieves the consented UserInfo and other claims about the logged-in subject (end-user).",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "communication"
+    ],
+    "title": "Twilio - Oauth",
+    "version": "1.42.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_OAUTH_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/.well-known/openid-configuration",
+      "note": "Replace {{TWILIO__OAUTH_API_KEY}} with your API key",
+      "url": "https://oauth.twilio.com/v1/.well-known/openid-configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_OAUTH_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/certs",
+      "note": "Replace {{TWILIO__OAUTH_API_KEY}} with your API key",
+      "url": "https://oauth.twilio.com/v1/certs"
+    },
+    {
+      "body": {
+        "Audiences": [
+          ""
+        ],
+        "ClientSid": "",
+        "Scopes": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_OAUTH_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/device/code",
+      "note": "Replace {{TWILIO__OAUTH_API_KEY}} with your API key",
+      "url": "https://oauth.twilio.com/v1/device/code"
+    },
+    {
+      "body": {
+        "ClientSecret": "",
+        "ClientSid": "",
+        "Code": "",
+        "CodeVerifier": "",
+        "DeviceCode": "",
+        "DeviceId": "",
+        "GrantType": "",
+        "RefreshToken": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_OAUTH_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/token",
+      "note": "Replace {{TWILIO__OAUTH_API_KEY}} with your API key",
+      "url": "https://oauth.twilio.com/v1/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_OAUTH_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/userinfo",
+      "note": "Replace {{TWILIO__OAUTH_API_KEY}} with your API key",
+      "url": "https://oauth.twilio.com/v1/userinfo"
+    }
+  ]
+}

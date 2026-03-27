@@ -1,0 +1,435 @@
+{
+  "id": "amazonaws.com_finspace-data",
+  "info": {
+    "base_url": "http://finspace-api.{region}.amazonaws.com",
+    "description": "Resets the password for a specified user ID and generates a temporary one. Only a superuser can reset password for other users. Resetting the password immediately invalidates the previous password...",
+    "source": "apis.guru",
+    "tags": [
+      "text-generation"
+    ],
+    "title": "FinSpace Public API",
+    "version": "2020-07-13"
+  },
+  "requests": [
+    {
+      "body": {
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /permission-group/{permissionGroupId}/users/{userId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/permission-group/{{PERMISSION_GROUP_ID}}/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /permission-group/{permissionGroupId}/users/{userId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/permission-group/{{PERMISSION_GROUP_ID}}/users/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "changeType": "REPLACE",
+        "clientToken": "",
+        "formatParams": {},
+        "sourceParams": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /datasets/{datasetId}/changesetsv2",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasets/{{DATASET_ID}}/changesetsv2"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets/{datasetId}/changesetsv2",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasets/{{DATASET_ID}}/changesetsv2"
+    },
+    {
+      "body": {
+        "asOfTimestamp": 0,
+        "autoUpdate": false,
+        "clientToken": "",
+        "destinationTypeParams": {
+          "destinationType": {},
+          "s3DestinationExportFileFormat": {},
+          "s3DestinationExportFileFormatOptions": {}
+        },
+        "partitionColumns": [
+          ""
+        ],
+        "sortColumns": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /datasets/{datasetId}/dataviewsv2",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasets/{{DATASET_ID}}/dataviewsv2"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets/{datasetId}/dataviewsv2",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasets/{{DATASET_ID}}/dataviewsv2"
+    },
+    {
+      "body": {
+        "alias": "",
+        "clientToken": "",
+        "datasetDescription": "",
+        "datasetTitle": "",
+        "kind": "TABULAR",
+        "ownerInfo": {
+          "email": {},
+          "name": {},
+          "phoneNumber": {}
+        },
+        "permissionGroupParams": {
+          "datasetPermissions": {},
+          "permissionGroupId": {}
+        },
+        "schemaDefinition": {
+          "tabularSchemaConfig": {
+            "columns": {},
+            "primaryKeyColumns": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /datasetsv2",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasetsv2"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasetsv2",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasetsv2"
+    },
+    {
+      "body": {
+        "applicationPermissions": [
+          "CreateDataset"
+        ],
+        "clientToken": "",
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /permission-group",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/permission-group"
+    },
+    {
+      "body": {
+        "ApiAccess": "ENABLED",
+        "apiAccessPrincipalArn": "",
+        "clientToken": "",
+        "emailAddress": "",
+        "firstName": "",
+        "lastName": "",
+        "type": "SUPER_USER"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /user",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/user"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /datasetsv2/{datasetId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasetsv2/{{DATASET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasetsv2/{datasetId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasetsv2/{{DATASET_ID}}"
+    },
+    {
+      "body": {
+        "alias": "",
+        "clientToken": "",
+        "datasetDescription": "",
+        "datasetTitle": "",
+        "kind": "TABULAR",
+        "schemaDefinition": {
+          "tabularSchemaConfig": {
+            "columns": {},
+            "primaryKeyColumns": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /datasetsv2/{datasetId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasetsv2/{{DATASET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /permission-group/{permissionGroupId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/permission-group/{{PERMISSION_GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /permission-group/{permissionGroupId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/permission-group/{{PERMISSION_GROUP_ID}}"
+    },
+    {
+      "body": {
+        "applicationPermissions": [
+          "CreateDataset"
+        ],
+        "clientToken": "",
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /permission-group/{permissionGroupId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/permission-group/{{PERMISSION_GROUP_ID}}"
+    },
+    {
+      "body": {
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /user/{userId}/disable",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/user/{{USER_ID}}/disable"
+    },
+    {
+      "body": {
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /user/{userId}/enable",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/user/{{USER_ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets/{datasetId}/changesetsv2/{changesetId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasets/{{DATASET_ID}}/changesetsv2/{{CHANGESET_ID}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "formatParams": {},
+        "sourceParams": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /datasets/{datasetId}/changesetsv2/{changesetId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasets/{{DATASET_ID}}/changesetsv2/{{CHANGESET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets/{datasetId}/dataviewsv2/{dataviewId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasets/{{DATASET_ID}}/dataviewsv2/{{DATAVIEW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /datasets/{datasetId}/dataviewsv2/{dataviewId}/external-access-details",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/datasets/{{DATASET_ID}}/dataviewsv2/{{DATAVIEW_ID}}/external-access-details"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /credentials/programmatic#environmentId",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/credentials/programmatic#environmentId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /user/{userId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/user/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "apiAccess": "ENABLED",
+        "apiAccessPrincipalArn": "",
+        "clientToken": "",
+        "firstName": "",
+        "lastName": "",
+        "type": "SUPER_USER"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /user/{userId}",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/user/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "locationType": "INGESTION"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /workingLocationV1",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/workingLocationV1"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /permission-group#maxResults",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/permission-group#maxResults"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /user/{userId}/permission-groups#maxResults",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/user/{{USER_ID}}/permission-groups#maxResults"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /user#maxResults",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/user#maxResults"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /permission-group/{permissionGroupId}/users#maxResults",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/permission-group/{{PERMISSION_GROUP_ID}}/users#maxResults"
+    },
+    {
+      "body": {
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FINSPACE_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /user/{userId}/password",
+      "note": "Replace {{FINSPACE_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://finspace-api.{{REGION}}.amazonaws.com/user/{{USER_ID}}/password"
+    }
+  ]
+}

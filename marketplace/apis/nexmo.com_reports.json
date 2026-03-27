@@ -1,0 +1,92 @@
+{
+  "id": "nexmo.com_reports",
+  "info": {
+    "base_url": "https://api.nexmo.com",
+    "description": "Download a zipped archive of the rendered report. The file is available for download for 72 hours. The zip file will be named `_.zip` The csv file in the zip archive will be named as `report___.csv`...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Reports API",
+    "version": "2.2.2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{REPORTS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List reports",
+      "note": "Replace {{REPORTS_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v2/reports"
+    },
+    {
+      "body": {
+        "account_id": "abcdef01",
+        "account_ref": "",
+        "callback_url": "https://requestb.in/12345",
+        "client_ref": "",
+        "date_end": "2018-01-01T00:00:00+00:00",
+        "date_start": "2017-12-01T00:00:00+00:00",
+        "direction": "outbound",
+        "from": "441234567890",
+        "include_message": "true",
+        "include_subaccounts": "false",
+        "network": "23415",
+        "product": "SMS",
+        "show_concatenated": "false",
+        "status": "delivered",
+        "to": "441234567890"
+      },
+      "headers": {
+        "Authorization": "Basic {{REPORTS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an asynchronous report",
+      "note": "Replace {{REPORTS_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v2/reports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{REPORTS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Load records synchronously",
+      "note": "Replace {{REPORTS_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v2/reports/records"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{REPORTS_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Cancel the execution of a report",
+      "note": "Replace {{REPORTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v2/reports/{{REPORT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{REPORTS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get status of report",
+      "note": "Replace {{REPORTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v2/reports/{{REPORT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{REPORTS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get report data",
+      "note": "Replace {{REPORTS_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v3/media/{{FILE_ID}}"
+    }
+  ]
+}

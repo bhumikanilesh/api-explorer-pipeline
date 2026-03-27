@@ -1,0 +1,376 @@
+{
+  "id": "twilio.com_twilio_proxy_v1",
+  "info": {
+    "base_url": "https://proxy.twilio.com",
+    "description": "Update a specific Service.",
+    "source": "apis.guru",
+    "tags": [
+      "communication"
+    ],
+    "title": "Twilio - Proxy",
+    "version": "1.42.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key",
+      "url": "https://proxy.twilio.com/v1/Services"
+    },
+    {
+      "body": {
+        "CallbackUrl": "",
+        "ChatInstanceSid": "",
+        "DefaultTtl": 0,
+        "GeoMatchLevel": "area-code",
+        "InterceptCallbackUrl": "",
+        "NumberSelectionBehavior": "avoid-sticky",
+        "OutOfSessionCallbackUrl": "",
+        "UniqueName": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key",
+      "url": "https://proxy.twilio.com/v1/Services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/PhoneNumbers",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/PhoneNumbers"
+    },
+    {
+      "body": {
+        "IsReserved": false,
+        "PhoneNumber": "",
+        "Sid": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/PhoneNumbers",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/PhoneNumbers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/PhoneNumbers/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/PhoneNumbers/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/PhoneNumbers/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/PhoneNumbers/{{SID}}"
+    },
+    {
+      "body": {
+        "IsReserved": false
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/PhoneNumbers/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/PhoneNumbers/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Sessions",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions"
+    },
+    {
+      "body": {
+        "DateExpiry": "",
+        "Mode": "message-only",
+        "Participants": [
+          {}
+        ],
+        "Status": "open",
+        "Ttl": 0,
+        "UniqueName": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Sessions",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Interactions",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Interactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Interactions/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Interactions/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Interactions/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Interactions/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Participants"
+    },
+    {
+      "body": {
+        "FriendlyName": "",
+        "Identifier": "",
+        "ProxyIdentifier": "",
+        "ProxyIdentifierSid": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Participants"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Participants/{{PARTICIPANT_SID}}/MessageInteractions"
+    },
+    {
+      "body": {
+        "Body": "",
+        "MediaUrl": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Participants/{{PARTICIPANT_SID}}/MessageInteractions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Participants/{{PARTICIPANT_SID}}/MessageInteractions/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Participants/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SESSION_SID}}/Participants/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/Sessions/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/Sessions/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SID}}"
+    },
+    {
+      "body": {
+        "DateExpiry": "",
+        "Status": "open",
+        "Ttl": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/Sessions/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/Sessions/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/ShortCodes",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/ShortCodes"
+    },
+    {
+      "body": {
+        "Sid": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/ShortCodes",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/ShortCodes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{ServiceSid}/ShortCodes/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/ShortCodes/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{ServiceSid}/ShortCodes/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/ShortCodes/{{SID}}"
+    },
+    {
+      "body": {
+        "IsReserved": false
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{ServiceSid}/ShortCodes/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SERVICE_SID}}/ShortCodes/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/Services/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/Services/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SID}}"
+    },
+    {
+      "body": {
+        "CallbackUrl": "",
+        "ChatInstanceSid": "",
+        "DefaultTtl": 0,
+        "GeoMatchLevel": "area-code",
+        "InterceptCallbackUrl": "",
+        "NumberSelectionBehavior": "avoid-sticky",
+        "OutOfSessionCallbackUrl": "",
+        "UniqueName": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{TWILIO_PROXY_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/Services/{Sid}",
+      "note": "Replace {{TWILIO__PROXY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://proxy.twilio.com/v1/Services/{{SID}}"
+    }
+  ]
+}

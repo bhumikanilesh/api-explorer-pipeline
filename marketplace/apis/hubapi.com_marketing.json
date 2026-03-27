@@ -1,0 +1,359 @@
+{
+  "id": "hubapi.com_marketing",
+  "info": {
+    "base_url": "https://api.hubapi.com/",
+    "description": "Marketing Events Extension provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Marketing Events Extension",
+    "version": "v3"
+  },
+  "requests": [
+    {
+      "body": {
+        "inputs": [
+          {
+            "interactionDateTime": 0,
+            "properties": {},
+            "vid": 0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Record",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/attendance/{{EXTERNAL_EVENT_ID}}/{{SUBSCRIBER_STATE}}/create"
+    },
+    {
+      "body": {
+        "inputs": [
+          {
+            "contactProperties": {},
+            "email": "",
+            "interactionDateTime": 0,
+            "properties": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Record",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/attendance/{{EXTERNAL_EVENT_ID}}/{{SUBSCRIBER_STATE}}/email-create"
+    },
+    {
+      "body": {
+        "customProperties": [
+          {
+            "name": "",
+            "persistenceTimestamp": 0,
+            "requestId": "",
+            "selectedByUser": false,
+            "selectedByUserTimestamp": 0,
+            "source": "IMPORT",
+            "sourceId": "",
+            "sourceLabel": "",
+            "sourceMetadata": "",
+            "sourceVid": [
+              0
+            ],
+            "timestamp": 0,
+            "updatedByUserId": 0,
+            "useTimestampAsPersistenceTimestamp": false,
+            "value": ""
+          }
+        ],
+        "endDateTime": "",
+        "eventCancelled": false,
+        "eventDescription": "",
+        "eventName": "",
+        "eventOrganizer": "",
+        "eventType": "",
+        "eventUrl": "",
+        "externalAccountId": "",
+        "externalEventId": "",
+        "startDateTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /marketing/v3/marketing-events/events",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events"
+    },
+    {
+      "body": {
+        "inputs": [
+          {
+            "appId": 0,
+            "externalAccountId": "",
+            "externalEventId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /marketing/v3/marketing-events/events/delete",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/delete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MARKETING_EVENTS_EXTENSION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Search for marketing events",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/search"
+    },
+    {
+      "body": {
+        "inputs": [
+          {
+            "customProperties": [
+              {
+                "name": "",
+                "persistenceTimestamp": 0,
+                "requestId": "",
+                "selectedByUser": false,
+                "selectedByUserTimestamp": 0,
+                "source": "IMPORT",
+                "sourceId": "",
+                "sourceLabel": "",
+                "sourceMetadata": "",
+                "sourceVid": [
+                  {}
+                ],
+                "timestamp": 0,
+                "updatedByUserId": 0,
+                "useTimestampAsPersistenceTimestamp": false,
+                "value": ""
+              }
+            ],
+            "endDateTime": "",
+            "eventCancelled": false,
+            "eventDescription": "",
+            "eventName": "",
+            "eventOrganizer": "",
+            "eventType": "",
+            "eventUrl": "",
+            "externalAccountId": "",
+            "externalEventId": "",
+            "startDateTime": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /marketing/v3/marketing-events/events/upsert",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/upsert"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /marketing/v3/marketing-events/events/{externalEventId}",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/{{EXTERNAL_EVENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MARKETING_EVENTS_EXTENSION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /marketing/v3/marketing-events/events/{externalEventId}",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/{{EXTERNAL_EVENT_ID}}"
+    },
+    {
+      "body": {
+        "customProperties": [
+          {
+            "name": "",
+            "persistenceTimestamp": 0,
+            "requestId": "",
+            "selectedByUser": false,
+            "selectedByUserTimestamp": 0,
+            "source": "IMPORT",
+            "sourceId": "",
+            "sourceLabel": "",
+            "sourceMetadata": "",
+            "sourceVid": [
+              0
+            ],
+            "timestamp": 0,
+            "updatedByUserId": 0,
+            "useTimestampAsPersistenceTimestamp": false,
+            "value": ""
+          }
+        ],
+        "endDateTime": "",
+        "eventCancelled": false,
+        "eventDescription": "",
+        "eventName": "",
+        "eventOrganizer": "",
+        "eventType": "",
+        "eventUrl": "",
+        "startDateTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /marketing/v3/marketing-events/events/{externalEventId}",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/{{EXTERNAL_EVENT_ID}}"
+    },
+    {
+      "body": {
+        "customProperties": [
+          {
+            "name": "",
+            "persistenceTimestamp": 0,
+            "requestId": "",
+            "selectedByUser": false,
+            "selectedByUserTimestamp": 0,
+            "source": "IMPORT",
+            "sourceId": "",
+            "sourceLabel": "",
+            "sourceMetadata": "",
+            "sourceVid": [
+              0
+            ],
+            "timestamp": 0,
+            "updatedByUserId": 0,
+            "useTimestampAsPersistenceTimestamp": false,
+            "value": ""
+          }
+        ],
+        "endDateTime": "",
+        "eventCancelled": false,
+        "eventDescription": "",
+        "eventName": "",
+        "eventOrganizer": "",
+        "eventType": "",
+        "eventUrl": "",
+        "externalAccountId": "",
+        "externalEventId": "",
+        "startDateTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /marketing/v3/marketing-events/events/{externalEventId}",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/{{EXTERNAL_EVENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /marketing/v3/marketing-events/events/{externalEventId}/cancel",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/{{EXTERNAL_EVENT_ID}}/cancel"
+    },
+    {
+      "body": {
+        "endDateTime": "",
+        "startDateTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /marketing/v3/marketing-events/events/{externalEventId}/complete",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/{{EXTERNAL_EVENT_ID}}/complete"
+    },
+    {
+      "body": {
+        "inputs": [
+          {
+            "contactProperties": {},
+            "email": "",
+            "interactionDateTime": 0,
+            "properties": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /marketing/v3/marketing-events/events/{externalEventId}/{subscriberState}/email-upsert",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/{{EXTERNAL_EVENT_ID}}/{{SUBSCRIBER_STATE}}/email-upsert"
+    },
+    {
+      "body": {
+        "inputs": [
+          {
+            "interactionDateTime": 0,
+            "properties": {},
+            "vid": 0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /marketing/v3/marketing-events/events/{externalEventId}/{subscriberState}/upsert",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/events/{{EXTERNAL_EVENT_ID}}/{{SUBSCRIBER_STATE}}/upsert"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /marketing/v3/marketing-events/{appId}/settings",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/{{APP_ID}}/settings"
+    },
+    {
+      "body": {
+        "eventDetailsUrl": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETING_EVENTS_EXTENSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /marketing/v3/marketing-events/{appId}/settings",
+      "note": "Replace {{MARKETING_EVENTS_EXTENSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//marketing/v3/marketing-events/{{APP_ID}}/settings"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "callcontrol.com",
+  "info": {
+    "base_url": "https://api.callcontrol.com",
+    "description": "This returns information required to perform basic call blocking behaviors\r\n            Try with api_key 'demo' and phone numbers 18008472911, 13157244022, 17275567300, 18008276655, and 12061231234...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Call Control API",
+    "version": "2015-11-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Complaints: Free service (with registration), providing community and government complaint lookup by phone number for up to 2,000 queries per month.  Details include number complaint rates from (FTC, FCC, IRS, Indiana Attorney  General) and key entity tag extractions from complaints.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.callcontrol.com/api/2015-11-01/Complaints/{{PHONE_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Enterprise  GET: GetUser\r\nReturns the current information from the user;  try 12066194123 as demo",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.callcontrol.com/api/2015-11-01/Enterprise/GetUser/{{PHONE_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Enterprise  GET: ShouldBlock\r\nSimple Enteprise which returns a call block proceed decision.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.callcontrol.com/api/2015-11-01/Enterprise/ShouldBlock/{{PHONE_NUMBER}}/{{USER_PHONE_NUMBER}}"
+    },
+    {
+      "body": {
+        "Age": 0,
+        "BlackList": [
+          ""
+        ],
+        "BlockBehavior": "allow",
+        "BreakThroughQhWithMultipleCalls": false,
+        "Email": "",
+        "FirstName": "",
+        "Gender": "",
+        "LastName": "",
+        "MiddleName": "",
+        "PhoneNumbeRegion": "",
+        "PhoneNumber": "",
+        "QuietHourList": [
+          {
+            "DayOfWeekList": [
+              "Sunday"
+            ],
+            "DurationMin": 0,
+            "StartHourLocal": 0,
+            "StartMinLocal": 0,
+            "TimeZoneName": ""
+          }
+        ],
+        "Salutation": "",
+        "Suffix": "",
+        "UseCommunityBlacklist": false,
+        "WhiteList": [
+          ""
+        ],
+        "WhiteListBreaksQh": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "UpsertUser: insert or update all properties from a user\r\nPhoneNumber\r\nWhiteList (list of phone numbers to whitelist)\r\nBlackList (list of phone numbers to blacklist)\r\nQuietHourList (list of quiet hour objects)\r\nUseCommunityBlacklist (enable / disable community blacklist) default true\r\nBreakThroughQhWithMultipleCalls (break through quiet hours with two calls in 3 minutes)\r\nWhiteListBreaksQh (break through quiet hours for whitelist)",
+      "url": "https://api.callcontrol.com/api/2015-11-01/Enterprise/UpsertUser"
+    },
+    {
+      "body": {
+        "CallTime": "",
+        "CallerType": "Unknown",
+        "Comment": "",
+        "IpAddress": "",
+        "Latitude": 0.0,
+        "Longitude": 0.0,
+        "PhoneNumber": "",
+        "ReportedCallerId": "",
+        "ReportedCallerName": "",
+        "Reporter": "",
+        "UnwantedCall": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Report: report spam calls received to better tune our algorithms based upon spam calls you receive",
+      "url": "https://api.callcontrol.com/api/2015-11-01/Report"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Reputation:\r\nPremium service which returns a reputation informaiton of a phone number via API.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.callcontrol.com/api/2015-11-01/Reputation/{{PHONE_NUMBER}}"
+    }
+  ]
+}

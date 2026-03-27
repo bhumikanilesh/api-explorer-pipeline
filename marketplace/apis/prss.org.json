@@ -1,0 +1,431 @@
+{
+  "id": "prss.org",
+  "info": {
+    "base_url": "",
+    "description": "The program information (PI) document holds the linear and the on-demand schedule of programs for a service over a 24 hour period. This information provides an electronic program guide (EPG) to...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "communication",
+      "text-generation"
+    ],
+    "title": "ContentDepot",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets broadcast services matching the given criteria.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/broadcastservices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the broadcast service matching the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/broadcastservices/{{ID}}"
+    },
+    {
+      "body": {
+        "file": "",
+        "name": "",
+        "parent-id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a file.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "/api/v2/cddrive/files/content"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a file.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/cddrive/files/{{FILE-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get file information.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/cddrive/files/{{FILE-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "UNDER DEVELOPMENT - Download a file.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/cddrive/files/{{FILE-ID}}/content"
+    },
+    {
+      "body": {
+        "name": "",
+        "parent-id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a folder.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/cddrive/folders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "UNDER DEVELOPMENT - Delete a folder.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/cddrive/folders/{{FOLDER-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "UNDER DEVELOPMENT - Get folder information.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/cddrive/folders/{{FOLDER-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the items in the folder.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/cddrive/folders/{{FOLDER-ID}}/items"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets episodes matching the given criteria.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/episodes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the episode matching the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/episodes/{{ID}}"
+    },
+    {
+      "body": {
+        "format": "radiodns",
+        "name": "",
+        "program": {
+          "airDate": "",
+          "title": ""
+        },
+        "uri": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create a batch operation on EPG information.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/metapub/program-information/batch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get an EPG batch operation.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/metapub/program-information/batch/{{BATCH-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the pieces matching the query parameters.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/pieces"
+    },
+    {
+      "body": {
+        "contributor": "",
+        "createdDate": "",
+        "description": "",
+        "episodeId": 0,
+        "fullDescription": "",
+        "id": 0,
+        "imageCdDriveUri": "",
+        "imageFileName": "",
+        "imageFileSize": 0,
+        "imageOriginalFileName": "",
+        "lastModifiedDate": "",
+        "relativeEndTime": 0,
+        "relativeStartTime": 0,
+        "segmentNumber": 0,
+        "title": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new piece.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/pieces"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the piece with the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/pieces/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the piece matching the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/pieces/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Optimized free-text search for programs using various filters.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/programs/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the program matching the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/programs/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the segments matching the query parameters.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/segments"
+    },
+    {
+      "body": {
+        "cdDriveUri": "",
+        "episodeId": 0,
+        "inCue": "",
+        "outCue": "",
+        "segmentNumber": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a new segment.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/segments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the segment with the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/segments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the segment matching the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/segments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "UNDER DEVELOPMENT - Returns the audio content segment matching the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/segments/{{ID}}/content"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the spot insertions matching the query parameters.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/spotinsertions"
+    },
+    {
+      "body": {
+        "broadcastServiceId": 0,
+        "createdDate": "",
+        "cue": "S:000_SPOT",
+        "customerId": 0,
+        "duration": 0,
+        "endDate": "2020-01-31",
+        "id": 0,
+        "programId": 0,
+        "spots": [
+          0
+        ],
+        "startDate": "2020-01-31"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a new spot insertion.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/spotinsertions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the spot insertion with the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/spotinsertions/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the spot insertion matching the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/spotinsertions/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the spots matching the query parameters.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/spots"
+    },
+    {
+      "body": {
+        "cdDriveUri": "",
+        "name": "",
+        "notes": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a new spot.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key",
+      "url": "/api/v2/spots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the spot with the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/spots/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTENTDEPOT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the spot matching the given ID.",
+      "note": "Replace {{CONTENTDEPOT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v2/spots/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the group information document.",
+      "url": "/radiodns/spi/3.1/GI.xml"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the service information document.",
+      "url": "/radiodns/spi/3.1/SI.xml"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the program information document.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/radiodns/spi/3.1/id/{{FQDN}}/{{SID}}/{{DATE}}_PI.xml"
+    }
+  ]
+}

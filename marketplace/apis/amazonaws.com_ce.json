@@ -1,0 +1,1035 @@
+{
+  "id": "amazonaws.com_ce",
+  "info": {
+    "base_url": "http://ce.{region}.amazonaws.com",
+    "description": "Updates an existing Cost Category. Changes made to the Cost Category rules will be used to categorize the current month’s expenses and future expenses. This won’t change categorization for the...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Cost Explorer Service",
+    "version": "2017-10-25"
+  },
+  "requests": [
+    {
+      "body": {
+        "AnomalyMonitor": {
+          "CreationDate": {},
+          "DimensionalValueCount": {},
+          "LastEvaluatedDate": {},
+          "LastUpdatedDate": {},
+          "MonitorArn": {},
+          "MonitorDimension": {},
+          "MonitorName": {},
+          "MonitorSpecification": {
+            "And": {},
+            "CostCategories": {
+              "Key": {},
+              "MatchOptions": {},
+              "Values": {}
+            },
+            "Dimensions": {
+              "Key": {},
+              "MatchOptions": {},
+              "Values": {}
+            },
+            "Not": {},
+            "Or": {},
+            "Tags": {
+              "Key": {},
+              "MatchOptions": {},
+              "Values": {}
+            }
+          },
+          "MonitorType": {}
+        },
+        "ResourceTags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.CreateAnomalyMonitor",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.CreateAnomalyMonitor"
+    },
+    {
+      "body": {
+        "AnomalySubscription": {
+          "AccountId": {},
+          "Frequency": {},
+          "MonitorArnList": {},
+          "Subscribers": {},
+          "SubscriptionArn": {},
+          "SubscriptionName": {},
+          "Threshold": {},
+          "ThresholdExpression": {
+            "And": {},
+            "CostCategories": {},
+            "Dimensions": {},
+            "Not": {},
+            "Or": {},
+            "Tags": {}
+          }
+        },
+        "ResourceTags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.CreateAnomalySubscription",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.CreateAnomalySubscription"
+    },
+    {
+      "body": {
+        "DefaultValue": "",
+        "EffectiveStart": {},
+        "Name": "",
+        "ResourceTags": {},
+        "RuleVersion": "CostCategoryExpression.v1",
+        "Rules": {},
+        "SplitChargeRules": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.CreateCostCategoryDefinition",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.CreateCostCategoryDefinition"
+    },
+    {
+      "body": {
+        "MonitorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.DeleteAnomalyMonitor",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.DeleteAnomalyMonitor"
+    },
+    {
+      "body": {
+        "SubscriptionArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.DeleteAnomalySubscription",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.DeleteAnomalySubscription"
+    },
+    {
+      "body": {
+        "CostCategoryArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.DeleteCostCategoryDefinition",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.DeleteCostCategoryDefinition"
+    },
+    {
+      "body": {
+        "CostCategoryArn": {},
+        "EffectiveOn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.DescribeCostCategoryDefinition",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.DescribeCostCategoryDefinition"
+    },
+    {
+      "body": {
+        "DateInterval": {
+          "EndDate": {},
+          "StartDate": {}
+        },
+        "Feedback": {},
+        "MaxResults": {},
+        "MonitorArn": {},
+        "NextPageToken": {},
+        "TotalImpact": {
+          "EndValue": {},
+          "NumericOperator": {},
+          "StartValue": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetAnomalies",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetAnomalies"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "MonitorArnList": {},
+        "NextPageToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetAnomalyMonitors",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetAnomalyMonitors"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "MonitorArn": {},
+        "NextPageToken": {},
+        "SubscriptionArnList": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetAnomalySubscriptions",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetAnomalySubscriptions"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "Granularity": {},
+        "GroupBy": {},
+        "Metrics": {},
+        "NextPageToken": {},
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetCostAndUsage",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetCostAndUsage"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "Granularity": {},
+        "GroupBy": {},
+        "Metrics": {},
+        "NextPageToken": {},
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetCostAndUsageWithResources",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetCostAndUsageWithResources"
+    },
+    {
+      "body": {
+        "CostCategoryName": "",
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "MaxResults": {},
+        "NextPageToken": {},
+        "SearchString": {},
+        "SortBy": {},
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetCostCategories",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetCostCategories"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "Granularity": {},
+        "Metric": {},
+        "PredictionIntervalLevel": {},
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetCostForecast",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetCostForecast"
+    },
+    {
+      "body": {
+        "Context": {},
+        "Dimension": {},
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "MaxResults": {},
+        "NextPageToken": {},
+        "SearchString": {},
+        "SortBy": {},
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetDimensionValues",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetDimensionValues"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "Granularity": {},
+        "GroupBy": {},
+        "MaxResults": {},
+        "Metrics": {},
+        "NextPageToken": {},
+        "SortBy": {
+          "Key": {},
+          "SortOrder": {}
+        },
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetReservationCoverage",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetReservationCoverage"
+    },
+    {
+      "body": {
+        "AccountId": {},
+        "AccountScope": {},
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "LookbackPeriodInDays": {},
+        "NextPageToken": {},
+        "PageSize": {},
+        "PaymentOption": {},
+        "Service": {},
+        "ServiceSpecification": {
+          "EC2Specification": {
+            "OfferingClass": {}
+          }
+        },
+        "TermInYears": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetReservationPurchaseRecommendation",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetReservationPurchaseRecommendation"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "Granularity": {},
+        "GroupBy": {},
+        "MaxResults": {},
+        "NextPageToken": {},
+        "SortBy": {
+          "Key": {},
+          "SortOrder": {}
+        },
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetReservationUtilization",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetReservationUtilization"
+    },
+    {
+      "body": {
+        "Configuration": {
+          "BenefitsConsidered": {},
+          "RecommendationTarget": {}
+        },
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "NextPageToken": {},
+        "PageSize": {},
+        "Service": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetRightsizingRecommendation",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetRightsizingRecommendation"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "Granularity": {},
+        "GroupBy": {},
+        "MaxResults": {},
+        "Metrics": {},
+        "NextToken": {},
+        "SortBy": {
+          "Key": {},
+          "SortOrder": {}
+        },
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetSavingsPlansCoverage",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetSavingsPlansCoverage"
+    },
+    {
+      "body": {
+        "AccountScope": {},
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "LookbackPeriodInDays": {},
+        "NextPageToken": {},
+        "PageSize": {},
+        "PaymentOption": {},
+        "SavingsPlansType": {},
+        "TermInYears": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetSavingsPlansPurchaseRecommendation",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetSavingsPlansPurchaseRecommendation"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "Granularity": {},
+        "SortBy": {
+          "Key": {},
+          "SortOrder": {}
+        },
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetSavingsPlansUtilization",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetSavingsPlansUtilization"
+    },
+    {
+      "body": {
+        "DataType": {},
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "MaxResults": {},
+        "NextToken": {},
+        "SortBy": {
+          "Key": {},
+          "SortOrder": {}
+        },
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetSavingsPlansUtilizationDetails",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetSavingsPlansUtilizationDetails"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "MaxResults": {},
+        "NextPageToken": {},
+        "SearchString": {},
+        "SortBy": {},
+        "TagKey": {},
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetTags",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetTags"
+    },
+    {
+      "body": {
+        "Filter": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        },
+        "Granularity": {},
+        "Metric": {},
+        "PredictionIntervalLevel": {},
+        "TimePeriod": {
+          "End": {},
+          "Start": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.GetUsageForecast",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.GetUsageForecast"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {},
+        "Status": {},
+        "TagKeys": {},
+        "Type": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.ListCostAllocationTags",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.ListCostAllocationTags"
+    },
+    {
+      "body": {
+        "EffectiveOn": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.ListCostCategoryDefinitions",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.ListCostCategoryDefinitions"
+    },
+    {
+      "body": {
+        "GenerationStatus": {},
+        "NextPageToken": {},
+        "PageSize": {},
+        "RecommendationIds": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.ListSavingsPlansPurchaseRecommendationGeneration",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.ListSavingsPlansPurchaseRecommendationGeneration"
+    },
+    {
+      "body": {
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.ListTagsForResource",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.ListTagsForResource"
+    },
+    {
+      "body": {
+        "AnomalyId": {},
+        "Feedback": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.ProvideAnomalyFeedback",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.ProvideAnomalyFeedback"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.StartSavingsPlansPurchaseRecommendationGeneration",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.StartSavingsPlansPurchaseRecommendationGeneration"
+    },
+    {
+      "body": {
+        "ResourceArn": {},
+        "ResourceTags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.TagResource",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.TagResource"
+    },
+    {
+      "body": {
+        "ResourceArn": {},
+        "ResourceTagKeys": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.UntagResource",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.UntagResource"
+    },
+    {
+      "body": {
+        "MonitorArn": {},
+        "MonitorName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.UpdateAnomalyMonitor",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.UpdateAnomalyMonitor"
+    },
+    {
+      "body": {
+        "Frequency": {},
+        "MonitorArnList": {},
+        "Subscribers": {},
+        "SubscriptionArn": {},
+        "SubscriptionName": {},
+        "Threshold": {},
+        "ThresholdExpression": {
+          "And": {},
+          "CostCategories": {
+            "Key": "",
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Dimensions": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          },
+          "Not": {},
+          "Or": {},
+          "Tags": {
+            "Key": {},
+            "MatchOptions": {},
+            "Values": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.UpdateAnomalySubscription",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.UpdateAnomalySubscription"
+    },
+    {
+      "body": {
+        "CostAllocationTagsStatus": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.UpdateCostAllocationTagsStatus",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.UpdateCostAllocationTagsStatus"
+    },
+    {
+      "body": {
+        "CostCategoryArn": {},
+        "DefaultValue": "",
+        "EffectiveStart": {},
+        "RuleVersion": "CostCategoryExpression.v1",
+        "Rules": {},
+        "SplitChargeRules": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_COST_EXPLORER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSInsightsIndexService.UpdateCostCategoryDefinition",
+      "note": "Replace {{AWS_COST_EXPLORER_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ce.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSInsightsIndexService.UpdateCostCategoryDefinition"
+    }
+  ]
+}

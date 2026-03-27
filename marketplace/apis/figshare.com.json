@@ -1,0 +1,977 @@
+{
+  "id": "figshare.com",
+  "info": {
+    "base_url": "https://api.figshare.com/v2",
+    "description": "Associate new articles with the collection. This will remove all already associated articles and add these new ones",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Figshare API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Private Account information",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Private Articles",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/articles"
+    },
+    {
+      "body": {
+        "authors": [
+          {
+            "name": "John Doe"
+          },
+          {
+            "id": 1000008
+          }
+        ],
+        "categories": [
+          1,
+          10,
+          11
+        ],
+        "categories_by_source_id": [
+          "300204",
+          "400207"
+        ],
+        "custom_fields": {
+          "defined_key": "value for it"
+        },
+        "custom_fields_list": [
+          {
+            "name": "key",
+            "value": "value"
+          }
+        ],
+        "defined_type": "media",
+        "description": "Test description of article",
+        "doi": "",
+        "funding": "",
+        "funding_list": [
+          {
+            "id": 0,
+            "title": ""
+          }
+        ],
+        "group_id": 0,
+        "handle": "",
+        "is_metadata_record": true,
+        "keywords": [
+          "tag1",
+          "tag2"
+        ],
+        "license": 1,
+        "metadata_reason": "hosted somewhere else",
+        "references": [
+          "http://figshare.com",
+          "http://api.figshare.com"
+        ],
+        "resource_doi": "",
+        "resource_title": "",
+        "tags": [
+          "tag1",
+          "tag2"
+        ],
+        "timeline": {
+          "firstOnline": "2015-12-31",
+          "publisherAcceptance": "2015-12-31",
+          "publisherPublication": "2015-12-31"
+        },
+        "title": "Test article title"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create new Article",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/articles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Account Article Report",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/articles/export"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Initiate a new Report",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/articles/export"
+    },
+    {
+      "body": {
+        "group": 2000013,
+        "institution": 2000013,
+        "limit": 10,
+        "modified_since": "2017-12-22",
+        "offset": 0,
+        "order_direction": "desc",
+        "page": 1,
+        "page_size": 10,
+        "published_since": "2017-12-22",
+        "search_for": "figshare"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Private Articles search",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/articles/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete article",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Article details",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}"
+    },
+    {
+      "body": {
+        "authors": [
+          {
+            "name": "John Doe"
+          },
+          {
+            "id": 1000008
+          }
+        ],
+        "categories": [
+          1,
+          10,
+          11
+        ],
+        "categories_by_source_id": [
+          "300204",
+          "400207"
+        ],
+        "custom_fields": {
+          "defined_key": "value for it"
+        },
+        "custom_fields_list": [
+          {
+            "name": "key",
+            "value": "value"
+          }
+        ],
+        "defined_type": "media",
+        "description": "Test description of article",
+        "doi": "",
+        "funding": "",
+        "funding_list": [
+          {
+            "id": 0,
+            "title": ""
+          }
+        ],
+        "group_id": 0,
+        "handle": "",
+        "is_metadata_record": true,
+        "keywords": [
+          "tag1",
+          "tag2"
+        ],
+        "license": 1,
+        "metadata_reason": "hosted somewhere else",
+        "references": [
+          "http://figshare.com",
+          "http://api.figshare.com"
+        ],
+        "resource_doi": "",
+        "resource_title": "",
+        "tags": [
+          "tag1",
+          "tag2"
+        ],
+        "timeline": {
+          "firstOnline": "2015-12-31",
+          "publisherAcceptance": "2015-12-31",
+          "publisherPublication": "2015-12-31"
+        },
+        "title": "Test article title"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update article",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List article authors",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/authors"
+    },
+    {
+      "body": {
+        "authors": [
+          {
+            "id": 12121
+          },
+          {
+            "id": 34345
+          },
+          {
+            "name": "John Doe"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add article authors",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/authors"
+    },
+    {
+      "body": {
+        "authors": [
+          {
+            "id": 12121
+          },
+          {
+            "id": 34345
+          },
+          {
+            "name": "John Doe"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Replace article authors",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/authors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete article author",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/authors/{{AUTHOR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List article categories",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/categories"
+    },
+    {
+      "body": {
+        "categories": [
+          1,
+          10,
+          11
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add article categories",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/categories"
+    },
+    {
+      "body": {
+        "categories": [
+          1,
+          10,
+          11
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Replace article categories",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete article category",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/categories/{{CATEGORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete article confidentiality",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/confidentiality"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Article confidentiality details",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/confidentiality"
+    },
+    {
+      "body": {
+        "reason": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update article confidentiality",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/confidentiality"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Article Embargo",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/embargo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Article Embargo Details",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/embargo"
+    },
+    {
+      "body": {
+        "embargo_date": "2018-05-22T04:04:04",
+        "embargo_options": [
+          {
+            "id": 1321
+          },
+          {
+            "id": 3345
+          },
+          {
+            "group_ids": [
+              4332,
+              5433,
+              678
+            ],
+            "id": 54621
+          }
+        ],
+        "embargo_reason": "",
+        "embargo_title": "File(s) under embargo",
+        "embargo_type": "file",
+        "is_embargoed": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Article Embargo",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/embargo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List article files",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/files"
+    },
+    {
+      "body": {
+        "link": "http://figshare.com/file.txt",
+        "md5": "6c16e6e7d7587bd078e5117dda01d565",
+        "name": "test.py",
+        "size": 70
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Initiate Upload",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/files"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "File Delete",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Single File",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Complete Upload",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List private links",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/private_links"
+    },
+    {
+      "body": {
+        "expires_date": "2018-02-22 22:22:22",
+        "read_only": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create private link",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/private_links"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Disable private link",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/private_links/{{LINK_ID}}"
+    },
+    {
+      "body": {
+        "expires_date": "2018-02-22 22:22:22",
+        "read_only": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update private link",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/private_links/{{LINK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Private Article Publish",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/publish"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Private Article Reserve DOI",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/reserve_doi"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Private Article Reserve Handle",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/reserve_handle"
+    },
+    {
+      "body": {
+        "doi": "",
+        "id": "aaaa23512",
+        "link": "https://docs.figshare.com",
+        "status": "frozen",
+        "title": "Test title",
+        "version": 1
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Private Article Resource",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/resource"
+    },
+    {
+      "body": {
+        "authors": [
+          {
+            "name": "John Doe"
+          },
+          {
+            "id": 1000008
+          }
+        ],
+        "categories": [
+          1,
+          10,
+          11
+        ],
+        "categories_by_source_id": [
+          "300204",
+          "400207"
+        ],
+        "custom_fields": {
+          "defined_key": "value for it"
+        },
+        "custom_fields_list": [
+          {
+            "name": "key",
+            "value": "value"
+          }
+        ],
+        "defined_type": "media",
+        "description": "Test description of article",
+        "doi": "",
+        "funding": "",
+        "funding_list": [
+          {
+            "id": 0,
+            "title": ""
+          }
+        ],
+        "group_id": 0,
+        "handle": "",
+        "is_metadata_record": true,
+        "keywords": [
+          "tag1",
+          "tag2"
+        ],
+        "license": 1,
+        "metadata_reason": "hosted somewhere else",
+        "references": [
+          "http://figshare.com",
+          "http://api.figshare.com"
+        ],
+        "resource_doi": "",
+        "resource_title": "",
+        "tags": [
+          "tag1",
+          "tag2"
+        ],
+        "timeline": {
+          "firstOnline": "2015-12-31",
+          "publisherAcceptance": "2015-12-31",
+          "publisherPublication": "2015-12-31"
+        },
+        "title": "Test article title"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update article version",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/versions/{{VERSION_ID}}/"
+    },
+    {
+      "body": {
+        "file_id": 123
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update article version thumbnail",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/articles/{{ARTICLE_ID}}/versions/{{VERSION_ID}}/update_thumb"
+    },
+    {
+      "body": {
+        "group_id": 0,
+        "institution_id": 1,
+        "is_active": false,
+        "is_public": false,
+        "limit": 10,
+        "offset": 0,
+        "orcid": "",
+        "order": "published_date",
+        "order_direction": "desc",
+        "page": 1,
+        "page_size": 10,
+        "search_for": "figshare"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Search Authors",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/authors/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Author details",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/authors/{{AUTHOR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Private Account Categories",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Private Collections List",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/collections"
+    },
+    {
+      "body": {
+        "articles": [
+          2000001,
+          2000005
+        ],
+        "authors": [
+          {
+            "name": "John Doe"
+          },
+          {
+            "id": 20005
+          }
+        ],
+        "categories": [
+          1,
+          10,
+          11
+        ],
+        "categories_by_source_id": [
+          "300204",
+          "400207"
+        ],
+        "custom_fields": {
+          "defined_key": "value for it"
+        },
+        "custom_fields_list": [
+          {
+            "name": "key",
+            "value": "value"
+          }
+        ],
+        "description": "Test description of article",
+        "doi": "",
+        "funding": "",
+        "funding_list": [
+          {
+            "id": 0,
+            "title": ""
+          }
+        ],
+        "group_id": 0,
+        "handle": "",
+        "keywords": [
+          "tag1",
+          "tag2"
+        ],
+        "references": [
+          "http://figshare.com",
+          "http://api.figshare.com"
+        ],
+        "resource_doi": "",
+        "resource_id": "",
+        "resource_link": "",
+        "resource_title": "",
+        "resource_version": 0,
+        "tags": [
+          "tag1",
+          "tag2"
+        ],
+        "timeline": {
+          "firstOnline": "2015-12-31",
+          "publisherAcceptance": "2015-12-31",
+          "publisherPublication": "2015-12-31"
+        },
+        "title": "Test collection title"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create collection",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/collections"
+    },
+    {
+      "body": {
+        "group": 2000013,
+        "institution": 2000013,
+        "limit": 10,
+        "modified_since": "2017-12-22",
+        "offset": 0,
+        "order_direction": "desc",
+        "page": 1,
+        "page_size": 10,
+        "published_since": "2017-12-22",
+        "search_for": "figshare"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Private Collections Search",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key",
+      "url": "https://api.figshare.com/v2/account/collections/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete collection",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/collections/{{COLLECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Collection details",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/collections/{{COLLECTION_ID}}"
+    },
+    {
+      "body": {
+        "articles": [
+          2000001,
+          2000005
+        ],
+        "authors": [
+          {
+            "name": "John Doe"
+          },
+          {
+            "id": 20005
+          }
+        ],
+        "categories": [
+          1,
+          10,
+          11
+        ],
+        "categories_by_source_id": [
+          "300204",
+          "400207"
+        ],
+        "custom_fields": {
+          "defined_key": "value for it"
+        },
+        "custom_fields_list": [
+          {
+            "name": "key",
+            "value": "value"
+          }
+        ],
+        "description": "Test description of collection",
+        "doi": "",
+        "funding": "",
+        "funding_list": [
+          {
+            "id": 0,
+            "title": ""
+          }
+        ],
+        "group_id": 0,
+        "handle": "",
+        "keywords": [
+          "tag1",
+          "tag2"
+        ],
+        "references": [
+          "http://figshare.com",
+          "http://api.figshare.com"
+        ],
+        "resource_doi": "",
+        "resource_id": "",
+        "resource_link": "",
+        "resource_title": "",
+        "resource_version": 0,
+        "tags": [
+          "tag1",
+          "tag2"
+        ],
+        "timeline": {
+          "firstOnline": "2015-12-31",
+          "publisherAcceptance": "2015-12-31",
+          "publisherPublication": "2015-12-31"
+        },
+        "title": "Test collection title"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update collection",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/collections/{{COLLECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List collection articles",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/collections/{{COLLECTION_ID}}/articles"
+    },
+    {
+      "body": {
+        "articles": [
+          2000003,
+          2000004
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add collection articles",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/collections/{{COLLECTION_ID}}/articles"
+    },
+    {
+      "body": {
+        "articles": [
+          2000003,
+          2000004
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIGSHARE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Replace collection articles",
+      "note": "Replace {{FIGSHARE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.figshare.com/v2/account/collections/{{COLLECTION_ID}}/articles"
+    }
+  ]
+}

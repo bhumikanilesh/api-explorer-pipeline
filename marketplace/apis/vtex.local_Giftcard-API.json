@@ -1,0 +1,228 @@
+{
+  "id": "vtex.local_Giftcard-API",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "Creates a giftcard transaction settlement.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "GiftCard API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "caption": "Programa Vtex Fidelidade",
+        "expiringDate": "2016-01-01T00:00:00",
+        "multipleCredits": true,
+        "multipleRedemptions": false,
+        "profileId": "92de2449-0e02-4ca9-a4aa-a09cc9d8f7ff",
+        "redemptionCode": "BAHD-ASDB-ADQW-ASDQ",
+        "relationName": "loyalty-program",
+        "restrictedToOwner": true
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create GiftCard",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key",
+      "url": "https://vtex.local/giftcards"
+    },
+    {
+      "body": {
+        "cart": {
+          "discounts": 0,
+          "grandTotal": 123.1,
+          "items": [
+            {
+              "id": "1",
+              "name": "Product Name",
+              "price": 100,
+              "productId": "1",
+              "quantity": 1,
+              "refId": "12"
+            }
+          ],
+          "itemsTotal": 100,
+          "redemptionCode": null,
+          "relationName": null,
+          "shipping": 0,
+          "taxes": 12
+        },
+        "client": {
+          "document": "21301923110",
+          "email": "email@damoain.com",
+          "id": "019a0cc1-409a-4c16-859b-eefdb81f825e"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get GiftCard using JSON",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key",
+      "url": "https://vtex.local/giftcards/_search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get GiftCard by ID",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get GiftCard Transactions",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}/transactions"
+    },
+    {
+      "body": {
+        "description": "GiftCardHub",
+        "operation": "Debit",
+        "orderInfo": {
+          "cart": {
+            "discounts": -7.5,
+            "grandTotal": 0,
+            "items": [
+              {
+                "discount": -7.5,
+                "id": "2001023",
+                "name": "Vaporizador Des. ColC4nia Branco",
+                "price": 14.99,
+                "priceTags": [
+                  {
+                    "name": "discount@price-discount_store_183#4911bf6f-22a2-4af1-a365-cce895c3df2c",
+                    "value": 0
+                  }
+                ],
+                "productId": "2000492",
+                "quantity": 1,
+                "refId": "35994",
+                "shippingDiscount": 0,
+                "value": 14.99
+              }
+            ],
+            "itemsTotal": 14.99,
+            "shipping": 7.27,
+            "taxes": 0
+          },
+          "clientProfile": {
+            "birthDate": "0001-01-01T00:00:00",
+            "document": "02906792063",
+            "email": "miguel.scott96@yahoo.com.br",
+            "firstName": "miguel",
+            "isCorporate": false,
+            "lastName": "scott",
+            "phone": "+551111111111"
+          },
+          "orderId": "v5006128str",
+          "sequence": 5006128,
+          "shipping": {
+            "city": "Rio de Janeiro",
+            "complement": null,
+            "country": "BRA",
+            "neighborhood": "Botafogo",
+            "number": "111",
+            "postalCode": "22250040",
+            "receiverName": "miguel scott",
+            "reference": null,
+            "state": "RJ",
+            "street": "Praia de Botafogo"
+          }
+        },
+        "redemptionCode": "",
+        "redemptionToken": "b2dac6f2-f365-48cd-82a9-0b376a55557a",
+        "requestId": "B56CBE231DEE4E1A859183C1030CE926",
+        "value": 3
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create GiftCard Transaction",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get GiftCard Transaction by ID",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}/transactions/{{TRANSACTION_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Transaction Authorizations",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}/transactions/{{TRANSACTION_I_D}}/authorization"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Transaction Cancellations",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}/transactions/{{TRANSACTION_I_D}}/cancellations"
+    },
+    {
+      "body": {
+        "requestId": "",
+        "value": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel GiftCard Transaction",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}/transactions/{{TRANSACTION_I_D}}/cancellations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Transaction Settlements",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}/transactions/{{TRANSACTION_I_D}}/settlements"
+    },
+    {
+      "body": {
+        "requestId": "",
+        "value": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GIFTCARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Settle GiftCard Transaction",
+      "note": "Replace {{GIFTCARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/giftcards/{{GIFT_CARD_I_D}}/transactions/{{TRANSACTION_I_D}}/settlements"
+    }
+  ]
+}

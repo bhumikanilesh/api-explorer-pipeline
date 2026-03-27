@@ -1,0 +1,1255 @@
+{
+  "id": "googleapis.com_classroom",
+  "info": {
+    "base_url": "https://classroom.googleapis.com/",
+    "description": "Returns an invitation. This method returns the following error codes: * `PERMISSION_DENIED` if the requesting user is not permitted to view the requested invitation or for access errors. *...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Google Classroom API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key",
+      "url": "https://classroom.googleapis.com//v1/courses"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "calendarId": "",
+        "courseGroupEmail": "",
+        "courseMaterialSets": [
+          {
+            "materials": [
+              {
+                "driveFile": {
+                  "alternateLink": {},
+                  "id": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                },
+                "form": {
+                  "formUrl": {},
+                  "responseUrl": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                },
+                "link": {
+                  "thumbnailUrl": {},
+                  "title": {},
+                  "url": {}
+                },
+                "youTubeVideo": {
+                  "alternateLink": {},
+                  "id": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                }
+              }
+            ],
+            "title": ""
+          }
+        ],
+        "courseState": "COURSE_STATE_UNSPECIFIED",
+        "creationTime": "",
+        "description": "",
+        "descriptionHeading": "",
+        "enrollmentCode": "",
+        "gradebookSettings": {
+          "calculationType": "CALCULATION_TYPE_UNSPECIFIED",
+          "displaySetting": "DISPLAY_SETTING_UNSPECIFIED",
+          "gradeCategories": [
+            {
+              "defaultGradeDenominator": 0,
+              "id": "",
+              "name": "",
+              "weight": 0
+            }
+          ]
+        },
+        "guardiansEnabled": false,
+        "id": "",
+        "name": "",
+        "ownerId": "",
+        "room": "",
+        "section": "",
+        "teacherFolder": {
+          "alternateLink": "",
+          "id": "",
+          "title": ""
+        },
+        "teacherGroupEmail": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key",
+      "url": "https://classroom.googleapis.com//v1/courses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/aliases",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/aliases"
+    },
+    {
+      "body": {
+        "alias": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/aliases",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/aliases"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/courses/{courseId}/aliases/{alias}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/aliases/{{ALIAS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/announcements",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/announcements"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "assigneeMode": "ASSIGNEE_MODE_UNSPECIFIED",
+        "courseId": "",
+        "creationTime": "",
+        "creatorUserId": "",
+        "id": "",
+        "individualStudentsOptions": {
+          "studentIds": [
+            ""
+          ]
+        },
+        "materials": [
+          {
+            "driveFile": {
+              "driveFile": {
+                "alternateLink": "",
+                "id": "",
+                "thumbnailUrl": "",
+                "title": ""
+              },
+              "shareMode": "UNKNOWN_SHARE_MODE"
+            },
+            "form": {
+              "formUrl": "",
+              "responseUrl": "",
+              "thumbnailUrl": "",
+              "title": ""
+            },
+            "link": {
+              "thumbnailUrl": "",
+              "title": "",
+              "url": ""
+            },
+            "youtubeVideo": {
+              "alternateLink": "",
+              "id": "",
+              "thumbnailUrl": "",
+              "title": ""
+            }
+          }
+        ],
+        "scheduledTime": "",
+        "state": "ANNOUNCEMENT_STATE_UNSPECIFIED",
+        "text": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/announcements",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/announcements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/courses/{courseId}/announcements/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/announcements/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/announcements/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/announcements/{{ID}}"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "assigneeMode": "ASSIGNEE_MODE_UNSPECIFIED",
+        "courseId": "",
+        "creationTime": "",
+        "creatorUserId": "",
+        "id": "",
+        "individualStudentsOptions": {
+          "studentIds": [
+            ""
+          ]
+        },
+        "materials": [
+          {
+            "driveFile": {
+              "driveFile": {
+                "alternateLink": "",
+                "id": "",
+                "thumbnailUrl": "",
+                "title": ""
+              },
+              "shareMode": "UNKNOWN_SHARE_MODE"
+            },
+            "form": {
+              "formUrl": "",
+              "responseUrl": "",
+              "thumbnailUrl": "",
+              "title": ""
+            },
+            "link": {
+              "thumbnailUrl": "",
+              "title": "",
+              "url": ""
+            },
+            "youtubeVideo": {
+              "alternateLink": "",
+              "id": "",
+              "thumbnailUrl": "",
+              "title": ""
+            }
+          }
+        ],
+        "scheduledTime": "",
+        "state": "ANNOUNCEMENT_STATE_UNSPECIFIED",
+        "text": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/courses/{courseId}/announcements/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/announcements/{{ID}}"
+    },
+    {
+      "body": {
+        "assigneeMode": "ASSIGNEE_MODE_UNSPECIFIED",
+        "modifyIndividualStudentsOptions": {
+          "addStudentIds": [
+            ""
+          ],
+          "removeStudentIds": [
+            ""
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/announcements/{id}:modifyAssignees",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/announcements/{{ID}}:modifyAssignees"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/courseWork",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "assigneeMode": "ASSIGNEE_MODE_UNSPECIFIED",
+        "assignment": {
+          "studentWorkFolder": {
+            "alternateLink": "",
+            "id": "",
+            "title": ""
+          }
+        },
+        "associatedWithDeveloper": false,
+        "courseId": "",
+        "creationTime": "",
+        "creatorUserId": "",
+        "description": "",
+        "dueDate": {
+          "day": 0,
+          "month": 0,
+          "year": 0
+        },
+        "dueTime": {
+          "hours": 0,
+          "minutes": 0,
+          "nanos": 0,
+          "seconds": 0
+        },
+        "gradeCategory": {
+          "defaultGradeDenominator": 0,
+          "id": "",
+          "name": "",
+          "weight": 0
+        },
+        "id": "",
+        "individualStudentsOptions": {
+          "studentIds": [
+            ""
+          ]
+        },
+        "materials": [
+          {
+            "driveFile": {
+              "driveFile": {
+                "alternateLink": "",
+                "id": "",
+                "thumbnailUrl": "",
+                "title": ""
+              },
+              "shareMode": "UNKNOWN_SHARE_MODE"
+            },
+            "form": {
+              "formUrl": "",
+              "responseUrl": "",
+              "thumbnailUrl": "",
+              "title": ""
+            },
+            "link": {
+              "thumbnailUrl": "",
+              "title": "",
+              "url": ""
+            },
+            "youtubeVideo": {
+              "alternateLink": "",
+              "id": "",
+              "thumbnailUrl": "",
+              "title": ""
+            }
+          }
+        ],
+        "maxPoints": 0.0,
+        "multipleChoiceQuestion": {
+          "choices": [
+            ""
+          ]
+        },
+        "scheduledTime": "",
+        "state": "COURSE_WORK_STATE_UNSPECIFIED",
+        "submissionModificationMode": "SUBMISSION_MODIFICATION_MODE_UNSPECIFIED",
+        "title": "",
+        "topicId": "",
+        "updateTime": "",
+        "workType": "COURSE_WORK_TYPE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/courseWork",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{COURSE_WORK_ID}}/studentSubmissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{COURSE_WORK_ID}}/studentSubmissions/{{ID}}"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "assignedGrade": 0.0,
+        "assignmentSubmission": {
+          "attachments": [
+            {
+              "driveFile": {
+                "alternateLink": "",
+                "id": "",
+                "thumbnailUrl": "",
+                "title": ""
+              },
+              "form": {
+                "formUrl": "",
+                "responseUrl": "",
+                "thumbnailUrl": "",
+                "title": ""
+              },
+              "link": {
+                "thumbnailUrl": "",
+                "title": "",
+                "url": ""
+              },
+              "youTubeVideo": {
+                "alternateLink": "",
+                "id": "",
+                "thumbnailUrl": "",
+                "title": ""
+              }
+            }
+          ]
+        },
+        "associatedWithDeveloper": false,
+        "courseId": "",
+        "courseWorkId": "",
+        "courseWorkType": "COURSE_WORK_TYPE_UNSPECIFIED",
+        "creationTime": "",
+        "draftGrade": 0.0,
+        "id": "",
+        "late": false,
+        "multipleChoiceSubmission": {
+          "answer": ""
+        },
+        "shortAnswerSubmission": {
+          "answer": ""
+        },
+        "state": "SUBMISSION_STATE_UNSPECIFIED",
+        "submissionHistory": [
+          {
+            "gradeHistory": {
+              "actorUserId": "",
+              "gradeChangeType": "UNKNOWN_GRADE_CHANGE_TYPE",
+              "gradeTimestamp": "",
+              "maxPoints": 0.0,
+              "pointsEarned": 0.0
+            },
+            "stateHistory": {
+              "actorUserId": "",
+              "state": "STATE_UNSPECIFIED",
+              "stateTimestamp": ""
+            }
+          }
+        ],
+        "updateTime": "",
+        "userId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{COURSE_WORK_ID}}/studentSubmissions/{{ID}}"
+    },
+    {
+      "body": {
+        "addAttachments": [
+          {
+            "driveFile": {
+              "alternateLink": "",
+              "id": "",
+              "thumbnailUrl": "",
+              "title": ""
+            },
+            "form": {
+              "formUrl": "",
+              "responseUrl": "",
+              "thumbnailUrl": "",
+              "title": ""
+            },
+            "link": {
+              "thumbnailUrl": "",
+              "title": "",
+              "url": ""
+            },
+            "youTubeVideo": {
+              "alternateLink": "",
+              "id": "",
+              "thumbnailUrl": "",
+              "title": ""
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}:modifyAttachments",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{COURSE_WORK_ID}}/studentSubmissions/{{ID}}:modifyAttachments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}:reclaim",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{COURSE_WORK_ID}}/studentSubmissions/{{ID}}:reclaim"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}:return",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{COURSE_WORK_ID}}/studentSubmissions/{{ID}}:return"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}:turnIn",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{COURSE_WORK_ID}}/studentSubmissions/{{ID}}:turnIn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/courses/{courseId}/courseWork/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/courseWork/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{ID}}"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "assigneeMode": "ASSIGNEE_MODE_UNSPECIFIED",
+        "assignment": {
+          "studentWorkFolder": {
+            "alternateLink": "",
+            "id": "",
+            "title": ""
+          }
+        },
+        "associatedWithDeveloper": false,
+        "courseId": "",
+        "creationTime": "",
+        "creatorUserId": "",
+        "description": "",
+        "dueDate": {
+          "day": 0,
+          "month": 0,
+          "year": 0
+        },
+        "dueTime": {
+          "hours": 0,
+          "minutes": 0,
+          "nanos": 0,
+          "seconds": 0
+        },
+        "gradeCategory": {
+          "defaultGradeDenominator": 0,
+          "id": "",
+          "name": "",
+          "weight": 0
+        },
+        "id": "",
+        "individualStudentsOptions": {
+          "studentIds": [
+            ""
+          ]
+        },
+        "materials": [
+          {
+            "driveFile": {
+              "driveFile": {
+                "alternateLink": "",
+                "id": "",
+                "thumbnailUrl": "",
+                "title": ""
+              },
+              "shareMode": "UNKNOWN_SHARE_MODE"
+            },
+            "form": {
+              "formUrl": "",
+              "responseUrl": "",
+              "thumbnailUrl": "",
+              "title": ""
+            },
+            "link": {
+              "thumbnailUrl": "",
+              "title": "",
+              "url": ""
+            },
+            "youtubeVideo": {
+              "alternateLink": "",
+              "id": "",
+              "thumbnailUrl": "",
+              "title": ""
+            }
+          }
+        ],
+        "maxPoints": 0.0,
+        "multipleChoiceQuestion": {
+          "choices": [
+            ""
+          ]
+        },
+        "scheduledTime": "",
+        "state": "COURSE_WORK_STATE_UNSPECIFIED",
+        "submissionModificationMode": "SUBMISSION_MODIFICATION_MODE_UNSPECIFIED",
+        "title": "",
+        "topicId": "",
+        "updateTime": "",
+        "workType": "COURSE_WORK_TYPE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/courses/{courseId}/courseWork/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{ID}}"
+    },
+    {
+      "body": {
+        "assigneeMode": "ASSIGNEE_MODE_UNSPECIFIED",
+        "modifyIndividualStudentsOptions": {
+          "addStudentIds": [
+            ""
+          ],
+          "removeStudentIds": [
+            ""
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/courseWork/{id}:modifyAssignees",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWork/{{ID}}:modifyAssignees"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/courseWorkMaterials",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWorkMaterials"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "assigneeMode": "ASSIGNEE_MODE_UNSPECIFIED",
+        "courseId": "",
+        "creationTime": "",
+        "creatorUserId": "",
+        "description": "",
+        "id": "",
+        "individualStudentsOptions": {
+          "studentIds": [
+            ""
+          ]
+        },
+        "materials": [
+          {
+            "driveFile": {
+              "driveFile": {
+                "alternateLink": "",
+                "id": "",
+                "thumbnailUrl": "",
+                "title": ""
+              },
+              "shareMode": "UNKNOWN_SHARE_MODE"
+            },
+            "form": {
+              "formUrl": "",
+              "responseUrl": "",
+              "thumbnailUrl": "",
+              "title": ""
+            },
+            "link": {
+              "thumbnailUrl": "",
+              "title": "",
+              "url": ""
+            },
+            "youtubeVideo": {
+              "alternateLink": "",
+              "id": "",
+              "thumbnailUrl": "",
+              "title": ""
+            }
+          }
+        ],
+        "scheduledTime": "",
+        "state": "COURSEWORK_MATERIAL_STATE_UNSPECIFIED",
+        "title": "",
+        "topicId": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/courseWorkMaterials",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWorkMaterials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/courses/{courseId}/courseWorkMaterials/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWorkMaterials/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/courseWorkMaterials/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWorkMaterials/{{ID}}"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "assigneeMode": "ASSIGNEE_MODE_UNSPECIFIED",
+        "courseId": "",
+        "creationTime": "",
+        "creatorUserId": "",
+        "description": "",
+        "id": "",
+        "individualStudentsOptions": {
+          "studentIds": [
+            ""
+          ]
+        },
+        "materials": [
+          {
+            "driveFile": {
+              "driveFile": {
+                "alternateLink": "",
+                "id": "",
+                "thumbnailUrl": "",
+                "title": ""
+              },
+              "shareMode": "UNKNOWN_SHARE_MODE"
+            },
+            "form": {
+              "formUrl": "",
+              "responseUrl": "",
+              "thumbnailUrl": "",
+              "title": ""
+            },
+            "link": {
+              "thumbnailUrl": "",
+              "title": "",
+              "url": ""
+            },
+            "youtubeVideo": {
+              "alternateLink": "",
+              "id": "",
+              "thumbnailUrl": "",
+              "title": ""
+            }
+          }
+        ],
+        "scheduledTime": "",
+        "state": "COURSEWORK_MATERIAL_STATE_UNSPECIFIED",
+        "title": "",
+        "topicId": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/courses/{courseId}/courseWorkMaterials/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/courseWorkMaterials/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/students",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/students"
+    },
+    {
+      "body": {
+        "courseId": "",
+        "profile": {
+          "emailAddress": "",
+          "id": "",
+          "name": {
+            "familyName": "",
+            "fullName": "",
+            "givenName": ""
+          },
+          "permissions": [
+            {
+              "permission": "PERMISSION_UNSPECIFIED"
+            }
+          ],
+          "photoUrl": "",
+          "verifiedTeacher": false
+        },
+        "studentWorkFolder": {
+          "alternateLink": "",
+          "id": "",
+          "title": ""
+        },
+        "userId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/students",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/students"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/courses/{courseId}/students/{userId}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/students/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/students/{userId}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/students/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/teachers",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/teachers"
+    },
+    {
+      "body": {
+        "courseId": "",
+        "profile": {
+          "emailAddress": "",
+          "id": "",
+          "name": {
+            "familyName": "",
+            "fullName": "",
+            "givenName": ""
+          },
+          "permissions": [
+            {
+              "permission": "PERMISSION_UNSPECIFIED"
+            }
+          ],
+          "photoUrl": "",
+          "verifiedTeacher": false
+        },
+        "userId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/teachers",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/teachers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/courses/{courseId}/teachers/{userId}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/teachers/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/teachers/{userId}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/teachers/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/topics",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/topics"
+    },
+    {
+      "body": {
+        "courseId": "",
+        "name": "",
+        "topicId": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/courses/{courseId}/topics",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/topics"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/courses/{courseId}/topics/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/topics/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{courseId}/topics/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/topics/{{ID}}"
+    },
+    {
+      "body": {
+        "courseId": "",
+        "name": "",
+        "topicId": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/courses/{courseId}/topics/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{COURSE_ID}}/topics/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/courses/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/courses/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{ID}}"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "calendarId": "",
+        "courseGroupEmail": "",
+        "courseMaterialSets": [
+          {
+            "materials": [
+              {
+                "driveFile": {
+                  "alternateLink": {},
+                  "id": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                },
+                "form": {
+                  "formUrl": {},
+                  "responseUrl": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                },
+                "link": {
+                  "thumbnailUrl": {},
+                  "title": {},
+                  "url": {}
+                },
+                "youTubeVideo": {
+                  "alternateLink": {},
+                  "id": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                }
+              }
+            ],
+            "title": ""
+          }
+        ],
+        "courseState": "COURSE_STATE_UNSPECIFIED",
+        "creationTime": "",
+        "description": "",
+        "descriptionHeading": "",
+        "enrollmentCode": "",
+        "gradebookSettings": {
+          "calculationType": "CALCULATION_TYPE_UNSPECIFIED",
+          "displaySetting": "DISPLAY_SETTING_UNSPECIFIED",
+          "gradeCategories": [
+            {
+              "defaultGradeDenominator": 0,
+              "id": "",
+              "name": "",
+              "weight": 0
+            }
+          ]
+        },
+        "guardiansEnabled": false,
+        "id": "",
+        "name": "",
+        "ownerId": "",
+        "room": "",
+        "section": "",
+        "teacherFolder": {
+          "alternateLink": "",
+          "id": "",
+          "title": ""
+        },
+        "teacherGroupEmail": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/courses/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{ID}}"
+    },
+    {
+      "body": {
+        "alternateLink": "",
+        "calendarId": "",
+        "courseGroupEmail": "",
+        "courseMaterialSets": [
+          {
+            "materials": [
+              {
+                "driveFile": {
+                  "alternateLink": {},
+                  "id": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                },
+                "form": {
+                  "formUrl": {},
+                  "responseUrl": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                },
+                "link": {
+                  "thumbnailUrl": {},
+                  "title": {},
+                  "url": {}
+                },
+                "youTubeVideo": {
+                  "alternateLink": {},
+                  "id": {},
+                  "thumbnailUrl": {},
+                  "title": {}
+                }
+              }
+            ],
+            "title": ""
+          }
+        ],
+        "courseState": "COURSE_STATE_UNSPECIFIED",
+        "creationTime": "",
+        "description": "",
+        "descriptionHeading": "",
+        "enrollmentCode": "",
+        "gradebookSettings": {
+          "calculationType": "CALCULATION_TYPE_UNSPECIFIED",
+          "displaySetting": "DISPLAY_SETTING_UNSPECIFIED",
+          "gradeCategories": [
+            {
+              "defaultGradeDenominator": 0,
+              "id": "",
+              "name": "",
+              "weight": 0
+            }
+          ]
+        },
+        "guardiansEnabled": false,
+        "id": "",
+        "name": "",
+        "ownerId": "",
+        "room": "",
+        "section": "",
+        "teacherFolder": {
+          "alternateLink": "",
+          "id": "",
+          "title": ""
+        },
+        "teacherGroupEmail": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/courses/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/courses/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/invitations",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key",
+      "url": "https://classroom.googleapis.com//v1/invitations"
+    },
+    {
+      "body": {
+        "courseId": "",
+        "id": "",
+        "role": "COURSE_ROLE_UNSPECIFIED",
+        "userId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/invitations",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key",
+      "url": "https://classroom.googleapis.com//v1/invitations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/invitations/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/invitations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLASSROOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/invitations/{id}",
+      "note": "Replace {{GOOGLE_CLASSROOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://classroom.googleapis.com//v1/invitations/{{ID}}"
+    }
+  ]
+}

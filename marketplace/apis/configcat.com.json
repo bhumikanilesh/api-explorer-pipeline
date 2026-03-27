@@ -1,0 +1,757 @@
+{
+  "id": "configcat.com",
+  "info": {
+    "base_url": "https://api.configcat.com",
+    "description": "This endpoint removes a Segment identified by the `segmentId` parameter.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "ConfigCat Public Management API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "activeBranches": [
+          ""
+        ],
+        "branch": "",
+        "commitHash": "",
+        "commitUrl": "",
+        "configId": "",
+        "flagReferences": [
+          {
+            "references": [
+              {
+                "file": "",
+                "fileUrl": "",
+                "postLines": [
+                  {}
+                ],
+                "preLines": [
+                  {}
+                ],
+                "referenceLine": {
+                  "lineNumber": {},
+                  "lineText": {}
+                }
+              }
+            ],
+            "settingId": 0
+          }
+        ],
+        "repository": "",
+        "uploader": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/code-references",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.configcat.com/v1/code-references"
+    },
+    {
+      "body": {
+        "branch": "",
+        "configId": "",
+        "repository": "",
+        "settingId": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/code-references/delete-reports",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.configcat.com/v1/code-references/delete-reports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Config",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/configs/{{CONFIG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get Config",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/configs/{{CONFIG_ID}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Config",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/configs/{{CONFIG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Deleted Settings",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/configs/{{CONFIG_ID}}/deleted-settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get SDK Key",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/configs/{{CONFIG_ID}}/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get values",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/configs/{{CONFIG_ID}}/environments/{{ENVIRONMENT_ID}}/values"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Flags",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/configs/{{CONFIG_ID}}/settings"
+    },
+    {
+      "body": {
+        "hint": "",
+        "initialValues": [
+          {
+            "environmentId": "",
+            "value": {}
+          }
+        ],
+        "key": "",
+        "name": "",
+        "settingType": "boolean",
+        "tags": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Flag",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/configs/{{CONFIG_ID}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Environment",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get Environment",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {
+        "color": "",
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Environment",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Integration link",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/environments/{{ENVIRONMENT_ID}}/settings/{{SETTING_ID}}/integrationLinks/{{INTEGRATION_LINK_TYPE}}/{{KEY}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add or update Integration link",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/environments/{{ENVIRONMENT_ID}}/settings/{{SETTING_ID}}/integrationLinks/{{INTEGRATION_LINK_TYPE}}/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get value",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/environments/{{ENVIRONMENT_ID}}/settings/{{SETTING_ID}}/value"
+    },
+    {
+      "body": {
+        "operations": [
+          {
+            "from": {
+              "isUriEncoded": false,
+              "kind": "unspecified",
+              "segments": [
+                {
+                  "source": {},
+                  "value": {}
+                }
+              ],
+              "source": ""
+            },
+            "op": "unknown",
+            "path": {
+              "isUriEncoded": false,
+              "kind": "unspecified",
+              "segments": [
+                {
+                  "source": {},
+                  "value": {}
+                }
+              ],
+              "source": ""
+            },
+            "value": {
+              "options": {
+                "propertyNameCaseInsensitive": false
+              },
+              "parent": {},
+              "root": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update value",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/environments/{{ENVIRONMENT_ID}}/settings/{{SETTING_ID}}/value"
+    },
+    {
+      "body": {
+        "rolloutPercentageItems": [
+          {
+            "percentage": 0,
+            "value": {}
+          }
+        ],
+        "rolloutRules": [
+          {
+            "comparator": "isOneOf",
+            "comparisonAttribute": "",
+            "comparisonValue": "",
+            "segmentComparator": "isIn",
+            "segmentId": "",
+            "value": {}
+          }
+        ],
+        "value": {}
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Replace value",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/environments/{{ENVIRONMENT_ID}}/settings/{{SETTING_ID}}/value"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get Integration link",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/integrationLink/{{INTEGRATION_LINK_TYPE}}/{{KEY}}/details"
+    },
+    {
+      "body": {
+        "clientKey": "",
+        "jiraJwtToken": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/jira/Connect",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.configcat.com/v1/jira/Connect"
+    },
+    {
+      "body": {
+        "clientKey": "",
+        "description": "",
+        "jiraJwtToken": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/jira/environments/{environmentId}/settings/{settingId}/integrationLinks/{key}",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/jira/environments/{{ENVIRONMENT_ID}}/settings/{{SETTING_ID}}/integrationLinks/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get authenticated user details",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.configcat.com/v1/me"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Organizations",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.configcat.com/v1/organizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Audit log items for Organization",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/organizations/{{ORGANIZATION_ID}}/auditlogs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Organization Members",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/organizations/{{ORGANIZATION_ID}}/members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Member from Organization",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/organizations/{{ORGANIZATION_ID}}/members/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "permissionGroupIds": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update Member Permissions",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/organizations/{{ORGANIZATION_ID}}/members/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Product",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/organizations/{{ORGANIZATION_ID}}/products"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Permission Group",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/permissions/{{PERMISSION_GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get Permission Group",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/permissions/{{PERMISSION_GROUP_ID}}"
+    },
+    {
+      "body": {
+        "accessType": "readOnly",
+        "canCreateOrUpdateConfig": false,
+        "canCreateOrUpdateEnvironment": false,
+        "canCreateOrUpdateSegments": false,
+        "canCreateOrUpdateSetting": false,
+        "canCreateOrUpdateTag": false,
+        "canDeleteConfig": false,
+        "canDeleteEnvironment": false,
+        "canDeleteSegments": false,
+        "canDeleteSetting": false,
+        "canDeleteTag": false,
+        "canManageIntegrations": false,
+        "canManageMembers": false,
+        "canManageProductPreferences": false,
+        "canManageWebhook": false,
+        "canRotateSdkKey": false,
+        "canTagSetting": false,
+        "canUseExportImport": false,
+        "canViewProductAuditLog": false,
+        "canViewProductStatistics": false,
+        "canViewSdkKey": false,
+        "environmentAccesses": [
+          {
+            "color": "",
+            "description": "",
+            "environmentAccessType": "full",
+            "environmentId": "",
+            "name": "",
+            "order": 0,
+            "reasonRequired": false
+          }
+        ],
+        "name": "",
+        "newEnvironmentAccessType": "full"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Permission Group",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/permissions/{{PERMISSION_GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Products",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.configcat.com/v1/products"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Product",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get Product",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Product",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Audit log items for Product",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/auditlogs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Configs",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/configs"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Config",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/configs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Environments",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/environments"
+    },
+    {
+      "body": {
+        "color": "",
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Environment",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/environments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Product Members",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/members"
+    },
+    {
+      "body": {
+        "emails": [
+          ""
+        ],
+        "permissionGroupId": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Invite Member",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/members/invite"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Member from Product",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/members/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Permission Groups",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/permissions"
+    },
+    {
+      "body": {
+        "accessType": "readOnly",
+        "canCreateOrUpdateConfig": false,
+        "canCreateOrUpdateEnvironment": false,
+        "canCreateOrUpdateSegments": false,
+        "canCreateOrUpdateSetting": false,
+        "canCreateOrUpdateTag": false,
+        "canDeleteConfig": false,
+        "canDeleteEnvironment": false,
+        "canDeleteSegments": false,
+        "canDeleteSetting": false,
+        "canDeleteTag": false,
+        "canManageIntegrations": false,
+        "canManageMembers": false,
+        "canManageProductPreferences": false,
+        "canManageWebhook": false,
+        "canRotateSdkKey": false,
+        "canTagSetting": false,
+        "canUseExportImport": false,
+        "canViewProductAuditLog": false,
+        "canViewProductStatistics": false,
+        "canViewSdkKey": false,
+        "environmentAccesses": [
+          {
+            "color": "",
+            "description": "",
+            "environmentAccessType": "full",
+            "environmentId": "",
+            "name": "",
+            "order": 0,
+            "reasonRequired": false
+          }
+        ],
+        "name": "",
+        "newEnvironmentAccessType": "full"
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Permission Group",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Segments",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/segments"
+    },
+    {
+      "body": {
+        "comparator": "isOneOf",
+        "comparisonAttribute": "",
+        "comparisonValue": "",
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Segment",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/segments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List Tags",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/tags"
+    },
+    {
+      "body": {
+        "color": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Tag",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/products/{{PRODUCT_ID}}/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Segment",
+      "note": "Replace {{CONFIGCAT_PUBLIC_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.configcat.com/v1/segments/{{SEGMENT_ID}}"
+    }
+  ]
+}

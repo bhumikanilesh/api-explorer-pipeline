@@ -1,0 +1,915 @@
+{
+  "id": "googleapis.com_monitoring",
+  "info": {
+    "base_url": "https://monitoring.googleapis.com/",
+    "description": "Creates a new Uptime check configuration.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Cloud Monitoring API",
+    "version": "v3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/uptimeCheckIps",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key",
+      "url": "https://monitoring.googleapis.com//v3/uptimeCheckIps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v3/{name}",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}"
+    },
+    {
+      "body": {
+        "calendarPeriod": "CALENDAR_PERIOD_UNSPECIFIED",
+        "displayName": "",
+        "goal": 0.0,
+        "name": "",
+        "rollingPeriod": "",
+        "serviceLevelIndicator": {
+          "basicSli": {
+            "availability": {},
+            "latency": {
+              "threshold": ""
+            },
+            "location": [
+              ""
+            ],
+            "method": [
+              ""
+            ],
+            "version": [
+              ""
+            ]
+          },
+          "requestBased": {
+            "distributionCut": {
+              "distributionFilter": "",
+              "range": {
+                "max": 0.0,
+                "min": 0.0
+              }
+            },
+            "goodTotalRatio": {
+              "badServiceFilter": "",
+              "goodServiceFilter": "",
+              "totalServiceFilter": ""
+            }
+          },
+          "windowsBased": {
+            "goodBadMetricFilter": "",
+            "goodTotalRatioThreshold": {
+              "basicSliPerformance": {
+                "availability": {},
+                "latency": {},
+                "location": [
+                  {}
+                ],
+                "method": [
+                  {}
+                ],
+                "version": [
+                  {}
+                ]
+              },
+              "performance": {
+                "distributionCut": {},
+                "goodTotalRatio": {}
+              },
+              "threshold": 0.0
+            },
+            "metricMeanInRange": {
+              "range": {
+                "max": 0.0,
+                "min": 0.0
+              },
+              "timeSeries": ""
+            },
+            "metricSumInRange": {
+              "range": {
+                "max": 0.0,
+                "min": 0.0
+              },
+              "timeSeries": ""
+            },
+            "windowPeriod": ""
+          }
+        },
+        "userLabels": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v3/{name}",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}"
+    },
+    {
+      "body": {
+        "displayName": "",
+        "filter": "",
+        "isCluster": false,
+        "name": "",
+        "parentName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /v3/{name}",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}/alertPolicies",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/alertPolicies"
+    },
+    {
+      "body": {
+        "alertStrategy": {
+          "autoClose": "",
+          "notificationChannelStrategy": [
+            {
+              "notificationChannelNames": [
+                ""
+              ],
+              "renotifyInterval": ""
+            }
+          ],
+          "notificationRateLimit": {
+            "period": ""
+          }
+        },
+        "combiner": "COMBINE_UNSPECIFIED",
+        "conditions": [
+          {
+            "conditionAbsent": {
+              "aggregations": [
+                {
+                  "alignmentPeriod": {},
+                  "crossSeriesReducer": {},
+                  "groupByFields": {},
+                  "perSeriesAligner": {}
+                }
+              ],
+              "duration": "",
+              "filter": "",
+              "trigger": {
+                "count": 0,
+                "percent": 0.0
+              }
+            },
+            "conditionMatchedLog": {
+              "filter": "",
+              "labelExtractors": {}
+            },
+            "conditionMonitoringQueryLanguage": {
+              "duration": "",
+              "evaluationMissingData": "EVALUATION_MISSING_DATA_UNSPECIFIED",
+              "query": "",
+              "trigger": {
+                "count": 0,
+                "percent": 0.0
+              }
+            },
+            "conditionThreshold": {
+              "aggregations": [
+                {
+                  "alignmentPeriod": {},
+                  "crossSeriesReducer": {},
+                  "groupByFields": {},
+                  "perSeriesAligner": {}
+                }
+              ],
+              "comparison": "COMPARISON_UNSPECIFIED",
+              "denominatorAggregations": [
+                {
+                  "alignmentPeriod": {},
+                  "crossSeriesReducer": {},
+                  "groupByFields": {},
+                  "perSeriesAligner": {}
+                }
+              ],
+              "denominatorFilter": "",
+              "duration": "",
+              "evaluationMissingData": "EVALUATION_MISSING_DATA_UNSPECIFIED",
+              "filter": "",
+              "forecastOptions": {
+                "forecastHorizon": ""
+              },
+              "thresholdValue": 0.0,
+              "trigger": {
+                "count": 0,
+                "percent": 0.0
+              }
+            },
+            "displayName": "",
+            "name": ""
+          }
+        ],
+        "creationRecord": {
+          "mutateTime": "",
+          "mutatedBy": ""
+        },
+        "displayName": "",
+        "documentation": {
+          "content": "",
+          "mimeType": ""
+        },
+        "enabled": false,
+        "mutationRecord": {
+          "mutateTime": "",
+          "mutatedBy": ""
+        },
+        "name": "",
+        "notificationChannels": [
+          ""
+        ],
+        "userLabels": {},
+        "validity": {
+          "code": 0,
+          "details": [
+            {}
+          ],
+          "message": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}/alertPolicies",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/alertPolicies"
+    },
+    {
+      "body": {
+        "collectdPayloads": [
+          {
+            "endTime": "",
+            "metadata": {},
+            "plugin": "",
+            "pluginInstance": "",
+            "startTime": "",
+            "type": "",
+            "typeInstance": "",
+            "values": [
+              {
+                "dataSourceName": "",
+                "dataSourceType": "UNSPECIFIED_DATA_SOURCE_TYPE",
+                "value": {
+                  "boolValue": {},
+                  "distributionValue": {},
+                  "doubleValue": {},
+                  "int64Value": {},
+                  "stringValue": {}
+                }
+              }
+            ]
+          }
+        ],
+        "collectdVersion": "",
+        "resource": {
+          "labels": {},
+          "type": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}/collectdTimeSeries",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/collectdTimeSeries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}/groups",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/groups"
+    },
+    {
+      "body": {
+        "displayName": "",
+        "filter": "",
+        "isCluster": false,
+        "name": "",
+        "parentName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}/groups",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}/members",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}/metricDescriptors",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/metricDescriptors"
+    },
+    {
+      "body": {
+        "description": "",
+        "displayName": "",
+        "labels": [
+          {
+            "description": "",
+            "key": "",
+            "valueType": "STRING"
+          }
+        ],
+        "launchStage": "LAUNCH_STAGE_UNSPECIFIED",
+        "metadata": {
+          "ingestDelay": "",
+          "launchStage": "LAUNCH_STAGE_UNSPECIFIED",
+          "samplePeriod": ""
+        },
+        "metricKind": "METRIC_KIND_UNSPECIFIED",
+        "monitoredResourceTypes": [
+          ""
+        ],
+        "name": "",
+        "type": "",
+        "unit": "",
+        "valueType": "VALUE_TYPE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}/metricDescriptors",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/metricDescriptors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}/monitoredResourceDescriptors",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/monitoredResourceDescriptors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}/notificationChannelDescriptors",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/notificationChannelDescriptors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}/notificationChannels",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/notificationChannels"
+    },
+    {
+      "body": {
+        "creationRecord": {
+          "mutateTime": "",
+          "mutatedBy": ""
+        },
+        "description": "",
+        "displayName": "",
+        "enabled": false,
+        "labels": {},
+        "mutationRecords": [
+          {
+            "mutateTime": "",
+            "mutatedBy": ""
+          }
+        ],
+        "name": "",
+        "type": "",
+        "userLabels": {},
+        "verificationStatus": "VERIFICATION_STATUS_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}/notificationChannels",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/notificationChannels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{name}/timeSeries",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/timeSeries"
+    },
+    {
+      "body": {
+        "timeSeries": [
+          {
+            "metadata": {
+              "systemLabels": {},
+              "userLabels": {}
+            },
+            "metric": {
+              "labels": {},
+              "type": ""
+            },
+            "metricKind": "METRIC_KIND_UNSPECIFIED",
+            "points": [
+              {
+                "interval": {
+                  "endTime": {},
+                  "startTime": {}
+                },
+                "value": {
+                  "boolValue": {},
+                  "distributionValue": {},
+                  "doubleValue": {},
+                  "int64Value": {},
+                  "stringValue": {}
+                }
+              }
+            ],
+            "resource": {
+              "labels": {},
+              "type": ""
+            },
+            "unit": "",
+            "valueType": "VALUE_TYPE_UNSPECIFIED"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}/timeSeries",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/timeSeries"
+    },
+    {
+      "body": {
+        "timeSeries": [
+          {
+            "metadata": {
+              "systemLabels": {},
+              "userLabels": {}
+            },
+            "metric": {
+              "labels": {},
+              "type": ""
+            },
+            "metricKind": "METRIC_KIND_UNSPECIFIED",
+            "points": [
+              {
+                "interval": {
+                  "endTime": {},
+                  "startTime": {}
+                },
+                "value": {
+                  "boolValue": {},
+                  "distributionValue": {},
+                  "doubleValue": {},
+                  "int64Value": {},
+                  "stringValue": {}
+                }
+              }
+            ],
+            "resource": {
+              "labels": {},
+              "type": ""
+            },
+            "unit": "",
+            "valueType": "VALUE_TYPE_UNSPECIFIED"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}/timeSeries:createService",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/timeSeries:createService"
+    },
+    {
+      "body": {
+        "pageSize": 0,
+        "pageToken": "",
+        "query": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}/timeSeries:query",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}/timeSeries:query"
+    },
+    {
+      "body": {
+        "expireTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}:getVerificationCode",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}:getVerificationCode"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}:sendVerificationCode",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}:sendVerificationCode"
+    },
+    {
+      "body": {
+        "code": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{name}:verify",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{NAME}}:verify"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{parent}/serviceLevelObjectives",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{PARENT}}/serviceLevelObjectives"
+    },
+    {
+      "body": {
+        "calendarPeriod": "CALENDAR_PERIOD_UNSPECIFIED",
+        "displayName": "",
+        "goal": 0.0,
+        "name": "",
+        "rollingPeriod": "",
+        "serviceLevelIndicator": {
+          "basicSli": {
+            "availability": {},
+            "latency": {
+              "threshold": ""
+            },
+            "location": [
+              ""
+            ],
+            "method": [
+              ""
+            ],
+            "version": [
+              ""
+            ]
+          },
+          "requestBased": {
+            "distributionCut": {
+              "distributionFilter": "",
+              "range": {
+                "max": 0.0,
+                "min": 0.0
+              }
+            },
+            "goodTotalRatio": {
+              "badServiceFilter": "",
+              "goodServiceFilter": "",
+              "totalServiceFilter": ""
+            }
+          },
+          "windowsBased": {
+            "goodBadMetricFilter": "",
+            "goodTotalRatioThreshold": {
+              "basicSliPerformance": {
+                "availability": {},
+                "latency": {},
+                "location": [
+                  {}
+                ],
+                "method": [
+                  {}
+                ],
+                "version": [
+                  {}
+                ]
+              },
+              "performance": {
+                "distributionCut": {},
+                "goodTotalRatio": {}
+              },
+              "threshold": 0.0
+            },
+            "metricMeanInRange": {
+              "range": {
+                "max": 0.0,
+                "min": 0.0
+              },
+              "timeSeries": ""
+            },
+            "metricSumInRange": {
+              "range": {
+                "max": 0.0,
+                "min": 0.0
+              },
+              "timeSeries": ""
+            },
+            "windowPeriod": ""
+          }
+        },
+        "userLabels": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{parent}/serviceLevelObjectives",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{PARENT}}/serviceLevelObjectives"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{parent}/services",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{PARENT}}/services"
+    },
+    {
+      "body": {
+        "appEngine": {
+          "moduleId": ""
+        },
+        "basicService": {
+          "serviceLabels": {},
+          "serviceType": ""
+        },
+        "cloudEndpoints": {
+          "service": ""
+        },
+        "cloudRun": {
+          "location": "",
+          "serviceName": ""
+        },
+        "clusterIstio": {
+          "clusterName": "",
+          "location": "",
+          "serviceName": "",
+          "serviceNamespace": ""
+        },
+        "custom": {},
+        "displayName": "",
+        "gkeNamespace": {
+          "clusterName": "",
+          "location": "",
+          "namespaceName": "",
+          "projectId": ""
+        },
+        "gkeService": {
+          "clusterName": "",
+          "location": "",
+          "namespaceName": "",
+          "projectId": "",
+          "serviceName": ""
+        },
+        "gkeWorkload": {
+          "clusterName": "",
+          "location": "",
+          "namespaceName": "",
+          "projectId": "",
+          "topLevelControllerName": "",
+          "topLevelControllerType": ""
+        },
+        "istioCanonicalService": {
+          "canonicalService": "",
+          "canonicalServiceNamespace": "",
+          "meshUid": ""
+        },
+        "meshIstio": {
+          "meshUid": "",
+          "serviceName": "",
+          "serviceNamespace": ""
+        },
+        "name": "",
+        "telemetry": {
+          "resourceName": ""
+        },
+        "userLabels": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{parent}/services",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{PARENT}}/services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{parent}/snoozes",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{PARENT}}/snoozes"
+    },
+    {
+      "body": {
+        "criteria": {
+          "policies": [
+            ""
+          ]
+        },
+        "displayName": "",
+        "interval": {
+          "endTime": "",
+          "startTime": ""
+        },
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{parent}/snoozes",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{PARENT}}/snoozes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v3/{parent}/uptimeCheckConfigs",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{PARENT}}/uptimeCheckConfigs"
+    },
+    {
+      "body": {
+        "checkerType": "CHECKER_TYPE_UNSPECIFIED",
+        "contentMatchers": [
+          {
+            "content": "",
+            "jsonPathMatcher": {
+              "jsonMatcher": "JSON_PATH_MATCHER_OPTION_UNSPECIFIED",
+              "jsonPath": ""
+            },
+            "matcher": "CONTENT_MATCHER_OPTION_UNSPECIFIED"
+          }
+        ],
+        "displayName": "",
+        "httpCheck": {
+          "acceptedResponseStatusCodes": [
+            {
+              "statusClass": "STATUS_CLASS_UNSPECIFIED",
+              "statusValue": 0
+            }
+          ],
+          "authInfo": {
+            "password": "",
+            "username": ""
+          },
+          "body": "",
+          "contentType": "TYPE_UNSPECIFIED",
+          "customContentType": "",
+          "headers": {},
+          "maskHeaders": false,
+          "path": "",
+          "pingConfig": {
+            "pingsCount": 0
+          },
+          "port": 0,
+          "requestMethod": "METHOD_UNSPECIFIED",
+          "useSsl": false,
+          "validateSsl": false
+        },
+        "internalCheckers": [
+          {
+            "displayName": "",
+            "gcpZone": "",
+            "name": "",
+            "network": "",
+            "peerProjectId": "",
+            "state": "UNSPECIFIED"
+          }
+        ],
+        "isInternal": false,
+        "monitoredResource": {
+          "labels": {},
+          "type": ""
+        },
+        "name": "",
+        "period": "",
+        "resourceGroup": {
+          "groupId": "",
+          "resourceType": "RESOURCE_TYPE_UNSPECIFIED"
+        },
+        "selectedRegions": [
+          "REGION_UNSPECIFIED"
+        ],
+        "tcpCheck": {
+          "pingConfig": {
+            "pingsCount": 0
+          },
+          "port": 0
+        },
+        "timeout": "",
+        "userLabels": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_MONITORING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v3/{parent}/uptimeCheckConfigs",
+      "note": "Replace {{CLOUD_MONITORING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://monitoring.googleapis.com//v3/{{PARENT}}/uptimeCheckConfigs"
+    }
+  ]
+}

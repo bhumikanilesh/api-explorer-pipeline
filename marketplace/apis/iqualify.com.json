@@ -1,0 +1,628 @@
+{
+  "id": "iqualify.com",
+  "info": {
+    "base_url": "https://api.iqualify.com/v1",
+    "description": "Finds all learners in a specified group channel.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "iQualify Management API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List supported endpoints URLs",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find course mappings",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/course-mappings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find course mappings by externalCourseId",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/course-mappings/externalcourse/{{EXTERNAL_COURSE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find course mappings by offeringId",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/course-mappings/{{OFFERING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove course mapping",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/course-mappings/{{OFFERING_ID}}/{{EXTERNAL_COURSE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Add course mapping",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/course-mappings/{{OFFERING_ID}}/{{EXTERNAL_COURSE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find courses",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/courses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find course by contentId",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/courses/{{CONTENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find activations for a contentId",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/courses/{{CONTENT_ID}}/activations"
+    },
+    {
+      "body": {
+        "category": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update course category",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/courses/{{CONTENT_ID}}/metadata/category"
+    },
+    {
+      "body": {
+        "level": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update course level",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/courses/{{CONTENT_ID}}/metadata/level"
+    },
+    {
+      "body": {
+        "tags": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update course tags",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/courses/{{CONTENT_ID}}/metadata/tags"
+    },
+    {
+      "body": {
+        "topic": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update course topic",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/courses/{{CONTENT_ID}}/metadata/topic"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find users who have access to the contentId provided",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/courses/{{CONTENT_ID}}/permissions"
+    },
+    {
+      "body": {
+        "isBuilder": true,
+        "isReviewer": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update course access",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/courses/{{ROOT_CONTENT_ID}}/permissions/{{USER_EMAIL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find current, past and future offerings",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/offerings"
+    },
+    {
+      "body": {
+        "badge": {
+          "badgeExpiry": {
+            "expirationDate": "",
+            "expires": false,
+            "expiryType": "date",
+            "timeframeAmount": 0.0,
+            "timeframeUnit": "days"
+          },
+          "description": "",
+          "requiresApproval": false,
+          "title": ""
+        },
+        "contentId": "",
+        "createDefaultChannels": false,
+        "description": "",
+        "earlyCloseOffDate": "",
+        "end": "",
+        "hasEarlyCloseOff": false,
+        "identifier": "",
+        "isReadonly": false,
+        "metadata": {
+          "category": "",
+          "level": "",
+          "tags": [
+            ""
+          ],
+          "topic": ""
+        },
+        "name": "",
+        "rootContentId": "",
+        "start": "",
+        "trailerVideoUrl": "",
+        "useRelativeDates": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create offering",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/offerings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find active offerings",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/offerings/current"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find scheduled offerings",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/offerings/future"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find offerings where info field matches the specified textPattern",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/info/{{TEXT_PATTERN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find past offerings",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/offerings/past"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Offerings summary",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://api.iqualify.com/v1/offerings/summary"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find offering by ID",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}"
+    },
+    {
+      "body": {
+        "badge": {
+          "badgeExpiry": {
+            "expirationDate": "",
+            "expires": false,
+            "expiryType": "date",
+            "timeframeAmount": 0.0,
+            "timeframeUnit": "days"
+          },
+          "description": "",
+          "requiresApproval": false,
+          "title": ""
+        },
+        "contentId": "",
+        "description": "",
+        "earlyCloseOffDate": "",
+        "end": "",
+        "hasEarlyCloseOff": false,
+        "identifier": "",
+        "isReadonly": false,
+        "metadata": {
+          "category": "",
+          "level": "",
+          "tags": [
+            ""
+          ],
+          "topic": ""
+        },
+        "name": "",
+        "overview": "",
+        "rootContentId": "",
+        "start": "",
+        "trailerVideoUrl": "",
+        "useRelativeDates": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update offering",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find offering's activities",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/activities/openresponse"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find open response activity attempts",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/activities/responses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find comments",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/channels/{{CHANNEL_ID}}/comments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find posts",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/channels/{{CHANNEL_ID}}/posts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find replies",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/channels/{{CHANNEL_ID}}/replies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find learner progress in a specified offering",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/learners-progress"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find assessment marks",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/marks/assignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find quiz marks",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/marks/quizzes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find all pulse IDs in the specified offering",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/pulses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find pulses by offeringId",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/pulses/responses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find pulses by offeringId and pulseId",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/pulses/{{PULSE_ID}}/responses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find shared social notes in an offering",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/social-notes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find submissions to assessments, including marks if any",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/submissions/assignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find submissions to a specified open response assessment, including marks if any",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/submissions/open-response/{{ASSESSMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find a learner's submission to a specified assessment, including marks if any",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/submissions/{{USER_EMAIL}}/assignments/{{ASSESSMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find unit reactions",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/analytics/unit-reactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find offering's assessments",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/assessments"
+    },
+    {
+      "body": {
+        "content": "",
+        "dueDate": "",
+        "markNumber": "",
+        "markType": "",
+        "openDate": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update assessment details",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/assessments/{{ASSESSMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove assessment document",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/assessments/{{ASSESSMENT_ID}}/documents/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {
+        "dueDate": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update the due dates for a learner's quiz attempt",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/assessments/{{ASSESSMENT_ID}}/{{USER_EMAIL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find offering badges",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/badges"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find channels",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/channels"
+    },
+    {
+      "body": {
+        "isBroadcastOnly": false,
+        "title": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add channel",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/channels"
+    },
+    {
+      "body": {
+        "group": {
+          "autoAssign": false
+        },
+        "groupDiscussion": false,
+        "isBroadcastOnly": false,
+        "privateSupport": false,
+        "title": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update channel",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {
+        "email": ""
+      },
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove learners from a group channel",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/channels/{{CHANNEL_ID}}/learners"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IQUALIFY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find learners in a group channel",
+      "note": "Replace {{IQUALIFY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.iqualify.com/v1/offerings/{{OFFERING_ID}}/channels/{{CHANNEL_ID}}/learners"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "notion.com",
+  "info": {
+    "base_url": "https://api.notion.com",
+    "description": "Retrieve a user object using the ID specified in the request path.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Notion API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a block",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/blocks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a block",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/blocks/{{ID}}"
+    },
+    {
+      "body": {
+        "paragraph": {
+          "rich_text": [
+            {
+              "text": {
+                "content": "hello to you"
+              },
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a block",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/blocks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve block children",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/blocks/{{ID}}/children"
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "heading_2": {
+              "text": [
+                {
+                  "text": {
+                    "content": "Lacinato kale"
+                  },
+                  "type": "text"
+                }
+              ]
+            },
+            "object": "block",
+            "type": "heading_2"
+          },
+          {
+            "object": "block",
+            "paragraph": {
+              "rich_text": [
+                {
+                  "text": {
+                    "content": "Lacinato kale is a variety of kale with a long tradition in Italian cuisine, especially that of Tuscany. It is also known as Tuscan kale, Italian kale, dinosaur kale, kale, flat back kale, palm tree kale, or black Tuscan palm.",
+                    "link": {
+                      "url": "https://en.wikipedia.org/wiki/Lacinato_kale"
+                    }
+                  },
+                  "type": "text"
+                }
+              ]
+            },
+            "type": "paragraph"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Append block children",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/blocks/{{ID}}/children"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve comments",
+      "url": "https://api.notion.com/v1/comments"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a database",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/databases/{{ID}}"
+    },
+    {
+      "body": {
+        "properties": {
+          "Wine Pairing": {
+            "rich_text": {}
+          }
+        },
+        "title": [
+          {
+            "text": {
+              "content": "Ever Better Reading List Title"
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a database",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/databases/{{ID}}"
+    },
+    {
+      "body": {
+        "filter": {
+          "property": "Status",
+          "select": {
+            "equals": "Reading"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Query a database",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/databases/{{ID}}/query"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a Page",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/pages/{{ID}}"
+    },
+    {
+      "body": {
+        "properties": {
+          "Status": {
+            "select": {
+              "name": "Reading"
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update Page properties ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/pages/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a Page Property Item",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/pages/{{PAGE_ID}}/properties/{{PROPERTY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.notion.com/v1/users/{{ID}}"
+    }
+  ]
+}

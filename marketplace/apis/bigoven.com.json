@@ -1,0 +1,826 @@
+{
+  "id": "bigoven.com",
+  "info": {
+    "base_url": "https://api2.bigoven.com",
+    "description": "1,000,000+ Recipe and Grocery List API (v2) provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "1,000,000+ Recipe and Grocery List API (v2)",
+    "version": "partner"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a recipe collection. A recipe collection is a curated set of recipes.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/collection/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a recipe collection metadata. A recipe collection is a curated set of recipes.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/collection/{{ID}}/meta"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the list of current, seasonal recipe collections. From here, you can use the /collection/{id} endpoint to retrieve the recipes in those collections.",
+      "url": "https://api2.bigoven.com/collections"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete all the items on a grocery list; faster operation than a sync with deleted items.",
+      "url": "https://api2.bigoven.com/grocerylist"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the user's grocery list.  User is determined by Basic Authentication.",
+      "url": "https://api2.bigoven.com/grocerylist"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Clears the checked lines.",
+      "url": "https://api2.bigoven.com/grocerylist/clearcheckedlines"
+    },
+    {
+      "body": {
+        "items": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Departmentalize a list of strings -- used for ad-hoc grocery list item addition",
+      "url": "https://api2.bigoven.com/grocerylist/department"
+    },
+    {
+      "body": {
+        "department": "",
+        "name": "",
+        "notes": "",
+        "quantity": "",
+        "unit": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a single line item to the grocery list",
+      "url": "https://api2.bigoven.com/grocerylist/item"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "/grocerylist/item/{guid}  DELETE will delete this item assuming you own it.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/grocerylist/item/{{GUID}}"
+    },
+    {
+      "body": {
+        "department": "",
+        "guid": "",
+        "ischecked": false,
+        "name": "",
+        "notes": "",
+        "quantity": "",
+        "unit": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a grocery item by GUID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/grocerylist/item/{{GUID}}"
+    },
+    {
+      "body": {
+        "text": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a single line item to the grocery list",
+      "url": "https://api2.bigoven.com/grocerylist/line"
+    },
+    {
+      "body": {
+        "markAsPending": false,
+        "recipeId": 0,
+        "scale": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a Recipe to the grocery list.  In the request data, pass in recipeId, scale (scale=1.0 says to keep the recipe the same size as originally posted), markAsPending (true/false) to indicate that\r\n            the lines in the recipe should be marked in a \"pending\" (unconfirmed by user) state.",
+      "url": "https://api2.bigoven.com/grocerylist/recipe"
+    },
+    {
+      "body": {
+        "list": {
+          "Items": [
+            {
+              "BigOvenObject": "",
+              "CreationDate": "",
+              "Department": "",
+              "DisplayQuantity": "",
+              "GUID": "",
+              "IsChecked": false,
+              "ItemID": 0,
+              "LastModified": "",
+              "LocalStatus": "",
+              "Name": "",
+              "Notes": "",
+              "RecipeID": 0,
+              "ThirdPartyURL": ""
+            }
+          ],
+          "LastModified": "",
+          "Recipes": [
+            {
+              "BookmarkURL": "",
+              "Category": "",
+              "CreationDate": "",
+              "Cuisine": "",
+              "HasVideos": false,
+              "HeroPhotoUrl": "",
+              "HideFromPublicSearch": false,
+              "ImageURL": "",
+              "ImageURL120": "",
+              "IsBookmark": false,
+              "IsPrivate": false,
+              "MaxImageSquare": 0,
+              "Microcategory": "",
+              "Poster": {
+                "FirstName": "",
+                "ImageUrl48": "",
+                "IsKitchenHelper": false,
+                "IsPremium": false,
+                "IsUsingRecurly": false,
+                "LastName": "",
+                "MemberSince": "",
+                "PhotoUrl": "",
+                "PhotoUrl48": "",
+                "PremiumExpiryDate": "",
+                "UserID": 0,
+                "UserName": "",
+                "WebUrl": ""
+              },
+              "QualityScore": 0.0,
+              "RecipeID": 0,
+              "ReviewCount": 0,
+              "StarRating": 0.0,
+              "StarRatingIMG": "",
+              "Subcategory": "",
+              "Title": "",
+              "TotalTries": 0,
+              "WebURL": "",
+              "YieldNumber": 0.0
+            }
+          ],
+          "VersionGuid": ""
+        },
+        "since": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Synchronize the grocery list.  Call this with a POST to /grocerylist/sync",
+      "url": "https://api2.bigoven.com/grocerylist/sync"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "POST: /image/avatar\r\n             \r\n            Testing with Postman (validated 11/20/2015):\r\n            1) Remove the Content-Type header; add authentication information\r\n            2) On the request, click Body and choose \"form-data\", then add a line item with \"key\" column set to \"file\" and on the right,\r\n            change the type of the input from Text to File.  Browse and choose a JPG.",
+      "url": "https://api2.bigoven.com/image/avatar"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Indexes this instance.",
+      "url": "https://api2.bigoven.com/me"
+    },
+    {
+      "body": {
+        "Accounting": {
+          "CreditBalance": 0,
+          "MemberSince": "",
+          "PremiumExpiryDate": "",
+          "UserLevel": ""
+        },
+        "BOAuthToken": "",
+        "LastChangeLogID": "",
+        "Personal": {
+          "Email": "",
+          "Location": {
+            "City": "",
+            "Country": "",
+            "DMA": 0
+          }
+        },
+        "Preferences": {
+          "EatingStyle": ""
+        },
+        "Profile": {
+          "AboutMe": "",
+          "BackgroundUrl": "",
+          "Counts": {
+            "AddedCount": 0,
+            "FollowersCount": 0,
+            "FollowingCount": 0,
+            "PrivateRecipeCount": 0,
+            "PublicRecipeCount": 0,
+            "TotalRecipes": 0
+          },
+          "FirstName": "",
+          "FullName": "",
+          "HomeUrl": "",
+          "LastName": "",
+          "PhotoUrl": "",
+          "UserID": 0,
+          "UserName": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Puts me.",
+      "url": "https://api2.bigoven.com/me"
+    },
+    {
+      "body": {
+        "Email": "",
+        "Location": {
+          "City": "",
+          "Country": "",
+          "DMA": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Puts me personal.",
+      "url": "https://api2.bigoven.com/me/personal"
+    },
+    {
+      "body": {
+        "EatingStyle": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Puts me preferences.",
+      "url": "https://api2.bigoven.com/me/preferences"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the options.",
+      "url": "https://api2.bigoven.com/me/preferences/options"
+    },
+    {
+      "body": {
+        "AboutMe": "",
+        "BackgroundUrl": "",
+        "Counts": {
+          "AddedCount": 0,
+          "FollowersCount": 0,
+          "FollowingCount": 0,
+          "PrivateRecipeCount": 0,
+          "PublicRecipeCount": 0,
+          "TotalRecipes": 0
+        },
+        "FirstName": "",
+        "FullName": "",
+        "HomeUrl": "",
+        "LastName": "",
+        "PhotoUrl": "",
+        "UserID": 0,
+        "UserName": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Puts me.",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api2.bigoven.com/me/profile"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Skinnies this instance.",
+      "url": "https://api2.bigoven.com/me/skinny"
+    },
+    {
+      "body": {
+        "ActiveMinutes": 0,
+        "AdTags": "",
+        "AdminBoost": 0,
+        "AllCategoriesText": "",
+        "BookmarkImageURL": "",
+        "BookmarkSiteLogo": "",
+        "BookmarkURL": "",
+        "Category": "",
+        "Collection": "",
+        "CollectionID": 0,
+        "CreationDate": "",
+        "Cuisine": "",
+        "Description": "",
+        "FavoriteCount": 0,
+        "HeroPhotoUrl": "",
+        "ImageSquares": [
+          0
+        ],
+        "ImageURL": "",
+        "Ingredients": [
+          {
+            "DisplayIndex": 0,
+            "DisplayQuantity": "",
+            "HTMLName": "",
+            "IngredientID": 0,
+            "IngredientInfo": {
+              "Department": "",
+              "MasterIngredientID": 0,
+              "Name": "",
+              "UsuallyOnHand": false
+            },
+            "IsHeading": false,
+            "IsLinked": false,
+            "MetricDisplayQuantity": "",
+            "MetricQuantity": 0.0,
+            "MetricUnit": "",
+            "Name": "",
+            "PreparationNotes": "",
+            "Quantity": 0.0,
+            "Unit": ""
+          }
+        ],
+        "IngredientsTextBlock": "",
+        "Instructions": "",
+        "IsBookmark": false,
+        "IsPrivate": false,
+        "IsRecipeScan": false,
+        "IsSponsored": false,
+        "LastModified": "",
+        "MaxImageSquare": 0,
+        "MedalCount": 0,
+        "MenuCount": 0,
+        "Microcategory": "",
+        "NotesCount": 0,
+        "NutritionInfo": {
+          "CaloriesFromFat": 0.0,
+          "Cholesterol": 0.0,
+          "CholesterolPct": 0.0,
+          "DietaryFiber": 0.0,
+          "DietaryFiberPct": 0.0,
+          "MonoFat": 0.0,
+          "PolyFat": 0.0,
+          "Potassium": 0.0,
+          "PotassiumPct": 0.0,
+          "Protein": 0.0,
+          "ProteinPct": 0.0,
+          "SatFat": 0.0,
+          "SatFatPct": 0.0,
+          "SingularYieldUnit": "",
+          "Sodium": 0.0,
+          "SodiumPct": 0.0,
+          "Sugar": 0.0,
+          "TotalCalories": 0.0,
+          "TotalCarbs": 0.0,
+          "TotalCarbsPct": 0.0,
+          "TotalFat": 0.0,
+          "TotalFatPct": 0.0,
+          "TransFat": 0.0
+        },
+        "Poster": {
+          "FirstName": "",
+          "ImageUrl48": "",
+          "IsKitchenHelper": false,
+          "IsPremium": false,
+          "IsUsingRecurly": false,
+          "LastName": "",
+          "MemberSince": "",
+          "PhotoUrl": "",
+          "PhotoUrl48": "",
+          "PremiumExpiryDate": "",
+          "UserID": 0,
+          "UserName": "",
+          "WebUrl": ""
+        },
+        "PrimaryIngredient": "",
+        "RecipeID": 0,
+        "ReviewCount": 0,
+        "StarRating": 0.0,
+        "Subcategory": "",
+        "Title": "",
+        "TotalMinutes": 0,
+        "VariantOfRecipeID": 0,
+        "VerifiedByClass": "",
+        "VerifiedDateTime": "",
+        "WebURL": "",
+        "YieldNumber": 0.0,
+        "YieldUnit": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a new recipe",
+      "url": "https://api2.bigoven.com/recipe"
+    },
+    {
+      "body": {
+        "ActiveMinutes": 0,
+        "AdTags": "",
+        "AdminBoost": 0,
+        "AllCategoriesText": "",
+        "BookmarkImageURL": "",
+        "BookmarkSiteLogo": "",
+        "BookmarkURL": "",
+        "Category": "",
+        "Collection": "",
+        "CollectionID": 0,
+        "CreationDate": "",
+        "Cuisine": "",
+        "Description": "",
+        "FavoriteCount": 0,
+        "HeroPhotoUrl": "",
+        "ImageSquares": [
+          0
+        ],
+        "ImageURL": "",
+        "Ingredients": [
+          {
+            "DisplayIndex": 0,
+            "DisplayQuantity": "",
+            "HTMLName": "",
+            "IngredientID": 0,
+            "IngredientInfo": {
+              "Department": "",
+              "MasterIngredientID": 0,
+              "Name": "",
+              "UsuallyOnHand": false
+            },
+            "IsHeading": false,
+            "IsLinked": false,
+            "MetricDisplayQuantity": "",
+            "MetricQuantity": 0.0,
+            "MetricUnit": "",
+            "Name": "",
+            "PreparationNotes": "",
+            "Quantity": 0.0,
+            "Unit": ""
+          }
+        ],
+        "IngredientsTextBlock": "",
+        "Instructions": "",
+        "IsBookmark": false,
+        "IsPrivate": false,
+        "IsRecipeScan": false,
+        "IsSponsored": false,
+        "LastModified": "",
+        "MaxImageSquare": 0,
+        "MedalCount": 0,
+        "MenuCount": 0,
+        "Microcategory": "",
+        "NotesCount": 0,
+        "NutritionInfo": {
+          "CaloriesFromFat": 0.0,
+          "Cholesterol": 0.0,
+          "CholesterolPct": 0.0,
+          "DietaryFiber": 0.0,
+          "DietaryFiberPct": 0.0,
+          "MonoFat": 0.0,
+          "PolyFat": 0.0,
+          "Potassium": 0.0,
+          "PotassiumPct": 0.0,
+          "Protein": 0.0,
+          "ProteinPct": 0.0,
+          "SatFat": 0.0,
+          "SatFatPct": 0.0,
+          "SingularYieldUnit": "",
+          "Sodium": 0.0,
+          "SodiumPct": 0.0,
+          "Sugar": 0.0,
+          "TotalCalories": 0.0,
+          "TotalCarbs": 0.0,
+          "TotalCarbsPct": 0.0,
+          "TotalFat": 0.0,
+          "TotalFatPct": 0.0,
+          "TransFat": 0.0
+        },
+        "Poster": {
+          "FirstName": "",
+          "ImageUrl48": "",
+          "IsKitchenHelper": false,
+          "IsPremium": false,
+          "IsUsingRecurly": false,
+          "LastName": "",
+          "MemberSince": "",
+          "PhotoUrl": "",
+          "PhotoUrl48": "",
+          "PremiumExpiryDate": "",
+          "UserID": 0,
+          "UserName": "",
+          "WebUrl": ""
+        },
+        "PrimaryIngredient": "",
+        "RecipeID": 0,
+        "ReviewCount": 0,
+        "StarRating": 0.0,
+        "Subcategory": "",
+        "Title": "",
+        "TotalMinutes": 0,
+        "VariantOfRecipeID": 0,
+        "VerifiedByClass": "",
+        "VerifiedDateTime": "",
+        "WebURL": "",
+        "YieldNumber": 0.0,
+        "YieldUnit": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a recipe",
+      "url": "https://api2.bigoven.com/recipe"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Given a query, return recipe titles starting with query. Query must be at least 3 chars in length.",
+      "url": "https://api2.bigoven.com/recipe/autocomplete"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Automatics the complete all recipes.",
+      "url": "https://api2.bigoven.com/recipe/autocomplete/all"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Automatics the complete my recipes.",
+      "url": "https://api2.bigoven.com/recipe/autocomplete/mine"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of recipe categories (the ID field can be used for include_cat in search parameters)",
+      "url": "https://api2.bigoven.com/recipe/categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns last active recipe for the user",
+      "url": "https://api2.bigoven.com/recipe/get/active/recipe"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Gets recipe single step as text",
+      "url": "https://api2.bigoven.com/recipe/get/saved/step"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Returns stored step number and number of steps in recipe",
+      "url": "https://api2.bigoven.com/recipe/get/step/number"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the pending by user.",
+      "url": "https://api2.bigoven.com/recipe/photos/pending"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Stores recipe step number and returns saved step data",
+      "url": "https://api2.bigoven.com/recipe/post/step"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "DELETE a reply to a given review. Authenticated user must be the one who originally posted the reply.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/review/replies/{{REPLY_ID}}"
+    },
+    {
+      "body": {
+        "Comment": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update (PUT) a reply to a given review. Authenticated user must be the original one that posted the reply.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/review/replies/{{REPLY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a given review by string-style ID. This will return a payload with FeaturedReply, ReplyCount.\r\n            Recommended display is to list top-level reviews with one featured reply underneath. \r\n            Currently, the FeaturedReply is the most recent one for that rating.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/review/{{REVIEW_ID}}"
+    },
+    {
+      "body": {
+        "ActiveMinutes": 0,
+        "Comment": "",
+        "MakeAgain": "",
+        "StarRating": 0,
+        "TotalMinutes": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a given top-level review.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/review/{{REVIEW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a paged list of replies for a given review.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/review/{{REVIEW_ID}}/replies"
+    },
+    {
+      "body": {
+        "Comment": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST a reply to a given review. The date will be set by server. Note that replies no longer have star ratings, only top-level reviews do.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/review/{{REVIEW_ID}}/replies"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "POST an image as a new RecipeScan request\r\n                1)  Fetch the filename -- DONE\r\n                2)  Copy it to the pics/scan folder - ENSURE NO NAMING COLLISIONS -- DONE\r\n                3)  Create 120 thumbnail size  in pics/scan/120 -- DONE\r\n                4)  Insert the CloudTasks record\r\n                5)  Create the HIT\r\n                6)  Update the CloudTasks record with the HIT ID\r\n                7)  Email the requesing user\r\n                8)  Call out to www.bigoven.com to fetch the image and re-create the thumbnail",
+      "url": "https://api2.bigoven.com/recipe/scan"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Return full Recipe detail with steps. Returns 403 if the recipe is owned by someone else.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/steps/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Recipe (you must be authenticated as an owner of the recipe)",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Return full Recipe detail. Returns 403 if the recipe is owned by someone else.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Zaps the recipe.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{ID}}/zap"
+    },
+    {
+      "body": {
+        "feedback": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Feedback on a Recipe -- for internal BigOven editors",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{RECIPE_ID}}/feedback"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "POST: /recipe/{recipeId}/image?lat=42&amp;lng=21&amp;caption=this%20is%20my%20caption\r\n             \r\n             Note that caption, lng and lat are all optional, but must go on the request URI as params because this endpoint\r\n             needs a multipart/mime content header and will not parse JSON in the body along with it.\r\n            \r\n             Testing with Postman (validated 11/20/2015):\r\n             1) Remove the Content-Type header; add authentication information\r\n             2) On the request, click Body and choose \"form-data\", then add a line item with \"key\" column set to \"file\" and on the right,\r\n             change the type of the input from Text to File.  Browse and choose a JPG.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{RECIPE_ID}}/image"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all the images for a recipe. DEPRECATED. Please use /recipe/{recipeId}/photos.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{RECIPE_ID}}/images"
+    },
+    {
+      "body": {
+        "CreationDate": "",
+        "Date": "",
+        "DateDT": "",
+        "GUID": "",
+        "ID": 0,
+        "Notes": "",
+        "People": "",
+        "RecipeID": 0,
+        "UserID": 0,
+        "Variations": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "HTTP POST a new note into the system.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{RECIPE_ID}}/note"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a review\r\n                do a DELETE Http request of /note/{ID}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{RECIPE_ID}}/note/{{NOTE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a given note. Make sure you're passing authentication information in the header for the user who owns the note.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{RECIPE_ID}}/note/{{NOTE_ID}}"
+    },
+    {
+      "body": {
+        "CreationDate": "",
+        "Date": "",
+        "DateDT": "",
+        "GUID": "",
+        "ID": 0,
+        "Notes": "",
+        "People": "",
+        "RecipeID": 0,
+        "UserID": 0,
+        "Variations": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "HTTP PUT (update) a Recipe note (RecipeNote).",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api2.bigoven.com/recipe/{{RECIPE_ID}}/note/{{NOTE_ID}}"
+    }
+  ]
+}

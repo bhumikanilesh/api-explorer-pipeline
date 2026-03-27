@@ -1,0 +1,123 @@
+{
+  "id": "azure.com_cognitiveservices-FormRecognizer",
+  "info": {
+    "base_url": "https://azure.local",
+    "description": "Track the progress and obtain the result of the analyze receipt operation.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Form Recognizer Client",
+    "version": "2.0-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Custom Models",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/custom/models"
+    },
+    {
+      "body": {
+        "source": "",
+        "sourceFilter": {
+          "includeSubFolders": false,
+          "prefix": ""
+        },
+        "useLabelFile": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Train Custom Model",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/custom/models"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Custom Model",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/custom/models/{{MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Custom Model",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/custom/models/{{MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Analyze Form",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/custom/models/{{MODEL_ID}}/analyze"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Analyze Form Result",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/custom/models/{{MODEL_ID}}/analyzeResults/{{RESULT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Analyze Layout",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/layout/analyze"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Analyze Layout Result",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/layout/analyzeResults/{{RESULT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Analyze Receipt",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/prebuilt/receipt/analyze"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FORM_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Analyze Receipt Result",
+      "note": "Replace {{FORM_RECOGNIZER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/prebuilt/receipt/analyzeResults/{{RESULT_ID}}"
+    }
+  ]
+}

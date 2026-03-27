@@ -1,0 +1,108 @@
+{
+  "id": "walmart.com_inventory",
+  "info": {
+    "base_url": "https://marketplace.walmartapis.com",
+    "description": "Updates the inventory for a given item.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Inventory Management",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{INVENTORY_MANAGEMENT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Bulk Item Inventory Update",
+      "note": "Replace {{INVENTORY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://marketplace.walmartapis.com/v3/feeds"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INVENTORY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "WFS Inventory",
+      "note": "Replace {{INVENTORY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://marketplace.walmartapis.com/v3/fulfillment/inventory"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INVENTORY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Multiple Item Inventory for All Ship Nodes",
+      "note": "Replace {{INVENTORY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://marketplace.walmartapis.com/v3/inventories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INVENTORY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Single Item Inventory by Ship Node",
+      "note": "Replace {{INVENTORY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketplace.walmartapis.com/v3/inventories/{{SKU}}"
+    },
+    {
+      "body": {
+        "inventories": {
+          "nodes": [
+            {
+              "inputQty": {
+                "amount": 0.0,
+                "unit": "EACH"
+              },
+              "shipNode": ""
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{INVENTORY_MANAGEMENT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Item Inventory per Ship Node",
+      "note": "Replace {{INVENTORY_MANAGEMENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketplace.walmartapis.com/v3/inventories/{{SKU}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INVENTORY_MANAGEMENT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Inventory",
+      "note": "Replace {{INVENTORY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://marketplace.walmartapis.com/v3/inventory"
+    },
+    {
+      "body": {
+        "quantity": {
+          "amount": 0.0,
+          "unit": "EACH"
+        },
+        "sku": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{INVENTORY_MANAGEMENT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update inventory",
+      "note": "Replace {{INVENTORY_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://marketplace.walmartapis.com/v3/inventory"
+    }
+  ]
+}

@@ -1,0 +1,598 @@
+{
+  "id": "azure.com_datashare-DataShare",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Create or update a synchronizationSetting",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "DataShareManagementClient",
+    "version": "2019-11-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List the invitations",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.DataShare/ListInvitations"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Rejects the invitation identified by invitationId",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.DataShare/locations/{{LOCATION}}/RejectInvitation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the invitation identified by invitationId",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.DataShare/locations/{{LOCATION}}/consumerInvitations/{{INVITATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the available operations",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.DataShare/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Accounts in a subscription",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DataShare/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Accounts in a resource group",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an account",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get an account under a resource group",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Patch a given account",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create an account in the given resource group",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List of available share subscriptions under an account.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete shareSubscription in an account.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get shareSubscription in an account.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create shareSubscription in an account.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get source dataSets of a shareSubscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/ConsumerSourceDataSets"
+    },
+    {
+      "body": {
+        "synchronizationMode": "Incremental"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Initiate an asynchronous data share job",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/Synchronize"
+    },
+    {
+      "body": {
+        "durationMs": 0,
+        "endTime": "",
+        "message": "",
+        "startTime": "",
+        "status": "",
+        "synchronizationId": "",
+        "synchronizationMode": "Incremental"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request cancellation of a data share snapshot",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/cancelSynchronization"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List DataSetMappings in a share subscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/dataSetMappings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete DataSetMapping in a shareSubscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/dataSetMappings/{{DATA_SET_MAPPING_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get DataSetMapping in a shareSubscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/dataSetMappings/{{DATA_SET_MAPPING_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Maps a source data set in the source share to a sink data set in the share subscription.\r\nEnables copying the data set from source to destination.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/dataSetMappings/{{DATA_SET_MAPPING_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Get source share synchronization settings for a shareSubscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/listSourceShareSynchronizationSettings"
+    },
+    {
+      "body": {
+        "durationMs": 0,
+        "endTime": "",
+        "message": "",
+        "startTime": "",
+        "status": "",
+        "synchronizationId": "",
+        "synchronizationMode": "Incremental"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List data set level details for a share subscription synchronization",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/listSynchronizationDetails"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "List Synchronizations in a share subscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/listSynchronizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Triggers in a share subscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/triggers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Trigger in a shareSubscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/triggers/{{TRIGGER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Trigger in a shareSubscription.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/triggers/{{TRIGGER_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "This method creates a trigger for a share subscription",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shareSubscriptions/{{SHARE_SUBSCRIPTION_NAME}}/triggers/{{TRIGGER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List of available shares under an account.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a share",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a specified share",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create a share in the given account.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List DataSets in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/dataSets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete DataSet in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/dataSets/{{DATA_SET_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get DataSet in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/dataSets/{{DATA_SET_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Adds a new data set to an existing share or updates it if existing.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/dataSets/{{DATA_SET_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List all Invitations in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/invitations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Invitation in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/invitations/{{INVITATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Invitation in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/invitations/{{INVITATION_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Sends a new invitation to a recipient to access a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/invitations/{{INVITATION_NAME}}"
+    },
+    {
+      "body": {
+        "consumerEmail": "",
+        "consumerName": "",
+        "consumerTenantName": "",
+        "durationMs": 0,
+        "endTime": "",
+        "message": "",
+        "startTime": "",
+        "status": "",
+        "synchronizationId": "",
+        "synchronizationMode": "Incremental"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List data set level details for a share synchronization",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/listSynchronizationDetails"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "List Synchronizations in a share",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/listSynchronizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List of available share subscriptions to a provider share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/providerShareSubscriptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get share subscription in a provider share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/providerShareSubscriptions/{{PROVIDER_SHARE_SUBSCRIPTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Reinstate share subscription in a provider share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/providerShareSubscriptions/{{PROVIDER_SHARE_SUBSCRIPTION_ID}}/reinstate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Revoke share subscription in a provider share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/providerShareSubscriptions/{{PROVIDER_SHARE_SUBSCRIPTION_ID}}/revoke"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List synchronizationSettings in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/synchronizationSettings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete synchronizationSetting in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/synchronizationSettings/{{SYNCHRONIZATION_SETTING_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get synchronizationSetting in a share.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/synchronizationSettings/{{SYNCHRONIZATION_SETTING_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DATASHAREMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Adds a new synchronization setting to an existing share or updates it if existing.",
+      "note": "Replace {{DATASHAREMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DataShare/accounts/{{ACCOUNT_NAME}}/shares/{{SHARE_NAME}}/synchronizationSettings/{{SYNCHRONIZATION_SETTING_NAME}}"
+    }
+  ]
+}

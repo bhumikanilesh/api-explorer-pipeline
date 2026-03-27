@@ -1,0 +1,155 @@
+{
+  "id": "authentiq.io",
+  "info": {
+    "base_url": "https://connect.authentiq.io",
+    "description": "An OpenID Connect Session Management iframe to facilitate e.g. single sign-on or remote logouts.\n\nThe iframe implements the OIDC postMessage-based [change notification...",
+    "source": "apis.guru",
+    "tags": [
+      "communication"
+    ],
+    "title": "Authentiq Connect API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Authenticate a user",
+      "url": "https://connect.authentiq.io/authorize"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AUTHENTIQ_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List clients",
+      "note": "Replace {{AUTHENTIQ_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.authentiq.io/client"
+    },
+    {
+      "body": {
+        "application_type": "",
+        "client_id": "",
+        "client_name": "",
+        "client_uri": "",
+        "contacts": [
+          ""
+        ],
+        "default_max_age": 0,
+        "default_scopes": [
+          ""
+        ],
+        "grant_types": [
+          ""
+        ],
+        "logo_uri": "",
+        "policy_uri": "",
+        "redirect_uris": [
+          ""
+        ],
+        "response_types": [
+          ""
+        ],
+        "tos_uri": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AUTHENTIQ_CONNECT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Register a client",
+      "note": "Replace {{AUTHENTIQ_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.authentiq.io/client"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AUTHENTIQ_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a client",
+      "note": "Replace {{AUTHENTIQ_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.authentiq.io/client/{{CLIENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AUTHENTIQ_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "View a client",
+      "note": "Replace {{AUTHENTIQ_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.authentiq.io/client/{{CLIENT_ID}}"
+    },
+    {
+      "body": {
+        "application_type": "",
+        "client_id": "",
+        "client_name": "",
+        "client_uri": "",
+        "contacts": [
+          ""
+        ],
+        "default_max_age": 0,
+        "default_scopes": [
+          ""
+        ],
+        "grant_types": [
+          ""
+        ],
+        "logo_uri": "",
+        "policy_uri": "",
+        "redirect_uris": [
+          ""
+        ],
+        "response_types": [
+          ""
+        ],
+        "tos_uri": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AUTHENTIQ_CONNECT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update a client",
+      "note": "Replace {{AUTHENTIQ_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.authentiq.io/client/{{CLIENT_ID}}"
+    },
+    {
+      "body": {
+        "client_id": "",
+        "client_secret": "",
+        "code": "",
+        "grant_type": "",
+        "redirect_uri": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Obtain an ID Token",
+      "url": "https://connect.authentiq.io/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHENTIQ_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a user profile",
+      "note": "Replace {{AUTHENTIQ_CONNECT_API_KEY}} with your API key",
+      "url": "https://connect.authentiq.io/userinfo"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Include a session iframe",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://connect.authentiq.io/{{CLIENT_ID}}/iframe"
+    }
+  ]
+}

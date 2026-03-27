@@ -1,0 +1,355 @@
+{
+  "id": "learnifier.com",
+  "info": {
+    "base_url": "http://learnifier.com",
+    "description": "Returns information about the projects the user is a participant in. Only the projects that the current token have access to will be listed.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Learnifier",
+    "version": "1.1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists all global course design templates",
+      "url": "http://learnifier.com/coursedesigns"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Organization Unit with External Id",
+      "url": "http://learnifier.com/extorgunit"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a participation by external id",
+      "url": "http://learnifier.com/extparticipation"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets Organization Unit by external id",
+      "url": "http://learnifier.com/extproject"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a user by external id",
+      "url": "http://learnifier.com/extuser"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Global User Groups.",
+      "url": "http://learnifier.com/globalusergroups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List of all users in group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/globalusergroups/{{GROUPID}}/members"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Organization Units",
+      "url": "http://learnifier.com/orgunits"
+    },
+    {
+      "body": {
+        "caller": "81590981-1e05-4fd5-aa15-15bc4b06cf7f",
+        "clientNumber": "X-1234",
+        "country": "se",
+        "displayName": "Sample Corp",
+        "externalId": "",
+        "parent": "1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds an Organization Unit",
+      "url": "http://learnifier.com/orgunits"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Organization Unit",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}"
+    },
+    {
+      "body": {
+        "caller": "81590981-1e05-4fd5-aa15-15bc4b06cf7f",
+        "clientNumber": "X-1234",
+        "country": "se",
+        "displayName": "Sample Corp",
+        "externalId": "",
+        "parent": "1234"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates an Organization Unit",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Organization Unit Projects",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects"
+    },
+    {
+      "body": {
+        "country": "SE",
+        "createdBy": "8c102c8e-fabd-4c8a-b245-4d2d2f77fc4b",
+        "designId": 0,
+        "locale": "en-US",
+        "name": "",
+        "note": "",
+        "timezone": "Europe/Stockholm",
+        "userDescription": "",
+        "userTitle": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Deletes the project",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Project information",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}"
+    },
+    {
+      "body": {
+        "country": "SE",
+        "locale": "en-US",
+        "name": "",
+        "note": "",
+        "status": "ACTIVATED",
+        "timezone": "Europe/Stockholm",
+        "userDescription": "",
+        "userTitle": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update project information",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Project participants",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}/participants"
+    },
+    {
+      "body": {
+        "email": "user@example.com",
+        "extid": "",
+        "userid": "81590981-1e05-4fd5-aa15-15bc4b06cf7f"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add participant",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}/participants"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Deletes a participant",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}/participants/${{PARTICIPANT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Activate participant",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}/participants/${{PARTICIPANT_ID}}/activate"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Participant login link",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}/participants/${{PARTICIPANT_ID}}/loginlink"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Project team members",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/projects/{{PROJECTID}}/teammembers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List User Groups.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/usergroups"
+    },
+    {
+      "body": {
+        "name": "Foo",
+        "parent": 1010
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a User Group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/usergroups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get user group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/usergroups/{{GROUPID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List of all users in group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/usergroups/{{GROUPID}}/members"
+    },
+    {
+      "body": {
+        "uuid": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add user group member.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/usergroups/{{GROUPID}}/members"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove user group member.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/orgunits/{{ORGID}}/usergroups/{{GROUPID}}/members/{{UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists all users",
+      "url": "http://learnifier.com/users"
+    },
+    {
+      "body": {
+        "displayName": "Jane Doe",
+        "externalId": "",
+        "firstName": "Jane",
+        "hardLock": false,
+        "homeOrg": 1234,
+        "lastName": "Doe",
+        "locale": "en-US",
+        "primaryEmail": "jane.doe@example.com"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a user",
+      "url": "http://learnifier.com/users"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "User information",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/users/{{USERID}}"
+    },
+    {
+      "body": {
+        "displayName": "Jane Doe",
+        "externalId": "",
+        "firstName": "Jane",
+        "hardLock": false,
+        "homeOrg": 1234,
+        "lastName": "Doe",
+        "locale": "en-US",
+        "primaryEmail": "jane.doe@example.com"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates user information",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/users/{{USERID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "User profile picture",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/users/{{USERID}}/pic?key={{A_P_I_K_E_Y}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns information about the projects the user is a participant in.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://learnifier.com/users/{{USERID}}/projectParticipations"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "amazonaws.com_sagemaker-featurestore-runtime",
+  "info": {
+    "base_url": "http://featurestore-runtime.sagemaker.{region}.amazonaws.com",
+    "description": "Used for data ingestion into the FeatureStore. The PutRecord API writes to both the OnlineStore and OfflineStore. If the record is the latest record for the recordIdentifier, the record is written to...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Amazon SageMaker Feature Store Runtime",
+    "version": "2020-07-01"
+  },
+  "requests": [
+    {
+      "body": {
+        "Identifiers": [
+          {
+            "FeatureGroupName": {},
+            "FeatureNames": {},
+            "RecordIdentifiersValueAsString": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_SAGEMAKER_FEATURE_STORE_RUNTIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /BatchGetRecord",
+      "note": "Replace {{AMAZON_SAGEMAKER_FEATURE_STORE_RUNTIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://featurestore-runtime.sagemaker.{{REGION}}.amazonaws.com/BatchGetRecord"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_SAGEMAKER_FEATURE_STORE_RUNTIME_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /FeatureGroup/{FeatureGroupName}#RecordIdentifierValueAsString&EventTime",
+      "note": "Replace {{AMAZON_SAGEMAKER_FEATURE_STORE_RUNTIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://featurestore-runtime.sagemaker.{{REGION}}.amazonaws.com/FeatureGroup/{{FEATURE_GROUP_NAME}}#RecordIdentifierValueAsString&EventTime"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_SAGEMAKER_FEATURE_STORE_RUNTIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /FeatureGroup/{FeatureGroupName}#RecordIdentifierValueAsString",
+      "note": "Replace {{AMAZON_SAGEMAKER_FEATURE_STORE_RUNTIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://featurestore-runtime.sagemaker.{{REGION}}.amazonaws.com/FeatureGroup/{{FEATURE_GROUP_NAME}}#RecordIdentifierValueAsString"
+    },
+    {
+      "body": {
+        "Record": [
+          {
+            "FeatureName": {},
+            "ValueAsString": {}
+          }
+        ],
+        "TargetStores": [
+          "OnlineStore"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_SAGEMAKER_FEATURE_STORE_RUNTIME_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /FeatureGroup/{FeatureGroupName}",
+      "note": "Replace {{AMAZON_SAGEMAKER_FEATURE_STORE_RUNTIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://featurestore-runtime.sagemaker.{{REGION}}.amazonaws.com/FeatureGroup/{{FEATURE_GROUP_NAME}}"
+    }
+  ]
+}

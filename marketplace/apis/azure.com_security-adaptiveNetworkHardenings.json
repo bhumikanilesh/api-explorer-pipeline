@@ -1,0 +1,63 @@
+{
+  "id": "azure.com_security-adaptiveNetworkHardenings",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Enforces the given rules on the NSG(s) listed in the request",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Security Center",
+    "version": "2015-06-01-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SECURITY_CENTER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceNamespace}/{resourceType}/{resourceName}/providers/Microsoft.Security/adaptiveNetworkHardenings",
+      "note": "Replace {{SECURITY_CENTER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/{{RESOURCE_NAMESPACE}}/{{RESOURCE_TYPE}}/{{RESOURCE_NAME}}/providers/Microsoft.Security/adaptiveNetworkHardenings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{SECURITY_CENTER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceNamespace}/{resourceType}/{resourceName}/providers/Microsoft.Security/adaptiveNetworkHardenings/{adaptiveNetworkHardeningResourceName}",
+      "note": "Replace {{SECURITY_CENTER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/{{RESOURCE_NAMESPACE}}/{{RESOURCE_TYPE}}/{{RESOURCE_NAME}}/providers/Microsoft.Security/adaptiveNetworkHardenings/{{ADAPTIVE_NETWORK_HARDENING_RESOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "networkSecurityGroups": [
+          ""
+        ],
+        "rules": [
+          {
+            "destinationPort": 0,
+            "direction": "Inbound",
+            "ipAddresses": [
+              ""
+            ],
+            "name": "",
+            "protocols": [
+              "TCP"
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{SECURITY_CENTER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceNamespace}/{resourceType}/{resourceName}/providers/Microsoft.Security/adaptiveNetworkHardenings/{adaptiveNetworkHardeningResourceName}/{adaptiveNetworkHardeningEnforceAction}",
+      "note": "Replace {{SECURITY_CENTER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/{{RESOURCE_NAMESPACE}}/{{RESOURCE_TYPE}}/{{RESOURCE_NAME}}/providers/Microsoft.Security/adaptiveNetworkHardenings/{{ADAPTIVE_NETWORK_HARDENING_RESOURCE_NAME}}/{{ADAPTIVE_NETWORK_HARDENING_ENFORCE_ACTION}}"
+    }
+  ]
+}

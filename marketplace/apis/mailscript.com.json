@@ -1,0 +1,491 @@
+{
+  "id": "mailscript.com",
+  "info": {
+    "base_url": "https://api.mailscript.com/v2",
+    "description": "An attendant address will be created as well",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "maps"
+    ],
+    "title": "Mailscript",
+    "version": "0.4.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all actions for the user",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/actions"
+    },
+    {
+      "body": {
+        "list": [
+          ""
+        ],
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add an action",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/actions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an action",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/actions/{{ACTION}}"
+    },
+    {
+      "body": {
+        "list": [
+          ""
+        ],
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an action key",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/actions/{{ACTION}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all addresses you have access to",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/addresses"
+    },
+    {
+      "body": {
+        "address": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Claim a new Mailscript address",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/addresses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a mailscript address",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/addresses/{{ADDRESS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List address keys",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/addresses/{{ADDRESS}}/keys"
+    },
+    {
+      "body": {
+        "name": "",
+        "read": false,
+        "write": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add address key",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/addresses/{{ADDRESS}}/keys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete address key",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/addresses/{{ADDRESS}}/keys/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get address key",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/addresses/{{ADDRESS}}/keys/{{KEY}}"
+    },
+    {
+      "body": {
+        "name": "",
+        "read": false,
+        "write": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an address key",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/addresses/{{ADDRESS}}/keys/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a token for opening a daemon connection",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/daemons/{{DAEMON}}/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all domains you have access to",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/domains"
+    },
+    {
+      "body": {
+        "domain": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Claim a new Domain",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get domain verification",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/domains/verify/{{DOMAIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Check a new Domain",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/domains/verify/{{DOMAIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a domain",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/domains/{{DOMAIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all inputs you have access to",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/inputs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all integrations for the user",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/integrations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an integration",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/integrations/{{INTEGRATION}}"
+    },
+    {
+      "body": {
+        "from": "",
+        "html": "",
+        "subject": "",
+        "text": "",
+        "to": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send an email",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/send"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all triggers you have access to",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/triggers"
+    },
+    {
+      "body": {
+        "criteria": {
+          "domain": "",
+          "from": "",
+          "hasAttachments": false,
+          "hasTheWords": "",
+          "sentTo": "",
+          "subjectContains": ""
+        },
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Setup a trigger",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/triggers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a trigger",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/triggers/{{TRIGGER}}"
+    },
+    {
+      "body": {
+        "criteria": {
+          "domain": "",
+          "from": "",
+          "hasAttachments": false,
+          "hasTheWords": "",
+          "sentTo": "",
+          "subjectContains": ""
+        },
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a trigger",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/triggers/{{TRIGGER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get the authenticated user",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/user"
+    },
+    {
+      "body": {
+        "displayName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a user",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/user"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all verificats for the user",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/verifications"
+    },
+    {
+      "body": {
+        "email": "",
+        "type": "email"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start verification process for external email address or sms number",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/verifications"
+    },
+    {
+      "body": {
+        "code": "",
+        "email": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Verify an email address or sms number with a code",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/verifications/{{VERIFICATION}}/verify"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all workflows you have access to",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/workflows"
+    },
+    {
+      "body": {
+        "action": "",
+        "active": false,
+        "input": "",
+        "name": "",
+        "trigger": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Setup workflow",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/workflows"
+    },
+    {
+      "body": {
+        "id": "",
+        "pairs": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Set a property on a workflow",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/workflows/set"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a workflow",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/workflows/{{WORKFLOW}}"
+    },
+    {
+      "body": {
+        "action": "",
+        "active": false,
+        "input": "",
+        "name": "",
+        "trigger": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an workflow",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.mailscript.com/v2/workflows/{{WORKFLOW}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all workspaces you have access to",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/workspaces"
+    },
+    {
+      "body": {
+        "workspace": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MAILSCRIPT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Claim a Mailscript workspace",
+      "note": "Replace {{MAILSCRIPT_API_KEY}} with your API key",
+      "url": "https://api.mailscript.com/v2/workspaces"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "amazonaws.com_qldb-session",
+  "info": {
+    "base_url": "http://session.qldb.{region}.amazonaws.com",
+    "description": "Sends a command to an Amazon QLDB ledger.  Instead of interacting directly with this API, we recommend using the QLDB driver or the QLDB shell to execute data transactions on a ledger.   If you are...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation",
+      "text-generation",
+      "translation"
+    ],
+    "title": "Amazon QLDB Session",
+    "version": "2019-07-11"
+  },
+  "requests": [
+    {
+      "body": {
+        "AbortTransaction": {},
+        "CommitTransaction": {
+          "CommitDigest": {},
+          "TransactionId": {}
+        },
+        "EndSession": {},
+        "ExecuteStatement": {
+          "Parameters": {},
+          "Statement": {},
+          "TransactionId": {}
+        },
+        "FetchPage": {
+          "NextPageToken": {},
+          "TransactionId": {}
+        },
+        "SessionToken": {},
+        "StartSession": {
+          "LedgerName": {}
+        },
+        "StartTransaction": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_SESSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=QLDBSession.SendCommand",
+      "note": "Replace {{AMAZON_QLDB_SESSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://session.qldb.{{REGION}}.amazonaws.com/#X-Amz-Target=QLDBSession.SendCommand"
+    }
+  ]
+}

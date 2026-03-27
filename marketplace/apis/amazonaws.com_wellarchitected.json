@@ -1,0 +1,601 @@
+{
+  "id": "amazonaws.com_wellarchitected",
+  "info": {
+    "base_url": "http://wellarchitected.{region}.amazonaws.com",
+    "description": "Upgrade lens review for a particular workload.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Well-Architected Tool",
+    "version": "2020-03-31"
+  },
+  "requests": [
+    {
+      "body": {
+        "LensAliases": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /workloads/{WorkloadId}/associateLenses",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/associateLenses"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "SharedWith": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /lenses/{LensAlias}/shares",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses/{{LENS_ALIAS}}/shares"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /lenses/{LensAlias}/shares",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses/{{LENS_ALIAS}}/shares"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "IsMajorVersion": false,
+        "LensVersion": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /lenses/{LensAlias}/versions",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses/{{LENS_ALIAS}}/versions"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "MilestoneName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /workloads/{WorkloadId}/milestones",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/milestones"
+    },
+    {
+      "body": {
+        "AccountIds": [
+          ""
+        ],
+        "Applications": [
+          ""
+        ],
+        "ArchitecturalDesign": "",
+        "AwsRegions": [
+          ""
+        ],
+        "ClientRequestToken": "",
+        "Description": "",
+        "DiscoveryConfig": {
+          "TrustedAdvisorIntegrationStatus": {}
+        },
+        "Environment": "PRODUCTION",
+        "Industry": "",
+        "IndustryType": "",
+        "Lenses": [
+          ""
+        ],
+        "NonAwsRegions": [
+          ""
+        ],
+        "Notes": "",
+        "PillarPriorities": [
+          ""
+        ],
+        "ReviewOwner": "",
+        "Tags": {},
+        "WorkloadName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /workloads",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "PermissionType": "READONLY",
+        "SharedWith": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /workloads/{WorkloadId}/shares",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/shares"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}/shares",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/shares"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /lenses/{LensAlias}#ClientRequestToken&LensStatus",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses/{{LENS_ALIAS}}#ClientRequestToken&LensStatus"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /lenses/{LensAlias}/shares/{ShareId}#ClientRequestToken",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses/{{LENS_ALIAS}}/shares/{{SHARE_ID}}#ClientRequestToken"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /workloads/{WorkloadId}#ClientRequestToken",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}#ClientRequestToken"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /workloads/{WorkloadId}/shares/{ShareId}#ClientRequestToken",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/shares/{{SHARE_ID}}#ClientRequestToken"
+    },
+    {
+      "body": {
+        "LensAliases": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /workloads/{WorkloadId}/disassociateLenses",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/disassociateLenses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /lenses/{LensAlias}/export",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses/{{LENS_ALIAS}}/export"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}/lensReviews/{LensAlias}/answers/{QuestionId}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews/{{LENS_ALIAS}}/answers/{{QUESTION_ID}}"
+    },
+    {
+      "body": {
+        "ChoiceUpdates": {},
+        "IsApplicable": false,
+        "Notes": "",
+        "Reason": "OUT_OF_SCOPE",
+        "SelectedChoices": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /workloads/{WorkloadId}/lensReviews/{LensAlias}/answers/{QuestionId}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews/{{LENS_ALIAS}}/answers/{{QUESTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /consolidatedReport#Format",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/consolidatedReport#Format"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /lenses/{LensAlias}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses/{{LENS_ALIAS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}/lensReviews/{LensAlias}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews/{{LENS_ALIAS}}"
+    },
+    {
+      "body": {
+        "LensNotes": "",
+        "PillarNotes": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /workloads/{WorkloadId}/lensReviews/{LensAlias}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews/{{LENS_ALIAS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}/lensReviews/{LensAlias}/report",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews/{{LENS_ALIAS}}/report"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /lenses/{LensAlias}/versionDifference",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses/{{LENS_ALIAS}}/versionDifference"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}/milestones/{MilestoneNumber}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/milestones/{{MILESTONE_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}"
+    },
+    {
+      "body": {
+        "AccountIds": [
+          ""
+        ],
+        "Applications": [
+          ""
+        ],
+        "ArchitecturalDesign": "",
+        "AwsRegions": [
+          ""
+        ],
+        "Description": "",
+        "DiscoveryConfig": {
+          "TrustedAdvisorIntegrationStatus": {}
+        },
+        "Environment": "PRODUCTION",
+        "ImprovementStatus": "NOT_APPLICABLE",
+        "Industry": "",
+        "IndustryType": "",
+        "IsReviewOwnerUpdateAcknowledged": false,
+        "NonAwsRegions": [
+          ""
+        ],
+        "Notes": "",
+        "PillarPriorities": [
+          ""
+        ],
+        "ReviewOwner": "",
+        "WorkloadName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /workloads/{WorkloadId}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "JSONString": "",
+        "LensAlias": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /importLens",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/importLens"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}/lensReviews/{LensAlias}/answers",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews/{{LENS_ALIAS}}/answers"
+    },
+    {
+      "body": {
+        "ChoiceId": "",
+        "LensArn": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "PillarId": "",
+        "QuestionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /workloads/{WorkloadId}/checks",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/checks"
+    },
+    {
+      "body": {
+        "ChoiceId": "",
+        "LensArn": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "PillarId": "",
+        "QuestionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /workloads/{WorkloadId}/checkSummaries",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/checkSummaries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}/lensReviews/{LensAlias}/improvements",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews/{{LENS_ALIAS}}/improvements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /workloads/{WorkloadId}/lensReviews",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /lenses",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/lenses"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /workloads/{WorkloadId}/milestonesSummaries",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/milestonesSummaries"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": "",
+        "WorkloadId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /notifications",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/notifications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /shareInvitations",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/shareInvitations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{WorkloadArn}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/tags/{{WORKLOAD_ARN}}"
+    },
+    {
+      "body": {
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{WorkloadArn}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/tags/{{WORKLOAD_ARN}}"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": "",
+        "WorkloadNamePrefix": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /workloadsSummaries",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloadsSummaries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{WorkloadArn}#tagKeys",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/tags/{{WORKLOAD_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "OrganizationSharingStatus": "ENABLED"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /global-settings",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/global-settings"
+    },
+    {
+      "body": {
+        "ShareInvitationAction": "ACCEPT"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /shareInvitations/{ShareInvitationId}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/shareInvitations/{{SHARE_INVITATION_ID}}"
+    },
+    {
+      "body": {
+        "PermissionType": "READONLY"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /workloads/{WorkloadId}/shares/{ShareId}",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/shares/{{SHARE_ID}}"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "MilestoneName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_WELLARCHITECTED_TOOL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /workloads/{WorkloadId}/lensReviews/{LensAlias}/upgrade",
+      "note": "Replace {{AWS_WELLARCHITECTED_TOOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://wellarchitected.{{REGION}}.amazonaws.com/workloads/{{WORKLOAD_ID}}/lensReviews/{{LENS_ALIAS}}/upgrade"
+    }
+  ]
+}

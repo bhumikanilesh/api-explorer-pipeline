@@ -1,0 +1,346 @@
+{
+  "id": "amazonaws.com_synthetics",
+  "info": {
+    "base_url": "http://synthetics.{region}.amazonaws.com",
+    "description": "Removes one or more tags from the specified resource.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Synthetics",
+    "version": "2017-10-11"
+  },
+  "requests": [
+    {
+      "body": {
+        "ResourceArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /group/{groupIdentifier}/associate",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/group/{{GROUP_IDENTIFIER}}/associate"
+    },
+    {
+      "body": {
+        "ArtifactConfig": {
+          "S3Encryption": {
+            "EncryptionMode": {},
+            "KmsKeyArn": {}
+          }
+        },
+        "ArtifactS3Location": "",
+        "Code": {
+          "Handler": {},
+          "S3Bucket": {},
+          "S3Key": {},
+          "S3Version": {},
+          "ZipFile": {}
+        },
+        "ExecutionRoleArn": "",
+        "FailureRetentionPeriodInDays": 0,
+        "Name": "",
+        "RunConfig": {
+          "ActiveTracing": {},
+          "EnvironmentVariables": {},
+          "MemoryInMB": {},
+          "TimeoutInSeconds": {}
+        },
+        "RuntimeVersion": "",
+        "Schedule": {
+          "DurationInSeconds": {},
+          "Expression": {}
+        },
+        "SuccessRetentionPeriodInDays": 0,
+        "Tags": {},
+        "VpcConfig": {
+          "SecurityGroupIds": {},
+          "SubnetIds": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /canary",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canary"
+    },
+    {
+      "body": {
+        "Name": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /group",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/group"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /canary/{name}",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canary/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /canary/{name}",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canary/{{NAME}}"
+    },
+    {
+      "body": {
+        "ArtifactConfig": {
+          "S3Encryption": {
+            "EncryptionMode": {},
+            "KmsKeyArn": {}
+          }
+        },
+        "ArtifactS3Location": "",
+        "Code": {
+          "Handler": {},
+          "S3Bucket": {},
+          "S3Key": {},
+          "S3Version": {},
+          "ZipFile": {}
+        },
+        "ExecutionRoleArn": "",
+        "FailureRetentionPeriodInDays": 0,
+        "RunConfig": {
+          "ActiveTracing": {},
+          "EnvironmentVariables": {},
+          "MemoryInMB": {},
+          "TimeoutInSeconds": {}
+        },
+        "RuntimeVersion": "",
+        "Schedule": {
+          "DurationInSeconds": {},
+          "Expression": {}
+        },
+        "SuccessRetentionPeriodInDays": 0,
+        "VisualReference": {
+          "BaseCanaryRunId": {},
+          "BaseScreenshots": {}
+        },
+        "VpcConfig": {
+          "SecurityGroupIds": {},
+          "SubnetIds": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /canary/{name}",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canary/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /group/{groupIdentifier}",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/group/{{GROUP_IDENTIFIER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /group/{groupIdentifier}",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/group/{{GROUP_IDENTIFIER}}"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "Names": [
+          ""
+        ],
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /canaries",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canaries"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "Names": [
+          ""
+        ],
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /canaries/last-run",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canaries/last-run"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /runtime-versions",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/runtime-versions"
+    },
+    {
+      "body": {
+        "ResourceArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /group/{groupIdentifier}/disassociate",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/group/{{GROUP_IDENTIFIER}}/disassociate"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /canary/{name}/runs",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canary/{{NAME}}/runs"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /resource/{resourceArn}/groups",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/resource/{{RESOURCE_ARN}}/groups"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /group/{groupIdentifier}/resources",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/group/{{GROUP_IDENTIFIER}}/resources"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /groups",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /canary/{name}/start",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canary/{{NAME}}/start"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /canary/{name}/stop",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/canary/{{NAME}}/stop"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SYNTHETICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{SYNTHETICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://synthetics.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    }
+  ]
+}

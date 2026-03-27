@@ -1,0 +1,591 @@
+{
+  "id": "osf.io",
+  "info": {
+    "base_url": "https://api.test.osf.io/v2",
+    "description": "A paginated list of licenses. The returned licenses are sorted by their name.\n#### Returns\nReturns a JSON object containing `data` and `links` keys.\nThe `data` key contains an array of 10 licenses....",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "OSF APIv2 Documentation",
+    "version": "2.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Root",
+      "url": "https://api.test.osf.io/v2/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Actions",
+      "url": "https://api.test.osf.io/v2/actions/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all addons",
+      "url": "https://api.test.osf.io/v2/addons/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all citation styles",
+      "url": "https://api.test.osf.io/v2/citations/styles/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a citation style",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/citations/styles/{{STYLE_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all Collections",
+      "url": "https://api.test.osf.io/v2/collections/"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "title": "An Excellent Collection Title"
+          },
+          "type": "collections"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Collection",
+      "url": "https://api.test.osf.io/v2/collections/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a list of collected metadata for a collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/collected_metadata/"
+    },
+    {
+      "body": {
+        "application/json": {
+          "data": {
+            "attributes": {
+              "guid": "test0",
+              "subjects": "5fd228b7e64e1300aa99ee15",
+              "volume": "test"
+            },
+            "type": "collected-metadata"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add Metadata or Subjects to a Entity in a Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/collected_metadata/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Collection Metadata from entitiy",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/collected_metadata/{{CGM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve Specific Metadata for a Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/collected_metadata/{{CGM_ID}}"
+    },
+    {
+      "body": {
+        "application/json": {
+          "data": {
+            "attributes": {
+              "guid": "test0",
+              "subjects": "5fd228b7e64e1300aa99ee15",
+              "volume": "test"
+            },
+            "type": "collected-metadata"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add Metadata or Subjects to an Entity in a Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/collected_metadata/{{CGM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve subject metadata for a specific piece of metadata in a collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/collected_metadata/{{CGM_ID}}/relationships/subjects/"
+    },
+    {
+      "body": {
+        "application/json": {
+          "data": {
+            "id": "5fd228b7e64e1300aa99ee15",
+            "type": "subjects"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update subjects for a specific piece of metadata in a collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/collected_metadata/{{CGM_ID}}/relationships/subjects/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve subject data for a specific piece of metadata info for a collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/collected_metadata/{{CGM_ID}}/subjects/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List All Linked Nodes for a Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_nodes"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "guid0",
+            "type": "linked_nodes"
+          },
+          {
+            "id": "newid",
+            "type": "linked_nodes"
+          },
+          {
+            "id": "test2",
+            "type": "linked_nodes"
+          },
+          {
+            "id": "guid4",
+            "type": "linked_nodes"
+          }
+        ]
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove Nodes From Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_nodes/relationships/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Give a Sparse List of Node Ids",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_nodes/relationships/"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "guid0",
+            "type": "linked_nodes"
+          },
+          {
+            "id": "newid",
+            "type": "linked_nodes"
+          },
+          {
+            "id": "test2",
+            "type": "linked_nodes"
+          },
+          {
+            "id": "guid4",
+            "type": "linked_nodes"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Link Nodes to Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_nodes/relationships/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List All Linked Preprints for a Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_preprints/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List All Linked Registrations for a Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_registrations/"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "guid0",
+            "type": "linked_registrations"
+          },
+          {
+            "id": "newid",
+            "type": "linked_registrations"
+          },
+          {
+            "id": "test2",
+            "type": "linked_registrations"
+          },
+          {
+            "id": "guid4",
+            "type": "linked_registrations"
+          }
+        ]
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove Registrations From Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_registrations/relationships/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Give a Sparse List of Registrations Ids",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_registrations/relationships/"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "guid0",
+            "type": "linked_registrations"
+          },
+          {
+            "id": "newid",
+            "type": "linked_registrations"
+          },
+          {
+            "id": "test2",
+            "type": "linked_registrations"
+          },
+          {
+            "id": "guid4",
+            "type": "linked_registrations"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Link Registrations to Collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/collections/{{COLLECTION_ID}}/linked_registrations/relationships/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a comment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/comments/{{COMMENT_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a comment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/comments/{{COMMENT_ID}}/"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "content": "changed comment content"
+          },
+          "id": "{comment_id}",
+          "type": "comments"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a comment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/comments/{{COMMENT_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a list of Draft Registrations",
+      "url": "https://api.test.osf.io/v2/draft_registrations/"
+    },
+    {
+      "body": {
+        "data": {
+          "relationships": {
+            "registration_schema": {
+              "data": {
+                "id": "61e02b6c90de34000ae3447a",
+                "type": "registration_schemas"
+              }
+            }
+          },
+          "type": "draft_registrations"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Draft Registration",
+      "url": "https://api.test.osf.io/v2/draft_registrations/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a draft registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/draft_registrations/{{DRAFT_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a Draft Registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/draft_registrations/{{DRAFT_ID}}/"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "registration_responses": {
+              "summary": "Test Value"
+            },
+            "title": "test title change"
+          },
+          "id": "626ffc1ad90ebe0011fc7601",
+          "type": "draft_registrations"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a Draft Registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/draft_registrations/{{DRAFT_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retreive a list Contributors from a Draft Registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/draft_registrations/{{DRAFT_ID}}/contributors/"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {},
+          "relationships": {
+            "user": {
+              "data": {
+                "id": "guid0",
+                "type": "users"
+              }
+            }
+          },
+          "type": "contributors"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a contributor to a Draft Registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/draft_registrations/{{DRAFT_ID}}/contributors/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retreive a Contributor from a Draft Registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/draft_registrations/{{DRAFT_ID}}/contributors/{{USER_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve Institutions afilliated with a Draft Registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/draft_registrations/{{DRAFT_ID}}/institutions/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve Subjects associated with a Draft Registration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/draft_registrations/{{DRAFT_ID}}/subjects/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a file",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/files/{{FILE_ID}}/"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "name": "new file name.jpg"
+          },
+          "id": "{file_id}",
+          "type": "files"
+        }
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "Update a file",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/files/{{FILE_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all file versions",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/files/{{FILE_ID}}/versions/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a file version",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/files/{{FILE_ID}}/versions/{{VERSION_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all institutions",
+      "url": "https://api.test.osf.io/v2/institutions/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve an institution",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/institutions/{{INSTITUTION_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all affiliated nodes",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/institutions/{{INSTITUTION_ID}}/nodes/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all affiliated registrations",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/institutions/{{INSTITUTION_ID}}/registrations/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all affiliated users",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/institutions/{{INSTITUTION_ID}}/users/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a license",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.test.osf.io/v2/license/{{LICENSE_ID}}/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all licenses",
+      "url": "https://api.test.osf.io/v2/licenses/"
+    }
+  ]
+}

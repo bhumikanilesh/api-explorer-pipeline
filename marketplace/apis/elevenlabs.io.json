@@ -1,0 +1,211 @@
+{
+  "id": "elevenlabs.io",
+  "info": {
+    "base_url": "https://api.elevenlabs.io/",
+    "description": "Edit your settings for a specific voice. \"similarity_boost\" corresponds to\"Clarity + Similarity Enhancement\" in the web app and \"stability\" corresponds to \"Stability\" slider in the web app.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding",
+      "voice"
+    ],
+    "title": "ElevenLabs API Documentation",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Generated Items",
+      "url": "https://api.elevenlabs.io//v1/history"
+    },
+    {
+      "body": {
+        "history_item_ids": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete History Items",
+      "url": "https://api.elevenlabs.io//v1/history/delete"
+    },
+    {
+      "body": {
+        "history_item_ids": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Download History Items",
+      "url": "https://api.elevenlabs.io//v1/history/download"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete History Item",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/history/{{HISTORY_ITEM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Audio From History Item",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/history/{{HISTORY_ITEM_ID}}/audio"
+    },
+    {
+      "body": {
+        "text": "",
+        "voice_settings": {
+          "similarity_boost": 0.0,
+          "stability": 0.0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Text To Speech",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/text-to-speech/{{VOICE_ID}}"
+    },
+    {
+      "body": {
+        "text": "",
+        "voice_settings": {
+          "similarity_boost": 0.0,
+          "stability": 0.0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Text To Speech",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/text-to-speech/{{VOICE_ID}}/stream"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get User Info",
+      "url": "https://api.elevenlabs.io//v1/user"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get User Subscription Info",
+      "url": "https://api.elevenlabs.io//v1/user/subscription"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Voices",
+      "url": "https://api.elevenlabs.io//v1/voices"
+    },
+    {
+      "body": {
+        "description": "",
+        "files": [
+          ""
+        ],
+        "labels": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add Voice",
+      "url": "https://api.elevenlabs.io//v1/voices/add"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Default Voice Settings.",
+      "url": "https://api.elevenlabs.io//v1/voices/settings/default"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Voice",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/voices/{{VOICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Voice",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/voices/{{VOICE_ID}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "files": [
+          ""
+        ],
+        "labels": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Edit Voice",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/voices/{{VOICE_ID}}/edit"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Sample",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/voices/{{VOICE_ID}}/samples/{{SAMPLE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Audio From Sample",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/voices/{{VOICE_ID}}/samples/{{SAMPLE_ID}}/audio"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Voice Settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/voices/{{VOICE_ID}}/settings"
+    },
+    {
+      "body": {
+        "similarity_boost": 0.0,
+        "stability": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Edit Voice Settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.elevenlabs.io//v1/voices/{{VOICE_ID}}/settings/edit"
+    }
+  ]
+}

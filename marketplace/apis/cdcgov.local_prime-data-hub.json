@@ -1,0 +1,209 @@
+{
+  "id": "cdcgov.local_prime-data-hub",
+  "info": {
+    "base_url": "http://cdcgov.local",
+    "description": "Update a single sender",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Prime ReportStream",
+    "version": "0.2.0-oas3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PRIME_REPORTSTREAM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Post a report to the data hub",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key",
+      "url": "http://cdcgov.local/reports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /settings/organizations",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key",
+      "url": "http://cdcgov.local/settings/organizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /settings/organizations/{organizationName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /settings/organizations/{organizationName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}"
+    },
+    {
+      "body": {
+        "countyName": "Pima",
+        "description": "Arizona PHD",
+        "jurisdiction": "National",
+        "meta": {
+          "createdAt": "",
+          "createdBy": "jj@phd.gov",
+          "version": 11
+        },
+        "name": "az-phd",
+        "stateCode": "AZ"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /settings/organizations/{organizationName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /settings/organizations/{organizationName}/receivers",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}/receivers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /settings/organizations/{organizationName}/receivers/{receiverName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}/receivers/{{RECEIVER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /settings/organizations/{organizationName}/receivers/{receiverName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}/receivers/{{RECEIVER_NAME}}"
+    },
+    {
+      "body": {
+        "description": "Arizona PHD ELR feed",
+        "jurisdictionalFilters": [
+          {
+            "doesNotMatch": false,
+            "matchFields": "FACILITY_OR_PATIENT_ADDRESS",
+            "matchValues": [
+              ""
+            ]
+          }
+        ],
+        "meta": {
+          "createdAt": "",
+          "createdBy": "jj@phd.gov",
+          "version": 11
+        },
+        "name": "az-phd.elr",
+        "organizationName": "az-phd",
+        "timing": {
+          "dailyAt": 0.0,
+          "frequency": "REAL_TIME"
+        },
+        "topic": "covid-19",
+        "translations": [
+          {
+            "format": "CSV",
+            "nameFormat": "standard",
+            "receivingOrganization": "",
+            "schemaName": "",
+            "transport": {
+              "filePath": {},
+              "host": {},
+              "port": {},
+              "type": {}
+            },
+            "type": "CUSTOM"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /settings/organizations/{organizationName}/receivers/{receiverName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}/receivers/{{RECEIVER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /settings/organizations/{organizationName}/senders",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}/senders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /settings/organizations/{organizationName}/senders/{senderName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}/senders/{{SENDER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /settings/organizations/{organizationName}/senders/{senderName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}/senders/{{SENDER_NAME}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "format": "CSV",
+        "meta": {
+          "createdAt": "",
+          "createdBy": "jj@phd.gov",
+          "version": 11
+        },
+        "name": "simple_report.default",
+        "organizationName": "az-phd",
+        "schema": "az-phd-covid-19",
+        "topic": "covid-19"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRIME_REPORTSTREAM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /settings/organizations/{organizationName}/senders/{senderName}",
+      "note": "Replace {{PRIME_REPORTSTREAM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://cdcgov.local/settings/organizations/{{ORGANIZATION_NAME}}/senders/{{SENDER_NAME}}"
+    }
+  ]
+}

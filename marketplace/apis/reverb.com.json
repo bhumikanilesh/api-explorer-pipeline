@@ -1,0 +1,625 @@
+{
+  "id": "reverb.com",
+  "info": {
+    "base_url": "https://api.reverb.com/api",
+    "description": "Delete an existing address in your address book",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "reverb",
+    "version": "3.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /articles",
+      "url": "https://api.reverb.com/api/articles"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List of all article categories",
+      "url": "https://api.reverb.com/api/articles/categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List of supported product categories",
+      "url": "https://api.reverb.com/api/categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /categories/flat",
+      "url": "https://api.reverb.com/api/categories/flat"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Full taxonomy tree of categories including middle categories",
+      "url": "https://api.reverb.com/api/categories/taxonomy"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get subcategory details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/categories/{{PRODUCT_TYPE}}/{{CATEGORY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get category details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/categories/{{UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns a set of comparison shopping pages based on the current params",
+      "url": "https://api.reverb.com/api/comparison_shopping_pages"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Show comparison shopping page",
+      "url": "https://api.reverb.com/api/comparison_shopping_pages/find"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /comparison_shopping_pages/{id}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/comparison_shopping_pages/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Return new or used listings for a comparison shopping page",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/comparison_shopping_pages/{{ID}}/listings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "View reviews of a comparison shopping page",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/comparison_shopping_pages/{{ID}}/reviews"
+    },
+    {
+      "body": {
+        "country_code": "",
+        "layaway_terms_slug": "",
+        "message": "",
+        "offer_items": [
+          {
+            "listing_id": "",
+            "price": "",
+            "shipping_price": ""
+          }
+        ],
+        "price": {
+          "amount": "",
+          "currency": "USD"
+        },
+        "quantity": "",
+        "recipient_id": "",
+        "region_code": "",
+        "shipping_price": {
+          "amount": "",
+          "currency": "USD"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Make an offer to the other participant in the conversation",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/conversations/{{CONVERSATION_ID}}/offer"
+    },
+    {
+      "body": {
+        "message": "",
+        "price": "",
+        "shipping_price": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Make an offer to the other participant in the conversation",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/conversations/{{ID}}/offer"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a list of country codes with corresponding subregions",
+      "url": "https://api.reverb.com/api/countries"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns a set of comparison shopping pages based on the current params",
+      "url": "https://api.reverb.com/api/csps"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /csps/categories",
+      "url": "https://api.reverb.com/api/csps/categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Show comparison shopping page",
+      "url": "https://api.reverb.com/api/csps/find"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /csps/{id}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/csps/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /curated_sets/{slug}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/curated_sets/{{SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List of supported display currencies for browsing listings",
+      "url": "https://api.reverb.com/api/currencies/display"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List of supported listing currencies for shops",
+      "url": "https://api.reverb.com/api/currencies/listing"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Feedback details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/feedback/{{FEEDBACK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get results from a handpicked collection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/handpicked/{{SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List of supported product conditions",
+      "url": "https://api.reverb.com/api/listing_conditions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Default search of listings includes only used & handmade. Add a filter to view all listings or use the /listings/all endpoint.",
+      "url": "https://api.reverb.com/api/listings"
+    },
+    {
+      "body": {
+        "categories": [
+          {
+            "uuid": ""
+          }
+        ],
+        "condition": {
+          "uuid": "fbf35668-96a0-4baa-bcde-ab18d6b1b329"
+        },
+        "description": "",
+        "exclusive_channel": "seller_site",
+        "finish": "",
+        "has_inventory": false,
+        "inventory": 0,
+        "location": {
+          "country_code": "",
+          "locality": "",
+          "region": ""
+        },
+        "make": "",
+        "model": "",
+        "multi_item": false,
+        "offers_enabled": false,
+        "origin_country_code": "",
+        "photos": [
+          ""
+        ],
+        "preorder_info": {
+          "lead_time": 0,
+          "lead_time_unit": "days",
+          "ship_date": ""
+        },
+        "price": {
+          "amount": "",
+          "currency": "USD"
+        },
+        "prop_65_warning": "",
+        "publish": false,
+        "seller": {
+          "paypal_email": ""
+        },
+        "seller_cost": "",
+        "shipping": {
+          "local": false,
+          "rates": [
+            {
+              "rate": {
+                "amount": "",
+                "currency": "USD"
+              },
+              "region_code": ""
+            }
+          ]
+        },
+        "shipping_profile_id": "",
+        "shipping_profile_name": "",
+        "sku": "",
+        "sold_as_is": false,
+        "storage_location": "",
+        "tax_exempt": false,
+        "title": "",
+        "upc": "",
+        "upc_does_not_apply": false,
+        "videos": [
+          {
+            "link": ""
+          }
+        ],
+        "year": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a listing",
+      "note": "Replace {{REVERB_API_KEY}} with your API key",
+      "url": "https://api.reverb.com/api/listings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "All listings including used, handmade, and brand new",
+      "url": "https://api.reverb.com/api/listings/all"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Individual facets",
+      "url": "https://api.reverb.com/api/listings/facets/seller_location"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns the latest negotiation for the requesting user given a listing id",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{ID}}/negotiation"
+    },
+    {
+      "body": {
+        "message": "",
+        "price": "",
+        "shipping_price": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Make an offer to the seller of a listing",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{ID}}/offer"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "View available bump tiers and stats for a listing",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{LISTING_ID}}/bump"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Bump a listing",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{LISTING_ID}}/bump/{{BUDGET_TYPE}}"
+    },
+    {
+      "body": {
+        "body": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start a conversation with a seller",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{LISTING_ID}}/conversations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "View the images associated with a particular listing",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{LISTING_ID}}/images"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an image from a listing",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{LISTING_ID}}/images/{{IMAGE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "See all sales that include a listing.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{LISTING_ID}}/sales"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a draft listing. Cannot be used on non-drafts.",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Listing details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{SLUG}}"
+    },
+    {
+      "body": {
+        "categories": [
+          {
+            "uuid": ""
+          }
+        ],
+        "condition": {
+          "uuid": "fbf35668-96a0-4baa-bcde-ab18d6b1b329"
+        },
+        "description": "",
+        "exclusive_channel": "seller_site",
+        "finish": "",
+        "has_inventory": false,
+        "inventory": 0,
+        "location": {
+          "country_code": "",
+          "locality": "",
+          "region": ""
+        },
+        "make": "",
+        "model": "",
+        "multi_item": false,
+        "offers_enabled": false,
+        "origin_country_code": "",
+        "photos": [
+          ""
+        ],
+        "preorder_info": {
+          "lead_time": 0,
+          "lead_time_unit": "days",
+          "ship_date": ""
+        },
+        "price": {
+          "amount": "",
+          "currency": "USD"
+        },
+        "prop_65_warning": "",
+        "publish": false,
+        "seller": {
+          "paypal_email": ""
+        },
+        "seller_cost": "",
+        "shipping": {
+          "local": false,
+          "rates": [
+            {
+              "rate": {
+                "amount": "",
+                "currency": "USD"
+              },
+              "region_code": ""
+            }
+          ]
+        },
+        "shipping_profile_id": "",
+        "shipping_profile_name": "",
+        "sku": "",
+        "sold_as_is": false,
+        "storage_location": "",
+        "tax_exempt": false,
+        "title": "",
+        "upc": "",
+        "upc_does_not_apply": false,
+        "videos": [
+          {
+            "link": ""
+          }
+        ],
+        "year": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a listing",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Edit listing.",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{SLUG}}/edit"
+    },
+    {
+      "body": {
+        "description": "",
+        "reason": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Flag a listing for inappropriate content or fraud",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{SLUG}}/flag"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "View reviews of a listing",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{SLUG}}/reviews"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Create a review for a listing",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{SLUG}}/reviews"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Listing details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/listings/{{SLUG}}/similar_listings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get account details",
+      "note": "Replace {{REVERB_API_KEY}} with your API key",
+      "url": "https://api.reverb.com/api/my/account"
+    },
+    {
+      "body": {
+        "currency": "",
+        "first_name": "",
+        "last_name": "",
+        "locale_code": "",
+        "shipping_region_code": "",
+        "third_party_ad_data_consent": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update account details",
+      "note": "Replace {{REVERB_API_KEY}} with your API key",
+      "url": "https://api.reverb.com/api/my/account"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "See all addresses in your address book",
+      "note": "Replace {{REVERB_API_KEY}} with your API key",
+      "url": "https://api.reverb.com/api/my/addresses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Create a new address in your address book",
+      "note": "Replace {{REVERB_API_KEY}} with your API key",
+      "url": "https://api.reverb.com/api/my/addresses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REVERB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an existing address in your address book",
+      "note": "Replace {{REVERB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.reverb.com/api/my/addresses/{{ADDRESS_ID}}"
+    }
+  ]
+}

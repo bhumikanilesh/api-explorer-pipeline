@@ -1,0 +1,111 @@
+{
+  "id": "rev.ai",
+  "info": {
+    "base_url": "https://api.rev.ai/speechtotext/v1",
+    "description": "Returns the transcript for a completed transcription job. Transcript can be returned as either JSON or plaintext format. Transcript output format can be specified in the `Accept` header. Returns JSON...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "text-generation",
+      "voice"
+    ],
+    "title": "Asynchronous Speech-To-Text API Documentation",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Account",
+      "note": "Replace {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.rev.ai/speechtotext/v1/account"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get List of Jobs",
+      "note": "Replace {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.rev.ai/speechtotext/v1/jobs"
+    },
+    {
+      "body": {
+        "callback_url": "https://www.example.com/callback",
+        "custom_vocabularies": [
+          {
+            "phrases": [
+              "Paul McCartney",
+              "Amelia Earhart",
+              "Weiss-Bergman",
+              "BLM"
+            ]
+          }
+        ],
+        "custom_vocabulary_id": "cvgnDwmB6iXevn",
+        "delete_after_seconds": 50,
+        "filter_profanity": true,
+        "language": "en",
+        "media_url": "https://www.rev.ai/FTC_Sample_1.mp3",
+        "metadata": "sample metadata",
+        "remove_disfluencies": true,
+        "skip_diarization": true,
+        "skip_punctuation": true,
+        "speaker_channels_count": 2
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Submit Transcription Job",
+      "note": "Replace {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.rev.ai/speechtotext/v1/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Job by Id",
+      "note": "Replace {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.rev.ai/speechtotext/v1/jobs/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Job By Id",
+      "note": "Replace {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.rev.ai/speechtotext/v1/jobs/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Captions",
+      "note": "Replace {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.rev.ai/speechtotext/v1/jobs/{{ID}}/captions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Transcript By Id",
+      "note": "Replace {{ASYNCHRONOUS_SPEECHTOTEXT_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.rev.ai/speechtotext/v1/jobs/{{ID}}/transcript"
+    }
+  ]
+}

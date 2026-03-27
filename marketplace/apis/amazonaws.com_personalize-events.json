@@ -1,0 +1,83 @@
+{
+  "id": "amazonaws.com_personalize-events",
+  "info": {
+    "base_url": "http://personalize-events.{region}.amazonaws.com",
+    "description": "Adds one or more users to a Users dataset. For more information see Importing Users Incrementally.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Amazon Personalize Events",
+    "version": "2018-03-22"
+  },
+  "requests": [
+    {
+      "body": {
+        "eventList": [
+          {
+            "eventId": {},
+            "eventType": {},
+            "eventValue": {},
+            "impression": {},
+            "itemId": {},
+            "metricAttribution": {
+              "eventAttributionSource": {}
+            },
+            "properties": {},
+            "recommendationId": {},
+            "sentAt": {}
+          }
+        ],
+        "sessionId": "",
+        "trackingId": "",
+        "userId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PERSONALIZE_EVENTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /events",
+      "note": "Replace {{AMAZON_PERSONALIZE_EVENTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://personalize-events.{{REGION}}.amazonaws.com/events"
+    },
+    {
+      "body": {
+        "datasetArn": "",
+        "items": [
+          {
+            "itemId": {},
+            "properties": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PERSONALIZE_EVENTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /items",
+      "note": "Replace {{AMAZON_PERSONALIZE_EVENTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://personalize-events.{{REGION}}.amazonaws.com/items"
+    },
+    {
+      "body": {
+        "datasetArn": "",
+        "users": [
+          {
+            "properties": {},
+            "userId": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PERSONALIZE_EVENTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /users",
+      "note": "Replace {{AMAZON_PERSONALIZE_EVENTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://personalize-events.{{REGION}}.amazonaws.com/users"
+    }
+  ]
+}

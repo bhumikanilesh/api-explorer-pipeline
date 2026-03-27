@@ -1,0 +1,599 @@
+{
+  "id": "onsched.com_consumer",
+  "info": {
+    "base_url": "https://sandbox-api.onsched.com/",
+    "description": "Use this endpoint to return a list of Resources that provide the Service requested. A valid service id is required. The results are returned in pages. Use the offset and limit parameters to control...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "OnSched Consumer API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Appointments",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments"
+    },
+    {
+      "body": {
+        "appointmentBookingFields": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "bookedBy": "",
+        "bookingWindowId": "",
+        "calendarId": "",
+        "customFields": {
+          "field1": "",
+          "field10": "",
+          "field2": "",
+          "field3": "",
+          "field4": "",
+          "field5": "",
+          "field6": "",
+          "field7": "",
+          "field8": "",
+          "field9": ""
+        },
+        "customerBookingFields": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "customerId": "",
+        "customerMessage": "",
+        "email": "",
+        "endDateTime": "",
+        "groupSize": 0,
+        "location": "",
+        "locationId": "",
+        "name": "",
+        "notes": "",
+        "phone": "",
+        "phoneType": "",
+        "resourceGroupId": "",
+        "resourceId": "",
+        "resourceIds": "",
+        "serviceAllocationId": "",
+        "serviceId": "",
+        "startDateTime": "",
+        "timezoneName": "",
+        "travelAppointmentId": "",
+        "travelTimeMins": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Appointment",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Custom Fields Labels",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/bookingfields"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Custom Fields List",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/customfields"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Appointment",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Appointment",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/{{ID}}"
+    },
+    {
+      "body": {
+        "appointmentBookingFields": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "customFields": {
+          "field1": "",
+          "field10": "",
+          "field2": "",
+          "field3": "",
+          "field4": "",
+          "field5": "",
+          "field6": "",
+          "field7": "",
+          "field8": "",
+          "field9": ""
+        },
+        "customerBookingFields": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "customerMessage": "",
+        "email": "",
+        "groupSize": 0,
+        "name": "",
+        "notes": "",
+        "phone": "",
+        "phoneExt": "",
+        "phoneType": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Book Appointment",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/{{ID}}/book"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Cancel Appointment",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/{{ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Confirm Appointment",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/{{ID}}/confirm"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Set NoShow Status",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/{{ID}}/noshow"
+    },
+    {
+      "body": {
+        "endDateTime": "",
+        "resourceId": "",
+        "resourceIds": "",
+        "serviceId": "",
+        "startDateTime": "",
+        "travelAppointmentId": "",
+        "travelTimeMins": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Reschedule Appointment",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/{{ID}}/reschedule"
+    },
+    {
+      "body": {
+        "appointmentBookingFields": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "customFields": {
+          "field1": "",
+          "field10": "",
+          "field2": "",
+          "field3": "",
+          "field4": "",
+          "field5": "",
+          "field6": "",
+          "field7": "",
+          "field8": "",
+          "field9": ""
+        },
+        "customerBookingFields": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ],
+        "customerMessage": "",
+        "email": "",
+        "name": "",
+        "notes": "",
+        "phone": "",
+        "phoneExt": "",
+        "phoneType": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Reserve Appointment",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/appointments/{{ID}}/reserve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Available Times",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/availability/{{SERVICE_ID}}/{{START_DATE}}/{{END_DATE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Available Days",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/availability/{{SERVICE_ID}}/{{START_DATE}}/{{END_DATE}}/days"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Unavailable Times",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/availability/{{SERVICE_ID}}/{{START_DATE}}/{{END_DATE}}/unavailable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Customers",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers"
+    },
+    {
+      "body": {
+        "address": {
+          "addressLine1": "",
+          "addressLine2": "",
+          "city": "",
+          "country": "",
+          "postalCode": "",
+          "state": ""
+        },
+        "contact": {
+          "businessPhone": "",
+          "businessPhoneExt": "",
+          "conferenceInfo": "",
+          "homePhone": "",
+          "mobilePhone": "",
+          "preferredPhoneType": "",
+          "skypeUsername": ""
+        },
+        "customFields": {
+          "field1": "",
+          "field10": "",
+          "field2": "",
+          "field3": "",
+          "field4": "",
+          "field5": "",
+          "field6": "",
+          "field7": "",
+          "field8": "",
+          "field9": ""
+        },
+        "email": "",
+        "firstname": "",
+        "lastname": "",
+        "locationId": "",
+        "name": "",
+        "notificationType": "",
+        "sendLeadNotification": false,
+        "stripeCustomerId": "",
+        "type": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Customer",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Customer Booking Fields",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers/bookingfields"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Country Codes",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers/countries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Customer Custom Fields",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers/customfields"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Country States",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers/states"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Customer",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Customer",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers/{{ID}}"
+    },
+    {
+      "body": {
+        "address": {
+          "addressLine1": "",
+          "addressLine2": "",
+          "city": "",
+          "country": "",
+          "postalCode": "",
+          "state": ""
+        },
+        "contact": {
+          "businessPhone": "",
+          "businessPhoneExt": "",
+          "conferenceInfo": "",
+          "homePhone": "",
+          "mobilePhone": "",
+          "preferredPhoneType": "",
+          "skypeUsername": ""
+        },
+        "customFields": {
+          "field1": "",
+          "field10": "",
+          "field2": "",
+          "field3": "",
+          "field4": "",
+          "field5": "",
+          "field6": "",
+          "field7": "",
+          "field8": "",
+          "field9": ""
+        },
+        "email": "",
+        "firstname": "",
+        "lastname": "",
+        "locationId": "",
+        "name": "",
+        "notificationType": "",
+        "stripeCustomerId": "",
+        "type": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Customer",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/customers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Locations",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Location",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/locations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Resource Groups",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/resourcegroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Resource Group",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/resourcegroups/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Resources",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/resources"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Resource",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/resources/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Resource Linked Services",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/resources/{{ID}}/services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Service Groups",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/servicegroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Service Group",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/servicegroups/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Services",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Service Allocation",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/services/allocations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Service",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/services/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Service Allocations",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/services/{{ID}}/allocations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ONSCHED_CONSUMER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List Resources for Service",
+      "note": "Replace {{ONSCHED_CONSUMER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.onsched.com//consumer/v1/services/{{ID}}/resources"
+    }
+  ]
+}

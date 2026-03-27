@@ -1,0 +1,743 @@
+{
+  "id": "vmware.local_vrni",
+  "info": {
+    "base_url": "http://vmware.local",
+    "description": "Update a hp oneview data source",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "vRealize Network Insight API Reference",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an auth token.",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/auth/token"
+    },
+    {
+      "body": {
+        "domain": {
+          "domain_type": "LDAP",
+          "value": "example.com"
+        },
+        "password": "password",
+        "username": "admin@vrni.com"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an auth token",
+      "url": "http://vmware.local/auth/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List arista switch data sources",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/arista-switches"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create an arista switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/arista-switches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an arista switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/arista-switches/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show arista switch data source details",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/arista-switches/{{ID}}"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "entity_id": "",
+        "entity_type": "CiscoSwitchDataSource",
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update an arista switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/arista-switches/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Disable an arista switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/arista-switches/{{ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Enable an arista switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/arista-switches/{{ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show snmp config for arista switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/arista-switches/{{ID}}/snmp-config"
+    },
+    {
+      "body": {
+        "config_snmp_2c": {
+          "community_string": ""
+        },
+        "config_snmp_3": {
+          "authentication_password": "",
+          "authentication_type": "NO_AUTH",
+          "context_name": "",
+          "privacy_password": "",
+          "privacy_type": "AES",
+          "username": ""
+        },
+        "snmp_enabled": false,
+        "snmp_version": "v2c"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update snmp config for arista switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/arista-switches/{{ID}}/snmp-config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List brocade switch data sources",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/brocade-switches"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a brocade switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/brocade-switches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a brocade switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/brocade-switches/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show brocade switch data source details",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/brocade-switches/{{ID}}"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "entity_id": "",
+        "entity_type": "CiscoSwitchDataSource",
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update a brocade switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/brocade-switches/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Disable a brocade switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/brocade-switches/{{ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Enable a brocade switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/brocade-switches/{{ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show snmp config for brocade switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/brocade-switches/{{ID}}/snmp-config"
+    },
+    {
+      "body": {
+        "config_snmp_2c": {
+          "community_string": ""
+        },
+        "config_snmp_3": {
+          "authentication_password": "",
+          "authentication_type": "NO_AUTH",
+          "context_name": "",
+          "privacy_password": "",
+          "privacy_type": "AES",
+          "username": ""
+        },
+        "snmp_enabled": false,
+        "snmp_version": "v2c"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update snmp config for brocade switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/brocade-switches/{{ID}}/snmp-config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List checkpoint firewall data sources",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/checkpoint-firewalls"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a checkpoint firewall",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/checkpoint-firewalls"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a checkpoint firewall data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/checkpoint-firewalls/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show checkpoint firewall data source details",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/checkpoint-firewalls/{{ID}}"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "entity_id": "",
+        "entity_type": "CiscoSwitchDataSource",
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update a checkpoint firewall data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/checkpoint-firewalls/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Disable a checkpoint firewall data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/checkpoint-firewalls/{{ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Enable a checkpoint firewall data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/checkpoint-firewalls/{{ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List cisco switch data sources",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/cisco-switches"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412",
+        "switch_type": "CATALYST_3000"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a cisco switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/cisco-switches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a cisco switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/cisco-switches/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show cisco switch data source details",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/cisco-switches/{{ID}}"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "entity_id": "",
+        "entity_type": "CiscoSwitchDataSource",
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412",
+        "switch_type": "CATALYST_3000"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update a cisco switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/cisco-switches/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Disable a cisco switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/cisco-switches/{{ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Enable a cisco switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/cisco-switches/{{ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show snmp config for cisco switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/cisco-switches/{{ID}}/snmp-config"
+    },
+    {
+      "body": {
+        "config_snmp_2c": {
+          "community_string": ""
+        },
+        "config_snmp_3": {
+          "authentication_password": "",
+          "authentication_type": "NO_AUTH",
+          "context_name": "",
+          "privacy_password": "",
+          "privacy_type": "AES",
+          "username": ""
+        },
+        "snmp_enabled": false,
+        "snmp_version": "v2c"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update snmp config for cisco switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/cisco-switches/{{ID}}/snmp-config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List dell switch data sources",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/dell-switches"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412",
+        "switch_type": "FORCE_10_MXL_10"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a dell switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/dell-switches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a dell switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/dell-switches/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show dell switch data source details",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/dell-switches/{{ID}}"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "entity_id": "",
+        "entity_type": "CiscoSwitchDataSource",
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412",
+        "switch_type": "FORCE_10_MXL_10"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update a dell switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/dell-switches/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Disable a dell switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/dell-switches/{{ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Enable a dell switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/dell-switches/{{ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show snmp config for dell switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/dell-switches/{{ID}}/snmp-config"
+    },
+    {
+      "body": {
+        "config_snmp_2c": {
+          "community_string": ""
+        },
+        "config_snmp_3": {
+          "authentication_password": "",
+          "authentication_type": "NO_AUTH",
+          "context_name": "",
+          "privacy_password": "",
+          "privacy_type": "AES",
+          "username": ""
+        },
+        "snmp_enabled": false,
+        "snmp_version": "v2c"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update snmp config for dell switch data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/dell-switches/{{ID}}/snmp-config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List hp oneview manager data sources",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/hpov-managers"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "entity_id": "",
+        "entity_type": "CiscoSwitchDataSource",
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a hp oneview manager data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key",
+      "url": "http://vmware.local/data-sources/hpov-managers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a hp oneview data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/hpov-managers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show hp oneview data source details",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/hpov-managers/{{ID}}"
+    },
+    {
+      "body": {
+        "credentials": {
+          "password": "",
+          "username": ""
+        },
+        "enabled": true,
+        "entity_id": "",
+        "entity_type": "CiscoSwitchDataSource",
+        "fqdn": "your.domain.com",
+        "ip": "192.168.10.1",
+        "nickname": "vc1",
+        "notes": "",
+        "proxy_id": "1000:104:12313412"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update a hp oneview data source",
+      "note": "Replace {{VREALIZE_NETWORK_INSIGHT_API_REFERENCE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://vmware.local/data-sources/hpov-managers/{{ID}}"
+    }
+  ]
+}

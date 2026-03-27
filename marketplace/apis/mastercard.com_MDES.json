@@ -1,0 +1,320 @@
+{
+  "id": "mastercard.com_MDES",
+  "info": {
+    "base_url": "https://api.mastercard.com/mdes/csapi/v2",
+    "description": "Used after an issuer has performed additional cardholder authentication to indicate an increased level of token assurance. It will only be applied to tokens that actually have a Token Assurance...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "MDES Customer Service",
+    "version": "2.0.7"
+  },
+  "requests": [
+    {
+      "body": {
+        "AccountHolderMessagingRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "IssuerApplicationMessageDisplay": "FALSE",
+          "MessageExpiration": "2020-06-18T18:04:35-00:00",
+          "MessageIdentifier": 6.598123486451347e+27,
+          "MessageLanguageCode": "en",
+          "MessageText": "You have earned a statement credit.",
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /accountholdermessaging",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/accountholdermessaging"
+    },
+    {
+      "body": {
+        "SearchRequest": {
+          "AccountPan": 5412345678901234,
+          "AlternateAccountIdentifier": "NL91ABNA0417164300",
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "CommentId": 123456,
+          "ExcludeDeletedIndicator": "true",
+          "PaymentAppInstanceId": "645b532a245e4723d7a9c4f62b24f24a24ba98e27d43e34e",
+          "Token": 5598765432109876,
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /search",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /systemstatus",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/systemstatus"
+    },
+    {
+      "body": {
+        "TokenActivateRequest": {
+          "AccountPan": 5412345678901234,
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "CommentText": "activated after confirming cardholder identity",
+          "PaymentAppInstanceId": "645b532a245e4723d7a9c4f62b24f24a24ba98e27d43e34e",
+          "ReasonCode": "A",
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/activate",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/activate"
+    },
+    {
+      "body": {
+        "TokenActivationMethodsRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/activationmethods",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/activationmethods"
+    },
+    {
+      "body": {
+        "TokenCommentsRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/comments",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/comments"
+    },
+    {
+      "body": {
+        "TokenDeleteRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "CommentText": "Cardholder reported fraudulent transactions.",
+          "ReasonCode": "C",
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/delete",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/delete"
+    },
+    {
+      "body": {
+        "TokenResendActivationCodeRequest": {
+          "ActivationMethodId": 123123122,
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/resendactivationcode",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/resendactivationcode"
+    },
+    {
+      "body": {
+        "TokenResetMobilePinRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "CommentText": "Cardholder reported fraudulent transactions.",
+          "ReasonCode": "N",
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/resetmobilepin",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/resetmobilepin"
+    },
+    {
+      "body": {
+        "TokenStatusHistoryRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/statushistory",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/statushistory"
+    },
+    {
+      "body": {
+        "TokenSuspendRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "CommentText": "Cardholder reported fraudulent transactions",
+          "ReasonCode": "T",
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/suspend",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/suspend"
+    },
+    {
+      "body": {
+        "TokenUnsuspendRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "CommentText": "Cardholder reported fraudulent transactions.",
+          "ReasonCode": "F",
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/unsuspend",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/unsuspend"
+    },
+    {
+      "body": {
+        "TokenUpdateRequest": {
+          "AccountPanSequenceNumber": 59,
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "CommentText": "Update gold artwork",
+          "CurrentAccountPan": 5412345678901234,
+          "ExpirationDate": 1225,
+          "IssuerProductConfigurationId": "ANYGOLD101",
+          "NewAccountPan": 5412345678908888,
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c",
+          "UpdateWalletProviderIndicator": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /token/update",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/token/update"
+    },
+    {
+      "body": {
+        "TransactionsRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /transactions",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/transactions"
+    },
+    {
+      "body": {
+        "UpdateTokenAssuranceRequest": {
+          "AuditInfo": {
+            "Organization": "Solid Bank Inc",
+            "Phone": 5555551234,
+            "UserId": "A1435477",
+            "UserName": "John Smith"
+          },
+          "CommentText": "Cardholder and account verified.",
+          "TokenUniqueReference": "DWSPMC00000000010906a349d9ca4eb1a4d53e3c90a11d9c"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /updatetokenassurance",
+      "url": "https://api.mastercard.com/mdes/csapi/v2/updatetokenassurance"
+    }
+  ]
+}

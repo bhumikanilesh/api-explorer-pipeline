@@ -1,0 +1,145 @@
+{
+  "id": "googleapis.com_mybusinessverifications",
+  "info": {
+    "base_url": "https://mybusinessverifications.googleapis.com/",
+    "description": "List verifications of a location, ordered by create time.",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "My Business Verifications API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "location": {
+          "address": {
+            "addressLines": [
+              ""
+            ],
+            "administrativeArea": "",
+            "languageCode": "",
+            "locality": "",
+            "organization": "",
+            "postalCode": "",
+            "recipients": [
+              ""
+            ],
+            "regionCode": "",
+            "revision": 0,
+            "sortingCode": "",
+            "sublocality": ""
+          },
+          "name": "",
+          "primaryCategoryId": "",
+          "primaryPhone": "",
+          "websiteUri": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/verificationTokens:generate",
+      "url": "https://mybusinessverifications.googleapis.com//v1/verificationTokens:generate"
+    },
+    {
+      "body": {
+        "context": {
+          "address": {
+            "addressLines": [
+              ""
+            ],
+            "administrativeArea": "",
+            "languageCode": "",
+            "locality": "",
+            "organization": "",
+            "postalCode": "",
+            "recipients": [
+              ""
+            ],
+            "regionCode": "",
+            "revision": 0,
+            "sortingCode": "",
+            "sublocality": ""
+          }
+        },
+        "languageCode": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{location}:fetchVerificationOptions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://mybusinessverifications.googleapis.com//v1/{{LOCATION}}:fetchVerificationOptions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{name}/VoiceOfMerchantState",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://mybusinessverifications.googleapis.com//v1/{{NAME}}/VoiceOfMerchantState"
+    },
+    {
+      "body": {
+        "pin": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:complete",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://mybusinessverifications.googleapis.com//v1/{{NAME}}:complete"
+    },
+    {
+      "body": {
+        "context": {
+          "address": {
+            "addressLines": [
+              ""
+            ],
+            "administrativeArea": "",
+            "languageCode": "",
+            "locality": "",
+            "organization": "",
+            "postalCode": "",
+            "recipients": [
+              ""
+            ],
+            "regionCode": "",
+            "revision": 0,
+            "sortingCode": "",
+            "sublocality": ""
+          }
+        },
+        "emailAddress": "",
+        "languageCode": "",
+        "mailerContact": "",
+        "method": "VERIFICATION_METHOD_UNSPECIFIED",
+        "phoneNumber": "",
+        "token": {
+          "tokenString": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:verify",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://mybusinessverifications.googleapis.com//v1/{{NAME}}:verify"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{parent}/verifications",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://mybusinessverifications.googleapis.com//v1/{{PARENT}}/verifications"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": "hetras-certification.net_booking",
+  "info": {
+    "base_url": "https://api.hetras-certification.net/",
+    "description": "With the rates request you can get a list of different rate offers per room type. You will have to at least \r\n            specify the hotel, the arrival and departure date, number of adults per room...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "hetras Booking API Version 0",
+    "version": "v0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of offers for addon services for the specified guest stay details.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/addons"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the availability and occupancy for a specific hotel and timespan.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/availability"
+    },
+    {
+      "body": {
+        "CanBeCanceled": false,
+        "IsCancellationRequested": false,
+        "WaitHandle": {
+          "Handle": {},
+          "SafeWaitHandle": {
+            "IsClosed": false,
+            "IsInvalid": false
+          }
+        }
+      },
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of blocks.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/blocks"
+    },
+    {
+      "body": {
+        "CanBeCanceled": false,
+        "IsCancellationRequested": false,
+        "WaitHandle": {
+          "Handle": {},
+          "SafeWaitHandle": {
+            "IsClosed": false,
+            "IsInvalid": false
+          }
+        }
+      },
+      "headers": {},
+      "method": "GET",
+      "name": "Get total blocks count that match the given filter criteria.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/blocks/$count"
+    },
+    {
+      "body": {
+        "CanBeCanceled": false,
+        "IsCancellationRequested": false,
+        "WaitHandle": {
+          "Handle": {},
+          "SafeWaitHandle": {
+            "IsClosed": false,
+            "IsInvalid": false
+          }
+        }
+      },
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the details for a specific block.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/blocks/{{BLOCK_CODE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Find bookings matching the given filter criteria.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings"
+    },
+    {
+      "body": {
+        "addons": [
+          ""
+        ],
+        "adults": 0,
+        "arrival_date": "",
+        "channel_code": "",
+        "comment": "",
+        "company": {
+          "company_id": ""
+        },
+        "contact": {
+          "customer_id": ""
+        },
+        "departure_date": "",
+        "external_id": "",
+        "group_code": "",
+        "guarantee": {
+          "guarantee_type": "PM4Hold",
+          "token": {
+            "authorization_expiry_date": "",
+            "authorization_reference": "",
+            "authorization_status": "Authorized",
+            "authorized_amount": 0.0,
+            "merchant_reference": "",
+            "shopper_email": "",
+            "shopper_reference": "",
+            "token_id": ""
+          }
+        },
+        "guests": [
+          {
+            "consent_subscribe": [
+              ""
+            ],
+            "consent_unsubscribe": [
+              ""
+            ],
+            "customer_id": "",
+            "email": "",
+            "first_name": "",
+            "gender": "Unspecified",
+            "last_name": "",
+            "mailing_address": {
+              "address": "",
+              "address_type": "Home",
+              "city": "",
+              "country": "",
+              "postal_code": ""
+            },
+            "nationality": "",
+            "phone": "",
+            "primary": false,
+            "title": ""
+          }
+        ],
+        "hotel_id": 0,
+        "payment_method": "None",
+        "prepay_discount": 0.0,
+        "rate_plan": "",
+        "room_type": "",
+        "rooms": 0,
+        "travel_agent": {
+          "company_id": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new booking.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get total count of bookings matchung the given filter criteria.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/$count"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Load all reservations for one booking by confirmation id.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Load a specific reservation from a booking.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}/reservations/{{RESERVATION_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PATCH",
+      "name": "Partially updates a reservation.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}/reservations/{{RESERVATION_NUMBER}}"
+    },
+    {
+      "body": {
+        "amenities": [
+          ""
+        ],
+        "condition": "CleanNotInspected",
+        "include_out_of_service": false,
+        "locations": [
+          ""
+        ],
+        "respect_guest_preferences": false,
+        "room_number": "",
+        "views": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Assign a room to a reservation.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}/reservations/{{RESERVATION_NUMBER}}/assign_room"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Cancel one reservation.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}/reservations/{{RESERVATION_NUMBER}}/cancel"
+    },
+    {
+      "body": {
+        "client_identity": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Performs a check in operation for a reservation.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}/reservations/{{RESERVATION_NUMBER}}/check_in"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Performs a check out operation for a reservation.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}/reservations/{{RESERVATION_NUMBER}}/check_out"
+    },
+    {
+      "body": {
+        "authorization": {
+          "amount": 0.0,
+          "expiry_date": "",
+          "merchant_reference": "",
+          "reference": "",
+          "shopper_reference": ""
+        },
+        "no_authorization_required": false,
+        "payment_token": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Post a payment token for a reservation.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}/reservations/{{RESERVATION_NUMBER}}/payment_token"
+    },
+    {
+      "body": {
+        "amount_to_authorize": 0.0,
+        "client_identity": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Performs a chip and pin credit card authorization for a reservation.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetras-certification.net//api/booking/v0/bookings/{{CONFIRMATION_ID}}/reservations/{{RESERVATION_NUMBER}}/pre_authorize"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of daily rates given a hotel Id, a channel code and a date range.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/daily_rates"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of room offers for the specified guest stay details.",
+      "url": "https://api.hetras-certification.net//api/booking/v0/rates"
+    }
+  ]
+}

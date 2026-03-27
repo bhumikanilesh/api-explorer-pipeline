@@ -1,0 +1,353 @@
+{
+  "id": "beanstream.com",
+  "info": {
+    "base_url": "https://www.beanstream.com/api/v1",
+    "description": "NOTE that the full URL for this API call is https://www.beanstream.com/scripts/tokenization/tokens. Turn a credit card into a token using this service. This helps lessen your PCI scope by not passing...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation",
+      "finance"
+    ],
+    "title": "Beanstream Payments",
+    "version": "1.0.1"
+  },
+  "requests": [
+    {
+      "body": {
+        "amount": 0.0,
+        "billing": {
+          "address_line1": "",
+          "address_line2": "",
+          "city": "",
+          "country": "",
+          "email_address": "",
+          "name": "",
+          "phone_number": "",
+          "postal_code": "",
+          "province": ""
+        },
+        "card": {
+          "complete": true,
+          "cvd": "123",
+          "expiry_month": "02",
+          "expiry_year": "18",
+          "name": "",
+          "number": "5100000010001004"
+        },
+        "comments": "",
+        "custom": {
+          "ref1": "",
+          "ref2": "",
+          "ref3": "",
+          "ref4": "",
+          "ref5": ""
+        },
+        "customer_ip": "",
+        "language": "",
+        "order_number": "",
+        "payment_method": "",
+        "payment_profile": {
+          "card_id": 0,
+          "complete": false,
+          "customer_code": ""
+        },
+        "shipping": {
+          "address_line1": "",
+          "address_line2": "",
+          "city": "",
+          "country": "",
+          "email_address": "",
+          "name": "",
+          "phone_number": "",
+          "postal_code": "",
+          "province": ""
+        },
+        "term_url": "",
+        "token": {
+          "code": "",
+          "complete": false,
+          "name": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Make Payment",
+      "url": "https://www.beanstream.com/api/v1/payments"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get payment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/payments/{{TRANS_ID}}"
+    },
+    {
+      "body": {
+        "amount": 0.0,
+        "billing": {
+          "address_line1": "",
+          "address_line2": "",
+          "city": "",
+          "country": "",
+          "email_address": "",
+          "name": "",
+          "phone_number": "",
+          "postal_code": "",
+          "province": ""
+        },
+        "card": {
+          "complete": true,
+          "cvd": "123",
+          "expiry_month": "02",
+          "expiry_year": "18",
+          "name": "",
+          "number": "5100000010001004"
+        },
+        "comments": "",
+        "custom": {
+          "ref1": "",
+          "ref2": "",
+          "ref3": "",
+          "ref4": "",
+          "ref5": ""
+        },
+        "customer_ip": "",
+        "language": "",
+        "order_number": "",
+        "payment_method": "",
+        "payment_profile": {
+          "card_id": 0,
+          "complete": false,
+          "customer_code": ""
+        },
+        "shipping": {
+          "address_line1": "",
+          "address_line2": "",
+          "city": "",
+          "country": "",
+          "email_address": "",
+          "name": "",
+          "phone_number": "",
+          "postal_code": "",
+          "province": ""
+        },
+        "term_url": "",
+        "token": {
+          "code": "",
+          "complete": false,
+          "name": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Complete pre-auth",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/payments/{{TRANS_ID}}/completions"
+    },
+    {
+      "body": {
+        "amount": 0.0,
+        "order_number": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Return payment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/payments/{{TRANS_ID}}/returns"
+    },
+    {
+      "body": {
+        "amount": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Void Transaction",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/payments/{{TRANS_ID}}/void"
+    },
+    {
+      "body": {
+        "billing": {
+          "address_line1": "",
+          "address_line2": "",
+          "city": "",
+          "country": "",
+          "email_address": "",
+          "name": "",
+          "phone_number": "",
+          "postal_code": "",
+          "province": ""
+        },
+        "card": {
+          "cvd": "123",
+          "expiry_month": "02",
+          "expiry_year": "18",
+          "name": "5100000010001004",
+          "number": ""
+        },
+        "comment": "",
+        "custom": {
+          "ref1": "",
+          "ref2": "",
+          "ref3": "",
+          "ref4": "",
+          "ref5": ""
+        },
+        "language": "",
+        "token": {
+          "code": "",
+          "name": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create Profile",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://www.beanstream.com/api/v1/profiles"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete profile",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/profiles/{{PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get profile",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/profiles/{{PROFILE_ID}}"
+    },
+    {
+      "body": {
+        "billing": {
+          "address_line1": "",
+          "address_line2": "",
+          "city": "",
+          "country": "",
+          "email_address": "",
+          "name": "",
+          "phone_number": "",
+          "postal_code": "",
+          "province": ""
+        },
+        "card": {
+          "code": "",
+          "name": ""
+        },
+        "comment": "",
+        "custom": {
+          "ref1": "",
+          "ref2": "",
+          "ref3": "",
+          "ref4": "",
+          "ref5": ""
+        },
+        "language": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update Profile",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/profiles/{{PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get cards",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/profiles/{{PROFILE_ID}}/cards"
+    },
+    {
+      "body": {
+        "expiry_month": "",
+        "expiry_year": "",
+        "name": "",
+        "number": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Add card",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/profiles/{{PROFILE_ID}}/cards"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete card",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/profiles/{{PROFILE_ID}}/cards/{{CARD_ID}}"
+    },
+    {
+      "body": {
+        "expiry_month": "",
+        "expiry_year": "",
+        "name": "",
+        "number": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update card",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.beanstream.com/api/v1/profiles/{{PROFILE_ID}}/cards/{{CARD_ID}}"
+    },
+    {
+      "body": {
+        "criteria": [
+          {
+            "field": 0.0,
+            "operator": "",
+            "value": ""
+          }
+        ],
+        "end_date": "",
+        "end_row": 2,
+        "name": "",
+        "start_date": "",
+        "start_row": 1
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Search Query",
+      "url": "https://www.beanstream.com/api/v1/reports"
+    },
+    {
+      "body": {
+        "cvd": "",
+        "expiry_month": "",
+        "expiry_year": "",
+        "number": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Tokenize credit card",
+      "url": "https://www.beanstream.com/api/v1/scripts/tokenization/tokens"
+    }
+  ]
+}

@@ -1,0 +1,838 @@
+{
+  "id": "namsor.com",
+  "info": {
+    "base_url": "https://v2.namsor.com/NamSorAPIv2",
+    "description": "NamSor API v2 provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "NamSor API v2",
+    "version": "2.0.24"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Activate/deactivate anonymization for a source.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/anonymize/{{SOURCE}}/{{ANONYMIZED}}/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read API Key info.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/apiKeyInfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List of classification services and usage cost in Units per classification (default is 1=ONE Unit). Some API endpoints (ex. Corridor) combine multiple classifiers.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/apiServices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Prints the current status of the classifiers. A classifier name in apiStatus corresponds to a service name in apiServices.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/apiStatus"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Print current API usage.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/apiUsage"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Print historical API usage.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/apiUsageHistory"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Print historical API usage (in an aggregated view, by service, by day/hour/min).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/apiUsageHistoryAggregate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "[USES 10 UNITS PER NAME] Infer the likely Indian name castegroup of a personal full name.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/castegroupIndianFull/{{SUB_DIVISION_ISO31662}}/{{PERSONAL_NAME_FULL}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "id": "",
+            "name": "",
+            "subdivisionIso": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "[USES 10 UNITS PER NAME] Infer the likely Indian name castegroup of up to 100 personal full names. ",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/castegroupIndianFullBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Identify Chinese name candidates, based on the romanized name ex. Wang Xiaoming",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/chineseNameCandidates/{{CHINESE_SURNAME_LATIN}}/{{CHINESE_GIVEN_NAME_LATIN}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "firstName": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Identify Chinese name candidates, based on the romanized name (firstName = chineseGivenName; lastName=chineseSurname), ex. Wang Xiaoming",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/chineseNameCandidatesBatch"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "firstName": "",
+            "gender": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Identify Chinese name candidates, based on the romanized name (firstName = chineseGivenName; lastName=chineseSurname) ex. Wang Xiaoming.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/chineseNameCandidatesGenderBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Identify Chinese name candidates, based on the romanized name ex. Wang Xiaoming - having a known gender ('male' or 'female')",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/chineseNameGenderCandidates/{{CHINESE_SURNAME_LATIN}}/{{CHINESE_GIVEN_NAME_LATIN}}/{{KNOWN_GENDER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return a score for matching Chinese name ex. 王晓明 with a romanized name ex. Wang Xiaoming",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/chineseNameMatch/{{CHINESE_SURNAME_LATIN}}/{{CHINESE_GIVEN_NAME_LATIN}}/{{CHINESE_NAME}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "id": "",
+            "name1": {
+              "firstName": "",
+              "id": "",
+              "lastName": ""
+            },
+            "name2": {
+              "id": "",
+              "name": ""
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Identify Chinese name candidates, based on the romanized name (firstName = chineseGivenName; lastName=chineseSurname), ex. Wang Xiaoming",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/chineseNameMatchBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "[USES 20 UNITS PER NAME COUPLE] Infer several classifications for a cross border interaction between names (ex. remit, travel, intl com)",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/corridor/{{COUNTRY_ISO2_FROM}}/{{FIRST_NAME_FROM}}/{{LAST_NAME_FROM}}/{{COUNTRY_ISO2_TO}}/{{FIRST_NAME_TO}}/{{LAST_NAME_TO}}"
+    },
+    {
+      "body": {
+        "corridorFromTo": [
+          {
+            "firstLastNameGeoFrom": {
+              "countryIso2": "",
+              "firstName": "",
+              "id": "",
+              "lastName": ""
+            },
+            "firstLastNameGeoTo": {
+              "countryIso2": "",
+              "firstName": "",
+              "id": "",
+              "lastName": ""
+            },
+            "id": ""
+          }
+        ],
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "[USES 20 UNITS PER NAME PAIR] Infer several classifications for up to 100 cross border interaction between names (ex. remit, travel, intl com)",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/corridorBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "[USES 10 UNITS PER NAME] Infer the likely country of residence of a personal full name, or one surname. Assumes names as they are in the country of residence OR the country of origin.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/country/{{PERSONAL_NAME_FULL}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "[USES 10 UNITS PER NAME] Infer the likely country of residence of up to 100 personal full names, or surnames. Assumes names as they are in the country of residence OR the country of origin.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/countryBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "[USES 20 UNITS PER NAME] Infer the likely ethnicity/diaspora of a personal name, given a country of residence ISO2 code (ex. US, CA, AU, NZ etc.)",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/diaspora/{{COUNTRY_ISO2}}/{{FIRST_NAME}}/{{LAST_NAME}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "countryIso2": "",
+            "firstName": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "[USES 20 UNITS PER NAME] Infer the likely ethnicity/diaspora of up to 100 personal names, given a country of residence ISO2 code (ex. US, CA, AU, NZ etc.)",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/diasporaBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a just a fiven name, assuming default 'US' local context. Please use preferably full names and local geographic context for better accuracy.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/gender/{{FIRST_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a name.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/gender/{{FIRST_NAME}}/{{LAST_NAME}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "firstName": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely gender of up to 100 names, detecting automatically the cultural context.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a Chinese full name ex. 王晓明",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderChineseName/{{CHINESE_NAME}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely gender of up to 100 full names ex. 王晓明",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderChineseNameBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a Chinese name in LATIN (Pinyin).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderChineseNamePinyin/{{CHINESE_SURNAME_LATIN}}/{{CHINESE_GIVEN_NAME_LATIN}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "firstName": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely gender of up to 100 Chinese names in LATIN (Pinyin).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderChineseNamePinyinBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a full name, ex. John H. Smith",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderFull/{{FULL_NAME}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely gender of up to 100 full names, detecting automatically the cultural context.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderFullBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a full name, given a local context (ISO2 country code).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderFullGeo/{{FULL_NAME}}/{{COUNTRY_ISO2}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "countryIso2": "",
+            "id": "",
+            "name": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely gender of up to 100 full names, with a given cultural context (country ISO2 code).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderFullGeoBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a name, given a local context (ISO2 country code).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderGeo/{{FIRST_NAME}}/{{LAST_NAME}}/{{COUNTRY_ISO2}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "countryIso2": "",
+            "firstName": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely gender of up to 100 names, each given a local context (ISO2 country code).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderGeoBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a Japanese name in LATIN (Pinyin).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderJapaneseName/{{JAPANESE_SURNAME}}/{{JAPANESE_GIVEN_NAME}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "firstName": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely gender of up to 100 Japanese names in LATIN (Pinyin).",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderJapaneseNameBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely gender of a Japanese full name ex. 王晓明",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderJapaneseNameFull/{{JAPANESE_NAME}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely gender of up to 100 full names",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/genderJapaneseNameFullBatch"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "firstName": "",
+            "gender": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Identify japanese name candidates in KANJI, based on the romanized name (firstName = japaneseGivenName; lastName=japaneseSurname) with KNOWN gender, ex. Yamamoto Sanae",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameGenderKanjiCandidatesBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Identify japanese name candidates in KANJI, based on the romanized name ex. Yamamoto Sanae",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameKanjiCandidates/{{JAPANESE_SURNAME_LATIN}}/{{JAPANESE_GIVEN_NAME_LATIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Identify japanese name candidates in KANJI, based on the romanized name ex. Yamamoto Sanae - and a known gender.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameKanjiCandidates/{{JAPANESE_SURNAME_LATIN}}/{{JAPANESE_GIVEN_NAME_LATIN}}/{{KNOWN_GENDER}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "firstName": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Identify japanese name candidates in KANJI, based on the romanized name (firstName = japaneseGivenName; lastName=japaneseSurname), ex. Yamamoto Sanae",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameKanjiCandidatesBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Romanize japanese name, based on the name in Kanji.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameLatinCandidates/{{JAPANESE_SURNAME_KANJI}}/{{JAPANESE_GIVEN_NAME_KANJI}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "firstName": "",
+            "id": "",
+            "lastName": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Romanize japanese names, based on the name in KANJI",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameLatinCandidatesBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return a score for matching Japanese name in KANJI ex. 山本 早苗 with a romanized name ex. Yamamoto Sanae",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameMatch/{{JAPANESE_SURNAME_LATIN}}/{{JAPANESE_GIVEN_NAME_LATIN}}/{{JAPANESE_NAME}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "personalNames": [
+          {
+            "id": "",
+            "name1": {
+              "firstName": "",
+              "id": "",
+              "lastName": ""
+            },
+            "name2": {
+              "id": "",
+              "name": ""
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Return a score for matching a list of Japanese names in KANJI ex. 山本 早苗 with romanized names ex. Yamamoto Sanae",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameMatchBatch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "[CREDITS 1 UNIT] Feedback loop to better perform matching Japanese name in KANJI ex. 山本 早苗 with a romanized name ex. Yamamoto Sanae",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/japaneseNameMatchFeedbackLoop/{{JAPANESE_SURNAME_LATIN}}/{{JAPANESE_GIVEN_NAME_LATIN}}/{{JAPANESE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Activate/deactivate learning from a source.",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/learnable/{{SOURCE}}/{{LEARNABLE}}/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Infer the likely type of a proper noun (personal name, brand name, place name etc.)",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/nameType/{{PROPER_NOUN}}"
+    },
+    {
+      "body": {
+        "facts": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ],
+        "properNouns": [
+          {
+            "id": "",
+            "name": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{NAMSOR_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Infer the likely common type of up to 100 proper nouns (personal name, brand name, place name etc.)",
+      "note": "Replace {{NAMSOR_API_V2_API_KEY}} with your API key",
+      "url": "https://v2.namsor.com/NamSorAPIv2/api2/json/nameTypeBatch"
+    }
+  ]
+}

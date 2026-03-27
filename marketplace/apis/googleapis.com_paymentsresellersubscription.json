@@ -1,0 +1,315 @@
+{
+  "id": "googleapis.com_paymentsresellersubscription",
+  "info": {
+    "base_url": "https://paymentsresellersubscription.googleapis.com/",
+    "description": "Used by partners to provision a subscription for their customers. This creates a subscription without associating it with the end user account. EntitleSubscription must be called separately using...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation",
+      "finance",
+      "image-generation"
+    ],
+    "title": "Payments Reseller Subscription API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "cancelImmediately": false,
+        "cancellationReason": "CANCELLATION_REASON_UNSPECIFIED"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:cancel",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{NAME}}:cancel"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "POST /v1/{name}:entitle",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{NAME}}:entitle"
+    },
+    {
+      "body": {
+        "extension": {
+          "duration": {
+            "count": 0,
+            "unit": "UNIT_UNSPECIFIED"
+          },
+          "partnerUserToken": ""
+        },
+        "requestId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:extend",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{NAME}}:extend"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "POST /v1/{name}:undoCancel",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{NAME}}:undoCancel"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{parent}/products",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{PARENT}}/products"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{parent}/promotions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{PARENT}}/promotions"
+    },
+    {
+      "body": {
+        "filter": "",
+        "pageSize": 0,
+        "pageToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/promotions:findEligible",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{PARENT}}/promotions:findEligible"
+    },
+    {
+      "body": {
+        "cancellationDetails": {
+          "reason": "CANCELLATION_REASON_UNSPECIFIED"
+        },
+        "createTime": "",
+        "cycleEndTime": "",
+        "endUserEntitled": false,
+        "freeTrialEndTime": "",
+        "lineItems": [
+          {
+            "amount": {
+              "amountMicros": "",
+              "currencyCode": ""
+            },
+            "description": "",
+            "lineItemFreeTrialEndTime": "",
+            "lineItemPromotionSpecs": [
+              {
+                "freeTrialDuration": {
+                  "count": {},
+                  "unit": {}
+                },
+                "introductoryPricingDetails": {
+                  "introductoryPricingSpecs": {}
+                },
+                "promotion": "",
+                "type": "PROMOTION_TYPE_UNSPECIFIED"
+              }
+            ],
+            "oneTimeRecurrenceDetails": {
+              "servicePeriod": {
+                "endTime": "",
+                "startTime": ""
+              }
+            },
+            "product": "",
+            "productPayload": {
+              "googleOnePayload": {
+                "campaigns": [
+                  {}
+                ],
+                "offering": "OFFERING_UNSPECIFIED",
+                "salesChannel": "CHANNEL_UNSPECIFIED",
+                "storeId": ""
+              },
+              "youtubePayload": {
+                "partnerEligibilityIds": [
+                  {}
+                ]
+              }
+            },
+            "recurrenceType": "LINE_ITEM_RECURRENCE_TYPE_UNSPECIFIED",
+            "state": "LINE_ITEM_STATE_UNSPECIFIED"
+          }
+        ],
+        "name": "",
+        "partnerUserToken": "",
+        "processingState": "PROCESSING_STATE_UNSPECIFIED",
+        "products": [
+          ""
+        ],
+        "promotionSpecs": [
+          {
+            "freeTrialDuration": {
+              "count": 0,
+              "unit": "UNIT_UNSPECIFIED"
+            },
+            "introductoryPricingDetails": {
+              "introductoryPricingSpecs": [
+                {
+                  "discountAmount": {},
+                  "discountRatioMicros": {},
+                  "recurrenceCount": {},
+                  "regionCode": {}
+                }
+              ]
+            },
+            "promotion": "",
+            "type": "PROMOTION_TYPE_UNSPECIFIED"
+          }
+        ],
+        "promotions": [
+          ""
+        ],
+        "redirectUri": "",
+        "renewalTime": "",
+        "serviceLocation": {
+          "postalCode": "",
+          "regionCode": ""
+        },
+        "state": "STATE_UNSPECIFIED",
+        "updateTime": "",
+        "upgradeDowngradeDetails": {
+          "billingCycleSpec": "BILLING_CYCLE_SPEC_UNSPECIFIED",
+          "previousSubscriptionId": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/subscriptions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{PARENT}}/subscriptions"
+    },
+    {
+      "body": {
+        "cancellationDetails": {
+          "reason": "CANCELLATION_REASON_UNSPECIFIED"
+        },
+        "createTime": "",
+        "cycleEndTime": "",
+        "endUserEntitled": false,
+        "freeTrialEndTime": "",
+        "lineItems": [
+          {
+            "amount": {
+              "amountMicros": "",
+              "currencyCode": ""
+            },
+            "description": "",
+            "lineItemFreeTrialEndTime": "",
+            "lineItemPromotionSpecs": [
+              {
+                "freeTrialDuration": {
+                  "count": {},
+                  "unit": {}
+                },
+                "introductoryPricingDetails": {
+                  "introductoryPricingSpecs": {}
+                },
+                "promotion": "",
+                "type": "PROMOTION_TYPE_UNSPECIFIED"
+              }
+            ],
+            "oneTimeRecurrenceDetails": {
+              "servicePeriod": {
+                "endTime": "",
+                "startTime": ""
+              }
+            },
+            "product": "",
+            "productPayload": {
+              "googleOnePayload": {
+                "campaigns": [
+                  {}
+                ],
+                "offering": "OFFERING_UNSPECIFIED",
+                "salesChannel": "CHANNEL_UNSPECIFIED",
+                "storeId": ""
+              },
+              "youtubePayload": {
+                "partnerEligibilityIds": [
+                  {}
+                ]
+              }
+            },
+            "recurrenceType": "LINE_ITEM_RECURRENCE_TYPE_UNSPECIFIED",
+            "state": "LINE_ITEM_STATE_UNSPECIFIED"
+          }
+        ],
+        "name": "",
+        "partnerUserToken": "",
+        "processingState": "PROCESSING_STATE_UNSPECIFIED",
+        "products": [
+          ""
+        ],
+        "promotionSpecs": [
+          {
+            "freeTrialDuration": {
+              "count": 0,
+              "unit": "UNIT_UNSPECIFIED"
+            },
+            "introductoryPricingDetails": {
+              "introductoryPricingSpecs": [
+                {
+                  "discountAmount": {},
+                  "discountRatioMicros": {},
+                  "recurrenceCount": {},
+                  "regionCode": {}
+                }
+              ]
+            },
+            "promotion": "",
+            "type": "PROMOTION_TYPE_UNSPECIFIED"
+          }
+        ],
+        "promotions": [
+          ""
+        ],
+        "redirectUri": "",
+        "renewalTime": "",
+        "serviceLocation": {
+          "postalCode": "",
+          "regionCode": ""
+        },
+        "state": "STATE_UNSPECIFIED",
+        "updateTime": "",
+        "upgradeDowngradeDetails": {
+          "billingCycleSpec": "BILLING_CYCLE_SPEC_UNSPECIFIED",
+          "previousSubscriptionId": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/subscriptions:provision",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://paymentsresellersubscription.googleapis.com//v1/{{PARENT}}/subscriptions:provision"
+    }
+  ]
+}

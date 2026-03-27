@@ -1,0 +1,172 @@
+{
+  "id": "impala.travel_hotels",
+  "info": {
+    "base_url": "https://sandbox.impala.travel/v1",
+    "description": "Returns a single rate plan available for you for a hotel.\n\nRate plans are products the hotel is offering. They typically consist of a combination of restrictiveness in case of cancellations or...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Impala Hotel Booking API",
+    "version": "1.003"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all bookings",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key",
+      "url": "https://sandbox.impala.travel/v1/bookings"
+    },
+    {
+      "body": {
+        "bookingContact": {
+          "email": "jocelin.carreon.crespo@example.com",
+          "firstName": "Jocelín",
+          "lastName": "Carreón Sample"
+        },
+        "end": "",
+        "notes": {
+          "fromGuest": "",
+          "fromSeller": ""
+        },
+        "paymentType": "API",
+        "rooms": [
+          {
+            "adults": 2,
+            "notes": {
+              "fromGuest": "",
+              "fromSeller": ""
+            },
+            "rateId": "3rX3IaqkpJaPlttxoFoM3uDcHJEZCAuByqfBSLUPMvkBGyu7IAlhbxl3rZ7cVmVj6TbXL4EfiHlTA"
+          }
+        ],
+        "start": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a booking",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key",
+      "url": "https://sandbox.impala.travel/v1/bookings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Cancel a booking",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.impala.travel/v1/bookings/{{BOOKING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a booking",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.impala.travel/v1/bookings/{{BOOKING_ID}}"
+    },
+    {
+      "body": {
+        "bookingContact": {
+          "email": "jocelin.carreon.crespo@example.com",
+          "firstName": "Jocelín",
+          "lastName": "Carreón Sample"
+        },
+        "end": "",
+        "notes": {
+          "fromGuest": "",
+          "fromSeller": ""
+        },
+        "paymentType": "API",
+        "rooms": [
+          {
+            "adults": 2,
+            "notes": {
+              "fromGuest": "",
+              "fromSeller": ""
+            },
+            "rateId": "3rX3IaqkpJaPlttxoFoM3uDcHJEZCAuByqfBSLUPMvkBGyu7IAlhbxl3rZ7cVmVj6TbXL4EfiHlTA"
+          }
+        ],
+        "start": "",
+        "updateBookingVersionAtTimestamp": "2020-12-20T11:01:30.745Z"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Change a booking",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.impala.travel/v1/bookings/{{BOOKING_ID}}"
+    },
+    {
+      "body": {
+        "bookingContact": {
+          "email": "jocelin.carreon.crespo@example.com",
+          "firstName": "Jocelín",
+          "lastName": "Carreón Sample"
+        },
+        "updateBookingVersionAtTimestamp": "2020-12-20T11:01:30.745Z"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Change a booking contact",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.impala.travel/v1/bookings/{{BOOKING_ID}}/booking-contact"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all hotels",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key",
+      "url": "https://sandbox.impala.travel/v1/hotels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a hotel",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.impala.travel/v1/hotels/{{HOTEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all rate plans (rate calendar) for a hotel (Beta endpoint)",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.impala.travel/v1/hotels/{{HOTEL_ID}}/rate-plans"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{IMPALA_HOTEL_BOOKING_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List a rate plan (rate calendar) for a hotel (Beta endpoint).",
+      "note": "Replace {{IMPALA_HOTEL_BOOKING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.impala.travel/v1/hotels/{{HOTEL_ID}}/rate-plans/{{RATE_PLAN_ID}}"
+    }
+  ]
+}

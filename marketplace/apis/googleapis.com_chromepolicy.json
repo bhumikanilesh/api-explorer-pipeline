@@ -1,0 +1,267 @@
+{
+  "id": "googleapis.com_chromepolicy",
+  "info": {
+    "base_url": "https://chromepolicy.googleapis.com/",
+    "description": "Gets a list of policy schemas that match a specified filter value for a given customer.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Chrome Policy API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "policyField": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/files:uploadPolicyFile",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/files:uploadPolicyFile"
+    },
+    {
+      "body": {
+        "requests": [
+          {
+            "policySchema": "",
+            "policyTargetKey": {
+              "additionalTargetKeys": {},
+              "targetResource": ""
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/groups:batchDelete",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/groups:batchDelete"
+    },
+    {
+      "body": {
+        "requests": [
+          {
+            "policyTargetKey": {
+              "additionalTargetKeys": {},
+              "targetResource": ""
+            },
+            "policyValue": {
+              "policySchema": "",
+              "value": {}
+            },
+            "updateMask": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/groups:batchModify",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/groups:batchModify"
+    },
+    {
+      "body": {
+        "policyNamespace": "",
+        "policySchema": "",
+        "policyTargetKey": {
+          "additionalTargetKeys": {},
+          "targetResource": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/groups:listGroupPriorityOrdering",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/groups:listGroupPriorityOrdering"
+    },
+    {
+      "body": {
+        "groupIds": [
+          ""
+        ],
+        "policyNamespace": "",
+        "policySchema": "",
+        "policyTargetKey": {
+          "additionalTargetKeys": {},
+          "targetResource": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/groups:updateGroupPriorityOrdering",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/groups:updateGroupPriorityOrdering"
+    },
+    {
+      "body": {
+        "ceritificateName": "",
+        "certificate": "",
+        "settings": [
+          {
+            "policySchema": "",
+            "value": {}
+          }
+        ],
+        "targetResource": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/networks:defineCertificate",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/networks:defineCertificate"
+    },
+    {
+      "body": {
+        "name": "",
+        "settings": [
+          {
+            "policySchema": "",
+            "value": {}
+          }
+        ],
+        "targetResource": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/networks:defineNetwork",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/networks:defineNetwork"
+    },
+    {
+      "body": {
+        "networkId": "",
+        "targetResource": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/networks:removeCertificate",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/networks:removeCertificate"
+    },
+    {
+      "body": {
+        "networkId": "",
+        "targetResource": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/networks:removeNetwork",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/networks:removeNetwork"
+    },
+    {
+      "body": {
+        "requests": [
+          {
+            "policySchema": "",
+            "policyTargetKey": {
+              "additionalTargetKeys": {},
+              "targetResource": ""
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/orgunits:batchInherit",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/orgunits:batchInherit"
+    },
+    {
+      "body": {
+        "requests": [
+          {
+            "policyTargetKey": {
+              "additionalTargetKeys": {},
+              "targetResource": ""
+            },
+            "policyValue": {
+              "policySchema": "",
+              "value": {}
+            },
+            "updateMask": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies/orgunits:batchModify",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies/orgunits:batchModify"
+    },
+    {
+      "body": {
+        "pageSize": 0,
+        "pageToken": "",
+        "policySchemaFilter": "",
+        "policyTargetKey": {
+          "additionalTargetKeys": {},
+          "targetResource": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{customer}/policies:resolve",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{CUSTOMER}}/policies:resolve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CHROME_POLICY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/policySchemas",
+      "note": "Replace {{CHROME_POLICY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://chromepolicy.googleapis.com//v1/{{PARENT}}/policySchemas"
+    }
+  ]
+}

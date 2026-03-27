@@ -1,0 +1,986 @@
+{
+  "id": "amazonaws.com_medialive",
+  "info": {
+    "base_url": "http://medialive.{region}.amazonaws.com",
+    "description": "Purchase an offering and create a reservation.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Elemental MediaLive",
+    "version": "2017-10-14"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/inputDevices/{inputDeviceId}/accept",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputDevices/{{INPUT_DEVICE_ID}}/accept"
+    },
+    {
+      "body": {
+        "channelIds": [
+          ""
+        ],
+        "inputIds": [
+          ""
+        ],
+        "inputSecurityGroupIds": [
+          ""
+        ],
+        "multiplexIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/batch/delete",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/batch/delete"
+    },
+    {
+      "body": {
+        "channelIds": [
+          ""
+        ],
+        "multiplexIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/batch/start",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/batch/start"
+    },
+    {
+      "body": {
+        "channelIds": [
+          ""
+        ],
+        "multiplexIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/batch/stop",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/batch/stop"
+    },
+    {
+      "body": {
+        "creates": {
+          "ScheduleActions": {}
+        },
+        "deletes": {
+          "ActionNames": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /prod/channels/{channelId}/schedule",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/channels/{{CHANNEL_ID}}/schedule"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prod/channels/{channelId}/schedule",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/channels/{{CHANNEL_ID}}/schedule"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/channels/{channelId}/schedule",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/channels/{{CHANNEL_ID}}/schedule"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/inputDevices/{inputDeviceId}/cancel",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputDevices/{{INPUT_DEVICE_ID}}/cancel"
+    },
+    {
+      "body": {
+        "id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/claimDevice",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/claimDevice"
+    },
+    {
+      "body": {
+        "cdiInputSpecification": {
+          "Resolution": {}
+        },
+        "channelClass": "STANDARD",
+        "destinations": [
+          {
+            "Id": {},
+            "MediaPackageSettings": {},
+            "MultiplexSettings": {
+              "MultiplexId": {},
+              "ProgramName": {}
+            },
+            "Settings": {}
+          }
+        ],
+        "encoderSettings": {
+          "AudioDescriptions": {},
+          "AvailBlanking": {
+            "AvailBlankingImage": {
+              "PasswordParam": {},
+              "Uri": {},
+              "Username": {}
+            },
+            "State": {}
+          },
+          "AvailConfiguration": {
+            "AvailSettings": {
+              "Esam": {},
+              "Scte35SpliceInsert": {},
+              "Scte35TimeSignalApos": {}
+            }
+          },
+          "BlackoutSlate": {
+            "BlackoutSlateImage": {
+              "PasswordParam": {},
+              "Uri": {},
+              "Username": {}
+            },
+            "NetworkEndBlackout": {},
+            "NetworkEndBlackoutImage": {
+              "PasswordParam": {},
+              "Uri": {},
+              "Username": {}
+            },
+            "NetworkId": {},
+            "State": {}
+          },
+          "CaptionDescriptions": {},
+          "FeatureActivations": {
+            "InputPrepareScheduleActions": {}
+          },
+          "GlobalConfiguration": {
+            "InitialAudioGain": {},
+            "InputEndAction": {},
+            "InputLossBehavior": {
+              "BlackFrameMsec": {},
+              "InputLossImageColor": {},
+              "InputLossImageSlate": {},
+              "InputLossImageType": {},
+              "RepeatFrameMsec": {}
+            },
+            "OutputLockingMode": {},
+            "OutputTimingSource": {},
+            "SupportLowFramerateInputs": {}
+          },
+          "MotionGraphicsConfiguration": {
+            "MotionGraphicsInsertion": {},
+            "MotionGraphicsSettings": {
+              "HtmlMotionGraphicsSettings": {}
+            }
+          },
+          "NielsenConfiguration": {
+            "DistributorId": {},
+            "NielsenPcmToId3Tagging": {}
+          },
+          "OutputGroups": {},
+          "TimecodeConfig": {
+            "Source": {},
+            "SyncThreshold": {}
+          },
+          "VideoDescriptions": {}
+        },
+        "inputAttachments": [
+          {
+            "AutomaticInputFailoverSettings": {
+              "ErrorClearTimeMsec": {},
+              "FailoverConditions": {},
+              "InputPreference": {},
+              "SecondaryInputId": {}
+            },
+            "InputAttachmentName": {},
+            "InputId": {},
+            "InputSettings": {
+              "AudioSelectors": {},
+              "CaptionSelectors": {},
+              "DeblockFilter": {},
+              "DenoiseFilter": {},
+              "FilterStrength": {},
+              "InputFilter": {},
+              "NetworkInputSettings": {},
+              "Scte35Pid": {},
+              "Smpte2038DataPreference": {},
+              "SourceEndBehavior": {},
+              "VideoSelector": {}
+            }
+          }
+        ],
+        "inputSpecification": {
+          "Codec": {},
+          "MaximumBitrate": {},
+          "Resolution": {}
+        },
+        "logLevel": "ERROR",
+        "maintenance": {
+          "MaintenanceDay": {},
+          "MaintenanceStartTime": {}
+        },
+        "name": "",
+        "requestId": "",
+        "reserved": "",
+        "roleArn": "",
+        "tags": {},
+        "vpc": {
+          "PublicAddressAllocationIds": {},
+          "SecurityGroupIds": {},
+          "SubnetIds": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/channels",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/channels",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/channels"
+    },
+    {
+      "body": {
+        "destinations": [
+          {
+            "StreamName": {}
+          }
+        ],
+        "inputDevices": [
+          {
+            "Id": {}
+          }
+        ],
+        "inputSecurityGroups": [
+          ""
+        ],
+        "mediaConnectFlows": [
+          {
+            "FlowArn": {}
+          }
+        ],
+        "name": "",
+        "requestId": "",
+        "roleArn": "",
+        "sources": [
+          {
+            "PasswordParam": {},
+            "Url": {},
+            "Username": {}
+          }
+        ],
+        "tags": {},
+        "type": "UDP_PUSH",
+        "vpc": {
+          "SecurityGroupIds": {},
+          "SubnetIds": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/inputs",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/inputs",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputs"
+    },
+    {
+      "body": {
+        "tags": {},
+        "whitelistRules": [
+          {
+            "Cidr": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/inputSecurityGroups",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputSecurityGroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/inputSecurityGroups",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputSecurityGroups"
+    },
+    {
+      "body": {
+        "availabilityZones": [
+          ""
+        ],
+        "multiplexSettings": {
+          "MaximumVideoBufferDelayMilliseconds": {},
+          "TransportStreamBitrate": {},
+          "TransportStreamId": {},
+          "TransportStreamReservedBitrate": {}
+        },
+        "name": "",
+        "requestId": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/multiplexes",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/multiplexes",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes"
+    },
+    {
+      "body": {
+        "multiplexProgramSettings": {
+          "PreferredChannelPipeline": {},
+          "ProgramNumber": {},
+          "ServiceDescriptor": {
+            "ProviderName": {},
+            "ServiceName": {}
+          },
+          "VideoSettings": {
+            "ConstantBitrate": {},
+            "StatmuxSettings": {
+              "MaximumBitrate": {},
+              "MinimumBitrate": {},
+              "Priority": {}
+            }
+          }
+        },
+        "programName": "",
+        "requestId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/multiplexes/{multiplexId}/programs",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes/{{MULTIPLEX_ID}}/programs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/multiplexes/{multiplexId}/programs",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes/{{MULTIPLEX_ID}}/programs"
+    },
+    {
+      "body": {
+        "requestId": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/inputs/{inputId}/partners",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputs/{{INPUT_ID}}/partners"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/tags/{resource-arn}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/tags/{{RESOURCE-ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/tags/{resource-arn}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/tags/{{RESOURCE-ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prod/channels/{channelId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/channels/{channelId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {
+        "cdiInputSpecification": {
+          "Resolution": {}
+        },
+        "destinations": [
+          {
+            "Id": {},
+            "MediaPackageSettings": {},
+            "MultiplexSettings": {
+              "MultiplexId": {},
+              "ProgramName": {}
+            },
+            "Settings": {}
+          }
+        ],
+        "encoderSettings": {
+          "AudioDescriptions": {},
+          "AvailBlanking": {
+            "AvailBlankingImage": {
+              "PasswordParam": {},
+              "Uri": {},
+              "Username": {}
+            },
+            "State": {}
+          },
+          "AvailConfiguration": {
+            "AvailSettings": {
+              "Esam": {},
+              "Scte35SpliceInsert": {},
+              "Scte35TimeSignalApos": {}
+            }
+          },
+          "BlackoutSlate": {
+            "BlackoutSlateImage": {
+              "PasswordParam": {},
+              "Uri": {},
+              "Username": {}
+            },
+            "NetworkEndBlackout": {},
+            "NetworkEndBlackoutImage": {
+              "PasswordParam": {},
+              "Uri": {},
+              "Username": {}
+            },
+            "NetworkId": {},
+            "State": {}
+          },
+          "CaptionDescriptions": {},
+          "FeatureActivations": {
+            "InputPrepareScheduleActions": {}
+          },
+          "GlobalConfiguration": {
+            "InitialAudioGain": {},
+            "InputEndAction": {},
+            "InputLossBehavior": {
+              "BlackFrameMsec": {},
+              "InputLossImageColor": {},
+              "InputLossImageSlate": {},
+              "InputLossImageType": {},
+              "RepeatFrameMsec": {}
+            },
+            "OutputLockingMode": {},
+            "OutputTimingSource": {},
+            "SupportLowFramerateInputs": {}
+          },
+          "MotionGraphicsConfiguration": {
+            "MotionGraphicsInsertion": {},
+            "MotionGraphicsSettings": {
+              "HtmlMotionGraphicsSettings": {}
+            }
+          },
+          "NielsenConfiguration": {
+            "DistributorId": {},
+            "NielsenPcmToId3Tagging": {}
+          },
+          "OutputGroups": {},
+          "TimecodeConfig": {
+            "Source": {},
+            "SyncThreshold": {}
+          },
+          "VideoDescriptions": {}
+        },
+        "inputAttachments": [
+          {
+            "AutomaticInputFailoverSettings": {
+              "ErrorClearTimeMsec": {},
+              "FailoverConditions": {},
+              "InputPreference": {},
+              "SecondaryInputId": {}
+            },
+            "InputAttachmentName": {},
+            "InputId": {},
+            "InputSettings": {
+              "AudioSelectors": {},
+              "CaptionSelectors": {},
+              "DeblockFilter": {},
+              "DenoiseFilter": {},
+              "FilterStrength": {},
+              "InputFilter": {},
+              "NetworkInputSettings": {},
+              "Scte35Pid": {},
+              "Smpte2038DataPreference": {},
+              "SourceEndBehavior": {},
+              "VideoSelector": {}
+            }
+          }
+        ],
+        "inputSpecification": {
+          "Codec": {},
+          "MaximumBitrate": {},
+          "Resolution": {}
+        },
+        "logLevel": "ERROR",
+        "maintenance": {
+          "MaintenanceDay": {},
+          "MaintenanceScheduledDate": {},
+          "MaintenanceStartTime": {}
+        },
+        "name": "",
+        "roleArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /prod/channels/{channelId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prod/inputs/{inputId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputs/{{INPUT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/inputs/{inputId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputs/{{INPUT_ID}}"
+    },
+    {
+      "body": {
+        "destinations": [
+          {
+            "StreamName": {}
+          }
+        ],
+        "inputDevices": [
+          {
+            "Id": {}
+          }
+        ],
+        "inputSecurityGroups": [
+          ""
+        ],
+        "mediaConnectFlows": [
+          {
+            "FlowArn": {}
+          }
+        ],
+        "name": "",
+        "roleArn": "",
+        "sources": [
+          {
+            "PasswordParam": {},
+            "Url": {},
+            "Username": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /prod/inputs/{inputId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputs/{{INPUT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prod/inputSecurityGroups/{inputSecurityGroupId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputSecurityGroups/{{INPUT_SECURITY_GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/inputSecurityGroups/{inputSecurityGroupId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputSecurityGroups/{{INPUT_SECURITY_GROUP_ID}}"
+    },
+    {
+      "body": {
+        "tags": {},
+        "whitelistRules": [
+          {
+            "Cidr": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /prod/inputSecurityGroups/{inputSecurityGroupId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputSecurityGroups/{{INPUT_SECURITY_GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prod/multiplexes/{multiplexId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes/{{MULTIPLEX_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/multiplexes/{multiplexId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes/{{MULTIPLEX_ID}}"
+    },
+    {
+      "body": {
+        "multiplexSettings": {
+          "MaximumVideoBufferDelayMilliseconds": {},
+          "TransportStreamBitrate": {},
+          "TransportStreamId": {},
+          "TransportStreamReservedBitrate": {}
+        },
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /prod/multiplexes/{multiplexId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes/{{MULTIPLEX_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prod/multiplexes/{multiplexId}/programs/{programName}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes/{{MULTIPLEX_ID}}/programs/{{PROGRAM_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/multiplexes/{multiplexId}/programs/{programName}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes/{{MULTIPLEX_ID}}/programs/{{PROGRAM_NAME}}"
+    },
+    {
+      "body": {
+        "multiplexProgramSettings": {
+          "PreferredChannelPipeline": {},
+          "ProgramNumber": {},
+          "ServiceDescriptor": {
+            "ProviderName": {},
+            "ServiceName": {}
+          },
+          "VideoSettings": {
+            "ConstantBitrate": {},
+            "StatmuxSettings": {
+              "MaximumBitrate": {},
+              "MinimumBitrate": {},
+              "Priority": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /prod/multiplexes/{multiplexId}/programs/{programName}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/multiplexes/{{MULTIPLEX_ID}}/programs/{{PROGRAM_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prod/reservations/{reservationId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/reservations/{{RESERVATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/reservations/{reservationId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/reservations/{{RESERVATION_ID}}"
+    },
+    {
+      "body": {
+        "name": "",
+        "renewalSettings": {
+          "AutomaticRenewal": {},
+          "RenewalCount": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /prod/reservations/{reservationId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/reservations/{{RESERVATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prod/tags/{resource-arn}#tagKeys",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/tags/{{RESOURCE-ARN}}#tagKeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/inputDevices/{inputDeviceId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputDevices/{{INPUT_DEVICE_ID}}"
+    },
+    {
+      "body": {
+        "hdDeviceSettings": {
+          "ConfiguredInput": {},
+          "LatencyMs": {},
+          "MaxBitrate": {}
+        },
+        "name": "",
+        "uhdDeviceSettings": {
+          "ConfiguredInput": {},
+          "LatencyMs": {},
+          "MaxBitrate": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /prod/inputDevices/{inputDeviceId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputDevices/{{INPUT_DEVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/inputDevices/{inputDeviceId}/thumbnailData#accept",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputDevices/{{INPUT_DEVICE_ID}}/thumbnailData#accept"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/offerings/{offeringId}",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/offerings/{{OFFERING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/inputDeviceTransfers#transferType",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputDeviceTransfers#transferType"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/inputDevices",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/inputDevices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/offerings",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/offerings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prod/reservations",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/reservations"
+    },
+    {
+      "body": {
+        "count": 0,
+        "name": "",
+        "renewalSettings": {
+          "AutomaticRenewal": {},
+          "RenewalCount": {}
+        },
+        "requestId": "",
+        "start": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_ELEMENTAL_MEDIALIVE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prod/offerings/{offeringId}/purchase",
+      "note": "Replace {{AWS_ELEMENTAL_MEDIALIVE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://medialive.{{REGION}}.amazonaws.com/prod/offerings/{{OFFERING_ID}}/purchase"
+    }
+  ]
+}

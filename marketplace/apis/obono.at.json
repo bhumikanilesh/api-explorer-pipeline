@@ -1,0 +1,238 @@
+{
+  "id": "obono.at",
+  "info": {
+    "base_url": "/api/v1",
+    "description": "Returns a list of `Monatsbelege`.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "obono RKSV API",
+    "version": "1.4.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OBONO_RKSV_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /auth",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key",
+      "url": "/api/v1/auth"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /belege/{belegUuid}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/belege/{{BELEG_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /export/csv/registrierkassen/{registrierkasseUuid}/belege",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/csv/registrierkassen/{{REGISTRIERKASSE_UUID}}/belege"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /export/dep131/registrierkassen/{registrierkasseUuid}/belege",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/dep131/registrierkassen/{{REGISTRIERKASSE_UUID}}/belege"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /export/dep7/registrierkassen/{registrierkasseUuid}/belege",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/dep7/registrierkassen/{{REGISTRIERKASSE_UUID}}/belege"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /export/gobd/registrierkassen/{registrierkasseUuid}",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/gobd/registrierkassen/{{REGISTRIERKASSE_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /export/html/belege/{belegUuid}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/html/belege/{{BELEG_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /export/pdf/belege/{belegUuid}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/pdf/belege/{{BELEG_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /export/qr/belege/{belegUuid}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/qr/belege/{{BELEG_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /export/thermal-print/belege/{belegUuid}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/thermal-print/belege/{{BELEG_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /export/xls/registrierkassen/{registrierkasseUuid}/belege",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/export/xls/registrierkassen/{{REGISTRIERKASSE_UUID}}/belege"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /registrierkassen/{registrierkasseUuid}",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/registrierkassen/{{REGISTRIERKASSE_UUID}}"
+    },
+    {
+      "body": {
+        "Abschluss-Beginn-Datum-Uhrzeit": "",
+        "Abschluss-Ende-Datum-Uhrzeit": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /registrierkassen/{registrierkasseUuid}/abschluss",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/registrierkassen/{{REGISTRIERKASSE_UUID}}/abschluss"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /registrierkassen/{registrierkasseUuid}/belege",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/registrierkassen/{{REGISTRIERKASSE_UUID}}/belege"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /registrierkassen/{registrierkasseUuid}/belege/{belegUuid}",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/registrierkassen/{{REGISTRIERKASSE_UUID}}/belege/{{BELEG_UUID}}"
+    },
+    {
+      "body": {
+        "Externer-Beleg-Belegkreis": "",
+        "Externer-Beleg-Bezeichnung": "",
+        "Externer-Beleg-Referenz": "",
+        "Kunde": "",
+        "Notizen": [
+          ""
+        ],
+        "Posten": [
+          {
+            "Bezeichnung": "",
+            "BruttoBetrag": 0,
+            "Externer-Beleg-Belegkreis": "",
+            "Externer-Beleg-Bezeichnung": "",
+            "Externer-Beleg-Referenz": "",
+            "Menge": 0,
+            "NettoBetrag": 0,
+            "Satz": "NORMAL"
+          }
+        ],
+        "Rabatte": [
+          {
+            "Betrag-Brutto": 0,
+            "Betrag-Netto": 0,
+            "Bezeichnung": "",
+            "Satz": "NORMAL"
+          }
+        ],
+        "Storno": false,
+        "Storno-Beleg-UUID": "",
+        "Storno-Text": "",
+        "Training": false,
+        "Unternehmen-Adresse1": "",
+        "Unternehmen-Adresse2": "",
+        "Unternehmen-Fusszeile": "",
+        "Unternehmen-ID": "",
+        "Unternehmen-ID-Typ": "steuernummer",
+        "Unternehmen-Kopfzeile": "",
+        "Unternehmen-Name": "",
+        "Unternehmen-Ort": "",
+        "Unternehmen-PLZ": "",
+        "Zahlungen": [
+          {
+            "Betrag": 0,
+            "Bezeichnung": "",
+            "Referenz": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /registrierkassen/{registrierkasseUuid}/belege/{belegUuid}",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/registrierkassen/{{REGISTRIERKASSE_UUID}}/belege/{{BELEG_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /registrierkassen/{registrierkasseUuid}/dep",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/registrierkassen/{{REGISTRIERKASSE_UUID}}/dep"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{OBONO_RKSV_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /registrierkassen/{registrierkasseUuid}/monatsbelege",
+      "note": "Replace {{OBONO_RKSV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/registrierkassen/{{REGISTRIERKASSE_UUID}}/monatsbelege"
+    }
+  ]
+}

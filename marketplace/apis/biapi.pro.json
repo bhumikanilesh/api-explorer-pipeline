@@ -1,0 +1,504 @@
+{
+  "id": "biapi.pro",
+  "info": {
+    "base_url": "//budgea.biapi.pro/2.0",
+    "description": "This endpoint creates a connector logo. You can either pass a file to as a parameter to insert and link it with the connector or pass an id_file to link a connector with an existing file. Will fail...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "image-generation"
+    ],
+    "title": "Budgea API Documentation",
+    "version": "2.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get account types",
+      "url": "//budgea.biapi.pro/2.0/account_types"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an account type",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/account_types/{{ID_ACCOUNT_TYPE}}"
+    },
+    {
+      "body": {
+        "duration": 0,
+        "scope": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Generate a jwt manage token",
+      "url": "//budgea.biapi.pro/2.0/admin/jwt"
+    },
+    {
+      "body": {
+        "client_id": "",
+        "client_secret": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new anonymous user",
+      "url": "//budgea.biapi.pro/2.0/auth/init"
+    },
+    {
+      "body": {
+        "client_id": "",
+        "client_secret": "",
+        "expire": false,
+        "id_user": 0,
+        "scope": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Generate a user jwt token",
+      "url": "//budgea.biapi.pro/2.0/auth/jwt"
+    },
+    {
+      "body": {
+        "client_id": "",
+        "client_secret": "",
+        "grant_type": "",
+        "id_user": 0,
+        "revoke_previous": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get a new access token given an user id and client credentials",
+      "url": "//budgea.biapi.pro/2.0/auth/renew"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove user access",
+      "url": "//budgea.biapi.pro/2.0/auth/token"
+    },
+    {
+      "body": {
+        "application": "",
+        "grant_type": "",
+        "password": "",
+        "scope": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Login to API with credentials",
+      "url": "//budgea.biapi.pro/2.0/auth/token"
+    },
+    {
+      "body": {
+        "client_id": "",
+        "client_secret": "",
+        "code": "",
+        "grant_type": "",
+        "redirect_uri": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Transform a temporary code to a access_token",
+      "url": "//budgea.biapi.pro/2.0/auth/token/access"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Generate a user temporary token",
+      "url": "//budgea.biapi.pro/2.0/auth/token/code"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get list of connectors",
+      "url": "//budgea.biapi.pro/2.0/banks"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create bank categories",
+      "url": "//budgea.biapi.pro/2.0/banks/categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete the supplied category",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/categories/{{ID_CATEGORY}}"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Edit a bank categories",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/categories/{{ID_CATEGORY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a connector",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/{{ID_BANK}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a subset of id_connection for a given bank. Different selection methode are possible",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/{{ID_CONNECTOR}}/connections"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all links to the files associated with this connector.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/{{ID_CONNECTOR}}/logos"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all links to the files associated with this connector.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/{{ID_CONNECTOR}}/logos/main"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all links to the files associated with this connector.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/{{ID_CONNECTOR}}/logos/thumbnail"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get list of connector sources",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/{{ID_CONNECTOR}}/sources"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get fields specific to a domain and a source",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/{{ID_CONNECTOR}}/sources/{{ID_CONNECTOR_SOURCE}}/fields"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the connector source",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/banks/{{ID_CONNECTOR}}/sources/{{ID_SOURCE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all categories",
+      "url": "//budgea.biapi.pro/2.0/categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Add a new keyword associated with a category in the database.",
+      "url": "//budgea.biapi.pro/2.0/categories/keywords"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a particular key-value pair on a transaction.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/categories/keywords/{{ID_KEYWORD}}"
+    },
+    {
+      "body": {
+        "type": "",
+        "value": 0,
+        "wording": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "categorize transactions without storing them",
+      "url": "//budgea.biapi.pro/2.0/categorize"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the latest certificate of a type",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/certificate/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List clients",
+      "url": "//budgea.biapi.pro/2.0/clients"
+    },
+    {
+      "body": {
+        "config": "",
+        "generate_keys": false,
+        "name": "",
+        "redirect_uris": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a client",
+      "url": "//budgea.biapi.pro/2.0/clients"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a client",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/clients/{{ID_CLIENT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get information about a client",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/clients/{{ID_CLIENT}}"
+    },
+    {
+      "body": {
+        "config": "",
+        "description": "",
+        "description_banks": "",
+        "description_providers": "",
+        "generate_keys": false,
+        "name": "",
+        "primary_color": "",
+        "pro": false,
+        "redirect_uris": "",
+        "secondary_color": "",
+        "secret": false,
+        "update_config": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a client",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/clients/{{ID_CLIENT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete the client logo",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/clients/{{ID_CLIENT}}/logo"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Update the client logo",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/clients/{{ID_CLIENT}}/logo"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get configuration of the API.",
+      "url": "//budgea.biapi.pro/2.0/config"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Insert/update configuration key(s)/value(s) on the API.",
+      "url": "//budgea.biapi.pro/2.0/config"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get configuration change history of the API.",
+      "url": "//budgea.biapi.pro/2.0/config/logs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get connections without a user",
+      "url": "//budgea.biapi.pro/2.0/connections"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get connection logs",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connections/{{ID_CONNECTION}}/logs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get connection sources",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connections/{{ID_CONNECTION}}/sources"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Disable a connection source",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connections/{{ID_CONNECTION}}/sources/{{ID_SOURCE}}"
+    },
+    {
+      "body": {
+        "disabled": false,
+        "synchronize": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "\"",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connections/{{ID_CONNECTION}}/sources/{{ID_SOURCE}}"
+    },
+    {
+      "body": {
+        "disabled": false,
+        "force": false,
+        "synchronize": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update connection source",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connections/{{ID_CONNECTION}}/sources/{{ID_SOURCE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get list of connectors",
+      "url": "//budgea.biapi.pro/2.0/connectors"
+    },
+    {
+      "body": {
+        "comment": "",
+        "email": "",
+        "login": "",
+        "name": "",
+        "password": "",
+        "sendmail": false,
+        "types": "",
+        "url": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request a new connector",
+      "url": "//budgea.biapi.pro/2.0/connectors"
+    },
+    {
+      "body": {
+        "hidden": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Enable/disable several connectors",
+      "url": "//budgea.biapi.pro/2.0/connectors"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a connector",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connectors/{{ID_CONNECTOR}}"
+    },
+    {
+      "body": {
+        "auth_mechanism": "",
+        "hidden": false,
+        "id_categories": "",
+        "sync_frequency": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Edit the provided connector",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connectors/{{ID_CONNECTOR}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all links to the files associated with this connector.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connectors/{{ID_CONNECTOR}}/logos"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Create a connector Logo",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//budgea.biapi.pro/2.0/connectors/{{ID_CONNECTOR}}/logos"
+    }
+  ]
+}

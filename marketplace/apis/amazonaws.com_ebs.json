@@ -1,0 +1,93 @@
+{
+  "id": "amazonaws.com_ebs",
+  "info": {
+    "base_url": "http://ebs.{region}.amazonaws.com",
+    "description": "Creates a new Amazon EBS snapshot. The new snapshot enters the pending state after the request completes.  After creating the snapshot, use  PutSnapshotBlock to write blocks of data to the snapshot.",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Amazon Elastic Block Store",
+    "version": "2019-11-02"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /snapshots/completion/{snapshotId}#x-amz-ChangedBlocksCount",
+      "note": "Replace {{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ebs.{{REGION}}.amazonaws.com/snapshots/completion/{{SNAPSHOT_ID}}#x-amz-ChangedBlocksCount"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /snapshots/{snapshotId}/blocks/{blockIndex}#blockToken",
+      "note": "Replace {{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ebs.{{REGION}}.amazonaws.com/snapshots/{{SNAPSHOT_ID}}/blocks/{{BLOCK_INDEX}}#blockToken"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /snapshots/{secondSnapshotId}/changedblocks",
+      "note": "Replace {{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ebs.{{REGION}}.amazonaws.com/snapshots/{{SECOND_SNAPSHOT_ID}}/changedblocks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /snapshots/{snapshotId}/blocks",
+      "note": "Replace {{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ebs.{{REGION}}.amazonaws.com/snapshots/{{SNAPSHOT_ID}}/blocks"
+    },
+    {
+      "body": {
+        "BlockData": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /snapshots/{snapshotId}/blocks/{blockIndex}#x-amz-Data-Length&x-amz-Checksum&x-amz-Checksum-Algorithm",
+      "note": "Replace {{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ebs.{{REGION}}.amazonaws.com/snapshots/{{SNAPSHOT_ID}}/blocks/{{BLOCK_INDEX}}#x-amz-Data-Length&x-amz-Checksum&x-amz-Checksum-Algorithm"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Description": "",
+        "Encrypted": false,
+        "KmsKeyArn": "",
+        "ParentSnapshotId": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "Timeout": 0,
+        "VolumeSize": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /snapshots",
+      "note": "Replace {{AMAZON_ELASTIC_BLOCK_STORE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://ebs.{{REGION}}.amazonaws.com/snapshots"
+    }
+  ]
+}

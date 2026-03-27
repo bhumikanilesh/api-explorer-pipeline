@@ -1,0 +1,76 @@
+{
+  "id": "openbanking.org.uk_confirmation-funds-openapi",
+  "info": {
+    "base_url": "https://openbanking.org.uk",
+    "description": "Confirmation of Funds API Specification provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Confirmation of Funds API Specification",
+    "version": "3.1.7"
+  },
+  "requests": [
+    {
+      "body": {
+        "Data": {
+          "DebtorAccount": {
+            "Identification": "",
+            "Name": "",
+            "SchemeName": "",
+            "SecondaryIdentification": ""
+          },
+          "ExpirationDateTime": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONFIRMATION_OF_FUNDS_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Funds Confirmation Consent",
+      "note": "Replace {{CONFIRMATION_OF_FUNDS_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/funds-confirmation-consents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONFIRMATION_OF_FUNDS_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Funds Confirmation Consent",
+      "note": "Replace {{CONFIRMATION_OF_FUNDS_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/funds-confirmation-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONFIRMATION_OF_FUNDS_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Funds Confirmation Consent",
+      "note": "Replace {{CONFIRMATION_OF_FUNDS_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://openbanking.org.uk/funds-confirmation-consents/{{CONSENT_ID}}"
+    },
+    {
+      "body": {
+        "Data": {
+          "ConsentId": "",
+          "InstructedAmount": {
+            "Amount": "",
+            "Currency": ""
+          },
+          "Reference": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONFIRMATION_OF_FUNDS_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Funds Confirmation",
+      "note": "Replace {{CONFIRMATION_OF_FUNDS_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://openbanking.org.uk/funds-confirmations"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "bhagavadgita.io",
+  "info": {
+    "base_url": "",
+    "description": "Bhagavad Gita API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Bhagavad Gita API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all the 18 Chapters of the Bhagavad Gita.",
+      "url": "/api/v1/chapters"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific chapter from the Bhagavad Gita.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/chapters/{{CHAPTER_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all the Verses from a Chapter.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/chapters/{{CHAPTER_NUMBER}}/verses"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a particular verse from a chapter.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/chapters/{{CHAPTER_NUMBER}}/verses/{{VERSE_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all the Verses.",
+      "url": "/api/v1/verses"
+    },
+    {
+      "body": {
+        "client_id": "",
+        "client_secret": "",
+        "grant_type": "client_credentials",
+        "scope": "verse chapter"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send client credentials and get an access token.",
+      "url": "/auth/oauth/token"
+    }
+  ]
+}

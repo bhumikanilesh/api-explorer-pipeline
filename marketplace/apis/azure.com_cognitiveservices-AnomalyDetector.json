@@ -1,0 +1,85 @@
+{
+  "id": "azure.com_cognitiveservices-AnomalyDetector",
+  "info": {
+    "base_url": "https://azure.local",
+    "description": "This operation generates a model using points before the latest one. With this method, only historical points are used to determine whether the target point is an anomaly. The latest point detecting...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "text-generation"
+    ],
+    "title": "Anomaly Detector Client",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "customInterval": 0,
+        "granularity": "yearly",
+        "period": 0,
+        "series": [
+          {
+            "timestamp": "",
+            "value": 0.0
+          }
+        ],
+        "stableTrendWindow": 0,
+        "threshold": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ANOMALY_DETECTOR_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Detect change point for the entire series",
+      "note": "Replace {{ANOMALY_DETECTOR_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/changePoint/detect"
+    },
+    {
+      "body": {
+        "customInterval": 0,
+        "granularity": "yearly",
+        "maxAnomalyRatio": 0.0,
+        "period": 0,
+        "sensitivity": 0,
+        "series": [
+          {
+            "timestamp": "",
+            "value": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ANOMALY_DETECTOR_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Detect anomalies for the entire series in batch.",
+      "note": "Replace {{ANOMALY_DETECTOR_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/entire/detect"
+    },
+    {
+      "body": {
+        "customInterval": 0,
+        "granularity": "yearly",
+        "maxAnomalyRatio": 0.0,
+        "period": 0,
+        "sensitivity": 0,
+        "series": [
+          {
+            "timestamp": "",
+            "value": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ANOMALY_DETECTOR_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Detect anomaly status of the latest point in time series.",
+      "note": "Replace {{ANOMALY_DETECTOR_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/last/detect"
+    }
+  ]
+}

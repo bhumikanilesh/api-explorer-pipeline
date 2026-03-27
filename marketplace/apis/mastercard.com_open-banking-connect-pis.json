@@ -1,0 +1,377 @@
+{
+  "id": "mastercard.com_open-banking-connect-pis",
+  "info": {
+    "base_url": "/openbanking/sandbox/connect/api",
+    "description": "Get the status of an existing SEPA credit transfer",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "Open Banking - Payments initiation service",
+    "version": "1.16.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "country": "GB",
+        "id": "",
+        "name": "",
+        "requestInfo": {
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        },
+        "returnAdditionalData": [
+          "capabilities"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get list of ASPSPs",
+      "url": "/openbanking/sandbox/connect/api/payments/aspsps"
+    },
+    {
+      "body": {
+        "requestInfo": {
+          "aspspId": "420e5cff-0e2a-4156-991a-f6eeef0478cf",
+          "consentId": "GFiTpF3:EBy5xGqQMatk",
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Extracts the original raw consent given by the aspsp",
+      "url": "/openbanking/sandbox/connect/api/payments/consents/raw"
+    },
+    {
+      "body": {
+        "requestInfo": {
+          "aspspId": "420e5cff-0e2a-4156-991a-f6eeef0478cf",
+          "authorization": "code=UKcrossVsbG8gQ2TP9kZWJleft53serYXV0aUK001&state=38948933-38ae-45af-953e-25a69fefa39e",
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Redeem the payment",
+      "url": "/openbanking/sandbox/connect/api/payments/cross-border-credit-transfers"
+    },
+    {
+      "body": {
+        "payments": {
+          "creditorAccount": {
+            "identification": "PL06884573292356737845125375",
+            "schemeName": "IBAN"
+          },
+          "creditorAddress": {
+            "buildingNumber": "15",
+            "city": "City",
+            "country": "AA",
+            "countrySubDivision": "SubDivision",
+            "postalCode": "POSTCODE",
+            "street": "Street"
+          },
+          "creditorAgent": {
+            "identification": "BARCGB22XXX",
+            "schemeName": "BIC"
+          },
+          "creditorName": "Wood bank",
+          "debtorAccount": {
+            "identification": "PL06884573292356737845125375",
+            "schemeName": "IBAN"
+          },
+          "debtorAddress": {
+            "buildingNumber": "15",
+            "city": "City",
+            "country": "CC",
+            "countrySubDivision": "Division",
+            "postalCode": "PostCode",
+            "street": "Street"
+          },
+          "debtorName": "NordPole PLC",
+          "endToEndIdentification": "Notification",
+          "instructedAmount": {
+            "amount": 100.23,
+            "currency": "GBP"
+          },
+          "instructionIdentification": "",
+          "instructionPriority": "Normal",
+          "localInstrument": "Swift",
+          "remittanceInformationReference": "UniqueRef1",
+          "remittanceInformationUnstructured": "Payment for fruits",
+          "requestedExecutionDate": "",
+          "transferCharges": "SEN"
+        },
+        "requestInfo": {
+          "aspspId": "420e5cff-0e2a-4156-991a-f6eeef0478cf",
+          "flags": [
+            "Return.Raw.Consent"
+          ],
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "tppRedirectURI": "https://tpp-ob.com/callback",
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request consent initiation via redirect",
+      "url": "/openbanking/sandbox/connect/api/payments/cross-border-credit-transfers/consents"
+    },
+    {
+      "body": {
+        "paymentId": "258aFR415:22Aa:6asdC",
+        "requestInfo": {
+          "aspspId": "420e5cff-0e2a-4156-991a-f6eeef0478cf",
+          "consentId": "CBgBTpF3:EBy5xGqQMatk",
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get payment status",
+      "url": "/openbanking/sandbox/connect/api/payments/cross-border-credit-transfers/payment-status"
+    },
+    {
+      "body": {
+        "requestInfo": {
+          "aspspId": "420e5cff-0e2a-4156-991a-f6eeef0478cf",
+          "authorization": "code=UKdpVsbG8gQ2TP9kZWJleft53serYXV0aUK001&state=38948933-38ae-45af-953e-25a69fefa39e",
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Redeem the payment",
+      "url": "/openbanking/sandbox/connect/api/payments/domestic-credit-transfers"
+    },
+    {
+      "body": {
+        "payments": {
+          "creditorAccount": {
+            "identification": "30087236",
+            "schemeName": "UK.AccountNumber"
+          },
+          "creditorAddress": {
+            "buildingNumber": "15",
+            "city": "City",
+            "country": "CC",
+            "countrySubDivision": "Division",
+            "postalCode": "PostCode",
+            "street": "Street"
+          },
+          "creditorAgent": {
+            "clearingSystemIdentification": "UK.SortCode",
+            "memberIdentification": "283746"
+          },
+          "creditorName": "Wood bank",
+          "debtorAccount": {
+            "identification": ""
+          },
+          "debtorAgent": {
+            "identification": ""
+          },
+          "endToEndIdentification": "Notification",
+          "instructedAmount": {
+            "amount": 100.23,
+            "currency": "GBP"
+          },
+          "instructionIdentification": "",
+          "instructionPriority": "",
+          "localInstrument": "UK.FasterPayments",
+          "remittanceInformationReference": "UniqueRef1",
+          "remittanceInformationUnstructured": "Payment for fruits",
+          "requestedExecutionDate": "",
+          "schedule": {
+            "endDate": "",
+            "frequency": "DAIL",
+            "startDate": ""
+          }
+        },
+        "requestInfo": {
+          "aspspId": "420e5cff-0e2a-4156-991a-f6eeef0478cf",
+          "flags": [
+            "Return.Raw.Consent"
+          ],
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "tppRedirectURI": "https://tpp-ob.com/callback",
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request consent initiation via redirect",
+      "url": "/openbanking/sandbox/connect/api/payments/domestic-credit-transfers/consents"
+    },
+    {
+      "body": {
+        "paymentId": "UK8aFR415:22Aa:6asdC",
+        "requestInfo": {
+          "aspspId": "420e5cff-0e2a-4156-991a-f6eeef0478cf",
+          "consentId": "UK8sPNznYtfV:5zKxyC",
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get payment status",
+      "url": "/openbanking/sandbox/connect/api/payments/domestic-credit-transfers/payment-status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns the status of each connectivity provider",
+      "url": "/openbanking/sandbox/connect/api/payments/health"
+    },
+    {
+      "body": {
+        "requestInfo": {
+          "aspspId": "b806ae68-a45b-49d6-b25a-69fdb81dede6",
+          "authorization": "code=PLsepaVsbG8gQ2TP9kZWJleft53serYXV0aPL003&state=38948933-38ae-45af-953e-25a69fefa39e",
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Redeem the payment",
+      "url": "/openbanking/sandbox/connect/api/payments/sepa-credit-transfers"
+    },
+    {
+      "body": {
+        "payments": {
+          "categoryPurpose": "CASH",
+          "creditorAccount": {
+            "iban": "PL45222222222222222222222222"
+          },
+          "creditorAddress": {
+            "buildingNumber": "15",
+            "city": "City",
+            "country": "CC",
+            "countrySubDivision": "Division",
+            "postalCode": "PostCode",
+            "street": "Street"
+          },
+          "creditorAgent": {
+            "bicfi": "BARCGB22XXX"
+          },
+          "creditorName": "Wood bank",
+          "debtorAccount": {
+            "iban": "PL45222222222222222222222222"
+          },
+          "debtorAddress": {
+            "buildingNumber": "15",
+            "city": "City",
+            "country": "CC",
+            "countrySubDivision": "Division",
+            "postalCode": "PostCode",
+            "street": "Street"
+          },
+          "debtorAgent": {
+            "bicfi": "BARCGB22XXX"
+          },
+          "debtorName": "NordPole PLC",
+          "endToEndIdentification": "Notification",
+          "instructedAmount": {
+            "amount": 200,
+            "currency": "EUR"
+          },
+          "instructionPriority": "Normal",
+          "localInstrument": "SEPA",
+          "remittanceInformationReference": "UniqueRef1",
+          "remittanceInformationStructured": "Payment for fruits from card 543210000023456",
+          "remittanceInformationUnstructured": "Payment for fruits",
+          "requestedExecutionDate": "",
+          "schedule": {
+            "endDate": "",
+            "frequency": "DAIL",
+            "startDate": ""
+          }
+        },
+        "requestInfo": {
+          "aspspId": "b806ae68-a45b-49d6-b25a-69fdb81dede6",
+          "flags": [
+            "Return.Raw.Consent"
+          ],
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "tppRedirectURI": "https://tpp-ob.com/callback",
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request consent initiation via redirect",
+      "url": "/openbanking/sandbox/connect/api/payments/sepa-credit-transfers/consents"
+    },
+    {
+      "body": {
+        "paymentId": "wAa:665hs5:r5544dhhKM",
+        "requestInfo": {
+          "aspspId": "b806ae68-a45b-49d6-b25a-69fdb81dede6",
+          "consentId": "SEPABJbqtZ8sPNznYtfV:5",
+          "merchant": {
+            "id": "MerchantId",
+            "name": "MerchantName"
+          },
+          "xRequestId": "123e4567-e89b-12d3-a456-426655440000"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get payment status",
+      "url": "/openbanking/sandbox/connect/api/payments/sepa-credit-transfers/payment-status"
+    }
+  ]
+}

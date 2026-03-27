@@ -1,0 +1,1214 @@
+{
+  "id": "amazonaws.com_securityhub",
+  "info": {
+    "base_url": "http://securityhub.{region}.amazonaws.com",
+    "description": "Returns the details for the Security Hub member accounts for the specified account IDs. An administrator account can be either the delegated Security Hub administrator account for an organization or...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "AWS SecurityHub",
+    "version": "2018-10-26"
+  },
+  "requests": [
+    {
+      "body": {
+        "AdministratorId": "",
+        "InvitationId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /administrator",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/administrator"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /administrator",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/administrator"
+    },
+    {
+      "body": {
+        "InvitationId": "",
+        "MasterId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /master",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/master"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /master",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/master"
+    },
+    {
+      "body": {
+        "StandardsSubscriptionArns": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /standards/deregister",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/standards/deregister"
+    },
+    {
+      "body": {
+        "StandardsSubscriptionRequests": [
+          {
+            "StandardsArn": {},
+            "StandardsInput": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /standards/register",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/standards/register"
+    },
+    {
+      "body": {
+        "SecurityControlIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /securityControls/batchGet",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/securityControls/batchGet"
+    },
+    {
+      "body": {
+        "StandardsControlAssociationIds": [
+          {
+            "SecurityControlId": {},
+            "StandardsArn": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /associations/batchGet",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/associations/batchGet"
+    },
+    {
+      "body": {
+        "Findings": [
+          {
+            "Action": {
+              "ActionType": {},
+              "AwsApiCallAction": {},
+              "DnsRequestAction": {},
+              "NetworkConnectionAction": {},
+              "PortProbeAction": {}
+            },
+            "AwsAccountId": {},
+            "CompanyName": {},
+            "Compliance": {
+              "AssociatedStandards": {},
+              "RelatedRequirements": {},
+              "SecurityControlId": {},
+              "Status": {},
+              "StatusReasons": {}
+            },
+            "Confidence": {},
+            "CreatedAt": {},
+            "Criticality": {},
+            "Description": {},
+            "FindingProviderFields": {
+              "Confidence": {},
+              "Criticality": {},
+              "RelatedFindings": {},
+              "Severity": {},
+              "Types": {}
+            },
+            "FirstObservedAt": {},
+            "GeneratorId": {},
+            "Id": {},
+            "LastObservedAt": {},
+            "Malware": {},
+            "Network": {
+              "DestinationDomain": {},
+              "DestinationIpV4": {},
+              "DestinationIpV6": {},
+              "DestinationPort": {},
+              "Direction": {},
+              "OpenPortRange": {},
+              "Protocol": {},
+              "SourceDomain": {},
+              "SourceIpV4": {},
+              "SourceIpV6": {},
+              "SourceMac": {},
+              "SourcePort": {}
+            },
+            "NetworkPath": {},
+            "Note": {
+              "Text": {},
+              "UpdatedAt": {},
+              "UpdatedBy": {}
+            },
+            "PatchSummary": {
+              "FailedCount": {},
+              "Id": {},
+              "InstalledCount": {},
+              "InstalledOtherCount": {},
+              "InstalledPendingReboot": {},
+              "InstalledRejectedCount": {},
+              "MissingCount": {},
+              "Operation": {},
+              "OperationEndTime": {},
+              "OperationStartTime": {},
+              "RebootOption": {}
+            },
+            "Process": {
+              "LaunchedAt": {},
+              "Name": {},
+              "ParentPid": {},
+              "Path": {},
+              "Pid": {},
+              "TerminatedAt": {}
+            },
+            "ProductArn": {},
+            "ProductFields": {},
+            "ProductName": {},
+            "RecordState": {},
+            "Region": {},
+            "RelatedFindings": {},
+            "Remediation": {
+              "Recommendation": {}
+            },
+            "Resources": {},
+            "Sample": {},
+            "SchemaVersion": {},
+            "Severity": {
+              "Label": {},
+              "Normalized": {},
+              "Original": {},
+              "Product": {}
+            },
+            "SourceUrl": {},
+            "ThreatIntelIndicators": {},
+            "Threats": {},
+            "Title": {},
+            "Types": {},
+            "UpdatedAt": {},
+            "UserDefinedFields": {},
+            "VerificationState": {},
+            "Vulnerabilities": {},
+            "Workflow": {
+              "Status": {}
+            },
+            "WorkflowState": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /findings/import",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/findings/import"
+    },
+    {
+      "body": {
+        "Confidence": 0,
+        "Criticality": 0,
+        "FindingIdentifiers": [
+          {
+            "Id": {},
+            "ProductArn": {}
+          }
+        ],
+        "Note": {
+          "Text": {},
+          "UpdatedBy": {}
+        },
+        "RelatedFindings": [
+          {
+            "Id": {},
+            "ProductArn": {}
+          }
+        ],
+        "Severity": {
+          "Label": {},
+          "Normalized": {},
+          "Product": {}
+        },
+        "Types": [
+          ""
+        ],
+        "UserDefinedFields": {},
+        "VerificationState": "UNKNOWN",
+        "Workflow": {
+          "Status": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /findings/batchupdate",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/findings/batchupdate"
+    },
+    {
+      "body": {
+        "StandardsControlAssociationUpdates": [
+          {
+            "AssociationStatus": {},
+            "SecurityControlId": {},
+            "StandardsArn": {},
+            "UpdatedReason": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /associations",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/associations"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Id": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /actionTargets",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/actionTargets"
+    },
+    {
+      "body": {
+        "RegionLinkingMode": "",
+        "Regions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /findingAggregator/create",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/findingAggregator/create"
+    },
+    {
+      "body": {
+        "Filters": {
+          "AwsAccountId": {},
+          "CompanyName": {},
+          "ComplianceAssociatedStandardsId": {},
+          "ComplianceSecurityControlId": {},
+          "ComplianceStatus": {},
+          "Confidence": {},
+          "CreatedAt": {},
+          "Criticality": {},
+          "Description": {},
+          "FindingProviderFieldsConfidence": {},
+          "FindingProviderFieldsCriticality": {},
+          "FindingProviderFieldsRelatedFindingsId": {},
+          "FindingProviderFieldsRelatedFindingsProductArn": {},
+          "FindingProviderFieldsSeverityLabel": {},
+          "FindingProviderFieldsSeverityOriginal": {},
+          "FindingProviderFieldsTypes": {},
+          "FirstObservedAt": {},
+          "GeneratorId": {},
+          "Id": {},
+          "Keyword": {},
+          "LastObservedAt": {},
+          "MalwareName": {},
+          "MalwarePath": {},
+          "MalwareState": {},
+          "MalwareType": {},
+          "NetworkDestinationDomain": {},
+          "NetworkDestinationIpV4": {},
+          "NetworkDestinationIpV6": {},
+          "NetworkDestinationPort": {},
+          "NetworkDirection": {},
+          "NetworkProtocol": {},
+          "NetworkSourceDomain": {},
+          "NetworkSourceIpV4": {},
+          "NetworkSourceIpV6": {},
+          "NetworkSourceMac": {},
+          "NetworkSourcePort": {},
+          "NoteText": {},
+          "NoteUpdatedAt": {},
+          "NoteUpdatedBy": {},
+          "ProcessLaunchedAt": {},
+          "ProcessName": {},
+          "ProcessParentPid": {},
+          "ProcessPath": {},
+          "ProcessPid": {},
+          "ProcessTerminatedAt": {},
+          "ProductArn": {},
+          "ProductFields": {},
+          "ProductName": {},
+          "RecommendationText": {},
+          "RecordState": {},
+          "Region": {},
+          "RelatedFindingsId": {},
+          "RelatedFindingsProductArn": {},
+          "ResourceAwsEc2InstanceIamInstanceProfileArn": {},
+          "ResourceAwsEc2InstanceImageId": {},
+          "ResourceAwsEc2InstanceIpV4Addresses": {},
+          "ResourceAwsEc2InstanceIpV6Addresses": {},
+          "ResourceAwsEc2InstanceKeyName": {},
+          "ResourceAwsEc2InstanceLaunchedAt": {},
+          "ResourceAwsEc2InstanceSubnetId": {},
+          "ResourceAwsEc2InstanceType": {},
+          "ResourceAwsEc2InstanceVpcId": {},
+          "ResourceAwsIamAccessKeyCreatedAt": {},
+          "ResourceAwsIamAccessKeyPrincipalName": {},
+          "ResourceAwsIamAccessKeyStatus": {},
+          "ResourceAwsIamAccessKeyUserName": {},
+          "ResourceAwsIamUserUserName": {},
+          "ResourceAwsS3BucketOwnerId": {},
+          "ResourceAwsS3BucketOwnerName": {},
+          "ResourceContainerImageId": {},
+          "ResourceContainerImageName": {},
+          "ResourceContainerLaunchedAt": {},
+          "ResourceContainerName": {},
+          "ResourceDetailsOther": {},
+          "ResourceId": {},
+          "ResourcePartition": {},
+          "ResourceRegion": {},
+          "ResourceTags": {},
+          "ResourceType": {},
+          "Sample": {},
+          "SeverityLabel": {},
+          "SeverityNormalized": {},
+          "SeverityProduct": {},
+          "SourceUrl": {},
+          "ThreatIntelIndicatorCategory": {},
+          "ThreatIntelIndicatorLastObservedAt": {},
+          "ThreatIntelIndicatorSource": {},
+          "ThreatIntelIndicatorSourceUrl": {},
+          "ThreatIntelIndicatorType": {},
+          "ThreatIntelIndicatorValue": {},
+          "Title": {},
+          "Type": {},
+          "UpdatedAt": {},
+          "UserDefinedFields": {},
+          "VerificationState": {},
+          "WorkflowState": {},
+          "WorkflowStatus": {}
+        },
+        "GroupByAttribute": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /insights",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/insights"
+    },
+    {
+      "body": {
+        "AccountDetails": [
+          {
+            "AccountId": {},
+            "Email": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /members",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /members",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/members"
+    },
+    {
+      "body": {
+        "AccountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /invitations/decline",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/invitations/decline"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /actionTargets/{ActionTargetArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/actionTargets/{{ACTION_TARGET_ARN}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /actionTargets/{ActionTargetArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/actionTargets/{{ACTION_TARGET_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /findingAggregator/delete/{FindingAggregatorArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/findingAggregator/delete/{{FINDING_AGGREGATOR_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /insights/{InsightArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/insights/{{INSIGHT_ARN}}"
+    },
+    {
+      "body": {
+        "Filters": {
+          "AwsAccountId": {},
+          "CompanyName": {},
+          "ComplianceAssociatedStandardsId": {},
+          "ComplianceSecurityControlId": {},
+          "ComplianceStatus": {},
+          "Confidence": {},
+          "CreatedAt": {},
+          "Criticality": {},
+          "Description": {},
+          "FindingProviderFieldsConfidence": {},
+          "FindingProviderFieldsCriticality": {},
+          "FindingProviderFieldsRelatedFindingsId": {},
+          "FindingProviderFieldsRelatedFindingsProductArn": {},
+          "FindingProviderFieldsSeverityLabel": {},
+          "FindingProviderFieldsSeverityOriginal": {},
+          "FindingProviderFieldsTypes": {},
+          "FirstObservedAt": {},
+          "GeneratorId": {},
+          "Id": {},
+          "Keyword": {},
+          "LastObservedAt": {},
+          "MalwareName": {},
+          "MalwarePath": {},
+          "MalwareState": {},
+          "MalwareType": {},
+          "NetworkDestinationDomain": {},
+          "NetworkDestinationIpV4": {},
+          "NetworkDestinationIpV6": {},
+          "NetworkDestinationPort": {},
+          "NetworkDirection": {},
+          "NetworkProtocol": {},
+          "NetworkSourceDomain": {},
+          "NetworkSourceIpV4": {},
+          "NetworkSourceIpV6": {},
+          "NetworkSourceMac": {},
+          "NetworkSourcePort": {},
+          "NoteText": {},
+          "NoteUpdatedAt": {},
+          "NoteUpdatedBy": {},
+          "ProcessLaunchedAt": {},
+          "ProcessName": {},
+          "ProcessParentPid": {},
+          "ProcessPath": {},
+          "ProcessPid": {},
+          "ProcessTerminatedAt": {},
+          "ProductArn": {},
+          "ProductFields": {},
+          "ProductName": {},
+          "RecommendationText": {},
+          "RecordState": {},
+          "Region": {},
+          "RelatedFindingsId": {},
+          "RelatedFindingsProductArn": {},
+          "ResourceAwsEc2InstanceIamInstanceProfileArn": {},
+          "ResourceAwsEc2InstanceImageId": {},
+          "ResourceAwsEc2InstanceIpV4Addresses": {},
+          "ResourceAwsEc2InstanceIpV6Addresses": {},
+          "ResourceAwsEc2InstanceKeyName": {},
+          "ResourceAwsEc2InstanceLaunchedAt": {},
+          "ResourceAwsEc2InstanceSubnetId": {},
+          "ResourceAwsEc2InstanceType": {},
+          "ResourceAwsEc2InstanceVpcId": {},
+          "ResourceAwsIamAccessKeyCreatedAt": {},
+          "ResourceAwsIamAccessKeyPrincipalName": {},
+          "ResourceAwsIamAccessKeyStatus": {},
+          "ResourceAwsIamAccessKeyUserName": {},
+          "ResourceAwsIamUserUserName": {},
+          "ResourceAwsS3BucketOwnerId": {},
+          "ResourceAwsS3BucketOwnerName": {},
+          "ResourceContainerImageId": {},
+          "ResourceContainerImageName": {},
+          "ResourceContainerLaunchedAt": {},
+          "ResourceContainerName": {},
+          "ResourceDetailsOther": {},
+          "ResourceId": {},
+          "ResourcePartition": {},
+          "ResourceRegion": {},
+          "ResourceTags": {},
+          "ResourceType": {},
+          "Sample": {},
+          "SeverityLabel": {},
+          "SeverityNormalized": {},
+          "SeverityProduct": {},
+          "SourceUrl": {},
+          "ThreatIntelIndicatorCategory": {},
+          "ThreatIntelIndicatorLastObservedAt": {},
+          "ThreatIntelIndicatorSource": {},
+          "ThreatIntelIndicatorSourceUrl": {},
+          "ThreatIntelIndicatorType": {},
+          "ThreatIntelIndicatorValue": {},
+          "Title": {},
+          "Type": {},
+          "UpdatedAt": {},
+          "UserDefinedFields": {},
+          "VerificationState": {},
+          "WorkflowState": {},
+          "WorkflowStatus": {}
+        },
+        "GroupByAttribute": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /insights/{InsightArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/insights/{{INSIGHT_ARN}}"
+    },
+    {
+      "body": {
+        "AccountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /invitations/delete",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/invitations/delete"
+    },
+    {
+      "body": {
+        "AccountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /members/delete",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/members/delete"
+    },
+    {
+      "body": {
+        "ActionTargetArns": [
+          ""
+        ],
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /actionTargets/get",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/actionTargets/get"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /accounts",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/accounts"
+    },
+    {
+      "body": {
+        "ControlFindingGenerator": "STANDARD_CONTROL",
+        "EnableDefaultStandards": false,
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/accounts"
+    },
+    {
+      "body": {
+        "AutoEnableControls": false,
+        "ControlFindingGenerator": "STANDARD_CONTROL"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /accounts",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /organization/configuration",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/organization/configuration"
+    },
+    {
+      "body": {
+        "AutoEnable": false,
+        "AutoEnableStandards": "NONE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /organization/configuration",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/organization/configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /products",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/products"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /standards",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/standards"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /standards/controls/{StandardsSubscriptionArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/standards/controls/{{STANDARDS_SUBSCRIPTION_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /productSubscriptions/{ProductSubscriptionArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/productSubscriptions/{{PRODUCT_SUBSCRIPTION_ARN}}"
+    },
+    {
+      "body": {
+        "AdminAccountId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /organization/admin/disable",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/organization/admin/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /administrator/disassociate",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/administrator/disassociate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /master/disassociate",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/master/disassociate"
+    },
+    {
+      "body": {
+        "AccountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /members/disassociate",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/members/disassociate"
+    },
+    {
+      "body": {
+        "ProductArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /productSubscriptions",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/productSubscriptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /productSubscriptions",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/productSubscriptions"
+    },
+    {
+      "body": {
+        "AdminAccountId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /organization/admin/enable",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/organization/admin/enable"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": "",
+        "StandardsSubscriptionArns": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /standards/get",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/standards/get"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /findingAggregator/get/{FindingAggregatorArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/findingAggregator/get/{{FINDING_AGGREGATOR_ARN}}"
+    },
+    {
+      "body": {
+        "Filters": {
+          "AwsAccountId": {},
+          "CompanyName": {},
+          "ComplianceAssociatedStandardsId": {},
+          "ComplianceSecurityControlId": {},
+          "ComplianceStatus": {},
+          "Confidence": {},
+          "CreatedAt": {},
+          "Criticality": {},
+          "Description": {},
+          "FindingProviderFieldsConfidence": {},
+          "FindingProviderFieldsCriticality": {},
+          "FindingProviderFieldsRelatedFindingsId": {},
+          "FindingProviderFieldsRelatedFindingsProductArn": {},
+          "FindingProviderFieldsSeverityLabel": {},
+          "FindingProviderFieldsSeverityOriginal": {},
+          "FindingProviderFieldsTypes": {},
+          "FirstObservedAt": {},
+          "GeneratorId": {},
+          "Id": {},
+          "Keyword": {},
+          "LastObservedAt": {},
+          "MalwareName": {},
+          "MalwarePath": {},
+          "MalwareState": {},
+          "MalwareType": {},
+          "NetworkDestinationDomain": {},
+          "NetworkDestinationIpV4": {},
+          "NetworkDestinationIpV6": {},
+          "NetworkDestinationPort": {},
+          "NetworkDirection": {},
+          "NetworkProtocol": {},
+          "NetworkSourceDomain": {},
+          "NetworkSourceIpV4": {},
+          "NetworkSourceIpV6": {},
+          "NetworkSourceMac": {},
+          "NetworkSourcePort": {},
+          "NoteText": {},
+          "NoteUpdatedAt": {},
+          "NoteUpdatedBy": {},
+          "ProcessLaunchedAt": {},
+          "ProcessName": {},
+          "ProcessParentPid": {},
+          "ProcessPath": {},
+          "ProcessPid": {},
+          "ProcessTerminatedAt": {},
+          "ProductArn": {},
+          "ProductFields": {},
+          "ProductName": {},
+          "RecommendationText": {},
+          "RecordState": {},
+          "Region": {},
+          "RelatedFindingsId": {},
+          "RelatedFindingsProductArn": {},
+          "ResourceAwsEc2InstanceIamInstanceProfileArn": {},
+          "ResourceAwsEc2InstanceImageId": {},
+          "ResourceAwsEc2InstanceIpV4Addresses": {},
+          "ResourceAwsEc2InstanceIpV6Addresses": {},
+          "ResourceAwsEc2InstanceKeyName": {},
+          "ResourceAwsEc2InstanceLaunchedAt": {},
+          "ResourceAwsEc2InstanceSubnetId": {},
+          "ResourceAwsEc2InstanceType": {},
+          "ResourceAwsEc2InstanceVpcId": {},
+          "ResourceAwsIamAccessKeyCreatedAt": {},
+          "ResourceAwsIamAccessKeyPrincipalName": {},
+          "ResourceAwsIamAccessKeyStatus": {},
+          "ResourceAwsIamAccessKeyUserName": {},
+          "ResourceAwsIamUserUserName": {},
+          "ResourceAwsS3BucketOwnerId": {},
+          "ResourceAwsS3BucketOwnerName": {},
+          "ResourceContainerImageId": {},
+          "ResourceContainerImageName": {},
+          "ResourceContainerLaunchedAt": {},
+          "ResourceContainerName": {},
+          "ResourceDetailsOther": {},
+          "ResourceId": {},
+          "ResourcePartition": {},
+          "ResourceRegion": {},
+          "ResourceTags": {},
+          "ResourceType": {},
+          "Sample": {},
+          "SeverityLabel": {},
+          "SeverityNormalized": {},
+          "SeverityProduct": {},
+          "SourceUrl": {},
+          "ThreatIntelIndicatorCategory": {},
+          "ThreatIntelIndicatorLastObservedAt": {},
+          "ThreatIntelIndicatorSource": {},
+          "ThreatIntelIndicatorSourceUrl": {},
+          "ThreatIntelIndicatorType": {},
+          "ThreatIntelIndicatorValue": {},
+          "Title": {},
+          "Type": {},
+          "UpdatedAt": {},
+          "UserDefinedFields": {},
+          "VerificationState": {},
+          "WorkflowState": {},
+          "WorkflowStatus": {}
+        },
+        "MaxResults": 0,
+        "NextToken": "",
+        "SortCriteria": [
+          {
+            "Field": {},
+            "SortOrder": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /findings",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/findings"
+    },
+    {
+      "body": {
+        "Filters": {
+          "AwsAccountId": {},
+          "CompanyName": {},
+          "ComplianceAssociatedStandardsId": {},
+          "ComplianceSecurityControlId": {},
+          "ComplianceStatus": {},
+          "Confidence": {},
+          "CreatedAt": {},
+          "Criticality": {},
+          "Description": {},
+          "FindingProviderFieldsConfidence": {},
+          "FindingProviderFieldsCriticality": {},
+          "FindingProviderFieldsRelatedFindingsId": {},
+          "FindingProviderFieldsRelatedFindingsProductArn": {},
+          "FindingProviderFieldsSeverityLabel": {},
+          "FindingProviderFieldsSeverityOriginal": {},
+          "FindingProviderFieldsTypes": {},
+          "FirstObservedAt": {},
+          "GeneratorId": {},
+          "Id": {},
+          "Keyword": {},
+          "LastObservedAt": {},
+          "MalwareName": {},
+          "MalwarePath": {},
+          "MalwareState": {},
+          "MalwareType": {},
+          "NetworkDestinationDomain": {},
+          "NetworkDestinationIpV4": {},
+          "NetworkDestinationIpV6": {},
+          "NetworkDestinationPort": {},
+          "NetworkDirection": {},
+          "NetworkProtocol": {},
+          "NetworkSourceDomain": {},
+          "NetworkSourceIpV4": {},
+          "NetworkSourceIpV6": {},
+          "NetworkSourceMac": {},
+          "NetworkSourcePort": {},
+          "NoteText": {},
+          "NoteUpdatedAt": {},
+          "NoteUpdatedBy": {},
+          "ProcessLaunchedAt": {},
+          "ProcessName": {},
+          "ProcessParentPid": {},
+          "ProcessPath": {},
+          "ProcessPid": {},
+          "ProcessTerminatedAt": {},
+          "ProductArn": {},
+          "ProductFields": {},
+          "ProductName": {},
+          "RecommendationText": {},
+          "RecordState": {},
+          "Region": {},
+          "RelatedFindingsId": {},
+          "RelatedFindingsProductArn": {},
+          "ResourceAwsEc2InstanceIamInstanceProfileArn": {},
+          "ResourceAwsEc2InstanceImageId": {},
+          "ResourceAwsEc2InstanceIpV4Addresses": {},
+          "ResourceAwsEc2InstanceIpV6Addresses": {},
+          "ResourceAwsEc2InstanceKeyName": {},
+          "ResourceAwsEc2InstanceLaunchedAt": {},
+          "ResourceAwsEc2InstanceSubnetId": {},
+          "ResourceAwsEc2InstanceType": {},
+          "ResourceAwsEc2InstanceVpcId": {},
+          "ResourceAwsIamAccessKeyCreatedAt": {},
+          "ResourceAwsIamAccessKeyPrincipalName": {},
+          "ResourceAwsIamAccessKeyStatus": {},
+          "ResourceAwsIamAccessKeyUserName": {},
+          "ResourceAwsIamUserUserName": {},
+          "ResourceAwsS3BucketOwnerId": {},
+          "ResourceAwsS3BucketOwnerName": {},
+          "ResourceContainerImageId": {},
+          "ResourceContainerImageName": {},
+          "ResourceContainerLaunchedAt": {},
+          "ResourceContainerName": {},
+          "ResourceDetailsOther": {},
+          "ResourceId": {},
+          "ResourcePartition": {},
+          "ResourceRegion": {},
+          "ResourceTags": {},
+          "ResourceType": {},
+          "Sample": {},
+          "SeverityLabel": {},
+          "SeverityNormalized": {},
+          "SeverityProduct": {},
+          "SourceUrl": {},
+          "ThreatIntelIndicatorCategory": {},
+          "ThreatIntelIndicatorLastObservedAt": {},
+          "ThreatIntelIndicatorSource": {},
+          "ThreatIntelIndicatorSourceUrl": {},
+          "ThreatIntelIndicatorType": {},
+          "ThreatIntelIndicatorValue": {},
+          "Title": {},
+          "Type": {},
+          "UpdatedAt": {},
+          "UserDefinedFields": {},
+          "VerificationState": {},
+          "WorkflowState": {},
+          "WorkflowStatus": {}
+        },
+        "Note": {
+          "Text": {},
+          "UpdatedBy": {}
+        },
+        "RecordState": "ACTIVE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /findings",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/findings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /insights/results/{InsightArn}",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/insights/results/{{INSIGHT_ARN}}"
+    },
+    {
+      "body": {
+        "InsightArns": [
+          ""
+        ],
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /insights/get",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/insights/get"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /invitations/count",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/invitations/count"
+    },
+    {
+      "body": {
+        "AccountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_SECURITYHUB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /members/get",
+      "note": "Replace {{AWS_SECURITYHUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://securityhub.{{REGION}}.amazonaws.com/members/get"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "googleapis.com_admob",
+  "info": {
+    "base_url": "https://admob.googleapis.com/",
+    "description": "Generates an AdMob Network report based on the provided report specification. Returns result of a server-side streaming RPC. The result is returned in a sequence of responses.",
+    "source": "apis.guru",
+    "tags": [
+      "text-generation"
+    ],
+    "title": "AdMob API",
+    "version": "v1beta"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ADMOB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/accounts",
+      "note": "Replace {{ADMOB_API_KEY}} with your API key",
+      "url": "https://admob.googleapis.com//v1beta/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ADMOB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{name}",
+      "note": "Replace {{ADMOB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admob.googleapis.com//v1beta/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/adSources",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admob.googleapis.com//v1beta/{{PARENT}}/adSources"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ADMOB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/adUnits",
+      "note": "Replace {{ADMOB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admob.googleapis.com//v1beta/{{PARENT}}/adUnits"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ADMOB_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/apps",
+      "note": "Replace {{ADMOB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admob.googleapis.com//v1beta/{{PARENT}}/apps"
+    },
+    {
+      "body": {
+        "reportSpec": {
+          "dateRange": {
+            "endDate": {
+              "day": 0,
+              "month": 0,
+              "year": 0
+            },
+            "startDate": {
+              "day": 0,
+              "month": 0,
+              "year": 0
+            }
+          },
+          "dimensionFilters": [
+            {
+              "dimension": "DIMENSION_UNSPECIFIED",
+              "matchesAny": {
+                "values": [
+                  {}
+                ]
+              }
+            }
+          ],
+          "dimensions": [
+            "DIMENSION_UNSPECIFIED"
+          ],
+          "localizationSettings": {
+            "currencyCode": "",
+            "languageCode": ""
+          },
+          "maxReportRows": 0,
+          "metrics": [
+            "METRIC_UNSPECIFIED"
+          ],
+          "sortConditions": [
+            {
+              "dimension": "DIMENSION_UNSPECIFIED",
+              "metric": "METRIC_UNSPECIFIED",
+              "order": "SORT_ORDER_UNSPECIFIED"
+            }
+          ],
+          "timeZone": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ADMOB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/mediationReport:generate",
+      "note": "Replace {{ADMOB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admob.googleapis.com//v1beta/{{PARENT}}/mediationReport:generate"
+    },
+    {
+      "body": {
+        "reportSpec": {
+          "dateRange": {
+            "endDate": {
+              "day": 0,
+              "month": 0,
+              "year": 0
+            },
+            "startDate": {
+              "day": 0,
+              "month": 0,
+              "year": 0
+            }
+          },
+          "dimensionFilters": [
+            {
+              "dimension": "DIMENSION_UNSPECIFIED",
+              "matchesAny": {
+                "values": [
+                  {}
+                ]
+              }
+            }
+          ],
+          "dimensions": [
+            "DIMENSION_UNSPECIFIED"
+          ],
+          "localizationSettings": {
+            "currencyCode": "",
+            "languageCode": ""
+          },
+          "maxReportRows": 0,
+          "metrics": [
+            "METRIC_UNSPECIFIED"
+          ],
+          "sortConditions": [
+            {
+              "dimension": "DIMENSION_UNSPECIFIED",
+              "metric": "METRIC_UNSPECIFIED",
+              "order": "SORT_ORDER_UNSPECIFIED"
+            }
+          ],
+          "timeZone": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ADMOB_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/networkReport:generate",
+      "note": "Replace {{ADMOB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://admob.googleapis.com//v1beta/{{PARENT}}/networkReport:generate"
+    }
+  ]
+}

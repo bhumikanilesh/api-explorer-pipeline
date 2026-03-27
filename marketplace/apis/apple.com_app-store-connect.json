@@ -1,0 +1,727 @@
+{
+  "id": "apple.com_app-store-connect",
+  "info": {
+    "base_url": "https://api.appstoreconnect.apple.com/",
+    "description": "App Store Connect API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "App Store Connect API",
+    "version": "1.4.1"
+  },
+  "requests": [
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+            "contests": "NONE",
+            "gambling": false,
+            "gamblingAndContests": false,
+            "gamblingSimulated": "NONE",
+            "horrorOrFearThemes": "NONE",
+            "kidsAgeBand": "FIVE_AND_UNDER",
+            "matureOrSuggestiveThemes": "NONE",
+            "medicalOrTreatmentInformation": "NONE",
+            "profanityOrCrudeHumor": "NONE",
+            "seventeenPlus": false,
+            "sexualContentGraphicAndNudity": "NONE",
+            "sexualContentOrNudity": "NONE",
+            "unrestrictedWebAccess": false,
+            "violenceCartoonOrFantasy": "NONE",
+            "violenceRealistic": "NONE",
+            "violenceRealisticProlongedGraphicOrSadistic": "NONE"
+          },
+          "id": "",
+          "type": "ageRatingDeclarations"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/ageRatingDeclarations/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/ageRatingDeclarations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appCategories",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appCategories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appCategories/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appCategories/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appCategories/{id}/parent",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appCategories/{{ID}}/parent"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appCategories/{id}/subcategories",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appCategories/{{ID}}/subcategories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appEncryptionDeclarations",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appEncryptionDeclarations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appEncryptionDeclarations/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appEncryptionDeclarations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appEncryptionDeclarations/{id}/app",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appEncryptionDeclarations/{{ID}}/app"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "",
+            "type": "builds"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/appEncryptionDeclarations/{id}/relationships/builds",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appEncryptionDeclarations/{{ID}}/relationships/builds"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "locale": "",
+            "name": "",
+            "privacyPolicyText": "",
+            "privacyPolicyUrl": "",
+            "subtitle": ""
+          },
+          "relationships": {
+            "appInfo": {
+              "data": {
+                "id": "",
+                "type": "appInfos"
+              }
+            }
+          },
+          "type": "appInfoLocalizations"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/appInfoLocalizations",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfoLocalizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/appInfoLocalizations/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfoLocalizations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfoLocalizations/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfoLocalizations/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "name": "",
+            "privacyPolicyText": "",
+            "privacyPolicyUrl": "",
+            "subtitle": ""
+          },
+          "id": "",
+          "type": "appInfoLocalizations"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/appInfoLocalizations/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfoLocalizations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "id": "",
+          "relationships": {
+            "primaryCategory": {
+              "data": {
+                "id": "",
+                "type": "appCategories"
+              }
+            },
+            "primarySubcategoryOne": {
+              "data": {
+                "id": "",
+                "type": "appCategories"
+              }
+            },
+            "primarySubcategoryTwo": {
+              "data": {
+                "id": "",
+                "type": "appCategories"
+              }
+            },
+            "secondaryCategory": {
+              "data": {
+                "id": "",
+                "type": "appCategories"
+              }
+            },
+            "secondarySubcategoryOne": {
+              "data": {
+                "id": "",
+                "type": "appCategories"
+              }
+            },
+            "secondarySubcategoryTwo": {
+              "data": {
+                "id": "",
+                "type": "appCategories"
+              }
+            }
+          },
+          "type": "appInfos"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/appInfos/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}/ageRatingDeclaration",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}/ageRatingDeclaration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}/appInfoLocalizations",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}/appInfoLocalizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}/primaryCategory",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}/primaryCategory"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}/primarySubcategoryOne",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}/primarySubcategoryOne"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}/primarySubcategoryTwo",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}/primarySubcategoryTwo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}/secondaryCategory",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}/secondaryCategory"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}/secondarySubcategoryOne",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}/secondarySubcategoryOne"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appInfos/{id}/secondarySubcategoryTwo",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appInfos/{{ID}}/secondarySubcategoryTwo"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "appReleaseDate": ""
+          },
+          "relationships": {
+            "app": {
+              "data": {
+                "id": "",
+                "type": "apps"
+              }
+            }
+          },
+          "type": "appPreOrders"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/appPreOrders",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreOrders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/appPreOrders/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreOrders/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPreOrders/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreOrders/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "appReleaseDate": ""
+          },
+          "id": "",
+          "type": "appPreOrders"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/appPreOrders/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreOrders/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "previewType": "IPHONE_65"
+          },
+          "relationships": {
+            "appStoreVersionLocalization": {
+              "data": {
+                "id": "",
+                "type": "appStoreVersionLocalizations"
+              }
+            }
+          },
+          "type": "appPreviewSets"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/appPreviewSets",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviewSets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/appPreviewSets/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviewSets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPreviewSets/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviewSets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPreviewSets/{id}/appPreviews",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviewSets/{{ID}}/appPreviews"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPreviewSets/{id}/relationships/appPreviews",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviewSets/{{ID}}/relationships/appPreviews"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "",
+            "type": "appPreviews"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/appPreviewSets/{id}/relationships/appPreviews",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviewSets/{{ID}}/relationships/appPreviews"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "fileName": "",
+            "fileSize": 0,
+            "mimeType": "",
+            "previewFrameTimeCode": ""
+          },
+          "relationships": {
+            "appPreviewSet": {
+              "data": {
+                "id": "",
+                "type": "appPreviewSets"
+              }
+            }
+          },
+          "type": "appPreviews"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/appPreviews",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviews"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/appPreviews/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviews/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPreviews/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviews/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "previewFrameTimeCode": "",
+            "sourceFileChecksum": "",
+            "uploaded": false
+          },
+          "id": "",
+          "type": "appPreviews"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/appPreviews/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPreviews/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPricePoints",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPricePoints"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPricePoints/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPricePoints/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPricePoints/{id}/territory",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPricePoints/{{ID}}/territory"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPriceTiers",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPriceTiers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPriceTiers/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPriceTiers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPriceTiers/{id}/pricePoints",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPriceTiers/{{ID}}/pricePoints"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appPrices/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appPrices/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "screenshotDisplayType": "APP_IPHONE_65"
+          },
+          "relationships": {
+            "appStoreVersionLocalization": {
+              "data": {
+                "id": "",
+                "type": "appStoreVersionLocalizations"
+              }
+            }
+          },
+          "type": "appScreenshotSets"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/appScreenshotSets",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key",
+      "url": "https://api.appstoreconnect.apple.com//v1/appScreenshotSets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/appScreenshotSets/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appScreenshotSets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appScreenshotSets/{id}",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appScreenshotSets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appScreenshotSets/{id}/appScreenshots",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appScreenshotSets/{{ID}}/appScreenshots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/appScreenshotSets/{id}/relationships/appScreenshots",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appScreenshotSets/{{ID}}/relationships/appScreenshots"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "",
+            "type": "appScreenshots"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{APP_STORE_CONNECT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/appScreenshotSets/{id}/relationships/appScreenshots",
+      "note": "Replace {{APP_STORE_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.appstoreconnect.apple.com//v1/appScreenshotSets/{{ID}}/relationships/appScreenshots"
+    }
+  ]
+}

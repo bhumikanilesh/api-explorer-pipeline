@@ -1,0 +1,249 @@
+{
+  "id": "azure.com_support",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Adds a new customer communication to an Azure support ticket. Adding attachments are not currently supported via the API. To add a file to a support ticket, visit the Manage support ticket page in...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Microsoft.Support",
+    "version": "2019-05-01-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Support/operations",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Support/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Support/services",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Support/services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Support/services/{serviceName}",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Support/services/{{SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Support/services/{serviceName}/problemClassifications",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Support/services/{{SERVICE_NAME}}/problemClassifications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Support/services/{serviceName}/problemClassifications/{problemClassificationName}",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Support/services/{{SERVICE_NAME}}/problemClassifications/{{PROBLEM_CLASSIFICATION_NAME}}"
+    },
+    {
+      "body": {
+        "name": "",
+        "type": "Microsoft.Support/supportTickets"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.Support/checkNameAvailability",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/checkNameAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Support/supportTickets",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/supportTickets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Support/supportTickets/{supportTicketName}",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/supportTickets/{{SUPPORT_TICKET_NAME}}"
+    },
+    {
+      "body": {
+        "contactDetails": {
+          "additionalEmailAddresses": [
+            ""
+          ],
+          "country": "",
+          "firstName": "",
+          "lastName": "",
+          "phoneNumber": "",
+          "preferredContactMethod": "email",
+          "preferredSupportLanguage": "",
+          "preferredTimeZone": "",
+          "primaryEmailAddress": ""
+        },
+        "severity": "minimal"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/providers/Microsoft.Support/supportTickets/{supportTicketName}",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/supportTickets/{{SUPPORT_TICKET_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "contactDetails": {
+            "additionalEmailAddresses": [
+              ""
+            ],
+            "country": "",
+            "firstName": "",
+            "lastName": "",
+            "phoneNumber": "",
+            "preferredContactMethod": "email",
+            "preferredSupportLanguage": "",
+            "preferredTimeZone": "",
+            "primaryEmailAddress": ""
+          },
+          "createdDate": "",
+          "description": "",
+          "enrollmentId": "",
+          "modifiedDate": "",
+          "problemClassificationDisplayName": "",
+          "problemClassificationId": "",
+          "problemStartTime": "",
+          "productionOutage": false,
+          "quotaTicketDetails": {
+            "quotaChangeRequestSubType": "",
+            "quotaChangeRequestVersion": "",
+            "quotaChangeRequests": [
+              {
+                "payload": "",
+                "region": ""
+              }
+            ]
+          },
+          "require24X7Response": false,
+          "serviceDisplayName": "",
+          "serviceId": "",
+          "serviceLevelAgreement": {
+            "expirationTime": "",
+            "slaMinutes": 0,
+            "startTime": ""
+          },
+          "severity": "minimal",
+          "status": "",
+          "supportEngineer": {
+            "emailAddress": ""
+          },
+          "supportPlanType": "",
+          "supportTicketId": "",
+          "technicalTicketDetails": {
+            "resourceId": ""
+          },
+          "title": ""
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/providers/Microsoft.Support/supportTickets/{supportTicketName}",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/supportTickets/{{SUPPORT_TICKET_NAME}}"
+    },
+    {
+      "body": {
+        "name": "",
+        "type": "Microsoft.Support/supportTickets"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.Support/supportTickets/{supportTicketName}/checkNameAvailability",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/supportTickets/{{SUPPORT_TICKET_NAME}}/checkNameAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Support/supportTickets/{supportTicketName}/communications",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/supportTickets/{{SUPPORT_TICKET_NAME}}/communications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Support/supportTickets/{supportTicketName}/communications/{communicationName}",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/supportTickets/{{SUPPORT_TICKET_NAME}}/communications/{{COMMUNICATION_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "body": "",
+          "communicationDirection": "inbound",
+          "communicationType": "web",
+          "createdDate": "",
+          "sender": "",
+          "subject": ""
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MICROSOFTSUPPORT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/providers/Microsoft.Support/supportTickets/{supportTicketName}/communications/{communicationName}",
+      "note": "Replace {{MICROSOFTSUPPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Support/supportTickets/{{SUPPORT_TICKET_NAME}}/communications/{{COMMUNICATION_NAME}}"
+    }
+  ]
+}

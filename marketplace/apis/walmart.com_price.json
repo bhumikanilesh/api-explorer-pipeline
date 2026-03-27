@@ -1,0 +1,77 @@
+{
+  "id": "walmart.com_price",
+  "info": {
+    "base_url": "https://marketplace.walmartapis.com",
+    "description": "Updates the regular price for a given item.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Price Management",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "subsidyEnrolled": false,
+        "subsidyPreference": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRICE_MANAGEMENT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Set up CAP SKU All",
+      "note": "Replace {{PRICE_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://marketplace.walmartapis.com/v3/cppreference"
+    },
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRICE_MANAGEMENT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update bulk prices (Multiple)",
+      "note": "Replace {{PRICE_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://marketplace.walmartapis.com/v3/feeds"
+    },
+    {
+      "body": {
+        "definitions": {},
+        "offerId": "",
+        "pricing": [
+          {
+            "comparisonPrice": {
+              "amount": 0.0,
+              "currency": "USD"
+            },
+            "comparisonPriceType": "BASE",
+            "currentPrice": {
+              "amount": 0.0,
+              "currency": "USD"
+            },
+            "currentPriceType": "BASE",
+            "effectiveDate": "",
+            "expirationDate": "",
+            "priceDisplayCodes": "CART",
+            "processMode": "UPSERT",
+            "promoId": ""
+          }
+        ],
+        "replaceAll": "true",
+        "sku": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRICE_MANAGEMENT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a price",
+      "note": "Replace {{PRICE_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://marketplace.walmartapis.com/v3/price"
+    }
+  ]
+}

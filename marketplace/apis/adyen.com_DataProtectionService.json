@@ -1,0 +1,30 @@
+{
+  "id": "adyen.com_DataProtectionService",
+  "info": {
+    "base_url": "https://ca-test.adyen.com/ca/services/DataProtectionService/v1",
+    "description": "Sends the PSP reference containing the shopper data that should be deleted.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Adyen Data Protection API",
+    "version": "1"
+  },
+  "requests": [
+    {
+      "body": {
+        "forceErasure": false,
+        "merchantAccount": "",
+        "pspReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_DATA_PROTECTION_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Submit a Subject Erasure Request.",
+      "note": "Replace {{ADYEN_DATA_PROTECTION_API_KEY}} with your API key",
+      "url": "https://ca-test.adyen.com/ca/services/DataProtectionService/v1/requestSubjectErasure"
+    }
+  ]
+}

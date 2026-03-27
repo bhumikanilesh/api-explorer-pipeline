@@ -1,0 +1,544 @@
+{
+  "id": "victorops.com",
+  "info": {
+    "base_url": "https://api.victorops.com/",
+    "description": "Get the information for the specified user\n\nThis API may be called a maximum of 60 times per minute.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "VictorOps",
+    "version": "0.0.3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve alert details.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/alerts/{{UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get current incident information",
+      "url": "https://api.victorops.com//api-public/v1/incidents"
+    },
+    {
+      "body": {
+        "details": "",
+        "summary": "",
+        "targets": [
+          {
+            "slug": "",
+            "type": "User"
+          }
+        ],
+        "userName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new incident",
+      "url": "https://api.victorops.com//api-public/v1/incidents"
+    },
+    {
+      "body": {
+        "incidentNames": [
+          ""
+        ],
+        "message": "",
+        "userName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Acknowledge an incident or list of incidents",
+      "url": "https://api.victorops.com//api-public/v1/incidents/ack"
+    },
+    {
+      "body": {
+        "message": "",
+        "userName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Acknowledge all incidents for which a user was paged.",
+      "url": "https://api.victorops.com//api-public/v1/incidents/byUser/ack"
+    },
+    {
+      "body": {
+        "message": "",
+        "userName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Resolve all incidents for which a user was paged.",
+      "url": "https://api.victorops.com//api-public/v1/incidents/byUser/resolve"
+    },
+    {
+      "body": {
+        "reroutes": [
+          {
+            "incidentNumber": "",
+            "targets": [
+              {
+                "slug": "",
+                "type": "User"
+              }
+            ]
+          }
+        ],
+        "userName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reroute one or more incidents to one or more new routable destinations.",
+      "url": "https://api.victorops.com//api-public/v1/incidents/reroute"
+    },
+    {
+      "body": {
+        "incidentNames": [
+          ""
+        ],
+        "message": "",
+        "userName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Resolve an incident or list of incidents",
+      "url": "https://api.victorops.com//api-public/v1/incidents/resolve"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an organization's current maintenance mode state",
+      "url": "https://api.victorops.com//api-public/v1/maintenancemode"
+    },
+    {
+      "body": {
+        "names": [
+          ""
+        ],
+        "purpose": "",
+        "type": "RoutingKeys"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start maintenance mode for routing keys",
+      "url": "https://api.victorops.com//api-public/v1/maintenancemode/start"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "End maintenance mode for routing keys",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/maintenancemode/{{MAINTENANCEMODEID}}/end"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an organization's on-call users",
+      "url": "https://api.victorops.com//api-public/v1/oncall/current"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List routing keys with associated teams",
+      "url": "https://api.victorops.com//api-public/v1/org/routing-keys"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the scheduled overrides",
+      "url": "https://api.victorops.com//api-public/v1/overrides"
+    },
+    {
+      "body": {
+        "end": "",
+        "start": "",
+        "timezone": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a new scheduled override",
+      "url": "https://api.victorops.com//api-public/v1/overrides"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Deletes a scheduled override",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/overrides/{{PUBLIC_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the specified scheduled override",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/overrides/{{PUBLIC_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the specified scheduled override",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/overrides/{{PUBLIC_ID}}/assignments"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete the scheduled override assignment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/overrides/{{PUBLIC_ID}}/assignments/{{POLICY_SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the specified scheduled override assignment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/overrides/{{PUBLIC_ID}}/assignments/{{POLICY_SLUG}}"
+    },
+    {
+      "body": {
+        "policy": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update the scheduled override assignment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/overrides/{{PUBLIC_ID}}/assignments/{{POLICY_SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get escalation policy info",
+      "url": "https://api.victorops.com//api-public/v1/policies"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the available contact types",
+      "url": "https://api.victorops.com//api-public/v1/policies/types/contacts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the available notification types",
+      "url": "https://api.victorops.com//api-public/v1/policies/types/notifications"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the available timeout values",
+      "url": "https://api.victorops.com//api-public/v1/policies/types/timeouts"
+    },
+    {
+      "body": {
+        "fromUser": "",
+        "toUser": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Create an on-call override (take on-call)",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/policies/{{POLICY}}/oncall/user"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the user's paging policy",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/profile/{{USERNAME}}/policies"
+    },
+    {
+      "body": {
+        "rules": [
+          {
+            "contact": {
+              "id": 0.0,
+              "type": "email"
+            },
+            "type": "email"
+          }
+        ],
+        "timeout": 0
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a paging policy step",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/profile/{{USERNAME}}/policies"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a paging policy step",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/profile/{{USERNAME}}/policies/{{STEP}}"
+    },
+    {
+      "body": {
+        "contact": {
+          "id": 0.0,
+          "type": "email"
+        },
+        "type": "email"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a rule for a paging policy step",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/profile/{{USERNAME}}/policies/{{STEP}}"
+    },
+    {
+      "body": {
+        "rules": [
+          {
+            "contact": {
+              "id": 0.0,
+              "type": "email"
+            },
+            "type": "email"
+          }
+        ],
+        "timeout": 0
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update a paging policy step",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/profile/{{USERNAME}}/policies/{{STEP}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a rule from a paging policy step",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/profile/{{USERNAME}}/policies/{{STEP}}/{{RULE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a rule from a paging policy step",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/profile/{{USERNAME}}/policies/{{STEP}}/{{RULE}}"
+    },
+    {
+      "body": {
+        "contact": {
+          "id": 0.0,
+          "type": "email"
+        },
+        "type": "email"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update a rule for a paging policy step",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/profile/{{USERNAME}}/policies/{{STEP}}/{{RULE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List teams",
+      "url": "https://api.victorops.com//api-public/v1/team"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a team",
+      "url": "https://api.victorops.com//api-public/v1/team"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove a team",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve information for a team",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a team",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a list of team admins for a team",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}/admins"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a list of members for a team",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}/members"
+    },
+    {
+      "body": {
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a team member",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}/members"
+    },
+    {
+      "body": {
+        "replacement": ""
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove a team member",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}/members/{{USER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a team's on-call schedule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}/oncall/schedule"
+    },
+    {
+      "body": {
+        "fromUser": "",
+        "toUser": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Create an on-call override (take on-call)",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}/oncall/user"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve a list of escalation policies for a team",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/team/{{TEAM}}/policies"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List users",
+      "url": "https://api.victorops.com//api-public/v1/user"
+    },
+    {
+      "body": {
+        "admin": false,
+        "email": "",
+        "expirationHours": 24,
+        "firstName": "",
+        "lastName": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a user",
+      "url": "https://api.victorops.com//api-public/v1/user"
+    },
+    {
+      "body": {
+        "replacement": ""
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove a user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/user/{{USER}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve information for a user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.victorops.com//api-public/v1/user/{{USER}}"
+    }
+  ]
+}

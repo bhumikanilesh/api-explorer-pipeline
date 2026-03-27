@@ -1,0 +1,315 @@
+{
+  "id": "azure.com_deploymentmanager",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Synchronously creates a new step or updates an existing step.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AzureDeploymentManager",
+    "version": "2019-11-01-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the supported operations.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.DeploymentManager/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the artifact sources in a resource group.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/artifactSources"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes an artifact source.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/artifactSources/{{ARTIFACT_SOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets an artifact source.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/artifactSources/{{ARTIFACT_SOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates an artifact source.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/artifactSources/{{ARTIFACT_SOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the rollouts in a resource group.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/rollouts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a rollout resource.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/rollouts/{{ROLLOUT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets detailed information of a rollout.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/rollouts/{{ROLLOUT_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates a rollout.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/rollouts/{{ROLLOUT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Stops a running rollout.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/rollouts/{{ROLLOUT_NAME}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Restarts a failed rollout and optionally skips all succeeded steps.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/rollouts/{{ROLLOUT_NAME}}/restart"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the service topologies in the resource group.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the service topology.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the service topology.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates a service topology.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the services in the service topology.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}/services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the service.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}/services/{{SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the service.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}/services/{{SERVICE_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates a service in the service topology.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}/services/{{SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the service units under a service in the service topology.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}/services/{{SERVICE_NAME}}/serviceUnits"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the service unit.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}/services/{{SERVICE_NAME}}/serviceUnits/{{SERVICE_UNIT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the service unit.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}/services/{{SERVICE_NAME}}/serviceUnits/{{SERVICE_UNIT_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates a service unit under the service in the service topology.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/serviceTopologies/{{SERVICE_TOPOLOGY_NAME}}/services/{{SERVICE_NAME}}/serviceUnits/{{SERVICE_UNIT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists the steps in a resource group.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/steps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the step.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/steps/{{STEP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the step.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/steps/{{STEP_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZUREDEPLOYMENTMANAGER_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates a rollout step with the given step properties.",
+      "note": "Replace {{AZUREDEPLOYMENTMANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DeploymentManager/steps/{{STEP_NAME}}"
+    }
+  ]
+}

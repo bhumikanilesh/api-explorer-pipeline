@@ -1,0 +1,347 @@
+{
+  "id": "nexmo.com_conversation",
+  "info": {
+    "base_url": "https://api.nexmo.com/v0.1",
+    "description": "Conversation API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Conversation API",
+    "version": "2.0.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List conversations",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v0.1/conversations"
+    },
+    {
+      "body": {
+        "display_name": "Customer Chat",
+        "image_url": "https://example.com/image.png",
+        "name": "customer_chat",
+        "properties": {
+          "ttl": 60
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a conversation",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v0.1/conversations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a conversation",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a conversation",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}"
+    },
+    {
+      "body": {
+        "display_name": "Customer Chat",
+        "image_url": "https://example.com/image.png",
+        "name": "customer_chat",
+        "properties": {
+          "ttl": 60
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a conversation",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List events",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/events"
+    },
+    {
+      "body": {
+        "body": {
+          "text": "My Text"
+        },
+        "from": "MEM-63f61863-4a51-4f6b-86e1-46edebio0391",
+        "to": "MEM-63f61863-4a51-4f6b-86e1-46edebio0391",
+        "type": "text"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an event",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an event",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/events/{{EVENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an event",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/events/{{EVENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List members",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/members"
+    },
+    {
+      "body": {
+        "action": "join",
+        "channel": {
+          "from": {
+            "type": "app",
+            "user": "jamie"
+          },
+          "leg_id": "a595959595959595995",
+          "leg_ids": [
+            {
+              "leg_id": "a595959595959595995"
+            }
+          ],
+          "to": {},
+          "type": "phone"
+        },
+        "knocking_id": "a972836a-450f-35fa-156c-52a2ab5b7d25",
+        "media": {
+          "audio_settings": {
+            "earmuffed": false,
+            "enabled": false,
+            "muted": false
+          }
+        },
+        "member_id": "MEM-63f61863-4a51-4f6b-86e1-46edebio0391",
+        "member_id_inviting": "MEM-63f61863-4a51-4f6b-86e1-46edebio0391",
+        "user_id": "USR-63f61863-4a51-4f6b-86e1-46edebio0391"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a member",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a member",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/members/{{MEMBER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a member",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/members/{{MEMBER_ID}}"
+    },
+    {
+      "body": {
+        "action": "join",
+        "channel": {
+          "from": {
+            "type": "app",
+            "user": "jamie"
+          },
+          "leg_id": "a595959595959595995",
+          "leg_ids": [
+            {
+              "leg_id": "a595959595959595995"
+            }
+          ],
+          "to": {},
+          "type": "phone"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a member",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/members/{{MEMBER_ID}}"
+    },
+    {
+      "body": {
+        "action": "start",
+        "event_method": "POST",
+        "event_url": [
+          "https://example.com/event"
+        ],
+        "format": "mp3",
+        "split": "conversation"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Record a conversation",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/conversations/{{CONVERSATION_ID}}/record"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List legs",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v0.1/legs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a leg",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/legs/{{LEG_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List users",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v0.1/users"
+    },
+    {
+      "body": {
+        "display_name": "My User Name",
+        "image_url": "https://example.com/image.png",
+        "name": "my_user_name"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a user",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key",
+      "url": "https://api.nexmo.com/v0.1/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a user",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a user",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/users/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "channels": {
+          "from": {
+            "type": "app",
+            "user": "jamie"
+          },
+          "leg_id": "a595959595959595995",
+          "leg_ids": [
+            {
+              "leg_id": "a595959595959595995"
+            }
+          ],
+          "to": {},
+          "type": "phone"
+        },
+        "display_name": "My User Name",
+        "image_url": "https://example.com/image.png",
+        "name": "my_user_name"
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a user",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONVERSATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List user conversations",
+      "note": "Replace {{CONVERSATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/v0.1/users/{{USER_ID}}/conversations"
+    }
+  ]
+}

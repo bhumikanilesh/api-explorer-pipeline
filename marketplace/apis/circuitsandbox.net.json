@@ -1,0 +1,601 @@
+{
+  "id": "circuitsandbox.net",
+  "info": {
+    "base_url": "https://circuitsandbox.net/rest/v2",
+    "description": "Create a space\nOauthScopes: WRITE_SPACE, MANAGE_SPACE, CREATE_SPACE_CONTENT",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "REST API Version 2",
+    "version": "2.9.235"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a list of conversations",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets conversations",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/byIds"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a list of communities",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/community"
+    },
+    {
+      "body": {
+        "description": "",
+        "participants": [
+          ""
+        ],
+        "topic": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a community conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/community"
+    },
+    {
+      "body": {
+        "description": "",
+        "topic": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates the information of a community",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/community/{{CONV_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Adds the authenticated user to a community",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/community/{{CONV_ID}}/join"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Removes participants from a community",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/community/{{CONV_ID}}/participants"
+    },
+    {
+      "body": {
+        "participants": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds participants to a community",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/community/{{CONV_ID}}/participants"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the conference details for multiple conversations",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/conversationdetails"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Checks for a 1-to-1 conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/direct"
+    },
+    {
+      "body": {
+        "participant": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a 1-to-1 conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/direct"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets favorite conversations",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/favorite"
+    },
+    {
+      "body": {
+        "participants": [
+          ""
+        ],
+        "topic": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a group conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/group"
+    },
+    {
+      "body": {
+        "topic": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates the information of a group conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/group/{{CONV_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Removes participants from a group conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/group/{{CONV_ID}}/participants"
+    },
+    {
+      "body": {
+        "participants": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds participants to a group conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/group/{{CONV_ID}}/participants"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns conversations with a certain label",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/label/{{LABEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a list of the flagged messages",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/messages/flag"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns a text item",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/messages/{{ITEM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Set conversation moderated",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/moderate/{{CONV_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Resolves an invite token to a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/resolveinvitetoken"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Performs a conversation search",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Set conversation unmoderated",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/unmoderate/{{CONV_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unmute conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/archive"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Archives conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/archive"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the conference details of a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/conversationdetails"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Removes a conversation from favorites",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/favorite"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Adds a conversation to the favorites",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/favorite"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a list of conversation items",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/items"
+    },
+    {
+      "body": {
+        "label": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a label to a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/label"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Removes a label from a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/label/{{LABEL_ID}}"
+    },
+    {
+      "body": {
+        "attachments": [
+          ""
+        ],
+        "content": "",
+        "formMetaData": "",
+        "subject": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a message to a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a list of the flagged messages of a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages/flag"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a message from a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages/{{ITEM_ID}}"
+    },
+    {
+      "body": {
+        "attachments": [
+          ""
+        ],
+        "content": "",
+        "formMetaData": "",
+        "subject": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a message to an item",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages/{{ITEM_ID}}"
+    },
+    {
+      "body": {
+        "attachments": [
+          ""
+        ],
+        "content": "",
+        "formMetaData": "",
+        "subject": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates a message",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages/{{ITEM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Removes the flag from a message",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages/{{ITEM_ID}}/flag"
+    },
+    {
+      "body": {
+        "itemCreationTime": "",
+        "parentId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Adds a flag to a message in a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages/{{ITEM_ID}}/flag"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Removes a \"like\" from a message",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages/{{ITEM_ID}}/like"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Adds a \"like\" to a message",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/messages/{{ITEM_ID}}/like"
+    },
+    {
+      "body": {
+        "moderators": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove moderators",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/moderators"
+    },
+    {
+      "body": {
+        "moderators": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add moderators",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/moderators"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Performs a list of participants",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/participants"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns pinned topics of a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/pins"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unpins a topic of a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/pins/{{ITEM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Pins a topic of a conversation",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://circuitsandbox.net/rest/v2/conversations/{{CONV_ID}}/pins/{{ITEM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a list of active sessions",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/rtc/sessions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the spaces",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/spaces"
+    },
+    {
+      "body": {
+        "accessModeType": "INTERNAL_ONLY",
+        "description": "",
+        "largePictureBase64": "",
+        "name": "",
+        "role": "MODERATOR",
+        "smallPictureBase64": "",
+        "status": "ENABLED",
+        "tags": [
+          ""
+        ],
+        "type": "OPEN"
+      },
+      "headers": {
+        "Authorization": "Bearer {{REST_API_VERSION_2_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a space",
+      "note": "Replace {{REST_API_VERSION_2_API_KEY}} with your API key",
+      "url": "https://circuitsandbox.net/rest/v2/spaces/create"
+    }
+  ]
+}

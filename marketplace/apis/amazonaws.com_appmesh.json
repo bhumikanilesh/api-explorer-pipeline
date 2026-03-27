@@ -1,0 +1,879 @@
+{
+  "id": "amazonaws.com_appmesh",
+  "info": {
+    "base_url": "http://appmesh.{region}.amazonaws.com",
+    "description": "Deletes specified tags from a resource.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS App Mesh",
+    "version": "2019-01-25"
+  },
+  "requests": [
+    {
+      "body": {
+        "clientToken": "",
+        "gatewayRouteName": "",
+        "spec": {
+          "grpcRoute": {
+            "action": {
+              "rewrite": {},
+              "target": {}
+            },
+            "match": {
+              "hostname": {},
+              "metadata": {},
+              "port": {},
+              "serviceName": {}
+            }
+          },
+          "http2Route": {
+            "action": {
+              "rewrite": {},
+              "target": {}
+            },
+            "match": {
+              "headers": {},
+              "hostname": {},
+              "method": {},
+              "path": {},
+              "port": {},
+              "prefix": {},
+              "queryParameters": {}
+            }
+          },
+          "httpRoute": {
+            "action": {
+              "rewrite": {},
+              "target": {}
+            },
+            "match": {
+              "headers": {},
+              "hostname": {},
+              "method": {},
+              "path": {},
+              "port": {},
+              "prefix": {},
+              "queryParameters": {}
+            }
+          },
+          "priority": {}
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualGateway/{virtualGatewayName}/gatewayRoutes",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateway/{{VIRTUAL_GATEWAY_NAME}}/gatewayRoutes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualGateway/{virtualGatewayName}/gatewayRoutes",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateway/{{VIRTUAL_GATEWAY_NAME}}/gatewayRoutes"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "meshName": "",
+        "spec": {
+          "egressFilter": {
+            "type": {}
+          },
+          "serviceDiscovery": {
+            "ipPreference": {}
+          }
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "routeName": "",
+        "spec": {
+          "grpcRoute": {
+            "action": {
+              "weightedTargets": {}
+            },
+            "match": {
+              "metadata": {},
+              "methodName": {},
+              "port": {},
+              "serviceName": {}
+            },
+            "retryPolicy": {
+              "grpcRetryEvents": {},
+              "httpRetryEvents": {},
+              "maxRetries": {},
+              "perRetryTimeout": {},
+              "tcpRetryEvents": {}
+            },
+            "timeout": {
+              "idle": {},
+              "perRequest": {}
+            }
+          },
+          "http2Route": {
+            "action": {
+              "weightedTargets": {}
+            },
+            "match": {
+              "headers": {},
+              "method": {},
+              "path": {},
+              "port": {},
+              "prefix": {},
+              "queryParameters": {},
+              "scheme": {}
+            },
+            "retryPolicy": {
+              "httpRetryEvents": {},
+              "maxRetries": {},
+              "perRetryTimeout": {},
+              "tcpRetryEvents": {}
+            },
+            "timeout": {
+              "idle": {},
+              "perRequest": {}
+            }
+          },
+          "httpRoute": {
+            "action": {
+              "weightedTargets": {}
+            },
+            "match": {
+              "headers": {},
+              "method": {},
+              "path": {},
+              "port": {},
+              "prefix": {},
+              "queryParameters": {},
+              "scheme": {}
+            },
+            "retryPolicy": {
+              "httpRetryEvents": {},
+              "maxRetries": {},
+              "perRetryTimeout": {},
+              "tcpRetryEvents": {}
+            },
+            "timeout": {
+              "idle": {},
+              "perRequest": {}
+            }
+          },
+          "priority": {},
+          "tcpRoute": {
+            "action": {
+              "weightedTargets": {}
+            },
+            "match": {
+              "port": {}
+            },
+            "timeout": {
+              "idle": {}
+            }
+          }
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualRouter/{virtualRouterName}/routes",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouter/{{VIRTUAL_ROUTER_NAME}}/routes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualRouter/{virtualRouterName}/routes",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouter/{{VIRTUAL_ROUTER_NAME}}/routes"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "backendDefaults": {
+            "clientPolicy": {
+              "tls": {}
+            }
+          },
+          "listeners": {},
+          "logging": {
+            "accessLog": {
+              "file": {}
+            }
+          }
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ],
+        "virtualGatewayName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualGateways",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateways"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualGateways",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateways"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "backendDefaults": {
+            "clientPolicy": {
+              "tls": {}
+            }
+          },
+          "backends": {},
+          "listeners": {},
+          "logging": {
+            "accessLog": {
+              "file": {}
+            }
+          },
+          "serviceDiscovery": {
+            "awsCloudMap": {
+              "attributes": {},
+              "ipPreference": {},
+              "namespaceName": {},
+              "serviceName": {}
+            },
+            "dns": {
+              "hostname": {},
+              "ipPreference": {},
+              "responseType": {}
+            }
+          }
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ],
+        "virtualNodeName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualNodes",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualNodes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualNodes",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualNodes"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "listeners": {}
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ],
+        "virtualRouterName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualRouters",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualRouters",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouters"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "provider": {
+            "virtualNode": {
+              "virtualNodeName": {}
+            },
+            "virtualRouter": {
+              "virtualRouterName": {}
+            }
+          }
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ],
+        "virtualServiceName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualServices",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualServices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualServices",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualServices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20190125/meshes/{meshName}/virtualGateway/{virtualGatewayName}/gatewayRoutes/{gatewayRouteName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateway/{{VIRTUAL_GATEWAY_NAME}}/gatewayRoutes/{{GATEWAY_ROUTE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualGateway/{virtualGatewayName}/gatewayRoutes/{gatewayRouteName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateway/{{VIRTUAL_GATEWAY_NAME}}/gatewayRoutes/{{GATEWAY_ROUTE_NAME}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "grpcRoute": {
+            "action": {
+              "rewrite": {},
+              "target": {}
+            },
+            "match": {
+              "hostname": {},
+              "metadata": {},
+              "port": {},
+              "serviceName": {}
+            }
+          },
+          "http2Route": {
+            "action": {
+              "rewrite": {},
+              "target": {}
+            },
+            "match": {
+              "headers": {},
+              "hostname": {},
+              "method": {},
+              "path": {},
+              "port": {},
+              "prefix": {},
+              "queryParameters": {}
+            }
+          },
+          "httpRoute": {
+            "action": {
+              "rewrite": {},
+              "target": {}
+            },
+            "match": {
+              "headers": {},
+              "hostname": {},
+              "method": {},
+              "path": {},
+              "port": {},
+              "prefix": {},
+              "queryParameters": {}
+            }
+          },
+          "priority": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualGateway/{virtualGatewayName}/gatewayRoutes/{gatewayRouteName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateway/{{VIRTUAL_GATEWAY_NAME}}/gatewayRoutes/{{GATEWAY_ROUTE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20190125/meshes/{meshName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "egressFilter": {
+            "type": {}
+          },
+          "serviceDiscovery": {
+            "ipPreference": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20190125/meshes/{meshName}/virtualRouter/{virtualRouterName}/routes/{routeName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouter/{{VIRTUAL_ROUTER_NAME}}/routes/{{ROUTE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualRouter/{virtualRouterName}/routes/{routeName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouter/{{VIRTUAL_ROUTER_NAME}}/routes/{{ROUTE_NAME}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "grpcRoute": {
+            "action": {
+              "weightedTargets": {}
+            },
+            "match": {
+              "metadata": {},
+              "methodName": {},
+              "port": {},
+              "serviceName": {}
+            },
+            "retryPolicy": {
+              "grpcRetryEvents": {},
+              "httpRetryEvents": {},
+              "maxRetries": {},
+              "perRetryTimeout": {},
+              "tcpRetryEvents": {}
+            },
+            "timeout": {
+              "idle": {},
+              "perRequest": {}
+            }
+          },
+          "http2Route": {
+            "action": {
+              "weightedTargets": {}
+            },
+            "match": {
+              "headers": {},
+              "method": {},
+              "path": {},
+              "port": {},
+              "prefix": {},
+              "queryParameters": {},
+              "scheme": {}
+            },
+            "retryPolicy": {
+              "httpRetryEvents": {},
+              "maxRetries": {},
+              "perRetryTimeout": {},
+              "tcpRetryEvents": {}
+            },
+            "timeout": {
+              "idle": {},
+              "perRequest": {}
+            }
+          },
+          "httpRoute": {
+            "action": {
+              "weightedTargets": {}
+            },
+            "match": {
+              "headers": {},
+              "method": {},
+              "path": {},
+              "port": {},
+              "prefix": {},
+              "queryParameters": {},
+              "scheme": {}
+            },
+            "retryPolicy": {
+              "httpRetryEvents": {},
+              "maxRetries": {},
+              "perRetryTimeout": {},
+              "tcpRetryEvents": {}
+            },
+            "timeout": {
+              "idle": {},
+              "perRequest": {}
+            }
+          },
+          "priority": {},
+          "tcpRoute": {
+            "action": {
+              "weightedTargets": {}
+            },
+            "match": {
+              "port": {}
+            },
+            "timeout": {
+              "idle": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualRouter/{virtualRouterName}/routes/{routeName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouter/{{VIRTUAL_ROUTER_NAME}}/routes/{{ROUTE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20190125/meshes/{meshName}/virtualGateways/{virtualGatewayName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateways/{{VIRTUAL_GATEWAY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualGateways/{virtualGatewayName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateways/{{VIRTUAL_GATEWAY_NAME}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "backendDefaults": {
+            "clientPolicy": {
+              "tls": {}
+            }
+          },
+          "listeners": {},
+          "logging": {
+            "accessLog": {
+              "file": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualGateways/{virtualGatewayName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualGateways/{{VIRTUAL_GATEWAY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20190125/meshes/{meshName}/virtualNodes/{virtualNodeName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualNodes/{{VIRTUAL_NODE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualNodes/{virtualNodeName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualNodes/{{VIRTUAL_NODE_NAME}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "backendDefaults": {
+            "clientPolicy": {
+              "tls": {}
+            }
+          },
+          "backends": {},
+          "listeners": {},
+          "logging": {
+            "accessLog": {
+              "file": {}
+            }
+          },
+          "serviceDiscovery": {
+            "awsCloudMap": {
+              "attributes": {},
+              "ipPreference": {},
+              "namespaceName": {},
+              "serviceName": {}
+            },
+            "dns": {
+              "hostname": {},
+              "ipPreference": {},
+              "responseType": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualNodes/{virtualNodeName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualNodes/{{VIRTUAL_NODE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20190125/meshes/{meshName}/virtualRouters/{virtualRouterName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouters/{{VIRTUAL_ROUTER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualRouters/{virtualRouterName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouters/{{VIRTUAL_ROUTER_NAME}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "listeners": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualRouters/{virtualRouterName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualRouters/{{VIRTUAL_ROUTER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v20190125/meshes/{meshName}/virtualServices/{virtualServiceName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualServices/{{VIRTUAL_SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/meshes/{meshName}/virtualServices/{virtualServiceName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualServices/{{VIRTUAL_SERVICE_NAME}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "spec": {
+          "provider": {
+            "virtualNode": {
+              "virtualNodeName": {}
+            },
+            "virtualRouter": {
+              "virtualRouterName": {}
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/meshes/{meshName}/virtualServices/{virtualServiceName}",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/meshes/{{MESH_NAME}}/virtualServices/{{VIRTUAL_SERVICE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v20190125/tags#resourceArn",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/tags#resourceArn"
+    },
+    {
+      "body": {
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/tag#resourceArn",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/tag#resourceArn"
+    },
+    {
+      "body": {
+        "tagKeys": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_APP_MESH_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v20190125/untag#resourceArn",
+      "note": "Replace {{AWS_APP_MESH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appmesh.{{REGION}}.amazonaws.com/v20190125/untag#resourceArn"
+    }
+  ]
+}

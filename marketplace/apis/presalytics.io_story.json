@@ -1,0 +1,491 @@
+{
+  "id": "presalytics.io_story",
+  "info": {
+    "base_url": "/story",
+    "description": "Returns code indicating whether story has active running background and is healthy (e.g., the latest outline is valid)",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Story",
+    "version": "0.3.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story: Get List of User Stories",
+      "url": "/story/"
+    },
+    {
+      "body": {
+        "outline": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Story: Upload",
+      "url": "/story/"
+    },
+    {
+      "body": {
+        "current_user_id": "",
+        "nonce": "",
+        "subdocument": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cache: Store Subdocument",
+      "url": "/story/cache"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Cache: Get Subdocument",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/cache/{{NONCE}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "lead_id": 0,
+        "user_id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Collborators: Bulk Update (Admin Only)",
+      "url": "/story/collaborators"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Environment: Get",
+      "url": "/story/environment/"
+    },
+    {
+      "body": {
+        "file": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Story: Upload a File",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "/story/file"
+    },
+    {
+      "body": {
+        "content_length": 0,
+        "file": "",
+        "file_name": "",
+        "mimetype": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Story: Upload a File (base64)",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "/story/file/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Specification: No tags",
+      "url": "/story/no_tags_spec"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story Outline Schema",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/outline-schema/{{SCHEMA_VERSION}}/story-outline.json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Permissions: List Permission Types",
+      "url": "/story/permission_types"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Sessions: Delete by Id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/sessions/{{SESSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Sessions: Get",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/sessions/{{SESSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Views: List Session Views",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/sessions/{{SESSION_ID}}/views"
+    },
+    {
+      "body": {
+        "activeMSecs": 0,
+        "additional": "",
+        "endTime": "",
+        "pageNumber": 0,
+        "startTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Views: Create A Session View",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/sessions/{{SESSION_ID}}/views"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Views: Delete by Id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/views/{{VIEW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Views: Get View",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/views/{{VIEW_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Story: Delete by Id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story: Get by Id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}"
+    },
+    {
+      "body": {
+        "collaborators": [
+          {
+            "active": false,
+            "created_at": "",
+            "created_by": "",
+            "email": "",
+            "id": "",
+            "lead_id": 0,
+            "name": "",
+            "permission_type": {},
+            "permission_type_id": "",
+            "story_id": "",
+            "updated_at": "",
+            "updated_by": "",
+            "user_id": ""
+          }
+        ],
+        "created_at": "",
+        "created_by": "",
+        "id": "",
+        "is_public": false,
+        "ooxml_documents": [
+          {
+            "created_at": "",
+            "created_by": "",
+            "delete_target_on_story_delete": false,
+            "id": "",
+            "ooxml_automation_id": "",
+            "story_id": "",
+            "updated_at": "",
+            "updated_by": ""
+          }
+        ],
+        "outline": "",
+        "outline_history": [
+          {
+            "collaborator_user_id": "",
+            "created_at": "",
+            "created_by": "",
+            "id": "",
+            "outline": "",
+            "revision_number": 0,
+            "story_id": "",
+            "updated_at": "",
+            "updated_by": ""
+          }
+        ],
+        "revision": 0,
+        "title": "",
+        "updated_at": "",
+        "updated_by": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Story: Modify",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story: View Analytics",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/analytics"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story Collaborators: List",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/collaborators"
+    },
+    {
+      "body": {
+        "collaborator_type": "",
+        "user_email": "",
+        "user_id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Story Collaborators: Add New User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/collaborators"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Permissions: Story Authorization for a User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/collaborators/authorize/{{STORY_COLLABORATOR_USERID}}/{{PERMISSIONTYPE}}"
+    },
+    {
+      "body": {
+        "action": "",
+        "lead_id": 0,
+        "user_id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Story Collaborators: Edit Inactive User Permission",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/collaborators/inactive"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Story Collaborators: Remove User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/collaborators/{{STORY_COLLABORATOR_USERID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story Collaborators: Access Permissions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/collaborators/{{STORY_COLLABORATOR_USERID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "created_at": "",
+        "created_by": "",
+        "email": "",
+        "id": "",
+        "lead_id": 0,
+        "name": "",
+        "permission_type": {
+          "can_add_collaborators": false,
+          "can_delete": false,
+          "can_edit": false,
+          "can_view": false,
+          "created_at": "",
+          "created_by": "",
+          "id": "",
+          "name": "",
+          "updated_at": "",
+          "updated_by": ""
+        },
+        "permission_type_id": "",
+        "story_id": "",
+        "updated_at": "",
+        "updated_by": "",
+        "user_id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Story Collaborators: Edit Access Rights",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/collaborators/{{STORY_COLLABORATOR_USERID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Events: List Events",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/events"
+    },
+    {
+      "body": {
+        "action": "create",
+        "action_params": {},
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Events: Manage Events",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/events"
+    },
+    {
+      "body": {
+        "file": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Story: Upload a File To Existing Story",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/file"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Story: Delete Subdocument",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/file/{{OOXML_AUTOMATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story: Download Updated File",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/file/{{OOXML_AUTOMATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Conversation: List Conversation Messages",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Conversation: Send a Message",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story: Get Story Outline",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/outline"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Story: Post Story Outline",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/outline"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story: Public Link to Story Reveal.js Document",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/public/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story: Get Story at Reveal.js Document",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/reveal"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Sessions: List Story Sessions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/sessions"
+    },
+    {
+      "body": {
+        "collaboratorUserId": "",
+        "host": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Sessions: Create a Session",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/sessions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Story: Get Story Status",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/story/{{ID}}/status"
+    }
+  ]
+}

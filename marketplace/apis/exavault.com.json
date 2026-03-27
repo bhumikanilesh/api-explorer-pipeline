@@ -1,0 +1,634 @@
+{
+  "id": "exavault.com",
+  "info": {
+    "base_url": "https://accountname.exavault.com/api/v2",
+    "description": "Delete a user from the account. Deleting a user does **NOT** delete any files from the account; it merely removes a user's access. Aternatively, locking a user via the [PATCH...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "ExaVault",
+    "version": "2.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get account settings",
+      "url": "https://accountname.exavault.com/api/v2/account"
+    },
+    {
+      "body": {
+        "accountOnboarding": true,
+        "allowedIpRanges": [
+          {
+            "ipEnd": "",
+            "ipStart": ""
+          }
+        ],
+        "brandingSettings": {
+          "companyName": "",
+          "customEmail": "custom@example.com",
+          "theme": "default"
+        },
+        "complexPasswords": false,
+        "customSignature": "",
+        "emailContent": "Great news, your new account is ready! For your records, we've listed information you'll use to log in below: FTP Server: [[ftpserver]] Username (Web and FTP access): [[username]] [[setpassword]]",
+        "emailSubject": "ExaVault File Sharing Account",
+        "externalDomain": "",
+        "quota": {
+          "noticeEnabled": false,
+          "noticeThreshold": 0,
+          "transactionsNoticeEnabled": false,
+          "transactionsNoticeThreshold": 0
+        },
+        "secureOnly": false,
+        "showReferralLinks": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update account settings",
+      "url": "https://accountname.exavault.com/api/v2/account"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get activity logs",
+      "url": "https://accountname.exavault.com/api/v2/activity/session"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get webhook logs",
+      "url": "https://accountname.exavault.com/api/v2/activity/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all email groups",
+      "url": "https://accountname.exavault.com/api/v2/email-lists"
+    },
+    {
+      "body": {
+        "emails": [
+          "johns@example.com",
+          "jdoe@example.com"
+        ],
+        "name": "My friends list"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create new email list",
+      "url": "https://accountname.exavault.com/api/v2/email-lists"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an email group with given id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/email-lists/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get individual email group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/email-lists/{{ID}}"
+    },
+    {
+      "body": {
+        "emails": [
+          "yuk@example.com",
+          "jdoe@example.com"
+        ],
+        "name": "My friends list"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an email group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/email-lists/{{ID}}"
+    },
+    {
+      "body": {
+        "emails": [
+          ""
+        ],
+        "message": "I use ExaVault for secure file sending, and so should you. Follow my link to sign up for a trial."
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Send referral email to a given address",
+      "url": "https://accountname.exavault.com/api/v2/email/referral"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Resend welcome email to specific user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/email/welcome/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get receive folder form settings",
+      "url": "https://accountname.exavault.com/api/v2/forms"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a receive form submission",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/forms/entries/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get form data entries for a receive",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/forms/entries/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get receive folder form by Id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/forms/{{ID}}"
+    },
+    {
+      "body": {
+        "cssStyles": "#ev-widget-form {\n  /*Change this to change the font. Remove to use your website font*/\n  font-family: Helvetica Neue, sans-serif;\n  /*Makes the form the same width as your website */\n  margin: 0 -2%;\n}\n#ev-widget-form label{\n  width: 100%;\n}\n#ev-widget-form input,\n#ev-widget-form textarea {\n  /*Changes color and thickness of borders on form elements */\n  border: 2px solid #ccc;\n  /*Changes spacing inside the form elements (top/bottom and left/right */\n  padding: 5px 5px;\n  /* Changes how far away the inputs are from their label */\n  margin-top: 2px;\n}\n\n#ev-widget-form input:focus,\n#ev-widget-form textarea:focus {\n  /*Changes the color of the form elements when they are clicked in to */\n  border: 2px solid #b2cf88;\n  /*Removes glow effect from form elements that are clicked in to */\n  outline: none;\n}\n\n#ev-widget-form label {\n  font-size: 14px;\n  font-weight: bold;\n  /*Changes color of labels */\n  color: #232323\n}\n\n#ev-widget-form .ev-form-element-description {\n  /*Changes size of descriptions */\n  font-size: 12px;\n  /*Changes color of descriptions */\n  color: #777;\n  /* Changes how far away the descriptions are from their input */\n  margin-top: 2px;\n}\n\n#ev-widget-form textarea {\n  /* Makes textareas (multiline inputs) a taller. */\n  min-height: 90px;\n}     ",
+        "elements": [
+          {
+            "id": 123,
+            "name": "Your name",
+            "order": 0,
+            "settings": {
+              "isRequired": true,
+              "senderEmail": false,
+              "useAsFolderName": false
+            },
+            "type": "name"
+          }
+        ],
+        "formDescription": "Send your files",
+        "submitButtonText": "Send Files",
+        "successMessage": "Your files were uploaded"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "PATCH",
+      "name": "Updates a form with given parameters",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/forms/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of notifications",
+      "url": "https://accountname.exavault.com/api/v2/notifications"
+    },
+    {
+      "body": {
+        "action": "upload",
+        "message": "",
+        "recipients": [
+          "myemail@example.com"
+        ],
+        "resource": "",
+        "sendEmail": true,
+        "type": "file",
+        "usernames": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new notification",
+      "url": "https://accountname.exavault.com/api/v2/notifications"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a notification",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/notifications/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get notification details",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/notifications/{{ID}}"
+    },
+    {
+      "body": {
+        "action": "all",
+        "message": "",
+        "recipients": [
+          "myemail@example.com"
+        ],
+        "sendEmail": true,
+        "usernames": [
+          "notice_user_all"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a notification",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/notifications/{{ID}}"
+    },
+    {
+      "body": {
+        "recipientId": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Resend invitations to share recipients",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/recipients/shares/invites/{{SHARE_ID}}"
+    },
+    {
+      "body": {
+        "resources": [
+          ""
+        ]
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete Resources",
+      "url": "https://accountname.exavault.com/api/v2/resources"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Resource Properties",
+      "url": "https://accountname.exavault.com/api/v2/resources"
+    },
+    {
+      "body": {
+        "name": "",
+        "parentResource": "",
+        "path": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a folder",
+      "url": "https://accountname.exavault.com/api/v2/resources"
+    },
+    {
+      "body": {
+        "archiveName": "",
+        "parentResource": "",
+        "resources": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Compress resources",
+      "url": "https://accountname.exavault.com/api/v2/resources/compress"
+    },
+    {
+      "body": {
+        "parentResource": "",
+        "resources": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Copy resources",
+      "url": "https://accountname.exavault.com/api/v2/resources/copy"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Download a file",
+      "url": "https://accountname.exavault.com/api/v2/resources/download"
+    },
+    {
+      "body": {
+        "parentResource": "",
+        "resource": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Extract resources",
+      "url": "https://accountname.exavault.com/api/v2/resources/extract"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of all resources",
+      "url": "https://accountname.exavault.com/api/v2/resources/list"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List contents of folder",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/resources/list/{{ID}}"
+    },
+    {
+      "body": {
+        "parentResource": "/copyhere",
+        "resources": [
+          "/testone.jpg",
+          "/folder"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Move resources",
+      "url": "https://accountname.exavault.com/api/v2/resources/move"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Preview a file",
+      "url": "https://accountname.exavault.com/api/v2/resources/preview"
+    },
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a file",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://accountname.exavault.com/api/v2/resources/upload"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Resource",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/resources/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get resource metadata",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/resources/{{ID}}"
+    },
+    {
+      "body": {
+        "name": "my-renamed-file.txt"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Rename a resource.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/resources/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of shares",
+      "url": "https://accountname.exavault.com/api/v2/shares"
+    },
+    {
+      "body": {
+        "accessMode": {
+          "delete": false,
+          "download": false,
+          "modify": false,
+          "upload": false
+        },
+        "embed": false,
+        "expiration": "2017-09-25T14:12:10Z",
+        "fileDropCreateFolders": false,
+        "hasNotification": false,
+        "isPublic": true,
+        "messageBody": null,
+        "messageSubject": "Invitation to a shared folder",
+        "name": "Shared Folder",
+        "notificationEmails": [
+          "notify@example.com",
+          "notify2@example.com"
+        ],
+        "password": null,
+        "recipients": [
+          {
+            "email": "",
+            "type": ""
+          }
+        ],
+        "requireEmail": false,
+        "resources": [
+          "/testfolder"
+        ],
+        "sendingLocalFiles": false,
+        "type": "shared_folder"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a share",
+      "url": "https://accountname.exavault.com/api/v2/shares"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Complete send files",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/shares/complete-send/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Deactivate a share",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/shares/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a share",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/shares/{{ID}}"
+    },
+    {
+      "body": {
+        "accessMode": {
+          "delete": false,
+          "download": false,
+          "modify": false,
+          "upload": false
+        },
+        "embed": false,
+        "expiration": "2017-09-25T14:12:10Z",
+        "fileDropCreateFolders": false,
+        "hasNotification": false,
+        "isPublic": true,
+        "messageBody": null,
+        "messageSubject": "Invitation to a shared folder",
+        "name": "Shared Folder",
+        "notificationEmails": [
+          "notify@example.com",
+          "notify2@example.com"
+        ],
+        "password": null,
+        "recipients": [
+          {
+            "email": "",
+            "type": ""
+          }
+        ],
+        "requireEmail": false,
+        "resources": [
+          "/testfolder"
+        ],
+        "status": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a share",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/shares/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get metadata for a list of SSH Keys",
+      "url": "https://accountname.exavault.com/api/v2/ssh-keys"
+    },
+    {
+      "body": {
+        "publicKey": "",
+        "userId": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new SSH Key",
+      "url": "https://accountname.exavault.com/api/v2/ssh-keys"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an SSH Key",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/ssh-keys/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get metadata for an SSH Key",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/ssh-keys/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of users",
+      "url": "https://accountname.exavault.com/api/v2/users"
+    },
+    {
+      "body": {
+        "email": "testuser@example.com",
+        "expiration": "2011-03-21 00:18:56",
+        "homeResource": "/",
+        "locked": true,
+        "nickname": "testnickname",
+        "onboarding": true,
+        "password": "",
+        "permissions": {
+          "changePassword": true,
+          "delete": true,
+          "deleteFormData": true,
+          "download": true,
+          "list": true,
+          "modify": true,
+          "notification": true,
+          "share": true,
+          "upload": true,
+          "viewFormData": true
+        },
+        "role": "user",
+        "timeZone": "America/Los_Angeles",
+        "username": "testuser",
+        "welcomeEmail": true
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a user",
+      "url": "https://accountname.exavault.com/api/v2/users"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accountname.exavault.com/api/v2/users/{{ID}}"
+    }
+  ]
+}

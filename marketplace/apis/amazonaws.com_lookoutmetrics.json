@@ -1,0 +1,667 @@
+{
+  "id": "amazonaws.com_lookoutmetrics",
+  "info": {
+    "base_url": "http://lookoutmetrics.{region}.amazonaws.com",
+    "description": "Updates a dataset.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Amazon Lookout for Metrics",
+    "version": "2017-07-25"
+  },
+  "requests": [
+    {
+      "body": {
+        "AnomalyDetectorArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ActivateAnomalyDetector",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/ActivateAnomalyDetector"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /BackTestAnomalyDetector",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/BackTestAnomalyDetector"
+    },
+    {
+      "body": {
+        "Action": {
+          "LambdaConfiguration": {
+            "LambdaArn": {},
+            "RoleArn": {}
+          },
+          "SNSConfiguration": {
+            "RoleArn": {},
+            "SnsFormat": {},
+            "SnsTopicArn": {}
+          }
+        },
+        "AlertDescription": "",
+        "AlertFilters": {
+          "DimensionFilterList": {},
+          "MetricList": {}
+        },
+        "AlertName": "",
+        "AlertSensitivityThreshold": 0,
+        "AnomalyDetectorArn": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateAlert",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/CreateAlert"
+    },
+    {
+      "body": {
+        "AnomalyDetectorConfig": {
+          "AnomalyDetectorFrequency": {}
+        },
+        "AnomalyDetectorDescription": "",
+        "AnomalyDetectorName": "",
+        "KmsKeyArn": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateAnomalyDetector",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/CreateAnomalyDetector"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "DimensionFilterList": [
+          {
+            "FilterList": {},
+            "Name": {}
+          }
+        ],
+        "DimensionList": [
+          ""
+        ],
+        "MetricList": [
+          {
+            "AggregationFunction": {},
+            "MetricName": {},
+            "Namespace": {}
+          }
+        ],
+        "MetricSetDescription": "",
+        "MetricSetFrequency": "P1D",
+        "MetricSetName": "",
+        "MetricSource": {
+          "AppFlowConfig": {
+            "FlowName": {},
+            "RoleArn": {}
+          },
+          "AthenaSourceConfig": {
+            "BackTestConfiguration": {
+              "RunBackTestMode": {}
+            },
+            "DataCatalog": {},
+            "DatabaseName": {},
+            "RoleArn": {},
+            "S3ResultsPath": {},
+            "TableName": {},
+            "WorkGroupName": {}
+          },
+          "CloudWatchConfig": {
+            "BackTestConfiguration": {
+              "RunBackTestMode": {}
+            },
+            "RoleArn": {}
+          },
+          "RDSSourceConfig": {
+            "DBInstanceIdentifier": {},
+            "DatabaseHost": {},
+            "DatabaseName": {},
+            "DatabasePort": {},
+            "RoleArn": {},
+            "SecretManagerArn": {},
+            "TableName": {},
+            "VpcConfiguration": {
+              "SecurityGroupIdList": {},
+              "SubnetIdList": {}
+            }
+          },
+          "RedshiftSourceConfig": {
+            "ClusterIdentifier": {},
+            "DatabaseHost": {},
+            "DatabaseName": {},
+            "DatabasePort": {},
+            "RoleArn": {},
+            "SecretManagerArn": {},
+            "TableName": {},
+            "VpcConfiguration": {
+              "SecurityGroupIdList": {},
+              "SubnetIdList": {}
+            }
+          },
+          "S3SourceConfig": {
+            "FileFormatDescriptor": {
+              "CsvFormatDescriptor": {},
+              "JsonFormatDescriptor": {}
+            },
+            "HistoricalDataPathList": {},
+            "RoleArn": {},
+            "TemplatedPathList": {}
+          }
+        },
+        "Offset": 0,
+        "Tags": {},
+        "TimestampColumn": {
+          "ColumnFormat": {},
+          "ColumnName": {}
+        },
+        "Timezone": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateMetricSet",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/CreateMetricSet"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeactivateAnomalyDetector",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/DeactivateAnomalyDetector"
+    },
+    {
+      "body": {
+        "AlertArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteAlert",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/DeleteAlert"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteAnomalyDetector",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/DeleteAnomalyDetector"
+    },
+    {
+      "body": {
+        "AlertArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeAlert",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/DescribeAlert"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "Timestamp": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeAnomalyDetectionExecutions",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/DescribeAnomalyDetectionExecutions"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeAnomalyDetector",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/DescribeAnomalyDetector"
+    },
+    {
+      "body": {
+        "MetricSetArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeMetricSet",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/DescribeMetricSet"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "AutoDetectionMetricSource": {
+          "S3SourceConfig": {
+            "HistoricalDataPathList": {},
+            "TemplatedPathList": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DetectMetricSetConfig",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/DetectMetricSetConfig"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "AnomalyGroupId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetAnomalyGroup",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/GetAnomalyGroup"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "MetricSetArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetDataQualityMetrics",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/GetDataQualityMetrics"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "AnomalyGroupTimeSeriesFeedback": {
+          "AnomalyGroupId": {},
+          "TimeSeriesId": {}
+        },
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetFeedback",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/GetFeedback"
+    },
+    {
+      "body": {
+        "S3SourceConfig": {
+          "FileFormatDescriptor": {
+            "CsvFormatDescriptor": {
+              "Charset": {},
+              "ContainsHeader": {},
+              "Delimiter": {},
+              "FileCompression": {},
+              "HeaderList": {},
+              "QuoteSymbol": {}
+            },
+            "JsonFormatDescriptor": {
+              "Charset": {},
+              "FileCompression": {}
+            }
+          },
+          "HistoricalDataPathList": {},
+          "RoleArn": {},
+          "TemplatedPathList": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetSampleData",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/GetSampleData"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListAlerts",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/ListAlerts"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListAnomalyDetectors",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/ListAnomalyDetectors"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "AnomalyGroupId": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "RelationshipTypeFilter": "CAUSE_OF_INPUT_ANOMALY_GROUP"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListAnomalyGroupRelatedMetrics",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/ListAnomalyGroupRelatedMetrics"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "SensitivityThreshold": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListAnomalyGroupSummaries",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/ListAnomalyGroupSummaries"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "AnomalyGroupId": "",
+        "MaxResults": 0,
+        "MetricName": "",
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListAnomalyGroupTimeSeries",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/ListAnomalyGroupTimeSeries"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListMetricSets",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/ListMetricSets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "AnomalyGroupTimeSeriesFeedback": {
+          "AnomalyGroupId": {},
+          "IsAnomaly": {},
+          "TimeSeriesId": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /PutFeedback",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/PutFeedback"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "Action": {
+          "LambdaConfiguration": {
+            "LambdaArn": {},
+            "RoleArn": {}
+          },
+          "SNSConfiguration": {
+            "RoleArn": {},
+            "SnsFormat": {},
+            "SnsTopicArn": {}
+          }
+        },
+        "AlertArn": "",
+        "AlertDescription": "",
+        "AlertFilters": {
+          "DimensionFilterList": {},
+          "MetricList": {}
+        },
+        "AlertSensitivityThreshold": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateAlert",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/UpdateAlert"
+    },
+    {
+      "body": {
+        "AnomalyDetectorArn": "",
+        "AnomalyDetectorConfig": {
+          "AnomalyDetectorFrequency": {}
+        },
+        "AnomalyDetectorDescription": "",
+        "KmsKeyArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateAnomalyDetector",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/UpdateAnomalyDetector"
+    },
+    {
+      "body": {
+        "DimensionFilterList": [
+          {
+            "FilterList": {},
+            "Name": {}
+          }
+        ],
+        "DimensionList": [
+          ""
+        ],
+        "MetricList": [
+          {
+            "AggregationFunction": {},
+            "MetricName": {},
+            "Namespace": {}
+          }
+        ],
+        "MetricSetArn": "",
+        "MetricSetDescription": "",
+        "MetricSetFrequency": "P1D",
+        "MetricSource": {
+          "AppFlowConfig": {
+            "FlowName": {},
+            "RoleArn": {}
+          },
+          "AthenaSourceConfig": {
+            "BackTestConfiguration": {
+              "RunBackTestMode": {}
+            },
+            "DataCatalog": {},
+            "DatabaseName": {},
+            "RoleArn": {},
+            "S3ResultsPath": {},
+            "TableName": {},
+            "WorkGroupName": {}
+          },
+          "CloudWatchConfig": {
+            "BackTestConfiguration": {
+              "RunBackTestMode": {}
+            },
+            "RoleArn": {}
+          },
+          "RDSSourceConfig": {
+            "DBInstanceIdentifier": {},
+            "DatabaseHost": {},
+            "DatabaseName": {},
+            "DatabasePort": {},
+            "RoleArn": {},
+            "SecretManagerArn": {},
+            "TableName": {},
+            "VpcConfiguration": {
+              "SecurityGroupIdList": {},
+              "SubnetIdList": {}
+            }
+          },
+          "RedshiftSourceConfig": {
+            "ClusterIdentifier": {},
+            "DatabaseHost": {},
+            "DatabaseName": {},
+            "DatabasePort": {},
+            "RoleArn": {},
+            "SecretManagerArn": {},
+            "TableName": {},
+            "VpcConfiguration": {
+              "SecurityGroupIdList": {},
+              "SubnetIdList": {}
+            }
+          },
+          "S3SourceConfig": {
+            "FileFormatDescriptor": {
+              "CsvFormatDescriptor": {},
+              "JsonFormatDescriptor": {}
+            },
+            "HistoricalDataPathList": {},
+            "RoleArn": {},
+            "TemplatedPathList": {}
+          }
+        },
+        "Offset": 0,
+        "TimestampColumn": {
+          "ColumnFormat": {},
+          "ColumnName": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateMetricSet",
+      "note": "Replace {{AMAZON_LOOKOUT_FOR_METRICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lookoutmetrics.{{REGION}}.amazonaws.com/UpdateMetricSet"
+    }
+  ]
+}

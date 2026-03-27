@@ -1,0 +1,275 @@
+{
+  "id": "vtex.local_Marketplace-APIs",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "All SKUs sent from a seller to a marketplace must be reviewed and matched. Actions in the matching process are added in the request body through the [matchType] object. Match type actions include:...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Suggestions",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all SKU suggestions",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key",
+      "url": "https://vtex.local/suggestions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Account's Approval Settings",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key",
+      "url": "https://vtex.local/suggestions/configuration"
+    },
+    {
+      "body": {
+        "MatchFlux": "AutoApprove",
+        "Matchers": [
+          {
+            "Description": null,
+            "IsActive": true,
+            "MatcherId": "vtex-matcher",
+            "UpdatesNotificationEndpoint": null,
+            "hook-base-address": "http://simple-suggestion-matcher.vtex.com.br"
+          }
+        ],
+        "Score": {
+          "Approve": 80,
+          "Reject": 30
+        },
+        "SpecificationsMapping": []
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Save Account's Approval Settings",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key",
+      "url": "https://vtex.local/suggestions/configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get autoApprove Status in Account Settings",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key",
+      "url": "https://vtex.local/suggestions/configuration/autoapproval/toggle"
+    },
+    {
+      "body": {
+        "Enabled": true
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Activate autoApprove in Marketplace's Account",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key",
+      "url": "https://vtex.local/suggestions/configuration/autoapproval/toggle"
+    },
+    {
+      "body": {
+        "Enabled": true
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Activate autoApprove Setting for a Seller",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/configuration/autoapproval/toggle/seller/{{SELLER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Seller's Approval Settings",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/configuration/seller/{{SELLER_ID}}"
+    },
+    {
+      "body": {
+        "mapping": {},
+        "matchFlux": "autoApprove",
+        "sellerId": "seller123"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Save Seller's Approval Settings",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/configuration/seller/{{SELLER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Match Multiple Received SKUs",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/matches/action/{{ACTION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete SKU Suggestion",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/{{SELLER_ID}}/{{SELLER_SKU_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get SKU Suggestion by ID",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/{{SELLER_ID}}/{{SELLER_SKU_ID}}"
+    },
+    {
+      "body": {
+        "AvailableQuantity": 0,
+        "BrandName": "",
+        "CategoryFullPath": "",
+        "EAN": "EAN10",
+        "Height": 10,
+        "Images": [
+          {
+            "imageName": "Principal",
+            "imageUrl": "https://i.pinimg.com/originals/2d/96/4a/2d964a6bf37d9224d0615dc85fccdd62.jpg"
+          }
+        ],
+        "Length": 10,
+        "MeasurementUnit": "",
+        "Pricing": {
+          "Currency": "",
+          "CurrencySymbol": "",
+          "SalePrice": 0
+        },
+        "ProductDescription": "",
+        "ProductId": "1234",
+        "ProductName": "",
+        "ProductSpecifications": [
+          {
+            "fieldName": "Color",
+            "fieldValues": [
+              "Red",
+              "Green"
+            ]
+          }
+        ],
+        "RefId": "REF10",
+        "SellerId": "1",
+        "SellerStockKeepingUnitId": 0,
+        "SkuName": "",
+        "SkuSpecifications": [
+          {
+            "fieldName": "color",
+            "fieldValues": [
+              "Red"
+            ]
+          }
+        ],
+        "UnitMultiplier": 0,
+        "Weight": 100,
+        "Width": 10
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Send SKU Suggestion",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/{{SELLER_ID}}/{{SELLER_SKU_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all Versions",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/{{SELLER_ID}}/{{SELLERSKUID}}/versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Version by ID",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/{{SELLER_ID}}/{{SELLERSKUID}}/versions/{{VERSION}}"
+    },
+    {
+      "body": {
+        "matchType": "itemMatch",
+        "matcherId": "{{matcherid}}",
+        "product": {
+          "brandId": 1234567,
+          "categoryId": 12,
+          "description": "Descricao exemplo",
+          "name": "Produto exemplo",
+          "specifications": null
+        },
+        "productRef": "{{productRef}}(should be specified when match is a product match)",
+        "score": "{{score}} (must be decimal)",
+        "sku": {
+          "eans": [
+            "12345678901213"
+          ],
+          "height": 1,
+          "images": [
+            {
+              "imagem1.jpg": "imageurl.example"
+            }
+          ],
+          "length": 1,
+          "measurementUnit": "un",
+          "name": "Sku exemplo",
+          "refId": null,
+          "specifications": {
+            "Embalagem": "3 kg"
+          },
+          "unitMultiplier": 1,
+          "weight": 1,
+          "width": 1
+        },
+        "skuRef": "{{skuid}}(should be specifed when match is a sku match)"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SUGGESTIONS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Match Received SKUs individually",
+      "note": "Replace {{SUGGESTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/suggestions/{{SELLER_ID}}/{{SELLERSKUID}}/versions/{{VERSION}}/matches/{{MATCHID}}"
+    }
+  ]
+}

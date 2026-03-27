@@ -1,0 +1,425 @@
+{
+  "id": "googleapis.com_androiddeviceprovisioning",
+  "info": {
+    "base_url": "https://androiddeviceprovisioning.googleapis.com/",
+    "description": "Lists the vendors of the partner.",
+    "source": "apis.guru",
+    "tags": [
+      "image-generation"
+    ],
+    "title": "Android Device Provisioning Partner API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/customers",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/customers"
+    },
+    {
+      "body": {
+        "deviceMetadata": {
+          "entries": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/partners/{metadataOwnerId}/devices/{deviceId}/metadata",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{METADATA_OWNER_ID}}/devices/{{DEVICE_ID}}/metadata"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/partners/{partnerId}/customers",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{PARTNER_ID}}/customers"
+    },
+    {
+      "body": {
+        "customerId": "",
+        "deviceIdentifier": {
+          "chromeOsAttestedDeviceId": "",
+          "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+          "imei": "",
+          "manufacturer": "",
+          "meid": "",
+          "model": "",
+          "serialNumber": ""
+        },
+        "deviceMetadata": {
+          "entries": {}
+        },
+        "googleWorkspaceCustomerId": "",
+        "preProvisioningToken": "",
+        "sectionType": "SECTION_TYPE_UNSPECIFIED",
+        "simlockProfileId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/partners/{partnerId}/devices:claim",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{PARTNER_ID}}/devices:claim"
+    },
+    {
+      "body": {
+        "claims": [
+          {
+            "customerId": "",
+            "deviceIdentifier": {
+              "chromeOsAttestedDeviceId": "",
+              "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+              "imei": "",
+              "manufacturer": "",
+              "meid": "",
+              "model": "",
+              "serialNumber": ""
+            },
+            "deviceMetadata": {
+              "entries": {}
+            },
+            "googleWorkspaceCustomerId": "",
+            "preProvisioningToken": "",
+            "sectionType": "SECTION_TYPE_UNSPECIFIED",
+            "simlockProfileId": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/partners/{partnerId}/devices:claimAsync",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{PARTNER_ID}}/devices:claimAsync"
+    },
+    {
+      "body": {
+        "deviceIdentifier": {
+          "chromeOsAttestedDeviceId": "",
+          "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+          "imei": "",
+          "manufacturer": "",
+          "meid": "",
+          "model": "",
+          "serialNumber": ""
+        },
+        "limit": "",
+        "pageToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/partners/{partnerId}/devices:findByIdentifier",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{PARTNER_ID}}/devices:findByIdentifier"
+    },
+    {
+      "body": {
+        "customerId": [
+          ""
+        ],
+        "googleWorkspaceCustomerId": [
+          ""
+        ],
+        "limit": "",
+        "pageToken": "",
+        "sectionType": "SECTION_TYPE_UNSPECIFIED"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/partners/{partnerId}/devices:findByOwner",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{PARTNER_ID}}/devices:findByOwner"
+    },
+    {
+      "body": {
+        "deviceId": "",
+        "deviceIdentifier": {
+          "chromeOsAttestedDeviceId": "",
+          "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+          "imei": "",
+          "manufacturer": "",
+          "meid": "",
+          "model": "",
+          "serialNumber": ""
+        },
+        "sectionType": "SECTION_TYPE_UNSPECIFIED",
+        "vacationModeDays": 0,
+        "vacationModeExpireTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/partners/{partnerId}/devices:unclaim",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{PARTNER_ID}}/devices:unclaim"
+    },
+    {
+      "body": {
+        "unclaims": [
+          {
+            "deviceId": "",
+            "deviceIdentifier": {
+              "chromeOsAttestedDeviceId": "",
+              "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+              "imei": "",
+              "manufacturer": "",
+              "meid": "",
+              "model": "",
+              "serialNumber": ""
+            },
+            "sectionType": "SECTION_TYPE_UNSPECIFIED",
+            "vacationModeDays": 0,
+            "vacationModeExpireTime": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/partners/{partnerId}/devices:unclaimAsync",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{PARTNER_ID}}/devices:unclaimAsync"
+    },
+    {
+      "body": {
+        "updates": [
+          {
+            "deviceId": "",
+            "deviceIdentifier": {
+              "chromeOsAttestedDeviceId": "",
+              "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+              "imei": "",
+              "manufacturer": "",
+              "meid": "",
+              "model": "",
+              "serialNumber": ""
+            },
+            "deviceMetadata": {
+              "entries": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/partners/{partnerId}/devices:updateMetadataAsync",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/partners/{{PARTNER_ID}}/devices:updateMetadataAsync"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "companyName": "",
+        "configurationId": "",
+        "configurationName": "",
+        "contactEmail": "",
+        "contactPhone": "",
+        "customMessage": "",
+        "dpcExtras": "",
+        "dpcResourcePath": "",
+        "isDefault": false,
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/{name}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{parent}/configurations",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/configurations"
+    },
+    {
+      "body": {
+        "companyName": "",
+        "configurationId": "",
+        "configurationName": "",
+        "contactEmail": "",
+        "contactPhone": "",
+        "customMessage": "",
+        "dpcExtras": "",
+        "dpcResourcePath": "",
+        "isDefault": false,
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/configurations",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/configurations"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{parent}/customers",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/customers"
+    },
+    {
+      "body": {
+        "customer": {
+          "adminEmails": [
+            ""
+          ],
+          "companyId": "",
+          "companyName": "",
+          "googleWorkspaceAccount": {
+            "customerId": "",
+            "preProvisioningTokens": [
+              ""
+            ]
+          },
+          "languageCode": "",
+          "name": "",
+          "ownerEmails": [
+            ""
+          ],
+          "skipWelcomeEmail": false,
+          "termsStatus": "TERMS_STATUS_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/customers",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/customers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{parent}/devices",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/devices"
+    },
+    {
+      "body": {
+        "configuration": "",
+        "device": {
+          "deviceId": "",
+          "deviceIdentifier": {
+            "chromeOsAttestedDeviceId": "",
+            "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+            "imei": "",
+            "manufacturer": "",
+            "meid": "",
+            "model": "",
+            "serialNumber": ""
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/devices:applyConfiguration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/devices:applyConfiguration"
+    },
+    {
+      "body": {
+        "device": {
+          "deviceId": "",
+          "deviceIdentifier": {
+            "chromeOsAttestedDeviceId": "",
+            "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+            "imei": "",
+            "manufacturer": "",
+            "meid": "",
+            "model": "",
+            "serialNumber": ""
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/devices:removeConfiguration",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/devices:removeConfiguration"
+    },
+    {
+      "body": {
+        "device": {
+          "deviceId": "",
+          "deviceIdentifier": {
+            "chromeOsAttestedDeviceId": "",
+            "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+            "imei": "",
+            "manufacturer": "",
+            "meid": "",
+            "model": "",
+            "serialNumber": ""
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/devices:unclaim",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/devices:unclaim"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{parent}/dpcs",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/dpcs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1/{parent}/vendors",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://androiddeviceprovisioning.googleapis.com//v1/{{PARENT}}/vendors"
+    }
+  ]
+}

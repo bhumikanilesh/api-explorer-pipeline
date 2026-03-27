@@ -1,0 +1,591 @@
+{
+  "id": "increase.com",
+  "info": {
+    "base_url": "https://api.increase.com",
+    "description": "Increase API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Increase API",
+    "version": "0.0.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Account Numbers",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/account_numbers"
+    },
+    {
+      "body": {
+        "account_id": "account_in71c4amph0vgo2qllky",
+        "name": "Rent payments"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an Account Number",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/account_numbers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an Account Number",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/account_numbers/{{ACCOUNT_NUMBER_ID}}"
+    },
+    {
+      "body": {
+        "status": "disabled"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an Account Number",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/account_numbers/{{ACCOUNT_NUMBER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Account Statements",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/account_statements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an Account Statement",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/account_statements/{{ACCOUNT_STATEMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Account Transfers",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/account_transfers"
+    },
+    {
+      "body": {
+        "account_id": "account_in71c4amph0vgo2qllky",
+        "amount": 100,
+        "description": "Creating liquidity",
+        "destination_account_id": "account_uf16sut2ct5bevmq3eh"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an Account Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/account_transfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an Account Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/account_transfers/{{ACCOUNT_TRANSFER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Approve an Account Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/account_transfers/{{ACCOUNT_TRANSFER_ID}}/approve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel an Account Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/account_transfers/{{ACCOUNT_TRANSFER_ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Accounts",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/accounts"
+    },
+    {
+      "body": {
+        "name": "New Account!"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an Account",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an Account",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {
+        "name": "My renamed account"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update an Account",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Close an Account",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/accounts/{{ACCOUNT_ID}}/close"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List ACH Prenotifications",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/ach_prenotifications"
+    },
+    {
+      "body": {
+        "account_number": "987654321",
+        "routing_number": "101050001"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an ACH Prenotification",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/ach_prenotifications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an ACH Prenotification",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/ach_prenotifications/{{ACH_PRENOTIFICATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List ACH Transfers",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/ach_transfers"
+    },
+    {
+      "body": {
+        "account_id": "account_in71c4amph0vgo2qllky",
+        "account_number": "987654321",
+        "amount": 100,
+        "routing_number": "101050001",
+        "statement_descriptor": "New ACH transfer"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an ACH Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/ach_transfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an ACH Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/ach_transfers/{{ACH_TRANSFER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Approve an ACH Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/ach_transfers/{{ACH_TRANSFER_ID}}/approve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel a pending ACH Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/ach_transfers/{{ACH_TRANSFER_ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Card Disputes",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/card_disputes"
+    },
+    {
+      "body": {
+        "disputed_transaction_id": "transaction_uyrp7fld2ium70oa7oi",
+        "explanation": "Unauthorized recurring transaction."
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Card Dispute",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/card_disputes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Card Dispute",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/card_disputes/{{CARD_DISPUTE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Card Profiles",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.increase.com/card_profiles"
+    },
+    {
+      "body": {
+        "description": "My Card Profile",
+        "digital_wallets": {
+          "app_icon_file_id": "file_8zxqkwlh43wo144u8yec",
+          "background_image_file_id": "file_1ai913suu1zfn1pdetru",
+          "card_description": "MyBank Signature Card",
+          "contact_email": "user@example.com",
+          "contact_phone": "+18885551212",
+          "contact_website": "https://example.com",
+          "issuer_name": "MyBank",
+          "text_color": {
+            "blue": 59,
+            "green": 43,
+            "red": 26
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a Card Profile",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.increase.com/card_profiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Card Profile",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/card_profiles/{{CARD_PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Cards",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/cards"
+    },
+    {
+      "body": {
+        "account_id": "account_in71c4amph0vgo2qllky",
+        "description": "Card for Ian Crease"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Card",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/cards"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Card",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/cards/{{CARD_ID}}"
+    },
+    {
+      "body": {
+        "description": "New description"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a Card",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/cards/{{CARD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve sensitive details for a Card",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/cards/{{CARD_ID}}/details"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Check Deposits",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/check_deposits"
+    },
+    {
+      "body": {
+        "account_id": "account_in71c4amph0vgo2qllky",
+        "amount": 1000,
+        "back_image_file_id": "file_26khfk98mzfz90a11oqx",
+        "currency": "USD",
+        "front_image_file_id": "file_hkv175ovmc2tb2v2zbrm"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Check Deposit",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/check_deposits"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Check Deposit",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/check_deposits/{{CHECK_DEPOSIT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Check Transfers",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/check_transfers"
+    },
+    {
+      "body": {
+        "account_id": "account_in71c4amph0vgo2qllky",
+        "address_city": "New York",
+        "address_line1": "33 Liberty Street",
+        "address_state": "NY",
+        "address_zip": "10045",
+        "amount": 1000,
+        "currency": "USD",
+        "message": "Check payment",
+        "recipient_name": "Ian Crease"
+      },
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Check Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/check_transfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Check Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/check_transfers/{{CHECK_TRANSFER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Approve a Check Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/check_transfers/{{CHECK_TRANSFER_ID}}/approve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel a pending Check Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/check_transfers/{{CHECK_TRANSFER_ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Request a stop payment on a Check Transfer",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/check_transfers/{{CHECK_TRANSFER_ID}}/stop_payment"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Declined Transactions",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/declined_transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Declined Transaction",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/declined_transactions/{{DECLINED_TRANSACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Digital Wallet Tokens",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/digital_wallet_tokens"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Digital Wallet Token",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/digital_wallet_tokens/{{DIGITAL_WALLET_TOKEN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Documents",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key",
+      "url": "https://api.increase.com/documents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{INCREASE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Document",
+      "note": "Replace {{INCREASE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.increase.com/documents/{{DOCUMENT_ID}}"
+    }
+  ]
+}

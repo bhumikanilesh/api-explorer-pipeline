@@ -1,0 +1,65 @@
+{
+  "id": "azure.com_resources-features",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Registers the preview feature for the subscription.",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "FeatureClient",
+    "version": "2015-12-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FEATURECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Features/operations",
+      "note": "Replace {{FEATURECLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Features/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FEATURECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Features/features",
+      "note": "Replace {{FEATURECLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Features/features"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FEATURECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Features/providers/{resourceProviderNamespace}/features",
+      "note": "Replace {{FEATURECLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Features/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/features"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FEATURECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Features/providers/{resourceProviderNamespace}/features/{featureName}",
+      "note": "Replace {{FEATURECLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Features/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/features/{{FEATURE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FEATURECLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.Features/providers/{resourceProviderNamespace}/features/{featureName}/register",
+      "note": "Replace {{FEATURECLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Features/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/features/{{FEATURE_NAME}}/register"
+    }
+  ]
+}

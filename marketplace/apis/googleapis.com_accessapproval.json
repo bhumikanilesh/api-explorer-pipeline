@@ -1,0 +1,104 @@
+{
+  "id": "googleapis.com_accessapproval",
+  "info": {
+    "base_url": "https://accessapproval.googleapis.com/",
+    "description": "Lists approval requests associated with a project, folder, or organization. Approval requests can be filtered by state (pending, active, dismissed). The order is reverse chronological.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Access Approval API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ACCESS_APPROVAL_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace {{ACCESS_APPROVAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accessapproval.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ACCESS_APPROVAL_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{ACCESS_APPROVAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accessapproval.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "activeKeyVersion": "",
+        "ancestorHasActiveKeyVersion": false,
+        "enrolledAncestor": false,
+        "enrolledServices": [
+          {
+            "cloudProduct": "",
+            "enrollmentLevel": "ENROLLMENT_LEVEL_UNSPECIFIED"
+          }
+        ],
+        "invalidKeyVersion": false,
+        "name": "",
+        "notificationEmails": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ACCESS_APPROVAL_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/{name}",
+      "note": "Replace {{ACCESS_APPROVAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accessapproval.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "expireTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ACCESS_APPROVAL_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:approve",
+      "note": "Replace {{ACCESS_APPROVAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accessapproval.googleapis.com//v1/{{NAME}}:approve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ACCESS_APPROVAL_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:dismiss",
+      "note": "Replace {{ACCESS_APPROVAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accessapproval.googleapis.com//v1/{{NAME}}:dismiss"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ACCESS_APPROVAL_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:invalidate",
+      "note": "Replace {{ACCESS_APPROVAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accessapproval.googleapis.com//v1/{{NAME}}:invalidate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ACCESS_APPROVAL_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/approvalRequests",
+      "note": "Replace {{ACCESS_APPROVAL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://accessapproval.googleapis.com//v1/{{PARENT}}/approvalRequests"
+    }
+  ]
+}

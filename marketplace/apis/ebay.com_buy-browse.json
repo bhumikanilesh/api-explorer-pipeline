@@ -1,0 +1,145 @@
+{
+  "id": "ebay.com_buy-browse",
+  "info": {
+    "base_url": "https://api.ebay.com/buy/browse/v1",
+    "description": "This is an experimental method. This method updates the quantity value of a specific item in the eBay member's cart. You specify the ID of the item in the cart (cartItemId) and the new value for the...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "text-generation"
+    ],
+    "title": "Browse API",
+    "version": "v1.1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /item/",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key",
+      "url": "https://api.ebay.com/buy/browse/v1/item/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /item/get_item_by_legacy_id",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key",
+      "url": "https://api.ebay.com/buy/browse/v1/item/get_item_by_legacy_id"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /item/get_items_by_item_group",
+      "url": "https://api.ebay.com/buy/browse/v1/item/get_items_by_item_group"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /item/{item_id}",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com/buy/browse/v1/item/{{ITEM_ID}}"
+    },
+    {
+      "body": {
+        "compatibilityProperties": [
+          {
+            "name": "",
+            "value": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /item/{item_id}/check_compatibility",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.ebay.com/buy/browse/v1/item/{{ITEM_ID}}/check_compatibility"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /item_summary/search",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key",
+      "url": "https://api.ebay.com/buy/browse/v1/item_summary/search"
+    },
+    {
+      "body": {
+        "image": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /item_summary/search_by_image",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key",
+      "url": "https://api.ebay.com/buy/browse/v1/item_summary/search_by_image"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /shopping_cart/",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key",
+      "url": "https://api.ebay.com/buy/browse/v1/shopping_cart/"
+    },
+    {
+      "body": {
+        "itemId": "",
+        "quantity": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /shopping_cart/add_item",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key",
+      "url": "https://api.ebay.com/buy/browse/v1/shopping_cart/add_item"
+    },
+    {
+      "body": {
+        "cartItemId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /shopping_cart/remove_item",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key",
+      "url": "https://api.ebay.com/buy/browse/v1/shopping_cart/remove_item"
+    },
+    {
+      "body": {
+        "cartItemId": "",
+        "quantity": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{BROWSE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /shopping_cart/update_quantity",
+      "note": "Replace {{BROWSE_API_KEY}} with your API key",
+      "url": "https://api.ebay.com/buy/browse/v1/shopping_cart/update_quantity"
+    }
+  ]
+}

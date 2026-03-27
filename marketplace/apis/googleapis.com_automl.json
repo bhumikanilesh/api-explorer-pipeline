@@ -1,0 +1,690 @@
+{
+  "id": "googleapis.com_automl",
+  "info": {
+    "base_url": "https://automl.googleapis.com/",
+    "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Cloud AutoML API",
+    "version": "v1beta1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta1/{name}",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {
+        "dataStats": {
+          "arrayStats": {
+            "memberStats": {}
+          },
+          "categoryStats": {
+            "topCategoryStats": [
+              {
+                "count": "",
+                "value": ""
+              }
+            ]
+          },
+          "distinctValueCount": "",
+          "float64Stats": {
+            "histogramBuckets": [
+              {
+                "count": "",
+                "max": 0.0,
+                "min": 0.0
+              }
+            ],
+            "mean": 0.0,
+            "quantiles": [
+              0.0
+            ],
+            "standardDeviation": 0.0
+          },
+          "nullValueCount": "",
+          "stringStats": {
+            "topUnigramStats": [
+              {
+                "count": "",
+                "value": ""
+              }
+            ]
+          },
+          "structStats": {
+            "fieldStats": {}
+          },
+          "timestampStats": {
+            "granularStats": {}
+          },
+          "validValueCount": ""
+        },
+        "dataType": {
+          "listElementType": {},
+          "nullable": false,
+          "structType": {
+            "fields": {}
+          },
+          "timeFormat": "",
+          "typeCode": "TYPE_CODE_UNSPECIFIED"
+        },
+        "displayName": "",
+        "etag": "",
+        "name": "",
+        "topCorrelatedColumns": [
+          {
+            "columnSpecId": "",
+            "correlationStats": {
+              "cramersV": 0.0
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1beta1/{name}",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}/locations",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}/operations",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}/operations"
+    },
+    {
+      "body": {
+        "inputConfig": {
+          "bigquerySource": {
+            "inputUri": ""
+          },
+          "gcsSource": {
+            "inputUris": [
+              ""
+            ]
+          }
+        },
+        "outputConfig": {
+          "bigqueryDestination": {
+            "outputUri": ""
+          },
+          "gcsDestination": {
+            "outputUriPrefix": ""
+          }
+        },
+        "params": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:batchPredict",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:batchPredict"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:cancel",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:cancel"
+    },
+    {
+      "body": {
+        "imageClassificationModelDeploymentMetadata": {
+          "nodeCount": ""
+        },
+        "imageObjectDetectionModelDeploymentMetadata": {
+          "nodeCount": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:deploy",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:deploy"
+    },
+    {
+      "body": {
+        "outputConfig": {
+          "gcrDestination": {
+            "outputUri": ""
+          },
+          "gcsDestination": {
+            "outputUriPrefix": ""
+          },
+          "modelFormat": "",
+          "params": {}
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:export",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:export"
+    },
+    {
+      "body": {
+        "outputConfig": {
+          "bigqueryDestination": {
+            "outputUri": ""
+          },
+          "gcsDestination": {
+            "outputUriPrefix": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:exportData",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:exportData"
+    },
+    {
+      "body": {
+        "outputConfig": {
+          "bigqueryDestination": {
+            "outputUri": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:exportEvaluatedExamples",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:exportEvaluatedExamples"
+    },
+    {
+      "body": {
+        "inputConfig": {
+          "bigquerySource": {
+            "inputUri": ""
+          },
+          "gcsSource": {
+            "inputUris": [
+              ""
+            ]
+          },
+          "params": {}
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:importData",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:importData"
+    },
+    {
+      "body": {
+        "params": {},
+        "payload": {
+          "document": {
+            "documentDimensions": {
+              "height": 0.0,
+              "unit": "DOCUMENT_DIMENSION_UNIT_UNSPECIFIED",
+              "width": 0.0
+            },
+            "documentText": {
+              "content": "",
+              "contentUri": "",
+              "mimeType": ""
+            },
+            "inputConfig": {
+              "gcsSource": {
+                "inputUris": [
+                  {}
+                ]
+              }
+            },
+            "layout": [
+              {
+                "boundingPoly": {
+                  "normalizedVertices": {}
+                },
+                "pageNumber": 0,
+                "textSegment": {
+                  "content": {},
+                  "endOffset": {},
+                  "startOffset": {}
+                },
+                "textSegmentType": "TEXT_SEGMENT_TYPE_UNSPECIFIED"
+              }
+            ],
+            "pageCount": 0
+          },
+          "image": {
+            "imageBytes": "",
+            "inputConfig": {
+              "bigquerySource": {
+                "inputUri": ""
+              },
+              "gcsSource": {
+                "inputUris": [
+                  {}
+                ]
+              },
+              "params": {}
+            },
+            "thumbnailUri": ""
+          },
+          "row": {
+            "columnSpecIds": [
+              ""
+            ],
+            "values": [
+              {}
+            ]
+          },
+          "textSnippet": {
+            "content": "",
+            "contentUri": "",
+            "mimeType": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:predict",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:predict"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:undeploy",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:undeploy"
+    },
+    {
+      "body": {
+        "timeout": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:wait",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{NAME}}:wait"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/columnSpecs",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{PARENT}}/columnSpecs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/datasets",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{PARENT}}/datasets"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "description": "",
+        "displayName": "",
+        "etag": "",
+        "exampleCount": 0,
+        "imageClassificationDatasetMetadata": {
+          "classificationType": "CLASSIFICATION_TYPE_UNSPECIFIED"
+        },
+        "imageObjectDetectionDatasetMetadata": {},
+        "name": "",
+        "tablesDatasetMetadata": {
+          "mlUseColumnSpecId": "",
+          "primaryTableSpecId": "",
+          "statsUpdateTime": "",
+          "targetColumnCorrelations": {},
+          "targetColumnSpecId": "",
+          "weightColumnSpecId": ""
+        },
+        "textClassificationDatasetMetadata": {
+          "classificationType": "CLASSIFICATION_TYPE_UNSPECIFIED"
+        },
+        "textExtractionDatasetMetadata": {},
+        "textSentimentDatasetMetadata": {
+          "sentimentMax": 0
+        },
+        "translationDatasetMetadata": {
+          "sourceLanguageCode": "",
+          "targetLanguageCode": ""
+        },
+        "videoClassificationDatasetMetadata": {},
+        "videoObjectTrackingDatasetMetadata": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/datasets",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{PARENT}}/datasets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/modelEvaluations",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{PARENT}}/modelEvaluations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/models",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{PARENT}}/models"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "datasetId": "",
+        "deploymentState": "DEPLOYMENT_STATE_UNSPECIFIED",
+        "displayName": "",
+        "imageClassificationModelMetadata": {
+          "baseModelId": "",
+          "modelType": "",
+          "nodeCount": "",
+          "nodeQps": 0.0,
+          "stopReason": "",
+          "trainBudget": "",
+          "trainCost": ""
+        },
+        "imageObjectDetectionModelMetadata": {
+          "modelType": "",
+          "nodeCount": "",
+          "nodeQps": 0.0,
+          "stopReason": "",
+          "trainBudgetMilliNodeHours": "",
+          "trainCostMilliNodeHours": ""
+        },
+        "name": "",
+        "tablesModelMetadata": {
+          "disableEarlyStopping": false,
+          "inputFeatureColumnSpecs": [
+            {
+              "dataStats": {
+                "arrayStats": {
+                  "memberStats": {}
+                },
+                "categoryStats": {
+                  "topCategoryStats": {}
+                },
+                "distinctValueCount": "",
+                "float64Stats": {
+                  "histogramBuckets": {},
+                  "mean": {},
+                  "quantiles": {},
+                  "standardDeviation": {}
+                },
+                "nullValueCount": "",
+                "stringStats": {
+                  "topUnigramStats": {}
+                },
+                "structStats": {
+                  "fieldStats": {}
+                },
+                "timestampStats": {
+                  "granularStats": {}
+                },
+                "validValueCount": ""
+              },
+              "dataType": {
+                "listElementType": {},
+                "nullable": false,
+                "structType": {
+                  "fields": {}
+                },
+                "timeFormat": "",
+                "typeCode": "TYPE_CODE_UNSPECIFIED"
+              },
+              "displayName": "",
+              "etag": "",
+              "name": "",
+              "topCorrelatedColumns": [
+                {
+                  "columnSpecId": {},
+                  "correlationStats": {}
+                }
+              ]
+            }
+          ],
+          "optimizationObjective": "",
+          "optimizationObjectivePrecisionValue": 0.0,
+          "optimizationObjectiveRecallValue": 0.0,
+          "tablesModelColumnInfo": [
+            {
+              "columnDisplayName": "",
+              "columnSpecName": "",
+              "featureImportance": 0.0
+            }
+          ],
+          "targetColumnSpec": {
+            "dataStats": {
+              "arrayStats": {
+                "memberStats": {}
+              },
+              "categoryStats": {
+                "topCategoryStats": [
+                  {}
+                ]
+              },
+              "distinctValueCount": "",
+              "float64Stats": {
+                "histogramBuckets": [
+                  {}
+                ],
+                "mean": 0.0,
+                "quantiles": [
+                  {}
+                ],
+                "standardDeviation": 0.0
+              },
+              "nullValueCount": "",
+              "stringStats": {
+                "topUnigramStats": [
+                  {}
+                ]
+              },
+              "structStats": {
+                "fieldStats": {}
+              },
+              "timestampStats": {
+                "granularStats": {}
+              },
+              "validValueCount": ""
+            },
+            "dataType": {
+              "listElementType": {},
+              "nullable": false,
+              "structType": {
+                "fields": {}
+              },
+              "timeFormat": "",
+              "typeCode": "TYPE_CODE_UNSPECIFIED"
+            },
+            "displayName": "",
+            "etag": "",
+            "name": "",
+            "topCorrelatedColumns": [
+              {
+                "columnSpecId": "",
+                "correlationStats": {
+                  "cramersV": {}
+                }
+              }
+            ]
+          },
+          "trainBudgetMilliNodeHours": "",
+          "trainCostMilliNodeHours": ""
+        },
+        "textClassificationModelMetadata": {
+          "classificationType": "CLASSIFICATION_TYPE_UNSPECIFIED"
+        },
+        "textExtractionModelMetadata": {
+          "modelHint": ""
+        },
+        "textSentimentModelMetadata": {},
+        "trainExampleCount": 0,
+        "translationModelMetadata": {
+          "baseModel": "",
+          "sourceLanguageCode": "",
+          "targetLanguageCode": ""
+        },
+        "updateTime": "",
+        "validateExampleCount": 0,
+        "videoClassificationModelMetadata": {},
+        "videoObjectTrackingModelMetadata": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/models",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{PARENT}}/models"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/tableSpecs",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{PARENT}}/tableSpecs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{resource}:getIamPolicy",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{RESOURCE}}:getIamPolicy"
+    },
+    {
+      "body": {
+        "policy": {
+          "bindings": [
+            {
+              "condition": {
+                "description": "",
+                "expression": "",
+                "location": "",
+                "title": ""
+              },
+              "members": [
+                ""
+              ],
+              "role": ""
+            }
+          ],
+          "etag": "",
+          "version": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{resource}:setIamPolicy",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{RESOURCE}}:setIamPolicy"
+    },
+    {
+      "body": {
+        "permissions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_AUTOML_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{resource}:testIamPermissions",
+      "note": "Replace {{CLOUD_AUTOML_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://automl.googleapis.com//v1beta1/{{RESOURCE}}:testIamPermissions"
+    }
+  ]
+}

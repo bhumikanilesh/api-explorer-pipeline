@@ -1,0 +1,101 @@
+{
+  "id": "amazonaws.com_applicationcostprofiler",
+  "info": {
+    "base_url": "http://application-cost-profiler.{region}.amazonaws.com",
+    "description": "Creates the report definition for a report in Application Cost Profiler.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Application Cost Profiler",
+    "version": "2020-09-10"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APPLICATION_COST_PROFILER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /reportDefinition/{reportId}",
+      "note": "Replace {{AWS_APPLICATION_COST_PROFILER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://application-cost-profiler.{{REGION}}.amazonaws.com/reportDefinition/{{REPORT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APPLICATION_COST_PROFILER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /reportDefinition/{reportId}",
+      "note": "Replace {{AWS_APPLICATION_COST_PROFILER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://application-cost-profiler.{{REGION}}.amazonaws.com/reportDefinition/{{REPORT_ID}}"
+    },
+    {
+      "body": {
+        "destinationS3Location": {
+          "bucket": {},
+          "prefix": {}
+        },
+        "format": "CSV",
+        "reportDescription": "",
+        "reportFrequency": "MONTHLY"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_APPLICATION_COST_PROFILER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /reportDefinition/{reportId}",
+      "note": "Replace {{AWS_APPLICATION_COST_PROFILER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://application-cost-profiler.{{REGION}}.amazonaws.com/reportDefinition/{{REPORT_ID}}"
+    },
+    {
+      "body": {
+        "sourceS3Location": {
+          "bucket": {},
+          "key": {},
+          "region": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_APPLICATION_COST_PROFILER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /importApplicationUsage",
+      "note": "Replace {{AWS_APPLICATION_COST_PROFILER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://application-cost-profiler.{{REGION}}.amazonaws.com/importApplicationUsage"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_APPLICATION_COST_PROFILER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /reportDefinition",
+      "note": "Replace {{AWS_APPLICATION_COST_PROFILER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://application-cost-profiler.{{REGION}}.amazonaws.com/reportDefinition"
+    },
+    {
+      "body": {
+        "destinationS3Location": {
+          "bucket": {},
+          "prefix": {}
+        },
+        "format": "CSV",
+        "reportDescription": "",
+        "reportFrequency": "MONTHLY",
+        "reportId": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AWS_APPLICATION_COST_PROFILER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /reportDefinition",
+      "note": "Replace {{AWS_APPLICATION_COST_PROFILER_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://application-cost-profiler.{{REGION}}.amazonaws.com/reportDefinition"
+    }
+  ]
+}

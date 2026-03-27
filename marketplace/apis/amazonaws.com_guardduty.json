@@ -1,0 +1,749 @@
+{
+  "id": "amazonaws.com_guardduty",
+  "info": {
+    "base_url": "http://guardduty.{region}.amazonaws.com",
+    "description": "Updates the malware scan settings. There might be regional differences because some data sources might not be available in all the Amazon Web Services Regions where GuardDuty is presently supported....",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Amazon GuardDuty",
+    "version": "2017-11-28"
+  },
+  "requests": [
+    {
+      "body": {
+        "administratorId": "",
+        "invitationId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/administrator",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/administrator"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/administrator",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/administrator"
+    },
+    {
+      "body": {
+        "invitationId": "",
+        "masterId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/master",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/master"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/master",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/master"
+    },
+    {
+      "body": {
+        "findingIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/findings/archive",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/findings/archive"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "dataSources": {
+          "Kubernetes": {
+            "AuditLogs": {
+              "Enable": {}
+            }
+          },
+          "MalwareProtection": {
+            "ScanEc2InstanceWithFindings": {
+              "EbsVolumes": {}
+            }
+          },
+          "S3Logs": {
+            "Enable": {}
+          }
+        },
+        "enable": false,
+        "features": [
+          {
+            "AdditionalConfiguration": {},
+            "Name": {},
+            "Status": {}
+          }
+        ],
+        "findingPublishingFrequency": "FIFTEEN_MINUTES",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector"
+    },
+    {
+      "body": {
+        "action": "NOOP",
+        "clientToken": "",
+        "description": "",
+        "findingCriteria": {
+          "Criterion": {}
+        },
+        "name": "",
+        "rank": 0,
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/filter",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/filter"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/filter",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/filter"
+    },
+    {
+      "body": {
+        "activate": false,
+        "clientToken": "",
+        "format": "TXT",
+        "location": "",
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/ipset",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/ipset"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/ipset",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/ipset"
+    },
+    {
+      "body": {
+        "accountDetails": [
+          {
+            "AccountId": {},
+            "Email": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/member",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/member"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/member",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/member"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "destinationProperties": {
+          "DestinationArn": {},
+          "KmsKeyArn": {}
+        },
+        "destinationType": "S3"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/publishingDestination",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/publishingDestination"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/publishingDestination",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/publishingDestination"
+    },
+    {
+      "body": {
+        "findingTypes": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/findings/create",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/findings/create"
+    },
+    {
+      "body": {
+        "activate": false,
+        "clientToken": "",
+        "format": "TXT",
+        "location": "",
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/threatintelset",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/threatintelset"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/threatintelset",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/threatintelset"
+    },
+    {
+      "body": {
+        "accountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /invitation/decline",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/invitation/decline"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /detector/{detectorId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}"
+    },
+    {
+      "body": {
+        "dataSources": {
+          "Kubernetes": {
+            "AuditLogs": {
+              "Enable": {}
+            }
+          },
+          "MalwareProtection": {
+            "ScanEc2InstanceWithFindings": {
+              "EbsVolumes": {}
+            }
+          },
+          "S3Logs": {
+            "Enable": {}
+          }
+        },
+        "enable": false,
+        "features": [
+          {
+            "AdditionalConfiguration": {},
+            "Name": {},
+            "Status": {}
+          }
+        ],
+        "findingPublishingFrequency": "FIFTEEN_MINUTES"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /detector/{detectorId}/filter/{filterName}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/filter/{{FILTER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/filter/{filterName}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/filter/{{FILTER_NAME}}"
+    },
+    {
+      "body": {
+        "action": "NOOP",
+        "description": "",
+        "findingCriteria": {
+          "Criterion": {}
+        },
+        "rank": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/filter/{filterName}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/filter/{{FILTER_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /detector/{detectorId}/ipset/{ipSetId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/ipset/{{IP_SET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/ipset/{ipSetId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/ipset/{{IP_SET_ID}}"
+    },
+    {
+      "body": {
+        "activate": false,
+        "location": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/ipset/{ipSetId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/ipset/{{IP_SET_ID}}"
+    },
+    {
+      "body": {
+        "accountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /invitation/delete",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/invitation/delete"
+    },
+    {
+      "body": {
+        "accountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/member/delete",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/member/delete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /detector/{detectorId}/publishingDestination/{destinationId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/publishingDestination/{{DESTINATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/publishingDestination/{destinationId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/publishingDestination/{{DESTINATION_ID}}"
+    },
+    {
+      "body": {
+        "destinationProperties": {
+          "DestinationArn": {},
+          "KmsKeyArn": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/publishingDestination/{destinationId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/publishingDestination/{{DESTINATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /detector/{detectorId}/threatintelset/{threatIntelSetId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/threatintelset/{{THREAT_INTEL_SET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/threatintelset/{threatIntelSetId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/threatintelset/{{THREAT_INTEL_SET_ID}}"
+    },
+    {
+      "body": {
+        "activate": false,
+        "location": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/threatintelset/{threatIntelSetId}",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/threatintelset/{{THREAT_INTEL_SET_ID}}"
+    },
+    {
+      "body": {
+        "filterCriteria": {
+          "FilterCriterion": {}
+        },
+        "maxResults": 0,
+        "nextToken": "",
+        "sortCriteria": {
+          "AttributeName": {},
+          "OrderBy": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/malware-scans",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/malware-scans"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/admin",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/admin"
+    },
+    {
+      "body": {
+        "autoEnable": false,
+        "autoEnableOrganizationMembers": "NEW",
+        "dataSources": {
+          "Kubernetes": {
+            "AuditLogs": {
+              "AutoEnable": {}
+            }
+          },
+          "MalwareProtection": {
+            "ScanEc2InstanceWithFindings": {
+              "EbsVolumes": {}
+            }
+          },
+          "S3Logs": {
+            "AutoEnable": {}
+          }
+        },
+        "features": [
+          {
+            "AdditionalConfiguration": {},
+            "AutoEnable": {},
+            "Name": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/admin",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/admin"
+    },
+    {
+      "body": {
+        "adminAccountId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /admin/disable",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/admin/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/administrator/disassociate",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/administrator/disassociate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/master/disassociate",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/master/disassociate"
+    },
+    {
+      "body": {
+        "accountIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/member/disassociate",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/member/disassociate"
+    },
+    {
+      "body": {
+        "adminAccountId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /admin/enable",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/admin/enable"
+    },
+    {
+      "body": {
+        "filterCriteria": {
+          "FilterCriterion": {}
+        },
+        "statisticsType": [
+          "COUNT_BY_RESOURCE_TYPE"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/coverage/statistics",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/coverage/statistics"
+    },
+    {
+      "body": {
+        "findingIds": [
+          ""
+        ],
+        "sortCriteria": {
+          "AttributeName": {},
+          "OrderBy": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/findings/get",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/findings/get"
+    },
+    {
+      "body": {
+        "findingCriteria": {
+          "Criterion": {}
+        },
+        "findingStatisticTypes": [
+          "COUNT_BY_SEVERITY"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/findings/statistics",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/findings/statistics"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /invitation/count",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/invitation/count"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /detector/{detectorId}/malware-scan-settings",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/malware-scan-settings"
+    },
+    {
+      "body": {
+        "ebsSnapshotPreservation": "NO_RETENTION",
+        "scanResourceCriteria": {
+          "Exclude": {},
+          "Include": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_GUARDDUTY_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /detector/{detectorId}/malware-scan-settings",
+      "note": "Replace {{AMAZON_GUARDDUTY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://guardduty.{{REGION}}.amazonaws.com/detector/{{DETECTOR_ID}}/malware-scan-settings"
+    }
+  ]
+}

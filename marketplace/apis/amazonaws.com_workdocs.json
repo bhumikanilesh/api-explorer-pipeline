@@ -1,0 +1,578 @@
+{
+  "id": "amazonaws.com_workdocs",
+  "info": {
+    "base_url": "http://workdocs.{region}.amazonaws.com",
+    "description": "Searches metadata and the content of folders, documents, document versions, and comments.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "Amazon WorkDocs",
+    "version": "2016-05-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/documents/{DocumentId}/versions/{VersionId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}/versions/{{VERSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/documents/{DocumentId}/versions/{VersionId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}/versions/{{VERSION_ID}}"
+    },
+    {
+      "body": {
+        "VersionStatus": "ACTIVE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /api/v1/documents/{DocumentId}/versions/{VersionId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}/versions/{{VERSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/users/{UserId}/activation",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/users/{{USER_ID}}/activation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/users/{UserId}/activation",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/users/{{USER_ID}}/activation"
+    },
+    {
+      "body": {
+        "NotificationOptions": {
+          "EmailMessage": {},
+          "SendEmail": {}
+        },
+        "Principals": [
+          {
+            "Id": {},
+            "Role": {},
+            "Type": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/resources/{ResourceId}/permissions",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources/{{RESOURCE_ID}}/permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/resources/{ResourceId}/permissions",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources/{{RESOURCE_ID}}/permissions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/resources/{ResourceId}/permissions",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources/{{RESOURCE_ID}}/permissions"
+    },
+    {
+      "body": {
+        "NotifyCollaborators": false,
+        "ParentId": "",
+        "Text": "",
+        "ThreadId": "",
+        "Visibility": "PUBLIC"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/documents/{DocumentId}/versions/{VersionId}/comment",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}/versions/{{VERSION_ID}}/comment"
+    },
+    {
+      "body": {
+        "CustomMetadata": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /api/v1/resources/{ResourceId}/customMetadata",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources/{{RESOURCE_ID}}/customMetadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/resources/{ResourceId}/customMetadata",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources/{{RESOURCE_ID}}/customMetadata"
+    },
+    {
+      "body": {
+        "Name": "",
+        "ParentFolderId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/folders",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/folders"
+    },
+    {
+      "body": {
+        "Labels": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /api/v1/resources/{ResourceId}/labels",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources/{{RESOURCE_ID}}/labels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/resources/{ResourceId}/labels",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources/{{RESOURCE_ID}}/labels"
+    },
+    {
+      "body": {
+        "Endpoint": "",
+        "Protocol": "HTTPS",
+        "SubscriptionType": "ALL"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/organizations/{OrganizationId}/subscriptions",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/organizations/{{ORGANIZATION_ID}}/subscriptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/organizations/{OrganizationId}/subscriptions",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/organizations/{{ORGANIZATION_ID}}/subscriptions"
+    },
+    {
+      "body": {
+        "EmailAddress": "",
+        "GivenName": "",
+        "OrganizationId": "",
+        "Password": "",
+        "StorageRule": {
+          "StorageAllocatedInBytes": {},
+          "StorageType": {}
+        },
+        "Surname": "",
+        "TimeZoneId": "",
+        "Username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/users",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/users",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/documents/{DocumentId}/versions/{VersionId}/comment/{CommentId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}/versions/{{VERSION_ID}}/comment/{{COMMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/documents/{DocumentId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/documents/{DocumentId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {
+        "Name": "",
+        "ParentFolderId": "",
+        "ResourceState": "ACTIVE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /api/v1/documents/{DocumentId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/documentVersions/{DocumentId}/versions/{VersionId}#deletePriorVersions",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documentVersions/{{DOCUMENT_ID}}/versions/{{VERSION_ID}}#deletePriorVersions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/folders/{FolderId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/folders/{{FOLDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/folders/{FolderId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/folders/{{FOLDER_ID}}"
+    },
+    {
+      "body": {
+        "Name": "",
+        "ParentFolderId": "",
+        "ResourceState": "ACTIVE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /api/v1/folders/{FolderId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/folders/{{FOLDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/folders/{FolderId}/contents",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/folders/{{FOLDER_ID}}/contents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/folders/{FolderId}/contents",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/folders/{{FOLDER_ID}}/contents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/organizations/{OrganizationId}/subscriptions/{SubscriptionId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/organizations/{{ORGANIZATION_ID}}/subscriptions/{{SUBSCRIPTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/users/{UserId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/users/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "GivenName": "",
+        "GrantPoweruserPrivileges": "TRUE",
+        "Locale": "en",
+        "StorageRule": {
+          "StorageAllocatedInBytes": {},
+          "StorageType": {}
+        },
+        "Surname": "",
+        "TimeZoneId": "",
+        "Type": "USER"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /api/v1/users/{UserId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/activities",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/activities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/documents/{DocumentId}/versions/{VersionId}/comments",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}/versions/{{VERSION_ID}}/comments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/documents/{DocumentId}/versions",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}/versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/groups#searchQuery",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/groups#searchQuery"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/me/root#Authentication",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/me/root#Authentication"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/me#Authentication",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/me#Authentication"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/documents/{DocumentId}/path",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents/{{DOCUMENT_ID}}/path"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/folders/{FolderId}/path",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/folders/{{FOLDER_ID}}/path"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /api/v1/resources",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources"
+    },
+    {
+      "body": {
+        "ContentCreatedTimestamp": "",
+        "ContentModifiedTimestamp": "",
+        "ContentType": "",
+        "DocumentSizeInBytes": 0,
+        "Id": "",
+        "Name": "",
+        "ParentFolderId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/documents",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /api/v1/resources/{ResourceId}/permissions/{PrincipalId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/resources/{{RESOURCE_ID}}/permissions/{{PRINCIPAL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/documentVersions/restore/{DocumentId}",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/documentVersions/restore/{{DOCUMENT_ID}}"
+    },
+    {
+      "body": {
+        "AdditionalResponseFields": [
+          "WEBURL"
+        ],
+        "Filters": {
+          "AncestorIds": {},
+          "ContentCategories": {},
+          "CreatedRange": {
+            "EndValue": {},
+            "StartValue": {}
+          },
+          "Labels": {},
+          "ModifiedRange": {
+            "EndValue": {},
+            "StartValue": {}
+          },
+          "Principals": {},
+          "ResourceTypes": {},
+          "SearchCollectionTypes": {},
+          "SizeRange": {
+            "EndValue": {},
+            "StartValue": {}
+          },
+          "TextLocales": {}
+        },
+        "Limit": 0,
+        "Marker": "",
+        "OrderBy": [
+          {
+            "Field": {},
+            "Order": {}
+          }
+        ],
+        "OrganizationId": "",
+        "QueryScopes": [
+          "NAME"
+        ],
+        "QueryText": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_WORKDOCS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /api/v1/search",
+      "note": "Replace {{AMAZON_WORKDOCS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://workdocs.{{REGION}}.amazonaws.com/api/v1/search"
+    }
+  ]
+}

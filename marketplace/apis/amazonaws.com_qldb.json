@@ -1,0 +1,274 @@
+{
+  "id": "amazonaws.com_qldb",
+  "info": {
+    "base_url": "http://qldb.{region}.amazonaws.com",
+    "description": "Updates the permissions mode of a ledger.  Before you switch to the STANDARD permissions mode, you must first create all required IAM policies and table tags to avoid disruption to your users. To...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Amazon QLDB",
+    "version": "2019-01-02"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /ledgers/{name}/journal-kinesis-streams/{streamId}",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/journal-kinesis-streams/{{STREAM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /ledgers/{name}/journal-kinesis-streams/{streamId}",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/journal-kinesis-streams/{{STREAM_ID}}"
+    },
+    {
+      "body": {
+        "DeletionProtection": false,
+        "KmsKey": "",
+        "Name": "",
+        "PermissionsMode": "ALLOW_ALL",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ledgers",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /ledgers",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /ledgers/{name}",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /ledgers/{name}",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}"
+    },
+    {
+      "body": {
+        "DeletionProtection": false,
+        "KmsKey": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /ledgers/{name}",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /ledgers/{name}/journal-s3-exports/{exportId}",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/journal-s3-exports/{{EXPORT_ID}}"
+    },
+    {
+      "body": {
+        "ExclusiveEndTime": "",
+        "InclusiveStartTime": "",
+        "OutputFormat": "ION_BINARY",
+        "RoleArn": "",
+        "S3ExportConfiguration": {
+          "Bucket": {},
+          "EncryptionConfiguration": {
+            "KmsKeyArn": {},
+            "ObjectEncryptionType": {}
+          },
+          "Prefix": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ledgers/{name}/journal-s3-exports",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/journal-s3-exports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /ledgers/{name}/journal-s3-exports",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/journal-s3-exports"
+    },
+    {
+      "body": {
+        "BlockAddress": {
+          "IonText": {}
+        },
+        "DigestTipAddress": {
+          "IonText": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ledgers/{name}/block",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/block"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ledgers/{name}/digest",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/digest"
+    },
+    {
+      "body": {
+        "BlockAddress": {
+          "IonText": {}
+        },
+        "DigestTipAddress": {
+          "IonText": {}
+        },
+        "DocumentId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ledgers/{name}/revision",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/revision"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /ledgers/{name}/journal-kinesis-streams",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/journal-kinesis-streams"
+    },
+    {
+      "body": {
+        "ExclusiveEndTime": "",
+        "InclusiveStartTime": "",
+        "KinesisConfiguration": {
+          "AggregationEnabled": {},
+          "StreamArn": {}
+        },
+        "RoleArn": "",
+        "StreamName": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ledgers/{name}/journal-kinesis-streams",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/journal-kinesis-streams"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /journal-s3-exports",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/journal-s3-exports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{resourceArn}",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "PermissionsMode": "ALLOW_ALL"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_QLDB_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /ledgers/{name}/permissions-mode",
+      "note": "Replace {{AMAZON_QLDB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://qldb.{{REGION}}.amazonaws.com/ledgers/{{NAME}}/permissions-mode"
+    }
+  ]
+}

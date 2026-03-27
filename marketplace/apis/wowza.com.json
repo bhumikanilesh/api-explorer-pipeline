@@ -1,0 +1,724 @@
+{
+  "id": "wowza.com",
+  "info": {
+    "base_url": "https://api-sandbox.cloud.wowza.com/api/v1",
+    "description": "This operation regenerates the connection code of a stream target.",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation",
+      "text-generation"
+    ],
+    "title": "Wowza Streaming Cloud REST API Reference Documentation",
+    "version": "1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch Swagger information",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/api/v1/specs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch all live streams",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams"
+    },
+    {
+      "body": {
+        "live_stream": {
+          "aspect_ratio_height": 1080,
+          "aspect_ratio_width": 1920,
+          "billing_mode": "pay_as_you_go",
+          "broadcast_location": "eu_germany",
+          "closed_caption_type": "none",
+          "delivery_method": "push",
+          "delivery_protocols": [
+            "rtmp",
+            "rtsp",
+            "wowz"
+          ],
+          "delivery_type": "single-bitrate",
+          "disable_authentication": false,
+          "encoder": "wowza_gocoder",
+          "hosted_page": true,
+          "hosted_page_description": "My Hosted Page Description",
+          "hosted_page_logo_image": "https://prod.s3.amazonaws.com/uploads/player/hosted_page_logo_image/23424/5bad28.jpg",
+          "hosted_page_sharing_icons": true,
+          "hosted_page_title": "My Hosted Page",
+          "low_latency": false,
+          "name": "My Live Stream",
+          "password": "68332313",
+          "player_countdown": true,
+          "player_countdown_at": "2017-11-16T20:00:00.000Z",
+          "player_logo_image": "https://prod.s3.amazonaws.com/uploads/player/logo_image/23424/5bad28.jpg",
+          "player_logo_position": "top-right",
+          "player_responsive": false,
+          "player_type": "wowza_player",
+          "player_video_poster_image": "https://prod.s3.amazonaws.com/uploads/player/video_poster_image/23424/5bad28.jpg",
+          "player_width": 640,
+          "recording": true,
+          "remove_hosted_page_logo_image": true,
+          "remove_player_logo_image": true,
+          "remove_player_video_poster_image": true,
+          "source_url": "xyz.streamlock.net/vod/mp4:Movie.mov",
+          "target_delivery_protocol": "hls-https",
+          "transcoder_type": "transcoded",
+          "use_stream_source": false,
+          "username": "client2",
+          "video_fallback": false
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}"
+    },
+    {
+      "body": {
+        "live_stream": {
+          "aspect_ratio_height": 1080,
+          "aspect_ratio_width": 1920,
+          "closed_caption_type": "cea",
+          "delivery_method": "push",
+          "delivery_protocols": [
+            "rtmp",
+            "rtsp",
+            "wowz"
+          ],
+          "disable_authentication": false,
+          "encoder": "wowza_gocoder",
+          "hosted_page_description": "My Hosted Page Description",
+          "hosted_page_logo_image": "https://prod.s3.amazonaws.com/uploads/player/hosted_page_logo_image/23424/5bad28.jpg",
+          "hosted_page_sharing_icons": true,
+          "hosted_page_title": "My Hosted Page",
+          "name": "My Live Stream",
+          "password": "68332313",
+          "player_countdown": true,
+          "player_countdown_at": "2017-11-16T20:00:00.000Z",
+          "player_logo_image": "https://prod.s3.amazonaws.com/uploads/player/logo_image/23424/5bad28.jpg",
+          "player_logo_position": "top-right",
+          "player_responsive": false,
+          "player_type": "wowza_player",
+          "player_video_poster_image": "https://prod.s3.amazonaws.com/uploads/player/video_poster_image/23424/5bad28.jpg",
+          "player_width": 640,
+          "recording": true,
+          "remove_hosted_page_logo_image": true,
+          "remove_player_logo_image": true,
+          "remove_player_video_poster_image": true,
+          "source_url": "xyz.streamlock.net/vod/mp4:Movie.mov",
+          "target_delivery_protocol": "hls-https",
+          "use_stream_source": false,
+          "username": "client2",
+          "video_fallback": false
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Regenerate the connection code for a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}/regenerate_connection_code"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Reset a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}/reset"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Start a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}/start"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch the state of a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}/state"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch metrics for an active live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}/stats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Stop a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}/stop"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch the thumbnail URL of a live stream",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/live_streams/{{ID}}/thumbnail_url"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch all players",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch a player",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{ID}}"
+    },
+    {
+      "body": {
+        "player": {
+          "countdown": true,
+          "countdown_at": "2017-11-16T20:00:00.000Z",
+          "hosted_page": true,
+          "hosted_page_description": "My Hosted Page Description",
+          "hosted_page_logo_image": "[Base64-encoded string representation of an image]",
+          "hosted_page_sharing_icons": true,
+          "hosted_page_title": "My Hosted Page",
+          "logo_image": "[Base64-encoded string representation of an image]",
+          "logo_position": "top-right",
+          "remove_hosted_page_logo_image": true,
+          "remove_logo_image": true,
+          "remove_video_poster_image": true,
+          "responsive": false,
+          "type": "wowza_player",
+          "video_poster_image": "[Base64-encoded string representation of an image]",
+          "width": 640
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a player",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Rebuild player code",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{ID}}/rebuild"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch the state of a player",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{ID}}/state"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch all player URLs",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{PLAYER_ID}}/urls"
+    },
+    {
+      "body": {
+        "url": {
+          "bitrate": 4128,
+          "height": 1080,
+          "label": "1920",
+          "url": "http://somedomain.com/path/to/stream.m3u8",
+          "width": 1920
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a player URL",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{PLAYER_ID}}/urls"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a player URL",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{PLAYER_ID}}/urls/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch a player URL",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{PLAYER_ID}}/urls/{{ID}}"
+    },
+    {
+      "body": {
+        "url": {
+          "bitrate": 4128,
+          "height": 1080,
+          "label": "1920",
+          "url": "http://somedomain.com/path/to/stream.m3u8",
+          "width": 1920
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a player URL",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/players/{{PLAYER_ID}}/urls/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch all recordings",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/recordings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a recording",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/recordings/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch a recording",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/recordings/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch the state of a recording",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/recordings/{{ID}}/state"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch all schedules",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/schedules"
+    },
+    {
+      "body": {
+        "schedule": {
+          "action_type": "start_stop",
+          "end_repeat": "2017-12-15",
+          "name": "Scheduled start for my camera",
+          "recurrence_data": "monday,tuesday,wednesday,thursday,friday",
+          "recurrence_type": "recur",
+          "start_repeat": "2017-11-16",
+          "start_transcoder": "2017-11-16T00:00:00.000Z",
+          "stop_transcoder": "2017-12-15T23:59:59.999Z",
+          "transcoder_id": "Vq7zwF1P"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a schedule",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/schedules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a schedule",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/schedules/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch a schedule",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/schedules/{{ID}}"
+    },
+    {
+      "body": {
+        "schedule": {
+          "action_type": "start_stop",
+          "end_repeat": "2017-12-15",
+          "name": "Scheduled start for my camera",
+          "recurrence_data": "monday,tuesday,wednesday,thursday,friday",
+          "start_repeat": "2017-11-16",
+          "start_transcoder": "2017-11-16T00:00:00.000Z",
+          "stop_transcoder": "2017-12-15T23:59:59.999Z"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a schedule",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/schedules/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Disable a schedule",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/schedules/{{ID}}/disable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Enable a schedule",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/schedules/{{ID}}/enable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch the state of a schedule",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/schedules/{{ID}}/state"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch all stream sources",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_sources"
+    },
+    {
+      "body": {
+        "stream_source": {
+          "backup_ip_address": "12.13.14.16",
+          "ip_address": "12.13.14.16",
+          "location": "us_west_california",
+          "location_method": "region",
+          "name": "My Stream Source"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add a stream source",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_sources"
+    },
+    {
+      "body": {
+        "stream_source": {
+          "backup_ip_address": "12.13.14.16",
+          "ip_address": "12.13.14.16",
+          "location": "us_west_california",
+          "location_method": "region",
+          "name": "My Stream Source"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Deprecated operation",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_sources/add"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a stream source",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_sources/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch a stream source",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_sources/{{ID}}"
+    },
+    {
+      "body": {
+        "stream_source": {
+          "name": "My Stream Source"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a stream source",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_sources/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch all stream targets",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets"
+    },
+    {
+      "body": {
+        "stream_target": {
+          "location": "us_west_california",
+          "name": "My RTMP Stream Target",
+          "provider": "akamai",
+          "type": "WowzaStreamTarget"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a stream target",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets"
+    },
+    {
+      "body": {
+        "stream_target": {
+          "chunk_size": 10,
+          "location": "eu_germany",
+          "name": "My Stream Target",
+          "provider": "akamai",
+          "type": "WowzaStreamTarget",
+          "use_cors": true,
+          "use_https": true,
+          "use_secure_ingest": true
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Deprecated operation",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets/add"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a stream target",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch a stream target",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets/{{ID}}"
+    },
+    {
+      "body": {
+        "stream_target": {
+          "backup_url": "rtmp://b.ep337857.i.akamaientrypoint.net/EntryPoint",
+          "chunk_size": 10,
+          "enabled": true,
+          "hds_playback_url": "rtmp://cp319499.live.edgefcs.net/live/c9467d50@337857",
+          "hls_playback_url": "http://xyz.akamaihd.net/z/723a8b9c_1@337857/manifest.f4m",
+          "ingest_ip_whitelist": [
+            "10.11.12.*",
+            "13.12.11.10"
+          ],
+          "name": "My Custom Stream Target",
+          "password": "cb1e77e98d",
+          "primary_url": "rtmp://p.ep337857.i.akamaientrypoint.net/EntryPoint",
+          "provider": "rtmp",
+          "rtmp_playback_url": "rtmp://cp123456.live.edgefcs.net/live//[EVENT]@654321",
+          "source_url": "ws://example.com/stream/stream1",
+          "stream_name": "c8467d50@337857",
+          "username": "319699"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a stream target",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch current health metrics for an active Wowza ultra low latency stream target",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets/{{ID}}/metrics/current"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Fetch historic health metrics for a Wowza ultra low latency stream target",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets/{{ID}}/metrics/historic"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Regenerate the connection code for a stream target",
+      "note": "Replace {{WOWZA_STREAMING_CLOUD_REST_API_REFERENCE_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.cloud.wowza.com/api/v1/stream_targets/{{ID}}/regenerate_connection_code"
+    }
+  ]
+}

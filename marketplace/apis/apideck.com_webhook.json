@@ -1,0 +1,124 @@
+{
+  "id": "apideck.com_webhook",
+  "info": {
+    "base_url": "https://unify.apideck.com",
+    "description": "Execute a webhook",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Webhook API",
+    "version": "9.3.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List event logs",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/webhook/logs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Resolve and Execute a connection webhook",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/webhook/w/{{ID}}/{{SERVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List webhook subscriptions",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/webhook/webhooks"
+    },
+    {
+      "body": {
+        "delivery_url": "https://example.com/my/webhook/endpoint",
+        "description": "A description",
+        "events": [
+          "vault.connection.created",
+          "vault.connection.updated"
+        ],
+        "status": "enabled",
+        "unified_api": "crm"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create webhook subscription",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key",
+      "url": "https://unify.apideck.com/webhook/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete webhook subscription",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/webhook/webhooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get webhook subscription",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/webhook/webhooks/{{ID}}"
+    },
+    {
+      "body": {
+        "delivery_url": "https://example.com/my/webhook/endpoint",
+        "description": "A description",
+        "events": [
+          "vault.connection.created",
+          "vault.connection.updated"
+        ],
+        "status": "enabled"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update webhook subscription",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/webhook/webhooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Execute a webhook",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/webhook/webhooks/{{ID}}/execute/{{SERVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{WEBHOOK_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Execute a webhook",
+      "note": "Replace {{WEBHOOK_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://unify.apideck.com/webhook/webhooks/{{ID}}/x/{{SERVICE_ID}}"
+    }
+  ]
+}

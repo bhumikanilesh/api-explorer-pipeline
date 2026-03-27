@@ -1,0 +1,592 @@
+{
+  "id": "soundcloud.com",
+  "info": {
+    "base_url": "https://api.soundcloud.com",
+    "description": "SoundCloud Public API Specification provides Voice & Audio capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "voice"
+    ],
+    "title": "SoundCloud Public API Specification",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "The OAuth2 authorization endpoint. Your app redirects a user to this endpoint, allowing them to delegate access to their account.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/connect"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Unlikes a playlist.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/likes/playlists/{{PLAYLIST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Likes a playlist.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/likes/playlists/{{PLAYLIST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Unlikes a track.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/likes/tracks/{{TRACK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Likes a track.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/likes/tracks/{{TRACK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the authenticated user’s information.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the authenticated user's activities.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/activities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Recent the authenticated user's activities.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/activities/all/own"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the authenticated user's recent track related activities.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/activities/tracks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of the authenticated user's connected social accounts.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/connections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the authenticated user's connected social account.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/me/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns user’s favorites ids. (use /me/likes/tracks instead to fetch the authenticated user's likes)",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/favorites/ids"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of users who are following the authenticated user.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/followers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a user who is following the authenticated user. (use /users/{user_id} instead, to fetch the user details)",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/me/followers/{{FOLLOWER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of users who are followed by the authenticated user.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/followings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of recent tracks from users followed by the authenticated user.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/followings/tracks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a user who is followed by the authenticated user.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/me/followings/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a user who is followed by the authenticated user. (use /users/{user_id} instead, to fetch the user details)",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/me/followings/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Follows a user.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/me/followings/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of favorited or liked tracks of the authenticated user.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/likes/tracks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns user’s playlists (sets).",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/playlists"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns playlist. (use /playlists/{playlist_id} instead, to fetch the playlist details)",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/me/playlists/{{PLAYLIST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of user's tracks.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/me/tracks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a specified track. (use /tracks/{track_id} instead, to fetch the track details)",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/me/tracks/{{TRACK_ID}}"
+    },
+    {
+      "body": {
+        "authorization_code": "",
+        "client_id": "",
+        "client_secret": "",
+        "grant_type": "authorization_code",
+        "redirect_uri": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "This endpoint accepts POST requests and is used to provision access tokens once a user has authorized your application.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/oauth2/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Performs a playlist search based on a query",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/playlists"
+    },
+    {
+      "body": {
+        "playlist": {
+          "description": "",
+          "sharing": "public",
+          "title": "",
+          "tracks": [
+            {
+              "id": ""
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Creates a playlist.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/playlists"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a playlist.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/playlists/{{PLAYLIST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a playlist.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/playlists/{{PLAYLIST_ID}}"
+    },
+    {
+      "body": {
+        "playlist": {
+          "description": "",
+          "sharing": "public",
+          "title": "",
+          "tracks": [
+            {
+              "id": ""
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Updates a playlist.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/playlists/{{PLAYLIST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a collection of playlist's reposters.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/playlists/{{PLAYLIST_ID}}/reposters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns tracks under a playlist.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/playlists/{{PLAYLIST_ID}}/tracks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Removes a repost on a playlist as the authenticated user",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/reposts/playlists/{{PLAYLIST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reposts a playlist as the authenticated user",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/reposts/playlists/{{PLAYLIST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Removes a repost on a track as the authenticated user",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/reposts/tracks/{{TRACK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reposts a track as the authenticated user",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/reposts/tracks/{{TRACK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Resolves soundcloud.com URLs to Resource URLs to use with the API.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/resolve"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Performs a track search based on a query",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/tracks"
+    },
+    {
+      "body": {
+        "track[artwork_data]": "",
+        "track[asset_data]": "",
+        "track[commentable]": true,
+        "track[description]": "",
+        "track[downloadable]": true,
+        "track[embeddable_by]": "all",
+        "track[genre]": "",
+        "track[isrc]": "",
+        "track[label_name]": "",
+        "track[license]": "no-rights-reserved",
+        "track[permalink]": "",
+        "track[purchase_url]": "",
+        "track[release]": "",
+        "track[release_date]": "",
+        "track[sharing]": "public",
+        "track[streamable]": true,
+        "track[tag_list]": "",
+        "track[title]": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Uploads a new track.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/tracks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a track.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a track.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}"
+    },
+    {
+      "body": {
+        "track": {
+          "commentable": true,
+          "description": "",
+          "downloadable": true,
+          "embeddable_by": "all",
+          "genre": "",
+          "isrc": "",
+          "label_name": "",
+          "license": "no-rights-reserved",
+          "permalink": "",
+          "purchase_url": "",
+          "release": "",
+          "release_date": "",
+          "sharing": "public",
+          "streamable": true,
+          "tag_list": "",
+          "title": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Updates a track's information.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the comments posted on the track(track_id).",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}/comments"
+    },
+    {
+      "body": {
+        "comment": {
+          "body": "test comment",
+          "timestamp": ""
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Returns the newly created comment on success",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}/comments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of users who have favorited or liked the track.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}/favoriters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns all related tracks of track on SoundCloud.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}/related"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a collection of track's reposters.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}/reposters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a track's streamable URLs",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/tracks/{{TRACK_ID}}/streams"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Performs a user search based on a query",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://api.soundcloud.com/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a user.",
+      "note": "Replace {{SOUNDCLOUD_PUBLIC_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.soundcloud.com/users/{{USER_ID}}"
+    }
+  ]
+}

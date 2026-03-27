@@ -1,0 +1,189 @@
+{
+  "id": "codat.io_sync-for-expenses",
+  "info": {
+    "base_url": "https://api.codat.io",
+    "description": "Creates an attachment in the accounting software against the given transactionId",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Codat Expense API",
+    "version": "prealpha"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get company configuration",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/config"
+    },
+    {
+      "body": {
+        "bankAccount": {
+          "id": "32"
+        },
+        "customer": {
+          "id": "142"
+        },
+        "supplier": {
+          "id": "124"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Set company configuration",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Partner Expense connection",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/connections/partnerExpense"
+    },
+    {
+      "body": {
+        "items": [
+          {
+            "currency": "GBP",
+            "currencyRate": 0.0,
+            "id": "4d7c6929-7770-412b-91bb-44d3bc71d111",
+            "issueDate": "2022-10-23T00:00:00Z",
+            "lines": [
+              {
+                "accountRef": {
+                  "id": {}
+                },
+                "netAmount": 110.42,
+                "taxAmount": 14.43,
+                "taxRateRef": {
+                  "id": {}
+                },
+                "trackingRefs": [
+                  {}
+                ]
+              }
+            ],
+            "merchantName": "Amazon UK",
+            "notes": "APPLE.COM/BILL - 09001077498 - Card Ending: 4590",
+            "type": "Payment"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create expense-transactions",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/data/expense-transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Mapping options",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/mappingOptions"
+    },
+    {
+      "body": {
+        "datasetIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Initiate sync",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/syncs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Last successful sync",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/syncs/lastSuccessful/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Latest sync status",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/syncs/latest/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List sync statuses",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/syncs/list/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Sync status",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/syncs/{{SYNC_ID}}/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Sync transactions",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/syncs/{{SYNC_ID}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Sync Transaction",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/syncs/{{SYNC_ID}}/transactions/{{TRANSACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CODAT_EXPENSE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upload attachment",
+      "note": "Replace {{CODAT_EXPENSE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.codat.io/companies/{{COMPANY_ID}}/sync/expenses/syncs/{{SYNC_ID}}/transactions/{{TRANSACTION_ID}}/attachments"
+    }
+  ]
+}

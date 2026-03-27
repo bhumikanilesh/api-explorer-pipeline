@@ -1,0 +1,792 @@
+{
+  "id": "amazonaws.com_iotanalytics",
+  "info": {
+    "base_url": "http://iotanalytics.{region}.amazonaws.com",
+    "description": "Removes the given tags (metadata) from the resource.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS IoT Analytics",
+    "version": "2017-11-27"
+  },
+  "requests": [
+    {
+      "body": {
+        "channelName": "",
+        "messages": [
+          {
+            "messageId": {},
+            "payload": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /messages/batch",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/messages/batch"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /pipelines/{pipelineName}/reprocessing/{reprocessingId}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/pipelines/{{PIPELINE_NAME}}/reprocessing/{{REPROCESSING_ID}}"
+    },
+    {
+      "body": {
+        "channelName": "",
+        "channelStorage": {
+          "customerManagedS3": {
+            "bucket": {},
+            "keyPrefix": {},
+            "roleArn": {}
+          },
+          "serviceManagedS3": {}
+        },
+        "retentionPeriod": {
+          "numberOfDays": {},
+          "unlimited": {}
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channels",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/channels"
+    },
+    {
+      "body": {
+        "actions": [
+          {
+            "actionName": {},
+            "containerAction": {
+              "executionRoleArn": {},
+              "image": {},
+              "resourceConfiguration": {},
+              "variables": {}
+            },
+            "queryAction": {
+              "filters": {},
+              "sqlQuery": {}
+            }
+          }
+        ],
+        "contentDeliveryRules": [
+          {
+            "destination": {
+              "iotEventsDestinationConfiguration": {},
+              "s3DestinationConfiguration": {}
+            },
+            "entryName": {}
+          }
+        ],
+        "datasetName": "",
+        "lateDataRules": [
+          {
+            "ruleConfiguration": {
+              "deltaTimeSessionWindowConfiguration": {}
+            },
+            "ruleName": {}
+          }
+        ],
+        "retentionPeriod": {
+          "numberOfDays": {},
+          "unlimited": {}
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ],
+        "triggers": [
+          {
+            "dataset": {
+              "name": {}
+            },
+            "schedule": {
+              "expression": {}
+            }
+          }
+        ],
+        "versioningConfiguration": {
+          "maxVersions": {},
+          "unlimited": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /datasets",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets"
+    },
+    {
+      "body": {
+        "versionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /datasets/{datasetName}/content",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets/{{DATASET_NAME}}/content"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /datasets/{datasetName}/content",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets/{{DATASET_NAME}}/content"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets/{datasetName}/content",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets/{{DATASET_NAME}}/content"
+    },
+    {
+      "body": {
+        "datastoreName": "",
+        "datastorePartitions": {
+          "partitions": {}
+        },
+        "datastoreStorage": {
+          "customerManagedS3": {
+            "bucket": {},
+            "keyPrefix": {},
+            "roleArn": {}
+          },
+          "iotSiteWiseMultiLayerStorage": {
+            "customerManagedS3Storage": {
+              "bucket": {},
+              "keyPrefix": {}
+            }
+          },
+          "serviceManagedS3": {}
+        },
+        "fileFormatConfiguration": {
+          "jsonConfiguration": {},
+          "parquetConfiguration": {
+            "schemaDefinition": {
+              "columns": {}
+            }
+          }
+        },
+        "retentionPeriod": {
+          "numberOfDays": {},
+          "unlimited": {}
+        },
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /datastores",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datastores"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datastores",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datastores"
+    },
+    {
+      "body": {
+        "pipelineActivities": [
+          {
+            "addAttributes": {
+              "attributes": {},
+              "name": {},
+              "next": {}
+            },
+            "channel": {
+              "channelName": {},
+              "name": {},
+              "next": {}
+            },
+            "datastore": {
+              "datastoreName": {},
+              "name": {}
+            },
+            "deviceRegistryEnrich": {
+              "attribute": {},
+              "name": {},
+              "next": {},
+              "roleArn": {},
+              "thingName": {}
+            },
+            "deviceShadowEnrich": {
+              "attribute": {},
+              "name": {},
+              "next": {},
+              "roleArn": {},
+              "thingName": {}
+            },
+            "filter": {
+              "filter": {},
+              "name": {},
+              "next": {}
+            },
+            "lambda": {
+              "batchSize": {},
+              "lambdaName": {},
+              "name": {},
+              "next": {}
+            },
+            "math": {
+              "attribute": {},
+              "math": {},
+              "name": {},
+              "next": {}
+            },
+            "removeAttributes": {
+              "attributes": {},
+              "name": {},
+              "next": {}
+            },
+            "selectAttributes": {
+              "attributes": {},
+              "name": {},
+              "next": {}
+            }
+          }
+        ],
+        "pipelineName": "",
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /pipelines",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/pipelines"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /pipelines",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/pipelines"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /channels/{channelName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/channels/{{CHANNEL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels/{channelName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/channels/{{CHANNEL_NAME}}"
+    },
+    {
+      "body": {
+        "channelStorage": {
+          "customerManagedS3": {
+            "bucket": {},
+            "keyPrefix": {},
+            "roleArn": {}
+          },
+          "serviceManagedS3": {}
+        },
+        "retentionPeriod": {
+          "numberOfDays": {},
+          "unlimited": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channels/{channelName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/channels/{{CHANNEL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /datasets/{datasetName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets/{{DATASET_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets/{datasetName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets/{{DATASET_NAME}}"
+    },
+    {
+      "body": {
+        "actions": [
+          {
+            "actionName": {},
+            "containerAction": {
+              "executionRoleArn": {},
+              "image": {},
+              "resourceConfiguration": {},
+              "variables": {}
+            },
+            "queryAction": {
+              "filters": {},
+              "sqlQuery": {}
+            }
+          }
+        ],
+        "contentDeliveryRules": [
+          {
+            "destination": {
+              "iotEventsDestinationConfiguration": {},
+              "s3DestinationConfiguration": {}
+            },
+            "entryName": {}
+          }
+        ],
+        "lateDataRules": [
+          {
+            "ruleConfiguration": {
+              "deltaTimeSessionWindowConfiguration": {}
+            },
+            "ruleName": {}
+          }
+        ],
+        "retentionPeriod": {
+          "numberOfDays": {},
+          "unlimited": {}
+        },
+        "triggers": [
+          {
+            "dataset": {
+              "name": {}
+            },
+            "schedule": {
+              "expression": {}
+            }
+          }
+        ],
+        "versioningConfiguration": {
+          "maxVersions": {},
+          "unlimited": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /datasets/{datasetName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets/{{DATASET_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /datastores/{datastoreName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datastores/{{DATASTORE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datastores/{datastoreName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datastores/{{DATASTORE_NAME}}"
+    },
+    {
+      "body": {
+        "datastoreStorage": {
+          "customerManagedS3": {
+            "bucket": {},
+            "keyPrefix": {},
+            "roleArn": {}
+          },
+          "iotSiteWiseMultiLayerStorage": {
+            "customerManagedS3Storage": {
+              "bucket": {},
+              "keyPrefix": {}
+            }
+          },
+          "serviceManagedS3": {}
+        },
+        "fileFormatConfiguration": {
+          "jsonConfiguration": {},
+          "parquetConfiguration": {
+            "schemaDefinition": {
+              "columns": {}
+            }
+          }
+        },
+        "retentionPeriod": {
+          "numberOfDays": {},
+          "unlimited": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /datastores/{datastoreName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datastores/{{DATASTORE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /pipelines/{pipelineName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/pipelines/{{PIPELINE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /pipelines/{pipelineName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/pipelines/{{PIPELINE_NAME}}"
+    },
+    {
+      "body": {
+        "pipelineActivities": [
+          {
+            "addAttributes": {
+              "attributes": {},
+              "name": {},
+              "next": {}
+            },
+            "channel": {
+              "channelName": {},
+              "name": {},
+              "next": {}
+            },
+            "datastore": {
+              "datastoreName": {},
+              "name": {}
+            },
+            "deviceRegistryEnrich": {
+              "attribute": {},
+              "name": {},
+              "next": {},
+              "roleArn": {},
+              "thingName": {}
+            },
+            "deviceShadowEnrich": {
+              "attribute": {},
+              "name": {},
+              "next": {},
+              "roleArn": {},
+              "thingName": {}
+            },
+            "filter": {
+              "filter": {},
+              "name": {},
+              "next": {}
+            },
+            "lambda": {
+              "batchSize": {},
+              "lambdaName": {},
+              "name": {},
+              "next": {}
+            },
+            "math": {
+              "attribute": {},
+              "math": {},
+              "name": {},
+              "next": {}
+            },
+            "removeAttributes": {
+              "attributes": {},
+              "name": {},
+              "next": {}
+            },
+            "selectAttributes": {
+              "attributes": {},
+              "name": {},
+              "next": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /pipelines/{pipelineName}",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/pipelines/{{PIPELINE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /logging",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/logging"
+    },
+    {
+      "body": {
+        "loggingOptions": {
+          "enabled": {},
+          "level": {},
+          "roleArn": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /logging",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/logging"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /datasets/{datasetName}/contents",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/datasets/{{DATASET_NAME}}/contents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags#resourceArn",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/tags#resourceArn"
+    },
+    {
+      "body": {
+        "tags": [
+          {
+            "key": {},
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags#resourceArn",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/tags#resourceArn"
+    },
+    {
+      "body": {
+        "payloads": [
+          ""
+        ],
+        "pipelineActivity": {
+          "addAttributes": {
+            "attributes": {},
+            "name": {},
+            "next": {}
+          },
+          "channel": {
+            "channelName": {},
+            "name": {},
+            "next": {}
+          },
+          "datastore": {
+            "datastoreName": {},
+            "name": {}
+          },
+          "deviceRegistryEnrich": {
+            "attribute": {},
+            "name": {},
+            "next": {},
+            "roleArn": {},
+            "thingName": {}
+          },
+          "deviceShadowEnrich": {
+            "attribute": {},
+            "name": {},
+            "next": {},
+            "roleArn": {},
+            "thingName": {}
+          },
+          "filter": {
+            "filter": {},
+            "name": {},
+            "next": {}
+          },
+          "lambda": {
+            "batchSize": {},
+            "lambdaName": {},
+            "name": {},
+            "next": {}
+          },
+          "math": {
+            "attribute": {},
+            "math": {},
+            "name": {},
+            "next": {}
+          },
+          "removeAttributes": {
+            "attributes": {},
+            "name": {},
+            "next": {}
+          },
+          "selectAttributes": {
+            "attributes": {},
+            "name": {},
+            "next": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /pipelineactivities/run",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/pipelineactivities/run"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels/{channelName}/sample",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/channels/{{CHANNEL_NAME}}/sample"
+    },
+    {
+      "body": {
+        "channelMessages": {
+          "s3Paths": {}
+        },
+        "endTime": "",
+        "startTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /pipelines/{pipelineName}/reprocessing",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/pipelines/{{PIPELINE_NAME}}/reprocessing"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_ANALYTICS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags#resourceArn&tagKeys",
+      "note": "Replace {{AWS_IOT_ANALYTICS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotanalytics.{{REGION}}.amazonaws.com/tags#resourceArn&tagKeys"
+    }
+  ]
+}

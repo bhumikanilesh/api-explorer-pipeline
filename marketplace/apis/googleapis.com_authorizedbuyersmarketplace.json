@@ -1,0 +1,702 @@
+{
+  "id": "googleapis.com_authorizedbuyersmarketplace",
+  "info": {
+    "base_url": "https://authorizedbuyersmarketplace.googleapis.com/",
+    "description": "Cancels an ongoing negotiation on a proposal. This does not cancel or end serving for the deals if the proposal has been finalized. If the proposal has not been finalized before, calling this method...",
+    "source": "apis.guru",
+    "tags": [
+      "image-generation"
+    ],
+    "title": "Authorized Buyers Marketplace API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "clients": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{auctionPackage}:subscribeClients",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{AUCTION_PACKAGE}}:subscribeClients"
+    },
+    {
+      "body": {
+        "clients": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{auctionPackage}:unsubscribeClients",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{AUCTION_PACKAGE}}:unsubscribeClients"
+    },
+    {
+      "body": {
+        "buyerContacts": [
+          {
+            "displayName": "",
+            "email": ""
+          }
+        ],
+        "client": "",
+        "displayName": "",
+        "estimatedGrossSpend": {
+          "currencyCode": "",
+          "nanos": 0,
+          "units": ""
+        },
+        "flightEndTime": "",
+        "flightStartTime": "",
+        "geoTargeting": {
+          "excludedCriteriaIds": [
+            ""
+          ],
+          "targetedCriteriaIds": [
+            ""
+          ]
+        },
+        "inventorySizeTargeting": {
+          "excludedInventorySizes": [
+            {
+              "height": "",
+              "type": "TYPE_UNSPECIFIED",
+              "width": ""
+            }
+          ],
+          "targetedInventorySizes": [
+            {
+              "height": "",
+              "type": "TYPE_UNSPECIFIED",
+              "width": ""
+            }
+          ]
+        },
+        "note": "",
+        "preferredDealTerms": {
+          "fixedPrice": {
+            "amount": {
+              "currencyCode": "",
+              "nanos": 0,
+              "units": ""
+            },
+            "type": "TYPE_UNSPECIFIED"
+          }
+        },
+        "programmaticGuaranteedTerms": {
+          "fixedPrice": {
+            "amount": {
+              "currencyCode": "",
+              "nanos": 0,
+              "units": ""
+            },
+            "type": "TYPE_UNSPECIFIED"
+          },
+          "guaranteedLooks": "",
+          "impressionCap": "",
+          "minimumDailyLooks": "",
+          "percentShareOfVoice": "",
+          "reservationType": "RESERVATION_TYPE_UNSPECIFIED"
+        },
+        "publisherProfile": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{buyer}/proposals:sendRfp",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{BUYER}}/proposals:sendRfp"
+    },
+    {
+      "body": {
+        "creative": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{deal}:addCreative",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{DEAL}}:addCreative"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{deal}:setReadyToServe",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{DEAL}}:setReadyToServe"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{name}",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{name}",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "billedBuyer": "",
+        "buyer": "",
+        "client": "",
+        "createTime": "",
+        "creativeRequirements": {
+          "creativeFormat": "CREATIVE_FORMAT_UNSPECIFIED",
+          "creativePreApprovalPolicy": "CREATIVE_PRE_APPROVAL_POLICY_UNSPECIFIED",
+          "creativeSafeFrameCompatibility": "CREATIVE_SAFE_FRAME_COMPATIBILITY_UNSPECIFIED",
+          "maxAdDurationMs": "",
+          "programmaticCreativeSource": "PROGRAMMATIC_CREATIVE_SOURCE_UNSPECIFIED",
+          "skippableAdType": "SKIPPABLE_AD_TYPE_UNSPECIFIED"
+        },
+        "dealType": "DEAL_TYPE_UNSPECIFIED",
+        "deliveryControl": {
+          "companionDeliveryType": "COMPANION_DELIVERY_TYPE_UNSPECIFIED",
+          "creativeRotationType": "CREATIVE_ROTATION_TYPE_UNSPECIFIED",
+          "deliveryRateType": "DELIVERY_RATE_TYPE_UNSPECIFIED",
+          "frequencyCap": [
+            {
+              "maxImpressions": 0,
+              "timeUnitType": "TIME_UNIT_TYPE_UNSPECIFIED",
+              "timeUnitsCount": 0
+            }
+          ],
+          "roadblockingType": "ROADBLOCKING_TYPE_UNSPECIFIED"
+        },
+        "description": "",
+        "displayName": "",
+        "estimatedGrossSpend": {
+          "currencyCode": "",
+          "nanos": 0,
+          "units": ""
+        },
+        "flightEndTime": "",
+        "flightStartTime": "",
+        "name": "",
+        "preferredDealTerms": {
+          "fixedPrice": {
+            "amount": {
+              "currencyCode": "",
+              "nanos": 0,
+              "units": ""
+            },
+            "type": "TYPE_UNSPECIFIED"
+          }
+        },
+        "privateAuctionTerms": {
+          "floorPrice": {
+            "amount": {
+              "currencyCode": "",
+              "nanos": 0,
+              "units": ""
+            },
+            "type": "TYPE_UNSPECIFIED"
+          },
+          "openAuctionAllowed": false
+        },
+        "programmaticGuaranteedTerms": {
+          "fixedPrice": {
+            "amount": {
+              "currencyCode": "",
+              "nanos": 0,
+              "units": ""
+            },
+            "type": "TYPE_UNSPECIFIED"
+          },
+          "guaranteedLooks": "",
+          "impressionCap": "",
+          "minimumDailyLooks": "",
+          "percentShareOfVoice": "",
+          "reservationType": "RESERVATION_TYPE_UNSPECIFIED"
+        },
+        "proposalRevision": "",
+        "publisherProfile": "",
+        "sellerTimeZone": {
+          "id": "",
+          "version": ""
+        },
+        "targeting": {
+          "daypartTargeting": {
+            "dayParts": [
+              {
+                "dayOfWeek": "DAY_OF_WEEK_UNSPECIFIED",
+                "endTime": {
+                  "hours": {},
+                  "minutes": {},
+                  "nanos": {},
+                  "seconds": {}
+                },
+                "startTime": {
+                  "hours": {},
+                  "minutes": {},
+                  "nanos": {},
+                  "seconds": {}
+                }
+              }
+            ],
+            "timeZoneType": "TIME_ZONE_TYPE_UNSPECIFIED"
+          },
+          "geoTargeting": {
+            "excludedCriteriaIds": [
+              ""
+            ],
+            "targetedCriteriaIds": [
+              ""
+            ]
+          },
+          "inventorySizeTargeting": {
+            "excludedInventorySizes": [
+              {
+                "height": "",
+                "type": "TYPE_UNSPECIFIED",
+                "width": ""
+              }
+            ],
+            "targetedInventorySizes": [
+              {
+                "height": "",
+                "type": "TYPE_UNSPECIFIED",
+                "width": ""
+              }
+            ]
+          },
+          "inventoryTypeTargeting": {
+            "inventoryTypes": [
+              "INVENTORY_TYPE_UNSPECIFIED"
+            ]
+          },
+          "placementTargeting": {
+            "mobileApplicationTargeting": {
+              "firstPartyTargeting": {
+                "excludedAppIds": [
+                  {}
+                ],
+                "targetedAppIds": [
+                  {}
+                ]
+              }
+            },
+            "uriTargeting": {
+              "excludedUris": [
+                ""
+              ],
+              "targetedUris": [
+                ""
+              ]
+            }
+          },
+          "technologyTargeting": {
+            "deviceCapabilityTargeting": {
+              "excludedCriteriaIds": [
+                ""
+              ],
+              "targetedCriteriaIds": [
+                ""
+              ]
+            },
+            "deviceCategoryTargeting": {
+              "excludedCriteriaIds": [
+                ""
+              ],
+              "targetedCriteriaIds": [
+                ""
+              ]
+            },
+            "operatingSystemTargeting": {
+              "operatingSystemCriteria": {
+                "excludedCriteriaIds": [
+                  {}
+                ],
+                "targetedCriteriaIds": [
+                  {}
+                ]
+              },
+              "operatingSystemVersionCriteria": {
+                "excludedCriteriaIds": [
+                  {}
+                ],
+                "targetedCriteriaIds": [
+                  {}
+                ]
+              }
+            }
+          },
+          "userListTargeting": {
+            "excludedCriteriaIds": [
+              ""
+            ],
+            "targetedCriteriaIds": [
+              ""
+            ]
+          },
+          "videoTargeting": {
+            "excludedPositionTypes": [
+              "POSITION_TYPE_UNSPECIFIED"
+            ],
+            "targetedPositionTypes": [
+              "POSITION_TYPE_UNSPECIFIED"
+            ]
+          }
+        },
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/{name}",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}"
+    },
+    {
+      "body": {
+        "proposalRevision": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:accept",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}:accept"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:activate",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}:activate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:deactivate",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}:deactivate"
+    },
+    {
+      "body": {
+        "reason": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:pause",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}:pause"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:resume",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}:resume"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:subscribe",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}:subscribe"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{name}:unsubscribe",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{NAME}}:unsubscribe"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/auctionPackages",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/auctionPackages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/clients",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/clients"
+    },
+    {
+      "body": {
+        "displayName": "",
+        "name": "",
+        "partnerClientId": "",
+        "role": "CLIENT_ROLE_UNSPECIFIED",
+        "sellerVisible": false,
+        "state": "STATE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/clients",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/clients"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/deals",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/deals"
+    },
+    {
+      "body": {
+        "requests": [
+          {
+            "deal": {
+              "billedBuyer": "",
+              "buyer": "",
+              "client": "",
+              "createTime": "",
+              "creativeRequirements": {
+                "creativeFormat": "CREATIVE_FORMAT_UNSPECIFIED",
+                "creativePreApprovalPolicy": "CREATIVE_PRE_APPROVAL_POLICY_UNSPECIFIED",
+                "creativeSafeFrameCompatibility": "CREATIVE_SAFE_FRAME_COMPATIBILITY_UNSPECIFIED",
+                "maxAdDurationMs": "",
+                "programmaticCreativeSource": "PROGRAMMATIC_CREATIVE_SOURCE_UNSPECIFIED",
+                "skippableAdType": "SKIPPABLE_AD_TYPE_UNSPECIFIED"
+              },
+              "dealType": "DEAL_TYPE_UNSPECIFIED",
+              "deliveryControl": {
+                "companionDeliveryType": "COMPANION_DELIVERY_TYPE_UNSPECIFIED",
+                "creativeRotationType": "CREATIVE_ROTATION_TYPE_UNSPECIFIED",
+                "deliveryRateType": "DELIVERY_RATE_TYPE_UNSPECIFIED",
+                "frequencyCap": [
+                  {}
+                ],
+                "roadblockingType": "ROADBLOCKING_TYPE_UNSPECIFIED"
+              },
+              "description": "",
+              "displayName": "",
+              "estimatedGrossSpend": {
+                "currencyCode": "",
+                "nanos": 0,
+                "units": ""
+              },
+              "flightEndTime": "",
+              "flightStartTime": "",
+              "name": "",
+              "preferredDealTerms": {
+                "fixedPrice": {
+                  "amount": {},
+                  "type": {}
+                }
+              },
+              "privateAuctionTerms": {
+                "floorPrice": {
+                  "amount": {},
+                  "type": {}
+                },
+                "openAuctionAllowed": false
+              },
+              "programmaticGuaranteedTerms": {
+                "fixedPrice": {
+                  "amount": {},
+                  "type": {}
+                },
+                "guaranteedLooks": "",
+                "impressionCap": "",
+                "minimumDailyLooks": "",
+                "percentShareOfVoice": "",
+                "reservationType": "RESERVATION_TYPE_UNSPECIFIED"
+              },
+              "proposalRevision": "",
+              "publisherProfile": "",
+              "sellerTimeZone": {
+                "id": "",
+                "version": ""
+              },
+              "targeting": {
+                "daypartTargeting": {
+                  "dayParts": {},
+                  "timeZoneType": {}
+                },
+                "geoTargeting": {
+                  "excludedCriteriaIds": {},
+                  "targetedCriteriaIds": {}
+                },
+                "inventorySizeTargeting": {
+                  "excludedInventorySizes": {},
+                  "targetedInventorySizes": {}
+                },
+                "inventoryTypeTargeting": {
+                  "inventoryTypes": {}
+                },
+                "placementTargeting": {
+                  "mobileApplicationTargeting": {},
+                  "uriTargeting": {}
+                },
+                "technologyTargeting": {
+                  "deviceCapabilityTargeting": {},
+                  "deviceCategoryTargeting": {},
+                  "operatingSystemTargeting": {}
+                },
+                "userListTargeting": {
+                  "excludedCriteriaIds": {},
+                  "targetedCriteriaIds": {}
+                },
+                "videoTargeting": {
+                  "excludedPositionTypes": {},
+                  "targetedPositionTypes": {}
+                }
+              },
+              "updateTime": ""
+            },
+            "updateMask": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/deals:batchUpdate",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/deals:batchUpdate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/finalizedDeals",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/finalizedDeals"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/proposals",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/proposals"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/publisherProfiles",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/publisherProfiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/{parent}/users",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/users"
+    },
+    {
+      "body": {
+        "email": "",
+        "name": "",
+        "state": "STATE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{parent}/users",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PARENT}}/users"
+    },
+    {
+      "body": {
+        "note": {
+          "createTime": "",
+          "creatorRole": "BUYER_SELLER_ROLE_UNSPECIFIED",
+          "note": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/{proposal}:addNote",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PROPOSAL}}:addNote"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/{proposal}:cancelNegotiation",
+      "note": "Replace {{AUTHORIZED_BUYERS_MARKETPLACE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://authorizedbuyersmarketplace.googleapis.com//v1/{{PROPOSAL}}:cancelNegotiation"
+    }
+  ]
+}

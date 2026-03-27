@@ -1,0 +1,110 @@
+{
+  "id": "linuxfoundation.org_reimbursement",
+  "info": {
+    "base_url": "/v1",
+    "description": "Reset an existing policy to match with templatePolicy",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Reimbursements API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get swagger documentation",
+      "url": "/v1/api-docs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get API Health Status",
+      "url": "/v1/health"
+    },
+    {
+      "body": {
+        "Beneficiaries": [
+          {
+            "EmailAddress": "DaffyDuck@example.org",
+            "Name": "Daffy Duck"
+          },
+          {
+            "EmailAddress": "PorkyPig@example.org",
+            "Name": "Porky Pik"
+          }
+        ],
+        "Categories": [
+          "Anvils",
+          "Carrots",
+          "Travel"
+        ],
+        "EntityType": "other",
+        "Owner": {
+          "EmailAddress": "BugsBunny@example.org",
+          "Name": "Bugs Bunny"
+        },
+        "ProjectURL": "https://funding.dev.platform.linuxfoundation.org/projects/asp-net"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REIMBURSEMENTS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update Reimbursement",
+      "note": "Replace {{REIMBURSEMENTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1/reimbursement/{{PROJECT_ID}}"
+    },
+    {
+      "body": {
+        "Beneficiaries": [
+          {
+            "EmailAddress": "DaffyDuck@example.org",
+            "Name": "Daffy Duck"
+          },
+          {
+            "EmailAddress": "PorkyPig@example.org",
+            "Name": "Porky Pik"
+          }
+        ],
+        "Categories": [
+          "Anvils",
+          "Carrots",
+          "Travel"
+        ],
+        "EntityType": "other",
+        "Owner": {
+          "EmailAddress": "BugsBunny@example.org",
+          "Name": "Bugs Bunny"
+        },
+        "ProjectName": "The Looney Tunes Show",
+        "ProjectURL": "https://funding.dev.platform.linuxfoundation.org/projects/asp-net"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REIMBURSEMENTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Reimbursement",
+      "note": "Replace {{REIMBURSEMENTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/v1/reimbursement/{{PROJECT_ID}}"
+    },
+    {
+      "body": {
+        "PolicyID": "F11B6C1D67DC6A3D",
+        "TemplatePolicyID": "F11B6C1D67DC6A3D"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REIMBURSEMENTS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reset Policy",
+      "note": "Replace {{REIMBURSEMENTS_API_KEY}} with your API key",
+      "url": "/v1/reset"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "testfire.net_altoroj",
+  "info": {
+    "base_url": "/api",
+    "description": "Transfer money between two accounts",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "AltoroJ REST API",
+    "version": "1.0.2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /account",
+      "url": "/api/account"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /account/{accountNo}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/account/{{ACCOUNT_NO}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /account/{accountNo}/transactions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/account/{{ACCOUNT_NO}}/transactions"
+    },
+    {
+      "body": {
+        "endDate": "2012-03-17",
+        "startDate": "2012-03-12"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /account/{accountNo}/transactions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/account/{{ACCOUNT_NO}}/transactions"
+    },
+    {
+      "body": {
+        "firstname": "Bilbo",
+        "lastname": "Baggins",
+        "password1": "S3l3ctS0methingStr0ng5AsP@ssword",
+        "password2": "S3l3ctS0methingStr0ng5AsP@ssword",
+        "username": "bilbob"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /admin/addUser",
+      "url": "/api/admin/addUser"
+    },
+    {
+      "body": {
+        "password1": "Th1s!sz3nu3Passv0rd",
+        "password2": "Th1s!sz3nu3Passv0rd",
+        "username": "jdoe"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /admin/changePassword",
+      "url": "/api/admin/changePassword"
+    },
+    {
+      "body": {
+        "email": "jsmtih@altoromutual.com",
+        "message": "I like the new look of your applicaiton",
+        "name": "J Smith",
+        "subject": "Amazing web design"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /feedback/submit",
+      "url": "/api/feedback/submit"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /feedback/{feedbackId}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/feedback/{{FEEDBACK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Check if any user is logged in",
+      "url": "/api/login"
+    },
+    {
+      "body": {
+        "password": "demo1234",
+        "username": "jsmith"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Login method",
+      "url": "/api/login"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /logout",
+      "url": "/api/logout"
+    },
+    {
+      "body": {
+        "fromAccount": "800003",
+        "toAccount": "800002",
+        "transferAmount": "200"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /transfer",
+      "url": "/api/transfer"
+    }
+  ]
+}

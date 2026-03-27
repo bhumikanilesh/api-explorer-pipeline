@@ -1,0 +1,635 @@
+{
+  "id": "hetzner.cloud",
+  "info": {
+    "base_url": "https://api.hetzner.cloud/v1",
+    "description": "Returns all Action objects for a Load Balancer. You can sort the results by using the `sort` URI parameter, and filter them with the `status` parameter.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Hetzner Cloud API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Actions",
+      "url": "https://api.hetzner.cloud/v1/actions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an Action",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/actions/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Certificates",
+      "url": "https://api.hetzner.cloud/v1/certificates"
+    },
+    {
+      "body": {
+        "certificate": "-----BEGIN CERTIFICATE-----\n...",
+        "domain_names": null,
+        "labels": {},
+        "name": "my website cert",
+        "private_key": "-----BEGIN PRIVATE KEY-----\n...",
+        "type": "uploaded"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Certificate",
+      "url": "https://api.hetzner.cloud/v1/certificates"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Certificate",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/certificates/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a Certificate",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/certificates/{{ID}}"
+    },
+    {
+      "body": {
+        "labels": {
+          "labelkey": "value"
+        },
+        "name": "my website cert"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a Certificate",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/certificates/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Actions for a Certificate",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/certificates/{{ID}}/actions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Retry Issuance or Renewal",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/certificates/{{ID}}/actions/retry"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an Action for a Certificate",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/certificates/{{ID}}/actions/{{ACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Datacenters",
+      "url": "https://api.hetzner.cloud/v1/datacenters"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a Datacenter",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/datacenters/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Firewalls",
+      "url": "https://api.hetzner.cloud/v1/firewalls"
+    },
+    {
+      "body": {
+        "apply_to": [
+          {
+            "label_selector": {
+              "selector": ""
+            },
+            "server": {
+              "id": 0
+            },
+            "type": "server"
+          }
+        ],
+        "labels": {},
+        "name": "Corporate Intranet Protection",
+        "rules": [
+          {
+            "direction": "in",
+            "port": "80",
+            "protocol": "tcp",
+            "source_ips": [
+              "28.239.13.1/32",
+              "28.239.14.0/24",
+              "ff21:1eac:9a3b:ee58:5ca:990c:8bc9:c03b/128"
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Firewall",
+      "url": "https://api.hetzner.cloud/v1/firewalls"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Firewall",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/firewalls/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a Firewall",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/firewalls/{{ID}}"
+    },
+    {
+      "body": {
+        "labels": {
+          "labelkey": "value"
+        },
+        "name": "new-name"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a Firewall",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/firewalls/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Actions for a Firewall",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/firewalls/{{ID}}/actions"
+    },
+    {
+      "body": {
+        "apply_to": [
+          {
+            "label_selector": {
+              "selector": "env=prod"
+            },
+            "server": {
+              "id": 0
+            },
+            "type": "server"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Apply to Resources",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/firewalls/{{ID}}/actions/apply_to_resources"
+    },
+    {
+      "body": {
+        "remove_from": [
+          {
+            "label_selector": {
+              "selector": "env=prod"
+            },
+            "server": {
+              "id": 0
+            },
+            "type": "server"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Remove from Resources",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/firewalls/{{ID}}/actions/remove_from_resources"
+    },
+    {
+      "body": {
+        "rules": [
+          {
+            "description": "",
+            "destination_ips": [
+              "28.239.13.1/32",
+              "28.239.14.0/24",
+              "ff21:1eac:9a3b:ee58:5ca:990c:8bc9:c03b/128"
+            ],
+            "direction": "in",
+            "port": "80",
+            "protocol": "tcp",
+            "source_ips": [
+              "28.239.13.1/32",
+              "28.239.14.0/24",
+              "ff21:1eac:9a3b:ee58:5ca:990c:8bc9:c03b/128"
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Set Rules",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/firewalls/{{ID}}/actions/set_rules"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an Action for a Firewall",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/firewalls/{{ID}}/actions/{{ACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Floating IPs",
+      "url": "https://api.hetzner.cloud/v1/floating_ips"
+    },
+    {
+      "body": {
+        "description": "Web Frontend",
+        "home_location": "fsn1",
+        "labels": {
+          "labelkey": "value"
+        },
+        "name": "Web Frontend",
+        "server": 42,
+        "type": "ipv4"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Floating IP",
+      "url": "https://api.hetzner.cloud/v1/floating_ips"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Floating IP",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a Floating IP",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}"
+    },
+    {
+      "body": {
+        "description": "Web Frontend",
+        "labels": {
+          "labelkey": "value"
+        },
+        "name": "Web Frontend"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a Floating IP",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Actions for a Floating IP",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}/actions"
+    },
+    {
+      "body": {
+        "server": 42
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Assign a Floating IP to a Server",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}/actions/assign"
+    },
+    {
+      "body": {
+        "dns_ptr": "server02.example.com",
+        "ip": "1.2.3.4"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Change reverse DNS entry for a Floating IP",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}/actions/change_dns_ptr"
+    },
+    {
+      "body": {
+        "delete": true
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Change Floating IP Protection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}/actions/change_protection"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Unassign a Floating IP",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}/actions/unassign"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an Action for a Floating IP",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/floating_ips/{{ID}}/actions/{{ACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Images",
+      "url": "https://api.hetzner.cloud/v1/images"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an Image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/images/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an Image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/images/{{ID}}"
+    },
+    {
+      "body": {
+        "description": "My new Image description",
+        "labels": {
+          "labelkey": "value"
+        },
+        "type": "snapshot"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an Image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/images/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Actions for an Image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/images/{{ID}}/actions"
+    },
+    {
+      "body": {
+        "delete": true
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Change Image Protection",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/images/{{ID}}/actions/change_protection"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an Action for an Image",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/images/{{ID}}/actions/{{ACTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all ISOs",
+      "url": "https://api.hetzner.cloud/v1/isos"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an ISO",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/isos/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Load Balancer Types",
+      "url": "https://api.hetzner.cloud/v1/load_balancer_types"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a Load Balancer Type",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/load_balancer_types/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Load Balancers",
+      "url": "https://api.hetzner.cloud/v1/load_balancers"
+    },
+    {
+      "body": {
+        "algorithm": {
+          "type": "round_robin"
+        },
+        "labels": {
+          "labelkey": "value"
+        },
+        "load_balancer_type": "lb11",
+        "location": "",
+        "name": "Web Frontend",
+        "network": 123,
+        "network_zone": "eu-central",
+        "public_interface": true,
+        "services": [
+          {
+            "destination_port": 80,
+            "health_check": {
+              "http": {
+                "domain": "example.com",
+                "path": "/",
+                "response": "{\"status\": \"ok\"}",
+                "status_codes": [
+                  "2??",
+                  "3??"
+                ],
+                "tls": false
+              },
+              "interval": 15,
+              "port": 4711,
+              "protocol": "http",
+              "retries": 3,
+              "timeout": 10
+            },
+            "http": {
+              "certificates": [
+                897
+              ],
+              "cookie_lifetime": 300,
+              "cookie_name": "HCLBSTICKY",
+              "redirect_http": true,
+              "sticky_sessions": true
+            },
+            "listen_port": 443,
+            "protocol": "https",
+            "proxyprotocol": false
+          }
+        ],
+        "targets": [
+          {
+            "health_status": [
+              {
+                "listen_port": 443,
+                "status": "healthy"
+              }
+            ],
+            "ip": {
+              "ip": "203.0.113.1"
+            },
+            "label_selector": {
+              "selector": "env=prod"
+            },
+            "server": {
+              "id": 80
+            },
+            "targets": [
+              {
+                "health_status": [
+                  {}
+                ],
+                "server": {
+                  "id": {}
+                },
+                "type": "server",
+                "use_private_ip": false
+              }
+            ],
+            "type": "server",
+            "use_private_ip": false
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Load Balancer",
+      "url": "https://api.hetzner.cloud/v1/load_balancers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Load Balancer",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/load_balancers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a Load Balancer",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/load_balancers/{{ID}}"
+    },
+    {
+      "body": {
+        "labels": {
+          "labelkey": "value"
+        },
+        "name": "new-name"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a Load Balancer",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/load_balancers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Actions for a Load Balancer",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hetzner.cloud/v1/load_balancers/{{ID}}/actions"
+    }
+  ]
+}

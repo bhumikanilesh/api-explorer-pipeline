@@ -1,0 +1,632 @@
+{
+  "id": "azure.com_web-service",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "WebSite Management Client provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "WebSite Management Client",
+    "version": "2015-08-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets publishing user",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Web/publishingUsers/web"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates publishing user",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Web/publishingUsers/web"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets the source controls available for Azure websites",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Web/sourcecontrols"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets source control token",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Web/sourcecontrols/{{SOURCE_CONTROL_TYPE}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates source control token",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Web/sourcecontrols/{{SOURCE_CONTROL_TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all domains in a subscription",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.CertificateRegistration/certificateOrders"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Validate certificate purchase information",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.CertificateRegistration/validateCertificateRegistrationInformation"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Checks if a domain is available for registration",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/checkDomainAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all domains in a subscription",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Generates a single sign on request for domain management portal",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/generateSsoRequest"
+    },
+    {
+      "body": {
+        "keywords": "",
+        "maxDomainRecommendations": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Lists domain recommendations based on keywords",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/listDomainRecommendations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists all top level domains supported for registration",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/topLevelDomains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets details of a top level domain",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/topLevelDomains/{{NAME}}"
+    },
+    {
+      "body": {
+        "includePrivacy": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Lists legal agreements that user needs to accept before purchasing domain",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/topLevelDomains/{{NAME}}/listAgreements"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Validates domain registration information",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.DomainRegistration/validateDomainRegistrationInformation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all certificates for a subscription",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/certificates"
+    },
+    {
+      "body": {
+        "isFqdn": false,
+        "name": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check if resource name is available",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/checknameavailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets all mobile services for a subscription",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/classicMobileServices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets list of available geo regions",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/geoRegions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets all hostingEnvironments (App Service Environment) for a subscription",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/hostingEnvironments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Whether hosting environment name is available",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/ishostingenvironmentnameavailable"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Whether hosting environment name is available",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/ishostingenvironmentnameavailable/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets all managed hosting environments for a subscription",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/managedHostingEnvironments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List premier add on offers",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/premieraddonoffers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets publishing credentials for the subscription owner",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/publishingCredentials"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Updates publishing credentials for the subscription owner",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/publishingCredentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a list of recommendations associated with the specified subscription.",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/recommendations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets all App Service Plans for a subscription",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/serverfarms"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets all Web Apps for a subscription",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Web/sites"
+    },
+    {
+      "body": {
+        "resources": [
+          ""
+        ],
+        "targetResourceGroup": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/moveResources",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/moveResources"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get certificate orders in a resource group",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List all certificates associated with a certificate order (only one certificate can be associated with an order at a time)",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{CERTIFICATE_ORDER_NAME}}/certificates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the certificate associated with the certificate order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{CERTIFICATE_ORDER_NAME}}/certificates/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get certificate associated with the certificate order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{CERTIFICATE_ORDER_NAME}}/certificates/{{NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Associates a Key Vault secret to a certificate store that will be used for storing the certificate once it's ready",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{CERTIFICATE_ORDER_NAME}}/certificates/{{NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Associates a Key Vault secret to a certificate store that will be used for storing the certificate once it's ready",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{CERTIFICATE_ORDER_NAME}}/certificates/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an existing certificate order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a certificate order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Create or update a certificate purchase order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or update a certificate purchase order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reissue an existing certificate order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}/reissue"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Renew an existing certificate order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}/renew"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Resend certificate email",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}/resendEmail"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Retrieve the list of certificate actions",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}/retrieveCertificateActions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Retrieve email history",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}/retrieveEmailHistory"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Verify domain ownership for this certificate order",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.CertificateRegistration/certificateOrders/{{NAME}}/verifyDomainOwnership"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Lists domains under a resource group",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DomainRegistration/domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a domain",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DomainRegistration/domains/{{DOMAIN_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets details of a domain",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DomainRegistration/domains/{{DOMAIN_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "kind": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{WEBSITE_MANAGEMENT_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Creates a domain",
+      "note": "Replace {{WEBSITE_MANAGEMENT_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.DomainRegistration/domains/{{DOMAIN_NAME}}"
+    }
+  ]
+}

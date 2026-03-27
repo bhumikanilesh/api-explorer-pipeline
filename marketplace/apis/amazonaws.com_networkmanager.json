@@ -1,0 +1,753 @@
+{
+  "id": "amazonaws.com_networkmanager",
+  "info": {
+    "base_url": "http://networkmanager.{region}.amazonaws.com",
+    "description": "Deregisters a transit gateway from your global network. This action does not delete your transit gateway, or modify any of its attachments. This action removes any customer gateway associations.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Network Manager",
+    "version": "2019-07-05"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /attachments/{attachmentId}/accept",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/attachments/{{ATTACHMENT_ID}}/accept"
+    },
+    {
+      "body": {
+        "ConnectPeerId": "",
+        "DeviceId": "",
+        "LinkId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks/{globalNetworkId}/connect-peer-associations",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/connect-peer-associations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks/{globalNetworkId}/connect-peer-associations",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/connect-peer-associations"
+    },
+    {
+      "body": {
+        "CustomerGatewayArn": "",
+        "DeviceId": "",
+        "LinkId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks/{globalNetworkId}/customer-gateway-associations",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/customer-gateway-associations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks/{globalNetworkId}/customer-gateway-associations",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/customer-gateway-associations"
+    },
+    {
+      "body": {
+        "DeviceId": "",
+        "LinkId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks/{globalNetworkId}/link-associations",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/link-associations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks/{globalNetworkId}/link-associations",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/link-associations"
+    },
+    {
+      "body": {
+        "DeviceId": "",
+        "LinkId": "",
+        "TransitGatewayConnectPeerArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks/{globalNetworkId}/transit-gateway-connect-peer-associations",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/transit-gateway-connect-peer-associations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks/{globalNetworkId}/transit-gateway-connect-peer-associations",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/transit-gateway-connect-peer-associations"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "CoreNetworkId": "",
+        "EdgeLocation": "",
+        "Options": {
+          "Protocol": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "TransportAttachmentId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /connect-attachments",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/connect-attachments"
+    },
+    {
+      "body": {
+        "BgpOptions": {
+          "PeerAsn": {}
+        },
+        "ClientToken": "",
+        "ConnectAttachmentId": "",
+        "CoreNetworkAddress": "",
+        "InsideCidrBlocks": [
+          ""
+        ],
+        "PeerAddress": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /connect-peers",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/connect-peers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /connect-peers",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/connect-peers"
+    },
+    {
+      "body": {
+        "ConnectedDeviceId": "",
+        "ConnectedLinkId": "",
+        "Description": "",
+        "DeviceId": "",
+        "LinkId": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks/{globalNetworkId}/connections",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/connections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks/{globalNetworkId}/connections",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/connections"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "Description": "",
+        "GlobalNetworkId": "",
+        "PolicyDocument": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /core-networks",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/core-networks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /core-networks",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/core-networks"
+    },
+    {
+      "body": {
+        "AWSLocation": {
+          "SubnetArn": {},
+          "Zone": {}
+        },
+        "Description": "",
+        "Location": {
+          "Address": {},
+          "Latitude": {},
+          "Longitude": {}
+        },
+        "Model": "",
+        "SerialNumber": "",
+        "SiteId": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "Type": "",
+        "Vendor": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks/{globalNetworkId}/devices",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/devices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks/{globalNetworkId}/devices",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/devices"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks"
+    },
+    {
+      "body": {
+        "Bandwidth": {
+          "DownloadSpeed": {},
+          "UploadSpeed": {}
+        },
+        "Description": "",
+        "Provider": "",
+        "SiteId": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "Type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks/{globalNetworkId}/links",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/links"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks/{globalNetworkId}/links",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/links"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Location": {
+          "Address": {},
+          "Latitude": {},
+          "Longitude": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /global-networks/{globalNetworkId}/sites",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/sites"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /global-networks/{globalNetworkId}/sites",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/sites"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "CoreNetworkId": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "VpnConnectionArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /site-to-site-vpn-attachments",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/site-to-site-vpn-attachments"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "CoreNetworkId": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "TransitGatewayArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /transit-gateway-peerings",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/transit-gateway-peerings"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "PeeringId": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "TransitGatewayRouteTableArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /transit-gateway-route-table-attachments",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/transit-gateway-route-table-attachments"
+    },
+    {
+      "body": {
+        "ClientToken": "",
+        "CoreNetworkId": "",
+        "Options": {
+          "ApplianceModeSupport": {},
+          "Ipv6Support": {}
+        },
+        "SubnetArns": [
+          ""
+        ],
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "VpcArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /vpc-attachments",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/vpc-attachments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /attachments/{attachmentId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/attachments/{{ATTACHMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /connect-peers/{connectPeerId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/connect-peers/{{CONNECT_PEER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /connect-peers/{connectPeerId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/connect-peers/{{CONNECT_PEER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /global-networks/{globalNetworkId}/connections/{connectionId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {
+        "ConnectedLinkId": "",
+        "Description": "",
+        "LinkId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /global-networks/{globalNetworkId}/connections/{connectionId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/connections/{{CONNECTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /core-networks/{coreNetworkId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/core-networks/{{CORE_NETWORK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /core-networks/{coreNetworkId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/core-networks/{{CORE_NETWORK_ID}}"
+    },
+    {
+      "body": {
+        "Description": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /core-networks/{coreNetworkId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/core-networks/{{CORE_NETWORK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /core-networks/{coreNetworkId}/core-network-policy-versions/{policyVersionId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/core-networks/{{CORE_NETWORK_ID}}/core-network-policy-versions/{{POLICY_VERSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /global-networks/{globalNetworkId}/devices/{deviceId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/devices/{{DEVICE_ID}}"
+    },
+    {
+      "body": {
+        "AWSLocation": {
+          "SubnetArn": {},
+          "Zone": {}
+        },
+        "Description": "",
+        "Location": {
+          "Address": {},
+          "Latitude": {},
+          "Longitude": {}
+        },
+        "Model": "",
+        "SerialNumber": "",
+        "SiteId": "",
+        "Type": "",
+        "Vendor": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /global-networks/{globalNetworkId}/devices/{deviceId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/devices/{{DEVICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /global-networks/{globalNetworkId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}"
+    },
+    {
+      "body": {
+        "Description": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /global-networks/{globalNetworkId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /global-networks/{globalNetworkId}/links/{linkId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/links/{{LINK_ID}}"
+    },
+    {
+      "body": {
+        "Bandwidth": {
+          "DownloadSpeed": {},
+          "UploadSpeed": {}
+        },
+        "Description": "",
+        "Provider": "",
+        "Type": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /global-networks/{globalNetworkId}/links/{linkId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/links/{{LINK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /peerings/{peeringId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/peerings/{{PEERING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /resource-policy/{resourceArn}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/resource-policy/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /resource-policy/{resourceArn}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/resource-policy/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "PolicyDocument": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /resource-policy/{resourceArn}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/resource-policy/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /global-networks/{globalNetworkId}/sites/{siteId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/sites/{{SITE_ID}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Location": {
+          "Address": {},
+          "Latitude": {},
+          "Longitude": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /global-networks/{globalNetworkId}/sites/{siteId}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/sites/{{SITE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_NETWORK_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /global-networks/{globalNetworkId}/transit-gateway-registrations/{transitGatewayArn}",
+      "note": "Replace {{AWS_NETWORK_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://networkmanager.{{REGION}}.amazonaws.com/global-networks/{{GLOBAL_NETWORK_ID}}/transit-gateway-registrations/{{TRANSIT_GATEWAY_ARN}}"
+    }
+  ]
+}

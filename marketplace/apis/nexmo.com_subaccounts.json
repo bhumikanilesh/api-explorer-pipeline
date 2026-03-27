@@ -1,0 +1,133 @@
+{
+  "id": "nexmo.com_subaccounts",
+  "info": {
+    "base_url": "https://api.nexmo.com/accounts",
+    "description": "Transfer number from one account to another.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Subaccounts API",
+    "version": "1.0.8"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Retrieve list of balance transfers",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/balance-transfers"
+    },
+    {
+      "body": {
+        "amount": "123.45",
+        "from": "7c9738e6",
+        "reference": "This gets added to the audit log",
+        "to": "ad6dc56f"
+      },
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Transfer balance",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/balance-transfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Retrieve list of credit transfers",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/credit-transfers"
+    },
+    {
+      "body": {
+        "amount": "123.45",
+        "from": "7c9738e6",
+        "reference": "This gets added to the audit log",
+        "to": "ad6dc56f"
+      },
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Transfer credit",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/credit-transfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Retrieve list of subaccounts",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/subaccounts"
+    },
+    {
+      "body": {
+        "name": "Subaccount department A",
+        "secret": "Password123",
+        "use_primary_account_balance": false
+      },
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create subaccount",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/subaccounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a subaccount",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/subaccounts/{{SUBACCOUNT_KEY}}"
+    },
+    {
+      "body": {
+        "name": "Subaccount department B",
+        "suspended": true,
+        "use_primary_account_balance": false
+      },
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Modify a subaccount",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/subaccounts/{{SUBACCOUNT_KEY}}"
+    },
+    {
+      "body": {
+        "country": "GB",
+        "from": "7c9738e6",
+        "number": "23507703696",
+        "to": "ad6dc56f"
+      },
+      "headers": {
+        "Authorization": "Basic {{SUBACCOUNTS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Transfer number",
+      "note": "Replace {{SUBACCOUNTS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/accounts/{{API_KEY}}/transfer-number"
+    }
+  ]
+}

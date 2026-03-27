@@ -1,0 +1,554 @@
+{
+  "id": "amazonaws.com_appconfig",
+  "info": {
+    "base_url": "http://appconfig.{region}.amazonaws.com",
+    "description": "Uses the validators in a configuration profile to validate a configuration.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Amazon AppConfig",
+    "version": "2019-10-09"
+  },
+  "requests": [
+    {
+      "body": {
+        "Description": "",
+        "Name": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /applications",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications"
+    },
+    {
+      "body": {
+        "Description": "",
+        "LocationUri": "",
+        "Name": "",
+        "RetrievalRoleArn": "",
+        "Tags": {},
+        "Type": "",
+        "Validators": [
+          {
+            "Content": {},
+            "Type": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /applications/{ApplicationId}/configurationprofiles",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}/configurationprofiles",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles"
+    },
+    {
+      "body": {
+        "DeploymentDurationInMinutes": 0,
+        "Description": "",
+        "FinalBakeTimeInMinutes": 0,
+        "GrowthFactor": 0.0,
+        "GrowthType": "LINEAR",
+        "Name": "",
+        "ReplicateTo": "NONE",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /deploymentstrategies",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/deploymentstrategies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /deploymentstrategies",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/deploymentstrategies"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Monitors": [
+          {
+            "AlarmArn": {},
+            "AlarmRoleArn": {}
+          }
+        ],
+        "Name": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /applications/{ApplicationId}/environments",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}/environments",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments"
+    },
+    {
+      "body": {
+        "Actions": {},
+        "Description": "",
+        "Name": "",
+        "Parameters": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /extensions",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /extensions",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensions"
+    },
+    {
+      "body": {
+        "ExtensionIdentifier": "",
+        "ExtensionVersionNumber": 0,
+        "Parameters": {},
+        "ResourceIdentifier": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /extensionassociations",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensionassociations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /extensionassociations",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensionassociations"
+    },
+    {
+      "body": {
+        "Content": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /applications/{ApplicationId}/configurationprofiles/{ConfigurationProfileId}/hostedconfigurationversions#Content-Type",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles/{{CONFIGURATION_PROFILE_ID}}/hostedconfigurationversions#Content-Type"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /applications/{ApplicationId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /applications/{ApplicationId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /applications/{ApplicationId}/configurationprofiles/{ConfigurationProfileId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles/{{CONFIGURATION_PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}/configurationprofiles/{ConfigurationProfileId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles/{{CONFIGURATION_PROFILE_ID}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Name": "",
+        "RetrievalRoleArn": "",
+        "Validators": [
+          {
+            "Content": {},
+            "Type": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /applications/{ApplicationId}/configurationprofiles/{ConfigurationProfileId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles/{{CONFIGURATION_PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /deployementstrategies/{DeploymentStrategyId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/deployementstrategies/{{DEPLOYMENT_STRATEGY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /applications/{ApplicationId}/environments/{EnvironmentId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}/environments/{EnvironmentId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {
+        "Description": "",
+        "Monitors": [
+          {
+            "AlarmArn": {},
+            "AlarmRoleArn": {}
+          }
+        ],
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /applications/{ApplicationId}/environments/{EnvironmentId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /extensions/{ExtensionIdentifier}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensions/{{EXTENSION_IDENTIFIER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /extensions/{ExtensionIdentifier}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensions/{{EXTENSION_IDENTIFIER}}"
+    },
+    {
+      "body": {
+        "Actions": {},
+        "Description": "",
+        "Parameters": {},
+        "VersionNumber": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /extensions/{ExtensionIdentifier}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensions/{{EXTENSION_IDENTIFIER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /extensionassociations/{ExtensionAssociationId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensionassociations/{{EXTENSION_ASSOCIATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /extensionassociations/{ExtensionAssociationId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensionassociations/{{EXTENSION_ASSOCIATION_ID}}"
+    },
+    {
+      "body": {
+        "Parameters": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /extensionassociations/{ExtensionAssociationId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/extensionassociations/{{EXTENSION_ASSOCIATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /applications/{ApplicationId}/configurationprofiles/{ConfigurationProfileId}/hostedconfigurationversions/{VersionNumber}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles/{{CONFIGURATION_PROFILE_ID}}/hostedconfigurationversions/{{VERSION_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}/configurationprofiles/{ConfigurationProfileId}/hostedconfigurationversions/{VersionNumber}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles/{{CONFIGURATION_PROFILE_ID}}/hostedconfigurationversions/{{VERSION_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{Application}/environments/{Environment}/configurations/{Configuration}#client_id",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION}}/environments/{{ENVIRONMENT}}/configurations/{{CONFIGURATION}}#client_id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}/environments/{EnvironmentId}/deployments/{DeploymentNumber}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments/{{ENVIRONMENT_ID}}/deployments/{{DEPLOYMENT_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /applications/{ApplicationId}/environments/{EnvironmentId}/deployments/{DeploymentNumber}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments/{{ENVIRONMENT_ID}}/deployments/{{DEPLOYMENT_NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /deploymentstrategies/{DeploymentStrategyId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/deploymentstrategies/{{DEPLOYMENT_STRATEGY_ID}}"
+    },
+    {
+      "body": {
+        "DeploymentDurationInMinutes": 0,
+        "Description": "",
+        "FinalBakeTimeInMinutes": 0,
+        "GrowthFactor": 0.0,
+        "GrowthType": "LINEAR"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "PATCH /deploymentstrategies/{DeploymentStrategyId}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/deploymentstrategies/{{DEPLOYMENT_STRATEGY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}/environments/{EnvironmentId}/deployments",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments/{{ENVIRONMENT_ID}}/deployments"
+    },
+    {
+      "body": {
+        "ConfigurationProfileId": "",
+        "ConfigurationVersion": "",
+        "DeploymentStrategyId": "",
+        "Description": "",
+        "KmsKeyIdentifier": "",
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /applications/{ApplicationId}/environments/{EnvironmentId}/deployments",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/environments/{{ENVIRONMENT_ID}}/deployments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /applications/{ApplicationId}/configurationprofiles/{ConfigurationProfileId}/hostedconfigurationversions",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles/{{CONFIGURATION_PROFILE_ID}}/hostedconfigurationversions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{ResourceArn}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{ResourceArn}",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{ResourceArn}#tagKeys",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_APPCONFIG_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /applications/{ApplicationId}/configurationprofiles/{ConfigurationProfileId}/validators#configuration_version",
+      "note": "Replace {{AMAZON_APPCONFIG_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://appconfig.{{REGION}}.amazonaws.com/applications/{{APPLICATION_ID}}/configurationprofiles/{{CONFIGURATION_PROFILE_ID}}/validators#configuration_version"
+    }
+  ]
+}

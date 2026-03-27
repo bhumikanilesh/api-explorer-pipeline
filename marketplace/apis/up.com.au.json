@@ -1,0 +1,224 @@
+{
+  "id": "up.com.au",
+  "info": {
+    "base_url": "https://api.up.com.au/api/v1",
+    "description": "Send a `PING` event to a webhook by providing its unique identifier.\nThis is useful for testing and debugging purposes. The event is delivered\nasynchronously and its data is returned in the response...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Up API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List accounts",
+      "note": "Replace {{UP_API_KEY}} with your API key",
+      "url": "https://api.up.com.au/api/v1/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List transactions by account",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/accounts/{{ACCOUNT_ID}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve account",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/accounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List categories",
+      "note": "Replace {{UP_API_KEY}} with your API key",
+      "url": "https://api.up.com.au/api/v1/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve category",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/categories/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List tags",
+      "note": "Replace {{UP_API_KEY}} with your API key",
+      "url": "https://api.up.com.au/api/v1/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List transactions",
+      "note": "Replace {{UP_API_KEY}} with your API key",
+      "url": "https://api.up.com.au/api/v1/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve transaction",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/transactions/{{ID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "id": "",
+          "type": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Categorize transaction",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/transactions/{{TRANSACTION_ID}}/relationships/category"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "",
+            "type": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove tags from transaction",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/transactions/{{TRANSACTION_ID}}/relationships/tags"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "id": "",
+            "type": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add tags to transaction",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/transactions/{{TRANSACTION_ID}}/relationships/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Ping",
+      "note": "Replace {{UP_API_KEY}} with your API key",
+      "url": "https://api.up.com.au/api/v1/util/ping"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List webhooks",
+      "note": "Replace {{UP_API_KEY}} with your API key",
+      "url": "https://api.up.com.au/api/v1/webhooks"
+    },
+    {
+      "body": {
+        "data": {
+          "attributes": {
+            "description": "",
+            "url": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create webhook",
+      "note": "Replace {{UP_API_KEY}} with your API key",
+      "url": "https://api.up.com.au/api/v1/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete webhook",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/webhooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve webhook",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/webhooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List webhook logs",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/webhooks/{{WEBHOOK_ID}}/logs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{UP_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Ping webhook",
+      "note": "Replace {{UP_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.up.com.au/api/v1/webhooks/{{WEBHOOK_ID}}/ping"
+    }
+  ]
+}

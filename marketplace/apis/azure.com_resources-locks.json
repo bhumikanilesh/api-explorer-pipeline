@@ -1,0 +1,241 @@
+{
+  "id": "azure.com_resources-locks",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Create or update a management lock by scope.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "ManagementLockClient",
+    "version": "2016-09-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Authorization/operations",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Authorization/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Authorization/locks",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/locks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the management lock at the subscription level.",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Authorization/locks/{lockName}",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "level": "NotSpecified",
+          "notes": "",
+          "owners": [
+            {
+              "applicationId": ""
+            }
+          ]
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates a management lock at the subscription level.",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Authorization/locks",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Authorization/locks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a management lock at the resource group level.",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Authorization/locks/{lockName}",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "level": "NotSpecified",
+          "notes": "",
+          "owners": [
+            {
+              "applicationId": ""
+            }
+          ]
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates a management lock at the resource group level.",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}/providers/Microsoft.Authorization/locks",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/{{PARENT_RESOURCE_PATH}}/{{RESOURCE_TYPE}}/{{RESOURCE_NAME}}/providers/Microsoft.Authorization/locks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes the management lock of a resource or any level below the resource.",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/{{PARENT_RESOURCE_PATH}}/{{RESOURCE_TYPE}}/{{RESOURCE_NAME}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}/providers/Microsoft.Authorization/locks/{lockName}",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/{{PARENT_RESOURCE_PATH}}/{{RESOURCE_TYPE}}/{{RESOURCE_NAME}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "level": "NotSpecified",
+          "notes": "",
+          "owners": [
+            {
+              "applicationId": ""
+            }
+          ]
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates or updates a management lock at the resource level or any level below the resource.",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/{{PARENT_RESOURCE_PATH}}/{{RESOURCE_TYPE}}/{{RESOURCE_NAME}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{scope}/providers/Microsoft.Authorization/locks",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.Authorization/locks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /{scope}/providers/Microsoft.Authorization/locks/{lockName}",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{scope}/providers/Microsoft.Authorization/locks/{lockName}",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "level": "NotSpecified",
+          "notes": "",
+          "owners": [
+            {
+              "applicationId": ""
+            }
+          ]
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENTLOCKCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /{scope}/providers/Microsoft.Authorization/locks/{lockName}",
+      "note": "Replace {{MANAGEMENTLOCKCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.Authorization/locks/{{LOCK_NAME}}"
+    }
+  ]
+}

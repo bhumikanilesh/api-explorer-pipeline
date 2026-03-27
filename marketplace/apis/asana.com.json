@@ -1,0 +1,828 @@
+{
+  "id": "asana.com",
+  "info": {
+    "base_url": "https://app.asana.com/api/1.0",
+    "description": "An existing project brief can be updated by making a PUT request on the URL for\nthat project brief. Only the fields provided in the `data` block will be updated;\nany unspecified fields will remain...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Asana",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get attachments from an object",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/attachments"
+    },
+    {
+      "body": {
+        "connect_to_app": false,
+        "file": "",
+        "name": "",
+        "parent": "",
+        "resource_subtype": "external",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Upload an attachment",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/attachments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an attachment",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/attachments/{{ATTACHMENT_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get an attachment",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/attachments/{{ATTACHMENT_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "actions": [
+            {
+              "data": {
+                "assignee": "me",
+                "workspace": "1337"
+              },
+              "method": "get",
+              "options": {
+                "fields": [
+                  "name",
+                  "notes",
+                  "completed"
+                ],
+                "limit": 3
+              },
+              "relative_path": "/tasks/123"
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Submit parallel requests",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/batch"
+    },
+    {
+      "body": {
+        "data": {
+          "asana_created_field": "priority",
+          "currency_code": "EUR",
+          "custom_label": "gold pieces",
+          "custom_label_position": "suffix",
+          "date_value": {
+            "date": {},
+            "date_time": {}
+          },
+          "description": "Development team priority",
+          "display_value": "blue",
+          "enabled": true,
+          "enum_options": [
+            {}
+          ],
+          "enum_value": {},
+          "format": "custom",
+          "gid": "12345",
+          "has_notifications_enabled": true,
+          "is_global_to_workspace": true,
+          "multi_enum_values": [
+            {}
+          ],
+          "name": "Status",
+          "number_value": 5.2,
+          "people_value": [
+            "12345"
+          ],
+          "precision": 2,
+          "resource_subtype": "text",
+          "resource_type": "task",
+          "text_value": "Some Value",
+          "type": "text",
+          "workspace": "1331"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a custom field",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/custom_fields"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a custom field",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/custom_fields/{{CUSTOM_FIELD_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a custom field",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/custom_fields/{{CUSTOM_FIELD_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "asana_created_field": "priority",
+          "currency_code": "EUR",
+          "custom_label": "gold pieces",
+          "custom_label_position": "suffix",
+          "date_value": {
+            "date": {},
+            "date_time": {}
+          },
+          "description": "Development team priority",
+          "display_value": "blue",
+          "enabled": true,
+          "enum_options": [
+            {}
+          ],
+          "enum_value": {},
+          "format": "custom",
+          "gid": "12345",
+          "has_notifications_enabled": true,
+          "is_global_to_workspace": true,
+          "multi_enum_values": [
+            {}
+          ],
+          "name": "Status",
+          "number_value": 5.2,
+          "people_value": [
+            "12345"
+          ],
+          "precision": 2,
+          "resource_subtype": "text",
+          "resource_type": "task",
+          "text_value": "Some Value",
+          "type": "text",
+          "workspace": "1331"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a custom field",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/custom_fields/{{CUSTOM_FIELD_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "color": "blue",
+          "enabled": true,
+          "gid": "12345",
+          "insert_after": "12345",
+          "insert_before": "12345",
+          "name": "Low",
+          "resource_type": "task"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an enum option",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/custom_fields/{{CUSTOM_FIELD_GID}}/enum_options"
+    },
+    {
+      "body": {
+        "data": {
+          "after_enum_option": "12345",
+          "before_enum_option": "12345",
+          "enum_option": "97285"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Reorder a custom field's enum",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/custom_fields/{{CUSTOM_FIELD_GID}}/enum_options/insert"
+    },
+    {
+      "body": {
+        "data": {
+          "color": "blue",
+          "enabled": true,
+          "gid": "12345",
+          "insert_after": "12345",
+          "insert_before": "12345",
+          "name": "Low",
+          "resource_type": "task"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an enum option",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/enum_options/{{ENUM_OPTION_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get events on a resource",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get goal relationships",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/goal_relationships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a goal relationship",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goal_relationships/{{GOAL_RELATIONSHIP_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "contribution_weight": 1,
+          "gid": "12345",
+          "resource_subtype": "subgoal",
+          "resource_type": "task",
+          "supported_goal": {},
+          "supporting_resource": {}
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a goal relationship",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goal_relationships/{{GOAL_RELATIONSHIP_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get goals",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/goals"
+    },
+    {
+      "body": {
+        "data": {
+          "due_on": "2019-09-15",
+          "followers": [
+            "12345"
+          ],
+          "gid": "12345",
+          "html_notes": "<body>Start building brand awareness.</body>",
+          "is_workspace_level": true,
+          "liked": false,
+          "name": "Grow web traffic by 30%",
+          "notes": "Start building brand awareness.",
+          "owner": "12345",
+          "resource_type": "task",
+          "start_on": "2019-09-14",
+          "status": "green",
+          "team": "12345",
+          "time_period": "12345",
+          "workspace": "12345"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a goal",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/goals"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a goal",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a goal",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "due_on": "2019-09-15",
+          "followers": [
+            "12345"
+          ],
+          "gid": "12345",
+          "html_notes": "<body>Start building brand awareness.</body>",
+          "is_workspace_level": true,
+          "liked": false,
+          "name": "Grow web traffic by 30%",
+          "notes": "Start building brand awareness.",
+          "owner": "12345",
+          "resource_type": "task",
+          "start_on": "2019-09-14",
+          "status": "green",
+          "team": "12345",
+          "time_period": "12345",
+          "workspace": "12345"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a goal",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "followers": [
+            "13579",
+            "321654"
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a collaborator to a goal",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}/addFollowers"
+    },
+    {
+      "body": {
+        "data": {
+          "contribution_weight": 1,
+          "insert_after": "1331",
+          "insert_before": "1331",
+          "supporting_resource": "12345"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a supporting goal relationship",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}/addSupportingRelationship"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get parent goals from a goal",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}/parentGoals"
+    },
+    {
+      "body": {
+        "data": {
+          "followers": [
+            "13579",
+            "321654"
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Remove a collaborator from a goal",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}/removeFollowers"
+    },
+    {
+      "body": {
+        "data": {
+          "supporting_resource": "12345"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Removes a supporting goal relationship",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}/removeSupportingRelationship"
+    },
+    {
+      "body": {
+        "data": {
+          "currency_code": "EUR",
+          "current_display_value": "8.12",
+          "current_number_value": 8.12,
+          "gid": "12345",
+          "initial_number_value": 5.2,
+          "precision": 2,
+          "progress_source": "manual",
+          "resource_subtype": "number",
+          "resource_type": "task",
+          "target_number_value": 10.2,
+          "unit": "none"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a goal metric",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}/setMetric"
+    },
+    {
+      "body": {
+        "data": {
+          "current_number_value": 8.12,
+          "gid": "12345",
+          "resource_type": "task"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update a goal metric",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/goals/{{GOAL_GID}}/setMetricCurrentValue"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a job by id",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/jobs/{{JOB_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "organization": "1331"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an organization export request",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/organization_exports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get details on an org export request",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/organization_exports/{{ORGANIZATION_EXPORT_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get multiple portfolio memberships",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/portfolio_memberships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a portfolio membership",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolio_memberships/{{PORTFOLIO_MEMBERSHIP_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get multiple portfolios",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/portfolios"
+    },
+    {
+      "body": {
+        "data": {
+          "color": "light-green",
+          "gid": "12345",
+          "members": [
+            "52164",
+            "15363"
+          ],
+          "name": "Bug Portfolio",
+          "public": false,
+          "resource_type": "task",
+          "workspace": "167589"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key",
+      "url": "https://app.asana.com/api/1.0/portfolios"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "color": "light-green",
+          "gid": "12345",
+          "members": [
+            "52164",
+            "15363"
+          ],
+          "name": "Bug Portfolio",
+          "public": false,
+          "resource_type": "task",
+          "workspace": "167589"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "custom_field": "14916",
+          "insert_after": "1331",
+          "insert_before": "1331",
+          "is_important": true
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a custom field to a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/addCustomFieldSetting"
+    },
+    {
+      "body": {
+        "data": {
+          "insert_after": "1331",
+          "insert_before": "1331",
+          "item": "1331"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a portfolio item",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/addItem"
+    },
+    {
+      "body": {
+        "data": {
+          "members": "521621,621373"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add users to a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/addMembers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a portfolio's custom fields",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/custom_field_settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get portfolio items",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/items"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get memberships from a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/portfolio_memberships"
+    },
+    {
+      "body": {
+        "data": {
+          "custom_field": "14916"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Remove a custom field from a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/removeCustomFieldSetting"
+    },
+    {
+      "body": {
+        "data": {
+          "item": "1331"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Remove a portfolio item",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/removeItem"
+    },
+    {
+      "body": {
+        "data": {
+          "members": "521621,621373"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Remove users from a portfolio",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/portfolios/{{PORTFOLIO_GID}}/removeMembers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a project brief",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/project_briefs/{{PROJECT_BRIEF_GID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a project brief",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/project_briefs/{{PROJECT_BRIEF_GID}}"
+    },
+    {
+      "body": {
+        "data": {
+          "gid": "12345",
+          "html_text": "<body>This is a <strong>project brief</strong>.</body>",
+          "resource_type": "task",
+          "text": "This is a project brief.",
+          "title": "Stuff to buy — Project Brief"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ASANA_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a project brief",
+      "note": "Replace {{ASANA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.asana.com/api/1.0/project_briefs/{{PROJECT_BRIEF_GID}}"
+    }
+  ]
+}

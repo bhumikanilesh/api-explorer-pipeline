@@ -1,0 +1,113 @@
+{
+  "id": "nexmo.com_verify",
+  "info": {
+    "base_url": "https://api.nexmo.com/verify",
+    "description": "Use Verify request to generate and send a PIN to your user:\n\n1. Create a request to send a verification code to your user.\n\n2. Check the `status` field in the response to ensure that your request was...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "text-generation"
+    ],
+    "title": "Verify API",
+    "version": "1.2.4"
+  },
+  "requests": [
+    {
+      "body": {
+        "api_key": "abcd1234",
+        "api_secret": "Sup3rS3cr3t!!",
+        "code": "1234",
+        "ip_address": "123.0.0.255",
+        "request_id": "abcdef0123456789abcdef0123456789"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Verify Check",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/verify/check/{{FORMAT}}"
+    },
+    {
+      "body": {
+        "api_key": "abcd1234",
+        "api_secret": "Sup3rS3cr3t!!",
+        "cmd": "cancel",
+        "request_id": "abcdef0123456789abcdef0123456789"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Verify Control",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/verify/control/{{FORMAT}}"
+    },
+    {
+      "body": {
+        "network": 32526,
+        "unblock_duration": "3600"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request a network unblock",
+      "url": "https://api.nexmo.com/verify/network-unblock"
+    },
+    {
+      "body": {
+        "amount": "48.00",
+        "api_key": "abcd1234",
+        "api_secret": "Sup3rS3cr3t!!",
+        "code_length": 6,
+        "country": "GB",
+        "lg": "es-es",
+        "next_event_wait": 120,
+        "number": "447700900000",
+        "payee": "Acme Inc",
+        "pin_expiry": 240,
+        "workflow_id": 4
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "PSD2 (Payment Services Directive 2) Request",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/verify/psd2/{{FORMAT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Verify Search",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/verify/search/{{FORMAT}}"
+    },
+    {
+      "body": {
+        "api_key": "abcd1234",
+        "api_secret": "Sup3rS3cr3t!!",
+        "brand": "Acme Inc",
+        "code_length": 6,
+        "country": "GB",
+        "lg": "en-us",
+        "next_event_wait": 120,
+        "number": "447700900000",
+        "pin_code": "AKFG-3424",
+        "pin_expiry": 240,
+        "sender_id": "ACME",
+        "workflow_id": 4
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Request a Verification",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nexmo.com/verify/{{FORMAT}}"
+    }
+  ]
+}

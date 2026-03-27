@@ -1,0 +1,735 @@
+{
+  "id": "daniweb.com",
+  "info": {
+    "base_url": "https://www.daniweb.com/connect/api/v4",
+    "description": "Paginated listing of users filtered by arbitrary metadata criteria. Users must match on all key/value pairs passed in. Users may only match on one value of an array passed in. However, users are...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "DaniWeb Connect API",
+    "version": "4"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /apps",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/apps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /apps/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/apps/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /audiences",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/audiences"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /audiences/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/audiences/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /audiences/{ID}/memberships",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/audiences/{{I_D}}/memberships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /autocompletes",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/autocompletes"
+    },
+    {
+      "body": {
+        "date": "",
+        "limit": 50,
+        "offset": 0,
+        "roll_up": false,
+        "sort": "asc"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /conversations/schedules",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/schedules"
+    },
+    {
+      "body": {
+        "date": "",
+        "gt_message_id": 0,
+        "limit": 50,
+        "offset": 0,
+        "query": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /conversations/searches",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/searches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /conversations/statuses",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/statuses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /conversations/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /conversations/{ID}/messages",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/{{I_D}}/messages"
+    },
+    {
+      "body": {
+        "bubbled": false,
+        "metadata_0_key": "",
+        "metadata_0_privacy": "Public",
+        "metadata_0_values[]": [
+          ""
+        ],
+        "metadata_1_key": "",
+        "metadata_1_privacy": "Public",
+        "metadata_1_values[]": [
+          ""
+        ],
+        "metadata_2_key": "",
+        "metadata_2_privacy": "Public",
+        "metadata_2_values[]": [
+          ""
+        ],
+        "text_emoticons": false,
+        "text_raw": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /conversations/{ID}/messages",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/{{I_D}}/messages"
+    },
+    {
+      "body": {
+        "date": "",
+        "limit": 50,
+        "offset": 0,
+        "roll_up": false,
+        "sort": "asc"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /conversations/{ID}/schedules",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/{{I_D}}/schedules"
+    },
+    {
+      "body": {
+        "date": "",
+        "gt_message_id": 0,
+        "limit": 50,
+        "offset": 0,
+        "query": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /conversations/{ID}/searches",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/{{I_D}}/searches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /conversations/{ID}/statuses",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/{{I_D}}/statuses"
+    },
+    {
+      "body": {
+        "archived_status": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /conversations/{ID}/statuses",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/conversations/{{I_D}}/statuses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/groups"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "passphrase": "",
+        "privacy": "Public",
+        "slug": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /groups",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/groups"
+    },
+    {
+      "body": {
+        "limit": 50,
+        "metadata_0_key": "",
+        "metadata_0_values[]": [
+          ""
+        ],
+        "metadata_1_key": "",
+        "metadata_1_values[]": [
+          ""
+        ],
+        "metadata_2_key": "",
+        "metadata_2_values[]": [
+          ""
+        ],
+        "offset": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /groups/messages/metadata/filters",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/messages/metadata/filters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /groups/messages/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/messages/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups/messages/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/messages/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups/messages/{ID}/metadata",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/messages/{{I_D}}/metadata"
+    },
+    {
+      "body": {
+        "metadata_0_key": "",
+        "metadata_0_privacy": "Public",
+        "metadata_0_values[]": [
+          ""
+        ],
+        "metadata_1_key": "",
+        "metadata_1_privacy": "Public",
+        "metadata_1_values[]": [
+          ""
+        ],
+        "metadata_2_key": "",
+        "metadata_2_privacy": "Public",
+        "metadata_2_values[]": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /groups/messages/{ID}/metadata",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/messages/{{I_D}}/metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups/messages/{ID}/metadata/collections",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/messages/{{I_D}}/metadata/collections"
+    },
+    {
+      "body": {
+        "date": "",
+        "limit": 50,
+        "offset": 0,
+        "roll_up": false,
+        "sort": "asc"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /groups/schedules",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/schedules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups/statuses",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/statuses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "passphrase": "",
+        "privacy": "Public",
+        "slug": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /groups/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /groups/{ID}/memberships",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}/memberships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups/{ID}/memberships",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}/memberships"
+    },
+    {
+      "body": {
+        "moderator": false,
+        "user_id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /groups/{ID}/memberships",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}/memberships"
+    },
+    {
+      "body": {
+        "passphrase": "",
+        "user_id": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /groups/{ID}/memberships",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}/memberships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups/{ID}/messages",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}/messages"
+    },
+    {
+      "body": {
+        "metadata_0_key": "",
+        "metadata_0_privacy": "Public",
+        "metadata_0_values[]": [
+          ""
+        ],
+        "metadata_1_key": "",
+        "metadata_1_privacy": "Public",
+        "metadata_1_values[]": [
+          ""
+        ],
+        "metadata_2_key": "",
+        "metadata_2_privacy": "Public",
+        "metadata_2_values[]": [
+          ""
+        ],
+        "text_emoticons": false,
+        "text_raw": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /groups/{ID}/messages",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}/messages"
+    },
+    {
+      "body": {
+        "date": "",
+        "limit": 50,
+        "offset": 0,
+        "roll_up": false,
+        "sort": "asc"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /groups/{ID}/schedules",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}/schedules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /groups/{ID}/statuses",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/groups/{{I_D}}/statuses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /industries",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/industries"
+    },
+    {
+      "body": {
+        "text_emoticons": false,
+        "text_raw": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /markdown",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/markdown"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /markdown/emoticons",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/markdown/emoticons"
+    },
+    {
+      "body": {
+        "limit": 50,
+        "metadata_0_key": "",
+        "metadata_0_values[]": [
+          ""
+        ],
+        "metadata_1_key": "",
+        "metadata_1_values[]": [
+          ""
+        ],
+        "metadata_2_key": "",
+        "metadata_2_values[]": [
+          ""
+        ],
+        "offset": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /messages/metadata/filters",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/messages/metadata/filters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /messages/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/messages/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /messages/{ID}/metadata",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/messages/{{I_D}}/metadata"
+    },
+    {
+      "body": {
+        "metadata_0_key": "",
+        "metadata_0_privacy": "Public",
+        "metadata_0_values[]": [
+          ""
+        ],
+        "metadata_1_key": "",
+        "metadata_1_privacy": "Public",
+        "metadata_1_values[]": [
+          ""
+        ],
+        "metadata_2_key": "",
+        "metadata_2_privacy": "Public",
+        "metadata_2_values[]": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /messages/{ID}/metadata",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/messages/{{I_D}}/metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /messages/{ID}/metadata/collections",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/messages/{{I_D}}/metadata/collections"
+    },
+    {
+      "body": {
+        "category": "Experience",
+        "end_date": "",
+        "organization": "",
+        "organization_size": "Self-employed",
+        "position": "Executive Management (C-level)",
+        "role": "",
+        "start_date": "",
+        "summary": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /positions",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/positions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /positions/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/positions/{{I_D}}"
+    },
+    {
+      "body": {
+        "category": "Experience",
+        "end_date": "",
+        "organization": "",
+        "organization_size": "Self-employed",
+        "position": "Executive Management (C-level)",
+        "role": "",
+        "start_date": "",
+        "summary": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /positions/{ID}",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://www.daniweb.com/connect/api/v4/positions/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /users",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/users"
+    },
+    {
+      "body": {
+        "csv": "",
+        "emails[]": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /users/invites",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/users/invites"
+    },
+    {
+      "body": {
+        "limit": 50,
+        "metadata_0_key": "",
+        "metadata_0_values[]": [
+          ""
+        ],
+        "metadata_1_key": "",
+        "metadata_1_values[]": [
+          ""
+        ],
+        "metadata_2_key": "",
+        "metadata_2_values[]": [
+          ""
+        ],
+        "offset": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{DANIWEB_CONNECT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /users/metadata/filters",
+      "note": "Replace {{DANIWEB_CONNECT_API_KEY}} with your API key",
+      "url": "https://www.daniweb.com/connect/api/v4/users/metadata/filters"
+    }
+  ]
+}

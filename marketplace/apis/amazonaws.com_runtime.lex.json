@@ -1,0 +1,120 @@
+{
+  "id": "amazonaws.com_runtime.lex",
+  "info": {
+    "base_url": "http://runtime.lex.{region}.amazonaws.com",
+    "description": "Sends user input to Amazon Lex. Client applications can use this API to send requests to Amazon Lex at runtime. Amazon Lex then interprets the user input using the machine learning model it built for...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "communication",
+      "maps",
+      "text-generation"
+    ],
+    "title": "Amazon Lex Runtime Service",
+    "version": "2016-11-28"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LEX_RUNTIME_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /bot/{botName}/alias/{botAlias}/user/{userId}/session",
+      "note": "Replace {{AMAZON_LEX_RUNTIME_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://runtime.lex.{{REGION}}.amazonaws.com/bot/{{BOT_NAME}}/alias/{{BOT_ALIAS}}/user/{{USER_ID}}/session"
+    },
+    {
+      "body": {
+        "activeContexts": [
+          {
+            "name": {},
+            "parameters": {},
+            "timeToLive": {
+              "timeToLiveInSeconds": {},
+              "turnsToLive": {}
+            }
+          }
+        ],
+        "dialogAction": {
+          "fulfillmentState": {},
+          "intentName": {},
+          "message": {},
+          "messageFormat": {},
+          "slotToElicit": {},
+          "slots": {},
+          "type": {}
+        },
+        "recentIntentSummaryView": [
+          {
+            "checkpointLabel": {},
+            "confirmationStatus": {},
+            "dialogActionType": {},
+            "fulfillmentState": {},
+            "intentName": {},
+            "slotToElicit": {},
+            "slots": {}
+          }
+        ],
+        "sessionAttributes": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LEX_RUNTIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /bot/{botName}/alias/{botAlias}/user/{userId}/session",
+      "note": "Replace {{AMAZON_LEX_RUNTIME_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://runtime.lex.{{REGION}}.amazonaws.com/bot/{{BOT_NAME}}/alias/{{BOT_ALIAS}}/user/{{USER_ID}}/session"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_LEX_RUNTIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /bot/{botName}/alias/{botAlias}/user/{userId}/session/",
+      "note": "Replace {{AMAZON_LEX_RUNTIME_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://runtime.lex.{{REGION}}.amazonaws.com/bot/{{BOT_NAME}}/alias/{{BOT_ALIAS}}/user/{{USER_ID}}/session/"
+    },
+    {
+      "body": {
+        "inputStream": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LEX_RUNTIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /bot/{botName}/alias/{botAlias}/user/{userId}/content#Content-Type",
+      "note": "Replace {{AMAZON_LEX_RUNTIME_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://runtime.lex.{{REGION}}.amazonaws.com/bot/{{BOT_NAME}}/alias/{{BOT_ALIAS}}/user/{{USER_ID}}/content#Content-Type"
+    },
+    {
+      "body": {
+        "activeContexts": [
+          {
+            "name": {},
+            "parameters": {},
+            "timeToLive": {
+              "timeToLiveInSeconds": {},
+              "turnsToLive": {}
+            }
+          }
+        ],
+        "inputText": "",
+        "requestAttributes": {},
+        "sessionAttributes": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_LEX_RUNTIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /bot/{botName}/alias/{botAlias}/user/{userId}/text",
+      "note": "Replace {{AMAZON_LEX_RUNTIME_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://runtime.lex.{{REGION}}.amazonaws.com/bot/{{BOT_NAME}}/alias/{{BOT_ALIAS}}/user/{{USER_ID}}/text"
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "id": "adyen.com_AccountService",
+  "info": {
+    "base_url": "https://cal-test.adyen.com/cal/services/Account/v6",
+    "description": "Uploads a document for an account holder. Adyen uses the documents during the [verification process](https://docs.adyen.com/marketplaces-and-platforms/classic/verification-process).",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Account API",
+    "version": "6"
+  },
+  "requests": [
+    {
+      "body": {
+        "accountHolderCode": "",
+        "accountStateType": "LimitedPayout",
+        "tier": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Trigger verification",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/checkAccountHolder"
+    },
+    {
+      "body": {
+        "accountCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Close an account",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/closeAccount"
+    },
+    {
+      "body": {
+        "accountHolderCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Close an account holder",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/closeAccountHolder"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "stores": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Close stores",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/closeStores"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "bankAccountUUID": "",
+        "description": "",
+        "metadata": {},
+        "payoutMethodCode": "",
+        "payoutSchedule": "BIWEEKLY_ON_1ST_AND_15TH_AT_MIDNIGHT",
+        "payoutScheduleReason": "",
+        "payoutSpeed": "INSTANT"
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an account",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/createAccount"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "accountHolderDetails": {
+          "address": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "bankAccountDetails": [
+            {
+              "accountNumber": "",
+              "accountType": "",
+              "bankAccountName": "",
+              "bankAccountReference": "",
+              "bankAccountUUID": "",
+              "bankBicSwift": "",
+              "bankCity": "",
+              "bankCode": "",
+              "bankName": "",
+              "branchCode": "",
+              "checkCode": "",
+              "countryCode": "",
+              "currencyCode": "",
+              "iban": "",
+              "ownerCity": "",
+              "ownerCountryCode": "",
+              "ownerDateOfBirth": "",
+              "ownerHouseNumberOrName": "",
+              "ownerName": "",
+              "ownerNationality": "",
+              "ownerPostalCode": "",
+              "ownerState": "",
+              "ownerStreet": "",
+              "primaryAccount": false,
+              "taxId": "",
+              "urlForVerification": ""
+            }
+          ],
+          "bankAggregatorDataReference": "",
+          "businessDetails": {
+            "doingBusinessAs": "",
+            "legalBusinessName": "",
+            "listedUltimateParentCompany": [
+              {
+                "address": {
+                  "city": {},
+                  "country": {},
+                  "houseNumberOrName": {},
+                  "postalCode": {},
+                  "stateOrProvince": {},
+                  "street": {}
+                },
+                "businessDetails": {
+                  "legalBusinessName": {},
+                  "registrationNumber": {},
+                  "stockExchange": {},
+                  "stockNumber": {},
+                  "stockTicker": {}
+                },
+                "ultimateParentCompanyCode": ""
+              }
+            ],
+            "registrationNumber": "",
+            "shareholders": [
+              {
+                "address": {
+                  "city": {},
+                  "country": {},
+                  "houseNumberOrName": {},
+                  "postalCode": {},
+                  "stateOrProvince": {},
+                  "street": {}
+                },
+                "email": "",
+                "fullPhoneNumber": "",
+                "jobTitle": "",
+                "name": {
+                  "firstName": {},
+                  "gender": {},
+                  "infix": {},
+                  "lastName": {}
+                },
+                "personalData": {
+                  "dateOfBirth": {},
+                  "documentData": {},
+                  "nationality": {}
+                },
+                "phoneNumber": {
+                  "phoneCountryCode": {},
+                  "phoneNumber": {},
+                  "phoneType": {}
+                },
+                "shareholderCode": "",
+                "shareholderReference": "",
+                "shareholderType": "Controller",
+                "webAddress": ""
+              }
+            ],
+            "signatories": [
+              {
+                "address": {
+                  "city": {},
+                  "country": {},
+                  "houseNumberOrName": {},
+                  "postalCode": {},
+                  "stateOrProvince": {},
+                  "street": {}
+                },
+                "email": "",
+                "fullPhoneNumber": "",
+                "jobTitle": "",
+                "name": {
+                  "firstName": {},
+                  "gender": {},
+                  "infix": {},
+                  "lastName": {}
+                },
+                "personalData": {
+                  "dateOfBirth": {},
+                  "documentData": {},
+                  "nationality": {}
+                },
+                "phoneNumber": {
+                  "phoneCountryCode": {},
+                  "phoneNumber": {},
+                  "phoneType": {}
+                },
+                "signatoryCode": "",
+                "signatoryReference": "",
+                "webAddress": ""
+              }
+            ],
+            "stockExchange": "",
+            "stockNumber": "",
+            "stockTicker": "",
+            "taxId": ""
+          },
+          "email": "",
+          "fullPhoneNumber": "",
+          "individualDetails": {
+            "name": {
+              "firstName": "",
+              "gender": "MALE",
+              "infix": "",
+              "lastName": ""
+            },
+            "personalData": {
+              "dateOfBirth": "",
+              "documentData": [
+                {
+                  "expirationDate": {},
+                  "issuerCountry": {},
+                  "issuerState": {},
+                  "number": {},
+                  "type": {}
+                }
+              ],
+              "nationality": ""
+            }
+          },
+          "lastReviewDate": "",
+          "legalArrangements": [
+            {
+              "address": {
+                "city": "",
+                "country": "",
+                "houseNumberOrName": "",
+                "postalCode": "",
+                "stateOrProvince": "",
+                "street": ""
+              },
+              "legalArrangementCode": "",
+              "legalArrangementEntities": [
+                {
+                  "address": {},
+                  "businessDetails": {},
+                  "email": {},
+                  "fullPhoneNumber": {},
+                  "individualDetails": {},
+                  "legalArrangementEntityCode": {},
+                  "legalArrangementEntityReference": {},
+                  "legalArrangementMembers": {},
+                  "legalEntityType": {},
+                  "phoneNumber": {},
+                  "webAddress": {}
+                }
+              ],
+              "legalArrangementReference": "",
+              "legalForm": "CashManagementTrust",
+              "name": "",
+              "registrationNumber": "",
+              "taxNumber": "",
+              "type": "Association"
+            }
+          ],
+          "merchantCategoryCode": "",
+          "metadata": {},
+          "payoutMethods": [
+            {
+              "merchantAccount": "",
+              "payoutMethodCode": "",
+              "payoutMethodReference": "",
+              "recurringDetailReference": "",
+              "shopperReference": ""
+            }
+          ],
+          "principalBusinessAddress": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "storeDetails": [
+            {
+              "address": {
+                "city": "",
+                "country": "",
+                "houseNumberOrName": "",
+                "postalCode": "",
+                "stateOrProvince": "",
+                "street": ""
+              },
+              "fullPhoneNumber": "",
+              "logo": "",
+              "merchantAccount": "",
+              "merchantCategoryCode": "",
+              "merchantHouseNumber": "",
+              "phoneNumber": {
+                "phoneCountryCode": "",
+                "phoneNumber": "",
+                "phoneType": "Fax"
+              },
+              "shopperInteraction": "Ecommerce",
+              "splitConfigurationUUID": "",
+              "status": "Active",
+              "store": "",
+              "storeName": "",
+              "storeReference": "",
+              "virtualAccount": "",
+              "webAddress": ""
+            }
+          ],
+          "webAddress": ""
+        },
+        "createDefaultAccount": false,
+        "description": "",
+        "legalEntity": "Business",
+        "primaryCurrency": "",
+        "processingTier": 0,
+        "verificationProfile": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an account holder",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/createAccountHolder"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "bankAccountUUIDs": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete bank accounts",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/deleteBankAccounts"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "legalArrangements": [
+          {
+            "legalArrangementCode": "",
+            "legalArrangementEntityCodes": [
+              ""
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete legal arrangements",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/deleteLegalArrangements"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "payoutMethodCodes": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete payout methods",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/deletePayoutMethods"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "shareholderCodes": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete shareholders",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/deleteShareholders"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "signatoryCodes": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete signatories",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/deleteSignatories"
+    },
+    {
+      "body": {
+        "accountCode": "",
+        "accountHolderCode": "",
+        "showDetails": false
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get an account holder",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/getAccountHolder"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "formType": "",
+        "year": 0
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Get a tax form",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/getTaxForm"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "bankAccountUUID": "",
+        "shareholderCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Get documents",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/getUploadedDocuments"
+    },
+    {
+      "body": {
+        "accountHolderCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Suspend an account holder",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/suspendAccountHolder"
+    },
+    {
+      "body": {
+        "accountHolderCode": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Unsuspend an account holder",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/unSuspendAccountHolder"
+    },
+    {
+      "body": {
+        "accountCode": "",
+        "bankAccountUUID": "",
+        "description": "",
+        "metadata": {},
+        "payoutMethodCode": "",
+        "payoutSchedule": {
+          "action": "CLOSE",
+          "reason": "",
+          "schedule": "BIWEEKLY_ON_1ST_AND_15TH_AT_MIDNIGHT"
+        },
+        "payoutSpeed": "INSTANT"
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update an account",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/updateAccount"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "accountHolderDetails": {
+          "address": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "bankAccountDetails": [
+            {
+              "accountNumber": "",
+              "accountType": "",
+              "bankAccountName": "",
+              "bankAccountReference": "",
+              "bankAccountUUID": "",
+              "bankBicSwift": "",
+              "bankCity": "",
+              "bankCode": "",
+              "bankName": "",
+              "branchCode": "",
+              "checkCode": "",
+              "countryCode": "",
+              "currencyCode": "",
+              "iban": "",
+              "ownerCity": "",
+              "ownerCountryCode": "",
+              "ownerDateOfBirth": "",
+              "ownerHouseNumberOrName": "",
+              "ownerName": "",
+              "ownerNationality": "",
+              "ownerPostalCode": "",
+              "ownerState": "",
+              "ownerStreet": "",
+              "primaryAccount": false,
+              "taxId": "",
+              "urlForVerification": ""
+            }
+          ],
+          "bankAggregatorDataReference": "",
+          "businessDetails": {
+            "doingBusinessAs": "",
+            "legalBusinessName": "",
+            "listedUltimateParentCompany": [
+              {
+                "address": {
+                  "city": {},
+                  "country": {},
+                  "houseNumberOrName": {},
+                  "postalCode": {},
+                  "stateOrProvince": {},
+                  "street": {}
+                },
+                "businessDetails": {
+                  "legalBusinessName": {},
+                  "registrationNumber": {},
+                  "stockExchange": {},
+                  "stockNumber": {},
+                  "stockTicker": {}
+                },
+                "ultimateParentCompanyCode": ""
+              }
+            ],
+            "registrationNumber": "",
+            "shareholders": [
+              {
+                "address": {
+                  "city": {},
+                  "country": {},
+                  "houseNumberOrName": {},
+                  "postalCode": {},
+                  "stateOrProvince": {},
+                  "street": {}
+                },
+                "email": "",
+                "fullPhoneNumber": "",
+                "jobTitle": "",
+                "name": {
+                  "firstName": {},
+                  "gender": {},
+                  "infix": {},
+                  "lastName": {}
+                },
+                "personalData": {
+                  "dateOfBirth": {},
+                  "documentData": {},
+                  "nationality": {}
+                },
+                "phoneNumber": {
+                  "phoneCountryCode": {},
+                  "phoneNumber": {},
+                  "phoneType": {}
+                },
+                "shareholderCode": "",
+                "shareholderReference": "",
+                "shareholderType": "Controller",
+                "webAddress": ""
+              }
+            ],
+            "signatories": [
+              {
+                "address": {
+                  "city": {},
+                  "country": {},
+                  "houseNumberOrName": {},
+                  "postalCode": {},
+                  "stateOrProvince": {},
+                  "street": {}
+                },
+                "email": "",
+                "fullPhoneNumber": "",
+                "jobTitle": "",
+                "name": {
+                  "firstName": {},
+                  "gender": {},
+                  "infix": {},
+                  "lastName": {}
+                },
+                "personalData": {
+                  "dateOfBirth": {},
+                  "documentData": {},
+                  "nationality": {}
+                },
+                "phoneNumber": {
+                  "phoneCountryCode": {},
+                  "phoneNumber": {},
+                  "phoneType": {}
+                },
+                "signatoryCode": "",
+                "signatoryReference": "",
+                "webAddress": ""
+              }
+            ],
+            "stockExchange": "",
+            "stockNumber": "",
+            "stockTicker": "",
+            "taxId": ""
+          },
+          "email": "",
+          "fullPhoneNumber": "",
+          "individualDetails": {
+            "name": {
+              "firstName": "",
+              "gender": "MALE",
+              "infix": "",
+              "lastName": ""
+            },
+            "personalData": {
+              "dateOfBirth": "",
+              "documentData": [
+                {
+                  "expirationDate": {},
+                  "issuerCountry": {},
+                  "issuerState": {},
+                  "number": {},
+                  "type": {}
+                }
+              ],
+              "nationality": ""
+            }
+          },
+          "lastReviewDate": "",
+          "legalArrangements": [
+            {
+              "address": {
+                "city": "",
+                "country": "",
+                "houseNumberOrName": "",
+                "postalCode": "",
+                "stateOrProvince": "",
+                "street": ""
+              },
+              "legalArrangementCode": "",
+              "legalArrangementEntities": [
+                {
+                  "address": {},
+                  "businessDetails": {},
+                  "email": {},
+                  "fullPhoneNumber": {},
+                  "individualDetails": {},
+                  "legalArrangementEntityCode": {},
+                  "legalArrangementEntityReference": {},
+                  "legalArrangementMembers": {},
+                  "legalEntityType": {},
+                  "phoneNumber": {},
+                  "webAddress": {}
+                }
+              ],
+              "legalArrangementReference": "",
+              "legalForm": "CashManagementTrust",
+              "name": "",
+              "registrationNumber": "",
+              "taxNumber": "",
+              "type": "Association"
+            }
+          ],
+          "merchantCategoryCode": "",
+          "metadata": {},
+          "payoutMethods": [
+            {
+              "merchantAccount": "",
+              "payoutMethodCode": "",
+              "payoutMethodReference": "",
+              "recurringDetailReference": "",
+              "shopperReference": ""
+            }
+          ],
+          "principalBusinessAddress": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "storeDetails": [
+            {
+              "address": {
+                "city": "",
+                "country": "",
+                "houseNumberOrName": "",
+                "postalCode": "",
+                "stateOrProvince": "",
+                "street": ""
+              },
+              "fullPhoneNumber": "",
+              "logo": "",
+              "merchantAccount": "",
+              "merchantCategoryCode": "",
+              "merchantHouseNumber": "",
+              "phoneNumber": {
+                "phoneCountryCode": "",
+                "phoneNumber": "",
+                "phoneType": "Fax"
+              },
+              "shopperInteraction": "Ecommerce",
+              "splitConfigurationUUID": "",
+              "status": "Active",
+              "store": "",
+              "storeName": "",
+              "storeReference": "",
+              "virtualAccount": "",
+              "webAddress": ""
+            }
+          ],
+          "webAddress": ""
+        },
+        "description": "",
+        "legalEntity": "Business",
+        "primaryCurrency": "",
+        "processingTier": 0,
+        "verificationProfile": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update an account holder",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/updateAccountHolder"
+    },
+    {
+      "body": {
+        "accountHolderCode": "",
+        "disable": false,
+        "reason": "",
+        "stateType": "LimitedPayout"
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update payout or processing state",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/updateAccountHolderState"
+    },
+    {
+      "body": {
+        "documentContent": "",
+        "documentDetail": {
+          "accountHolderCode": "",
+          "bankAccountUUID": "",
+          "description": "",
+          "documentType": "BANK_STATEMENT",
+          "filename": "",
+          "legalArrangementCode": "",
+          "legalArrangementEntityCode": "",
+          "shareholderCode": "",
+          "signatoryCode": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{ACCOUNT_API_KEY_BASE64}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a document",
+      "note": "Replace {{ACCOUNT_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://cal-test.adyen.com/cal/services/Account/v6/uploadDocument"
+    }
+  ]
+}

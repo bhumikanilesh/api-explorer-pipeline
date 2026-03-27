@@ -1,0 +1,41 @@
+{
+  "id": "azure.com_recoveryservices-registeredidentities",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Unregisters the given container from your Recovery Services vault.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "RecoveryServicesClient",
+    "version": "2016-06-01"
+  },
+  "requests": [
+    {
+      "body": {
+        "properties": {
+          "authType": "Invalid",
+          "certificate": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RECOVERYSERVICESCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /Subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/certificates/{certificateName}",
+      "note": "Replace {{RECOVERYSERVICESCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/Subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.RecoveryServices/vaults/{{VAULT_NAME}}/certificates/{{CERTIFICATE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RECOVERYSERVICESCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /Subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/registeredIdentities/{identityName}",
+      "note": "Replace {{RECOVERYSERVICESCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/Subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.RecoveryServices/vaults/{{VAULT_NAME}}/registeredIdentities/{{IDENTITY_NAME}}"
+    }
+  ]
+}

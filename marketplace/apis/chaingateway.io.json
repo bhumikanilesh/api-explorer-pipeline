@@ -1,0 +1,526 @@
+{
+  "id": "chaingateway.io",
+  "info": {
+    "base_url": "https://dev.api.chaingateway.io",
+    "description": "Get the balance of an address",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "maps"
+    ],
+    "title": "Chaingateway.io V2",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getLastBlockNumber",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/blocks/number"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getBlock",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/blocks/{{BLOCK}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getFees",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/fees"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getBlockchaIninfo",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/info"
+    },
+    {
+      "body": {
+        "amount": "1",
+        "password": "Test123",
+        "speed": "fast",
+        "subtractfee": false,
+        "to": "bc1qzq8m9ukvvgvj7kmlejnfr2q4ndmk2e4ndtr9rn",
+        "walletname": "Evolo_6928232"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "sendTransaction",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/transactions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getTransaction",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/transactions/{{ID}}/decoded"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getWallet",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/wallets"
+    },
+    {
+      "body": {
+        "password": "test123"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "createWallet",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/wallets"
+    },
+    {
+      "body": {
+        "password": "test123"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "exportAddressPrivateKey",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/wallets/{{NAME}}/addresses/{{ADDRESS}}/export"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getWalletAddresses",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/wallets/{{WALLET_NAME}}/addresses"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "createWalletAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/wallets/{{WALLET_NAME}}/addresses"
+    },
+    {
+      "body": {
+        "password": "test123"
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "deleteWallet",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/wallets/{{WALLETNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "listSubscribedAddresses",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/webhooks"
+    },
+    {
+      "body": {
+        "from": "TVqA9huwk2NBUxbanUNx4NVPKXjzWZqkJt",
+        "url": "https://yoururl.com/ipnreceiver.php"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "subscribeAddress",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "listFailedIPNs",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/webhooks/notifications/failed"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "resendFailedIPN",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/webhooks/notifications/failed/{{NOTIFICATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "unsubscribeAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bitcoin/webhooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "listAddress",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/addresses"
+    },
+    {
+      "body": {
+        "password": "test123"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "newAddress",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/addresses"
+    },
+    {
+      "body": {
+        "password": "test123"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "exportAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/addresses/export/{{ADDRESS}}"
+    },
+    {
+      "body": {
+        "content": {
+          "address": "4fb45889cd2d3348348e39c613c41bf1dc43760a",
+          "crypto": {
+            "cipher": "aes-128-ctr",
+            "cipherparams": {
+              "iv": "a2b3022a9d7d76ade60dd70e5405cc09"
+            },
+            "ciphertext": "027fbbe9d7b91b1a4a3afddcb27a07ac5e7fff550fd167452a6345a961f21a4d",
+            "kdf": "scrypt",
+            "kdfparams": {
+              "dklen": 32,
+              "n": 131056,
+              "p": 1,
+              "r": 6,
+              "salt": "fd84f455da4ad1325cf5bc7beb06bf3052919278c76373a67507aaa68bcebab3"
+            },
+            "mac": "d46d36b6facd1f3f5549f01cb5c87de0c01b68b6445410259128c52d515a7b6d"
+          },
+          "id": "f0449f3f-1ef2-5fb9-bf09-20bb72c47167",
+          "version": 3
+        },
+        "filename": "UTC--2020-05-01T12-30-12.020Z--4fb45889cd2d3348348e39c613c41bf1dc43760a",
+        "password": "padN39QkRA2hJ"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "importAddress",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/addresses/import"
+    },
+    {
+      "body": {
+        "password": "test123"
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "deleteAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/addresses/{{ADDRESS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "ListTransactionsByAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/addresses/{{ADDRESS}}/transactions/{{PAGE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getBinanceCoinBalance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/balances/{{ADDRESS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getBEP20Balance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/balances/{{CONTRACT}}/bep20/{{TOKEN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getBEP20",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/bep20/{{CONTRACT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getLastBlocknumber",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/blocks/number"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getBlock",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/blocks/{{BLOCK}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getGasPrice",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/gasprice"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getNFTOwner",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/nfts/{{CONTRACT}}/owner/{{TOKEN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getNFTUri",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/nfts/{{CONTRACT}}/uri/{{TOKEN_ID}}"
+    },
+    {
+      "body": {
+        "amount": "0.1",
+        "from": "0xa1f36016221d48ce7f15cde7b826a4fbe09bacce",
+        "password": "test123",
+        "to": "0xef4943d727e34280a2efa0b3352dfd61f508ee48"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "sendTransaction",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/transactions"
+    },
+    {
+      "body": {
+        "amount": "0.1",
+        "contractaddress": "0x55d398326f99059fF775485246999027B3197955",
+        "from": "0xa1f36016221d48ce7f15cde7b826a4fbe09bacce",
+        "gas": 0,
+        "password": "test123",
+        "to": "0xef4943d727e34280a2efa0b3352dfd61f508ee48"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "sendBEP20",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/transactions/bep20"
+    },
+    {
+      "body": {
+        "contractaddress": "0x55d398326f99059fF775485246999027B3197955",
+        "from": "0xa1f36016221d48ce7f15cde7b826a4fbe09bacce",
+        "password": "test123",
+        "to": "0xef4943d727e34280a2efa0b3352dfd61f508ee48",
+        "tokenid": 123
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "sendBEP721",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/transactions/bep721"
+    },
+    {
+      "body": {
+        "data": "0xf86b0685012a05f20082520894dfa04096652804362e4b7ae31835416974271e298609184e72a000808194a086277b0f2d7df91c9ce580171cd7f7be6e2c298727944a13fb40e5e9406ccb61a076105cefee8def061024dfb333a1bd47f629b52aae6621d2f2f39a0dccc3ac85"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "broadcastTransaction",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/transactions/broadcast"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getTransaction",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/transactions/{{TRANSACTION}}/decoded"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getTransactionReceipt",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/transactions/{{TRANSACTION}}/receipt/decoded"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "listSubscribedAddresses",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/webhooks"
+    },
+    {
+      "body": {
+        "contractaddress": "0x514910771af9ca656af840dff83e8264ecf986ca",
+        "ethereumaddress": "0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
+        "url": "https://yoururl.com/ipnreceiver.php"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "subscribeAddress",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "listFailedIPNs",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/webhooks/notifications/failed"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "resendFailedIPN",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/webhooks/notifications/failed/{{NOTIFICATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "unsubscribeAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/bsc/webhooks/{{WEBHOOK}}"
+    },
+    {
+      "body": {
+        "data": "0xf86b0685012a05f20082520894dfa04096652804362e4b7ae31835416974271e298609184e72a000808194a086277b0f2d7df91c9ce580171cd7f7be6e2c298727944a13fb40e5e9406ccb61a076105cefee8def061024dfb333a1bd47f629b52aae6621d2f2f39a0dccc3ac85"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "broadcastTransaction",
+      "url": "https://dev.api.chaingateway.io/v2/eth/transactions/broadcast"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "listAddresses",
+      "url": "https://dev.api.chaingateway.io/v2/ethereum/addresses"
+    },
+    {
+      "body": {
+        "password": "test123"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "newAddress",
+      "url": "https://dev.api.chaingateway.io/v2/ethereum/addresses"
+    },
+    {
+      "body": {
+        "password": "test123"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "exportAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/ethereum/addresses/export/{{ADDRESS}}"
+    },
+    {
+      "body": {
+        "content": {
+          "address": "71892889ed4d79d88ab6ea3783b571b8ece9bef4",
+          "crypto": {
+            "cipher": "aes-128-ctr",
+            "cipherparams": {
+              "iv": "76e6f2497b9f2a8e024fc752a5418a6d"
+            },
+            "ciphertext": "9d74262517b984f9b0560b8f23b5e3340f7be0f56b70cd91ff445dcaf5b1968f",
+            "kdf": "scrypt",
+            "kdfparams": {
+              "dklen": 32,
+              "n": 131072,
+              "p": 1,
+              "r": 8,
+              "salt": "d11d996a7cc4bfad730d4c9b9057eff2c0fb3940b5bfc59db62ae218c14a54f4"
+            },
+            "mac": "dcc342bbbbb8eea97c89b47bafc23de568fc1a48e0bd21ae8d776a95c4704ac9"
+          },
+          "id": "85b790ff-408e-42b8-b123-bec9523964dc",
+          "version": 3
+        },
+        "filename": "UTC--2020-09-19T10-42-26.196Z--71892889ed4d79d88ab6ea3783b571b8ece9bef4",
+        "password": "padN39QkRA2hJ"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "importAddress",
+      "url": "https://dev.api.chaingateway.io/v2/ethereum/addresses/import"
+    },
+    {
+      "body": {
+        "ethereumaddress": "0xfa343ee01667869cfb409b24ae33f7ce8b110eb0",
+        "password": "test123"
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "deleteAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/ethereum/addresses/{{ADDRESS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "ListTransactionsByAddress",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/ethereum/addresses/{{ADDRESS}}/transactions/{{PAGE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "getEthereumBalance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://dev.api.chaingateway.io/v2/ethereum/balances/{{ADDRESS}}"
+    }
+  ]
+}

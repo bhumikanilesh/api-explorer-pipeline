@@ -1,0 +1,254 @@
+{
+  "id": "royalmail.com_click-and-drop",
+  "info": {
+    "base_url": "/api/v1",
+    "description": "ChannelShipper & Royal Mail Public API provides AI & Machine Learning capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "ChannelShipper & Royal Mail Public API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "allOrders": false,
+        "endDateTime": "2019-08-25T14:15:22Z",
+        "orderIdentifiers": [
+          1122,
+          1212
+        ],
+        "orderReferences": [
+          "ref123",
+          "xyz"
+        ],
+        "startDateTime": "2019-08-24T14:15:22Z"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Manifest orders",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key",
+      "url": "/api/v1/manifests"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve manifest status and documentation",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/manifests/{{MANIFEST_GUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Retry failed manifest",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/manifests/{{MANIFEST_GUID}}/retry"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve pageable list of orders",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key",
+      "url": "/api/v1/orders"
+    },
+    {
+      "body": {
+        "items": [
+          {
+            "billing": {
+              "address": {
+                "addressLine1": "",
+                "addressLine2": "",
+                "addressLine3": "",
+                "city": "",
+                "companyName": "",
+                "countryCode": "",
+                "county": "",
+                "fullName": "",
+                "postcode": ""
+              },
+              "emailAddress": "",
+              "phoneNumber": ""
+            },
+            "currencyCode": "",
+            "customsDutyCosts": 0.0,
+            "label": {
+              "includeCN": false,
+              "includeLabelInResponse": false,
+              "includeReturnsLabel": false
+            },
+            "orderDate": "",
+            "orderReference": "",
+            "otherCosts": 0.0,
+            "packages": [
+              {
+                "contents": [
+                  {}
+                ],
+                "customPackageFormatIdentifier": "",
+                "dimensions": {
+                  "depthInMms": {},
+                  "heightInMms": {},
+                  "widthInMms": {}
+                },
+                "packageFormatIdentifier": "",
+                "weightInGrams": 0
+              }
+            ],
+            "plannedDespatchDate": "",
+            "postageDetails": {
+              "AIRNumber": "string",
+              "IOSSNumber": "string",
+              "commercialInvoiceDate": "2019-08-24T14:15:22Z",
+              "commercialInvoiceNumber": "string",
+              "consequentialLoss": 0,
+              "department": "string",
+              "guaranteedSaturdayDelivery": false,
+              "isLocalCollect": true,
+              "receiveEmailNotification": true,
+              "receiveSmsNotification": true,
+              "requestSignatureUponDelivery": true,
+              "requiresExportLicense": true,
+              "safePlace": "string",
+              "sendNotificationsTo": "sender",
+              "serviceCode": "string",
+              "serviceRegisterCode": "st"
+            },
+            "recipient": {
+              "address": {
+                "addressLine1": "",
+                "addressLine2": "",
+                "addressLine3": "",
+                "city": "",
+                "companyName": "",
+                "countryCode": "",
+                "county": "",
+                "fullName": "",
+                "postcode": ""
+              },
+              "addressBookReference": "",
+              "emailAddress": "",
+              "phoneNumber": ""
+            },
+            "sender": {
+              "emailAddress": "",
+              "phoneNumber": "",
+              "tradingName": ""
+            },
+            "shippingCostCharged": 0.0,
+            "specialInstructions": "",
+            "subtotal": 0.0,
+            "tags": [
+              {
+                "key": "",
+                "value": ""
+              }
+            ],
+            "total": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create orders",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key",
+      "url": "/api/v1/orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve pageable list of orders with details",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key",
+      "url": "/api/v1/orders/full"
+    },
+    {
+      "body": {
+        "items": [
+          {
+            "despatchDate": "",
+            "orderIdentifier": 0,
+            "orderReference": "",
+            "shippingCarrier": "",
+            "shippingService": "",
+            "status": "new",
+            "trackingNumber": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Set order status",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key",
+      "url": "/api/v1/orders/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete orders",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orders/{{ORDER_IDENTIFIERS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve specific orders",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orders/{{ORDER_IDENTIFIERS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve details of the specific orders",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orders/{{ORDER_IDENTIFIERS}}/full"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CHANNELSHIPPER_ROYAL_MAIL_PUBLIC_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return a single PDF file with generated label and/or associated document(s)",
+      "note": "Replace {{CHANNELSHIPPER__ROYAL_MAIL_PUBLIC_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v1/orders/{{ORDER_IDENTIFIERS}}/label"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get API version details.",
+      "url": "/api/v1/version"
+    }
+  ]
+}

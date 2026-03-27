@@ -1,0 +1,718 @@
+{
+  "id": "amazonaws.com_mediatailor",
+  "info": {
+    "base_url": "http://api.mediatailor.{region}.amazonaws.com",
+    "description": "The resource to untag.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "AWS MediaTailor",
+    "version": "2018-04-23"
+  },
+  "requests": [
+    {
+      "body": {
+        "ChannelName": "",
+        "LogTypes": [
+          "AS_RUN"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /configureLogs/channel",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/configureLogs/channel"
+    },
+    {
+      "body": {
+        "PercentEnabled": 0,
+        "PlaybackConfigurationName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /configureLogs/playbackConfiguration",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/configureLogs/playbackConfiguration"
+    },
+    {
+      "body": {
+        "FillerSlate": {
+          "SourceLocationName": {},
+          "VodSourceName": {}
+        },
+        "Outputs": [
+          {
+            "DashPlaylistSettings": {
+              "ManifestWindowSeconds": {},
+              "MinBufferTimeSeconds": {},
+              "MinUpdatePeriodSeconds": {},
+              "SuggestedPresentationDelaySeconds": {}
+            },
+            "HlsPlaylistSettings": {
+              "ManifestWindowSeconds": {}
+            },
+            "ManifestName": {},
+            "SourceGroup": {}
+          }
+        ],
+        "PlaybackMode": "LOOP",
+        "Tier": "BASIC",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channel/{ChannelName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /channel/{ChannelName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channel/{ChannelName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}"
+    },
+    {
+      "body": {
+        "FillerSlate": {
+          "SourceLocationName": {},
+          "VodSourceName": {}
+        },
+        "Outputs": [
+          {
+            "DashPlaylistSettings": {
+              "ManifestWindowSeconds": {},
+              "MinBufferTimeSeconds": {},
+              "MinUpdatePeriodSeconds": {},
+              "SuggestedPresentationDelaySeconds": {}
+            },
+            "HlsPlaylistSettings": {
+              "ManifestWindowSeconds": {}
+            },
+            "ManifestName": {},
+            "SourceGroup": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channel/{ChannelName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}"
+    },
+    {
+      "body": {
+        "HttpPackageConfigurations": [
+          {
+            "Path": {},
+            "SourceGroup": {},
+            "Type": {}
+          }
+        ],
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /sourceLocation/{SourceLocationName}/liveSource/{LiveSourceName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/liveSource/{{LIVE_SOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /sourceLocation/{SourceLocationName}/liveSource/{LiveSourceName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/liveSource/{{LIVE_SOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /sourceLocation/{SourceLocationName}/liveSource/{LiveSourceName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/liveSource/{{LIVE_SOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "HttpPackageConfigurations": [
+          {
+            "Path": {},
+            "SourceGroup": {},
+            "Type": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /sourceLocation/{SourceLocationName}/liveSource/{LiveSourceName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/liveSource/{{LIVE_SOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "Consumption": {
+          "AvailMatchingCriteria": {},
+          "EndTime": {},
+          "StartTime": {}
+        },
+        "Retrieval": {
+          "DynamicVariables": {},
+          "EndTime": {},
+          "StartTime": {}
+        },
+        "StreamId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prefetchSchedule/{PlaybackConfigurationName}/{Name}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/prefetchSchedule/{{PLAYBACK_CONFIGURATION_NAME}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /prefetchSchedule/{PlaybackConfigurationName}/{Name}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/prefetchSchedule/{{PLAYBACK_CONFIGURATION_NAME}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /prefetchSchedule/{PlaybackConfigurationName}/{Name}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/prefetchSchedule/{{PLAYBACK_CONFIGURATION_NAME}}/{{NAME}}"
+    },
+    {
+      "body": {
+        "AdBreaks": [
+          {
+            "MessageType": {},
+            "OffsetMillis": {},
+            "Slate": {
+              "SourceLocationName": {},
+              "VodSourceName": {}
+            },
+            "SpliceInsertMessage": {
+              "AvailNum": {},
+              "AvailsExpected": {},
+              "SpliceEventId": {},
+              "UniqueProgramId": {}
+            },
+            "TimeSignalMessage": {
+              "SegmentationDescriptors": {}
+            }
+          }
+        ],
+        "LiveSourceName": "",
+        "ScheduleConfiguration": {
+          "ClipRange": {
+            "EndOffsetMillis": {}
+          },
+          "Transition": {
+            "DurationMillis": {},
+            "RelativePosition": {},
+            "RelativeProgram": {},
+            "ScheduledStartTimeMillis": {},
+            "Type": {}
+          }
+        },
+        "SourceLocationName": "",
+        "VodSourceName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channel/{ChannelName}/program/{ProgramName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/program/{{PROGRAM_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /channel/{ChannelName}/program/{ProgramName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/program/{{PROGRAM_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channel/{ChannelName}/program/{ProgramName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/program/{{PROGRAM_NAME}}"
+    },
+    {
+      "body": {
+        "AdBreaks": [
+          {
+            "MessageType": {},
+            "OffsetMillis": {},
+            "Slate": {
+              "SourceLocationName": {},
+              "VodSourceName": {}
+            },
+            "SpliceInsertMessage": {
+              "AvailNum": {},
+              "AvailsExpected": {},
+              "SpliceEventId": {},
+              "UniqueProgramId": {}
+            },
+            "TimeSignalMessage": {
+              "SegmentationDescriptors": {}
+            }
+          }
+        ],
+        "ScheduleConfiguration": {
+          "ClipRange": {
+            "EndOffsetMillis": {}
+          },
+          "Transition": {
+            "DurationMillis": {},
+            "ScheduledStartTimeMillis": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channel/{ChannelName}/program/{ProgramName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/program/{{PROGRAM_NAME}}"
+    },
+    {
+      "body": {
+        "AccessConfiguration": {
+          "AccessType": {},
+          "SecretsManagerAccessTokenConfiguration": {
+            "HeaderName": {},
+            "SecretArn": {},
+            "SecretStringKey": {}
+          }
+        },
+        "DefaultSegmentDeliveryConfiguration": {
+          "BaseUrl": {}
+        },
+        "HttpConfiguration": {
+          "BaseUrl": {}
+        },
+        "SegmentDeliveryConfigurations": [
+          {
+            "BaseUrl": {},
+            "Name": {}
+          }
+        ],
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /sourceLocation/{SourceLocationName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /sourceLocation/{SourceLocationName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /sourceLocation/{SourceLocationName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}"
+    },
+    {
+      "body": {
+        "AccessConfiguration": {
+          "AccessType": {},
+          "SecretsManagerAccessTokenConfiguration": {
+            "HeaderName": {},
+            "SecretArn": {},
+            "SecretStringKey": {}
+          }
+        },
+        "DefaultSegmentDeliveryConfiguration": {
+          "BaseUrl": {}
+        },
+        "HttpConfiguration": {
+          "BaseUrl": {}
+        },
+        "SegmentDeliveryConfigurations": [
+          {
+            "BaseUrl": {},
+            "Name": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /sourceLocation/{SourceLocationName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}"
+    },
+    {
+      "body": {
+        "HttpPackageConfigurations": [
+          {
+            "Path": {},
+            "SourceGroup": {},
+            "Type": {}
+          }
+        ],
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /sourceLocation/{SourceLocationName}/vodSource/{VodSourceName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/vodSource/{{VOD_SOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /sourceLocation/{SourceLocationName}/vodSource/{VodSourceName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/vodSource/{{VOD_SOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /sourceLocation/{SourceLocationName}/vodSource/{VodSourceName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/vodSource/{{VOD_SOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "HttpPackageConfigurations": [
+          {
+            "Path": {},
+            "SourceGroup": {},
+            "Type": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /sourceLocation/{SourceLocationName}/vodSource/{VodSourceName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/vodSource/{{VOD_SOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /channel/{ChannelName}/policy",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channel/{ChannelName}/policy",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/policy"
+    },
+    {
+      "body": {
+        "Policy": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channel/{ChannelName}/policy",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/policy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /playbackConfiguration/{Name}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/playbackConfiguration/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /playbackConfiguration/{Name}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/playbackConfiguration/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channel/{ChannelName}/schedule",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/schedule"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /alerts#resourceArn",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/alerts#resourceArn"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /sourceLocation/{SourceLocationName}/liveSources",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/liveSources"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /playbackConfigurations",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/playbackConfigurations"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": "",
+        "StreamId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /prefetchSchedule/{PlaybackConfigurationName}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/prefetchSchedule/{{PLAYBACK_CONFIGURATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /sourceLocations",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{ResourceArn}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /tags/{ResourceArn}",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /sourceLocation/{SourceLocationName}/vodSources",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/sourceLocation/{{SOURCE_LOCATION_NAME}}/vodSources"
+    },
+    {
+      "body": {
+        "AdDecisionServerUrl": "",
+        "AvailSuppression": {
+          "Mode": {},
+          "Value": {}
+        },
+        "Bumper": {
+          "EndUrl": {},
+          "StartUrl": {}
+        },
+        "CdnConfiguration": {
+          "AdSegmentUrlPrefix": {},
+          "ContentSegmentUrlPrefix": {}
+        },
+        "ConfigurationAliases": {},
+        "DashConfiguration": {
+          "MpdLocation": {},
+          "OriginManifestType": {}
+        },
+        "LivePreRollConfiguration": {
+          "AdDecisionServerUrl": {},
+          "MaxDurationSeconds": {}
+        },
+        "ManifestProcessingRules": {
+          "AdMarkerPassthrough": {
+            "Enabled": {}
+          }
+        },
+        "Name": "",
+        "PersonalizationThresholdSeconds": 0,
+        "SlateAdUrl": "",
+        "TranscodeProfileName": "",
+        "VideoContentSourceUrl": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /playbackConfiguration",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/playbackConfiguration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channel/{ChannelName}/start",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/start"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /channel/{ChannelName}/stop",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/channel/{{CHANNEL_NAME}}/stop"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_MEDIATAILOR_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /tags/{ResourceArn}#tagKeys",
+      "note": "Replace {{AWS_MEDIATAILOR_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.mediatailor.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}#tagKeys"
+    }
+  ]
+}

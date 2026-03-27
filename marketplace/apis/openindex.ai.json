@@ -1,0 +1,49 @@
+{
+  "id": "openindex.ai",
+  "info": {
+    "base_url": "/sub",
+    "description": "Accepts search query objects array each with query and optional filter. Break down complex questions into sub-questions. Refine results by criteria, e.g. time / source, don't do this often. Split...",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "OpenIndex Retrieval Plugin API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "namespace": "",
+        "queries": [
+          {
+            "filter": {
+              "author": "",
+              "collection_id": "",
+              "document_id": "",
+              "end_date": "",
+              "keywords": [
+                ""
+              ],
+              "language": "",
+              "source": "email",
+              "source_id": "",
+              "start_date": "",
+              "time_period": "",
+              "user_id": ""
+            },
+            "query": "",
+            "top_k": 3
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{OPENINDEX_RETRIEVAL_PLUGIN_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Query",
+      "note": "Replace {{OPENINDEX_RETRIEVAL_PLUGIN_API_KEY}} with your API key",
+      "url": "/sub/query"
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "id": "i-cue.solutions",
+  "info": {
+    "base_url": "",
+    "description": "Calculate and retrieve results of ABC (pareto analysis) and xyz (Coefficient of variation) per timeseries and planning level. This analysis is a powerful means to estbalish a proper planning cadence,...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Growth Services",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all organizations",
+      "url": "/administration/entity"
+    },
+    {
+      "body": {
+        "address": "",
+        "email": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create organization",
+      "url": "/administration/entity"
+    },
+    {
+      "body": {
+        "id": 0,
+        "isActive": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Pause organization",
+      "url": "/administration/entity"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete organization",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/administration/entity/{{ID}}"
+    },
+    {
+      "body": {
+        "File": "",
+        "Periodicity": 0
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Transform data file to JSON format",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "/administration/file-to-json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all common Models",
+      "url": "/administration/model"
+    },
+    {
+      "body": {
+        "key": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register new forecasting model",
+      "url": "/administration/model"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Models for Organization",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/administration/model/{{ENTITY_ID}}"
+    },
+    {
+      "body": {
+        "key": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Register new forecasting model",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/administration/model/{{ENTITY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Lock planning level",
+      "url": "/administration/planning-level/lock"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete planning level",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/administration/planning-level/{{ENTITY_ID}}/{{ID}}"
+    },
+    {
+      "body": {
+        "entityToken": "",
+        "expirationDate": "",
+        "userToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Issue a token",
+      "url": "/administration/token"
+    },
+    {
+      "body": {
+        "email": "",
+        "entityToken": "",
+        "firstname": "",
+        "isActive": false,
+        "lastname": "",
+        "phone": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create user",
+      "url": "/administration/user"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Update user",
+      "url": "/administration/user"
+    },
+    {
+      "body": {
+        "entityId": 0,
+        "id": 0,
+        "isActive": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Lock user",
+      "url": "/administration/user/lock"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all users",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/administration/user/{{ENTITY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete user",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/administration/user/{{ENTITY_ID}}/{{ID}}"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "method": "iCUE1",
+        "override": false,
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Forecasts only, for faster results",
+      "url": "/forecast"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "method": "icueMLP | icueMLO",
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Forecast utilizing advanced machine learning models",
+      "url": "/forecast/AI"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "method": "icueMLP | icueMLO",
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "History and forecast utilizing advanced machine learning models",
+      "url": "/forecast/AI/history-and-forecast"
+    },
+    {
+      "body": {
+        "DiscardData": false,
+        "ErrorType": "MeanAbsolutePercentageError",
+        "File": "",
+        "HoldOutPeriod": 0,
+        "Method": "iCUE1",
+        "NoFcst": 0,
+        "OutlierDetection": false,
+        "Periodicity": 0
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Forecast from file",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "/forecast/file-to-forecast"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "method": "iCUE1",
+        "override": false,
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Bottom up forecasting",
+      "url": "/forecast/forecast-bottom-up"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "method": "iCUE1",
+        "override": false,
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Top down forecasting",
+      "url": "/forecast/forecast-top-down"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "method": "iCUE1",
+        "override": false,
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Full forecast result details, including error, trend seasonality and outlier",
+      "url": "/forecast/full-detail"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "method": "iCUE1",
+        "override": false,
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "History and forecast for fast timeseries view",
+      "url": "/forecast/history-and-forecast"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "method": "iCUE1",
+        "override": false,
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get optimal parameter per method",
+      "url": "/forecast/optimal-parameter"
+    },
+    {
+      "body": {
+        "method": "iCUE1",
+        "params": {
+          "discardData": false,
+          "errorType": "MeanAbsolutePercentageError",
+          "holdOutPeriod": 4,
+          "noFcst": 18,
+          "outlierDetection": true,
+          "periodicity": 12
+        },
+        "planningLevelId": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Rerun previously uploaded planning level",
+      "url": "/forecast/rerun"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Forecast result",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/forecast/result/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Forecast status",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/forecast/status/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get hyperparameters",
+      "url": "/hyperparameter"
+    },
+    {
+      "body": {
+        "abcClassificationThresholdA": 0.8,
+        "abcClassificationThresholdB": 0.95,
+        "abcClassificationThresholdC": 0.95,
+        "discardData": false,
+        "errorType": "MeanAbsolutePercentageError",
+        "holdOutPeriod": 4,
+        "noFcst": 18,
+        "outlierDetection": true,
+        "periodicity": 12,
+        "xyzClassificationThresholdX": 0.3,
+        "xyzClassificationThresholdY": 0.6,
+        "xyzClassificationThresholdZ": 0.6
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Set hyperparameters",
+      "url": "/hyperparameter"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate Amazon Inventory Performance Index (IPI)",
+      "url": "/inventory/amazon-ipi"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Carrying Cost",
+      "url": "/inventory/caryying-cost"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate economic order quantity",
+      "url": "/inventory/eoq"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate fill rate",
+      "url": "/inventory/fill-rate"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate financial impact of forecast accuracy",
+      "url": "/inventory/financial-imapct-forecast-accuracy"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Inventroy Turn-over",
+      "url": "/inventory/inventory-turnover"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate lead time demand",
+      "url": "/inventory/ltd"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate minimum order quantity",
+      "url": "/inventory/moq"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate optimal service level",
+      "url": "/inventory/optimal-service-level"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Re-order Point",
+      "url": "/inventory/reorder-point"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Safety Stock",
+      "url": "/inventory/safety-stock"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate service level",
+      "url": "/inventory/service-level"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Calculate inventory turns",
+      "url": "/inventory/turns"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "planningLevelId": "",
+        "ratios": [
+          0.0
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Map from old product to new product to create artifical history",
+      "url": "/lifecycle/many-to-one"
+    },
+    {
+      "body": {
+        "data": {
+          "historyValues": [
+            0.0
+          ],
+          "timeSeriesId": ""
+        },
+        "planningLevelId": "",
+        "ratio": 15
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Map from old product to new product to create artifical history",
+      "url": "/lifecycle/one-to-one"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get outlier",
+      "url": "/outlier"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "ABCxyz Analysis",
+      "url": "/portfolio"
+    },
+    {
+      "body": {
+        "data": [
+          {
+            "historyValues": [
+              0.0
+            ],
+            "timeSeriesId": ""
+          }
+        ],
+        "planningLevelId": "",
+        "startDate": "1/16/2016"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "ABC Analysis",
+      "url": "/portfolio/abc"
+    },
+    {
+      "body": {
+        "File": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "ABCxyz Analysis",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "/portfolio/file-to-portfolio"
+    }
+  ]
+}

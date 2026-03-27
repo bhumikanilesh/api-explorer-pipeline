@@ -1,0 +1,55 @@
+{
+  "id": "amazonaws.com_sso",
+  "info": {
+    "base_url": "http://portal.sso.{region}.amazonaws.com",
+    "description": "Removes the locally stored SSO tokens from the client-side cache and sends an API call to the IAM Identity Center service to invalidate the corresponding server-side IAM Identity Center sign in...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "AWS Single Sign-On",
+    "version": "2019-06-10"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SINGLE_SIGNON_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /federation/credentials#role_name&account_id&x-amz-sso_bearer_token",
+      "note": "Replace {{AWS_SINGLE_SIGNON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://portal.sso.{{REGION}}.amazonaws.com/federation/credentials#role_name&account_id&x-amz-sso_bearer_token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SINGLE_SIGNON_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assignment/roles#x-amz-sso_bearer_token&account_id",
+      "note": "Replace {{AWS_SINGLE_SIGNON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://portal.sso.{{REGION}}.amazonaws.com/assignment/roles#x-amz-sso_bearer_token&account_id"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SINGLE_SIGNON_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assignment/accounts#x-amz-sso_bearer_token",
+      "note": "Replace {{AWS_SINGLE_SIGNON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://portal.sso.{{REGION}}.amazonaws.com/assignment/accounts#x-amz-sso_bearer_token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_SINGLE_SIGNON_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /logout#x-amz-sso_bearer_token",
+      "note": "Replace {{AWS_SINGLE_SIGNON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://portal.sso.{{REGION}}.amazonaws.com/logout#x-amz-sso_bearer_token"
+    }
+  ]
+}

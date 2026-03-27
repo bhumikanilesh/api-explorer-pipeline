@@ -1,0 +1,786 @@
+{
+  "id": "edrv.io",
+  "info": {
+    "base_url": "//api.edrv.io",
+    "description": "Get a specific transaction's cost",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "eDRV API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/chargestations",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/chargestations"
+    },
+    {
+      "body": {
+        "location": "",
+        "manufacturer": "",
+        "model": "",
+        "protocol": "",
+        "public": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/chargestations",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/chargestations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/chargestations/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/chargestations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/chargestations/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/chargestations/{{ID}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "manufacturer": "",
+        "model": "",
+        "protocol": "",
+        "public": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/chargestations/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/chargestations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/chargestations/{id}/connectors",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/chargestations/{{ID}}/connectors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/commands",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands"
+    },
+    {
+      "body": {
+        "reservation": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/commands/cancelreservation",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands/cancelreservation"
+    },
+    {
+      "body": {
+        "id": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/commands/chargingschedule",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands/chargingschedule"
+    },
+    {
+      "body": {
+        "connector": "",
+        "schedule": [
+          {
+            "endDate": "",
+            "limit": 0.0,
+            "startDate": "",
+            "unit": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/commands/chargingschedule",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands/chargingschedule"
+    },
+    {
+      "body": {
+        "chargestation": "",
+        "connector": "",
+        "driver": "",
+        "token": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/commands/remotestart",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands/remotestart"
+    },
+    {
+      "body": {
+        "chargestation": "",
+        "driver": "",
+        "transaction": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/commands/remotestop",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands/remotestop"
+    },
+    {
+      "body": {
+        "chargestation": "",
+        "connector": "",
+        "driver": "",
+        "endDate": "",
+        "token": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/commands/reserve",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands/reserve"
+    },
+    {
+      "body": {
+        "chargestation": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/commands/reset",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands/reset"
+    },
+    {
+      "body": {
+        "chargestation": "",
+        "connector": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/commands/unlockconnector",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/commands/unlockconnector"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/commands/{id}/variables",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/commands/{{ID}}/variables"
+    },
+    {
+      "body": {
+        "value": "",
+        "variable": "MeterValueSampleInterval"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/commands/{id}/variables",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/commands/{{ID}}/variables"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/configurations"
+    },
+    {
+      "body": {
+        "key": "",
+        "value": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/configurations",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/configurations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/configurations/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/configurations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/connectors",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/connectors"
+    },
+    {
+      "body": {
+        "chargestation": "",
+        "format": "",
+        "power": 0,
+        "power_type": "",
+        "rate": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/connectors",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/connectors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/connectors/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/connectors/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/connectors/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/connectors/{{ID}}"
+    },
+    {
+      "body": {
+        "chargestation": "",
+        "format": "",
+        "power": 0,
+        "power_type": "",
+        "rate": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/connectors/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/connectors/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/drivers",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/drivers"
+    },
+    {
+      "body": {
+        "active": true,
+        "address": {
+          "city": "",
+          "country": "",
+          "postalCode": "",
+          "streetAndNumber": ""
+        },
+        "email": "",
+        "firstname": "",
+        "lastname": "",
+        "phone": {
+          "home": "",
+          "mobile": "",
+          "work": ""
+        },
+        "source": "physical"
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/drivers",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/drivers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/drivers/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/drivers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/drivers/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/drivers/{{ID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "address": {
+          "city": "",
+          "country": "",
+          "postalCode": "",
+          "streetAndNumber": ""
+        },
+        "email": "",
+        "firstname": "",
+        "lastname": "",
+        "phone": {
+          "home": "",
+          "mobile": "",
+          "work": ""
+        },
+        "source": "",
+        "tokens": [
+          {}
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/drivers/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/drivers/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/location/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/location/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/location/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/location/{{ID}}"
+    },
+    {
+      "body": {
+        "active": true,
+        "address": {
+          "city": "",
+          "country": "",
+          "postalCode": "",
+          "state": "",
+          "streetAndNumber": ""
+        },
+        "chargestations": [
+          {}
+        ],
+        "coordinates": {
+          "latitude": 0.0,
+          "longitude": 0.0
+        },
+        "openingHours": {
+          "0": [
+            {
+              "endTime": "",
+              "startTime": ""
+            }
+          ],
+          "1": [
+            {
+              "endTime": "",
+              "startTime": ""
+            }
+          ],
+          "2": [
+            {
+              "endTime": "",
+              "startTime": ""
+            }
+          ],
+          "3": [
+            {
+              "endTime": "",
+              "startTime": ""
+            }
+          ],
+          "4": [
+            {
+              "endTime": "",
+              "startTime": ""
+            }
+          ],
+          "5": [
+            {
+              "endTime": "",
+              "startTime": ""
+            }
+          ],
+          "6": [
+            {
+              "endTime": "",
+              "startTime": ""
+            }
+          ]
+        },
+        "operatorName": "",
+        "timezone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/location/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/location/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/locations",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/locations"
+    },
+    {
+      "body": {
+        "active": true,
+        "address": {
+          "city": "",
+          "country": "",
+          "postalCode": "",
+          "streetAndNumber": ""
+        },
+        "chargestations": [
+          {}
+        ],
+        "coordinates": {
+          "latitude": 0.0,
+          "longitude": 0.0
+        },
+        "operatorName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/locations",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/organizations",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/organizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/organizations/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/organizations/{{ID}}"
+    },
+    {
+      "body": {
+        "active": false,
+        "address": {
+          "city": "",
+          "country": "",
+          "postalCode": "",
+          "streetAndNumber": ""
+        },
+        "channels": {
+          "slack": {},
+          "telegram": {}
+        },
+        "configurations": {
+          "basicAuthEnabled": false,
+          "basicAuthPassword": false
+        },
+        "links": {
+          "about": "",
+          "contact": "",
+          "privacy": "",
+          "support": ""
+        },
+        "locations": [
+          {}
+        ],
+        "logo": "",
+        "name": "",
+        "otp": "",
+        "stripe_connected_account_id": "",
+        "stripe_country": "",
+        "stripe_currency": "",
+        "stripe_reserve_amount": 0,
+        "support": {
+          "business_hours": "",
+          "chat": {
+            "type": "",
+            "value": ""
+          },
+          "contact_number": "",
+          "email": ""
+        },
+        "supportChat": {
+          "id": "",
+          "name": ""
+        },
+        "theme": {
+          "colors": {
+            "primary": "",
+            "secondary": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/organizations/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/organizations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/realtime",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/realtime"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/reservations",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/reservations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/reservations/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/reservations/{{ID}}"
+    },
+    {
+      "body": {
+        "connector": 0,
+        "driver": "",
+        "endDate": "",
+        "evse": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/reservations/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/reservations/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/tokens",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/tokens"
+    },
+    {
+      "body": {
+        "active": true,
+        "channel": "physical",
+        "driver": "",
+        "physicalId": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/tokens",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/tokens"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/tokens/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/tokens/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/tokens/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/tokens/{{ID}}"
+    },
+    {
+      "body": {
+        "active": true,
+        "channel": "physical",
+        "driver": "",
+        "physicalId": "",
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1/tokens/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/tokens/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/transactions",
+      "note": "Replace {{EDRV_API_KEY}} with your API key",
+      "url": "//api.edrv.io/v1/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/transactions/{id}",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/transactions/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EDRV_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/transactions/{id}/cost",
+      "note": "Replace {{EDRV_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//api.edrv.io/v1/transactions/{{ID}}/cost"
+    }
+  ]
+}

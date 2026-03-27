@@ -1,0 +1,518 @@
+{
+  "id": "apigee.net_marketcheck-cars",
+  "info": {
+    "base_url": "https://marketcheck-prod.apigee.net/v2",
+    "description": "Predict car price for UK based on it's specifications",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Marketcheck APIs",
+    "version": "2.01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get dealers active inventory",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/car/dealer/inventory/active"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Recall info by vin",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/car/recall/{{VIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "get client filters",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/client/configure/get"
+    },
+    {
+      "body": {
+        "csvfile": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "set client filters",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/client/configure/set"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "CRM check of a particular vin",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/crm_check/car/{{VIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Dealer by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealer/car/uk/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Dealer by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealer/car/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Dealer by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealer/heavy-equipment/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Dealer by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealer/motorcycle/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Dealer by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealer/rv/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Find car dealers around",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealers/car"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Find car dealers around",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealers/car/uk"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Find car dealers around",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealers/heavy-equipment"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Find car dealers around",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealers/motorcycle"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Find car dealers around",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/dealers/rv"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "EPI VIN Decoder",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/decode/car/epi/{{VIN}}/specs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "NeoVIN Decoder",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/decode/car/neovin/{{VIN}}/specs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "VIN Decoder",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/decode/car/{{VIN}}/specs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a cars online listing history",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/history/car/uk/{{VRM}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a cars online listing history",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/history/car/{{VIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Fetch cached image",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/image/cache/car/{{LISTING_I_D}}/{{IMAGE_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/auction/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Long text Listings attributes for Listing with the given id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/auction/{{ID}}/extra"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing media by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/auction/{{ID}}/media"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/fsbo/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Long text Listings attributes for Listing with the given id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/fsbo/{{ID}}/extra"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing media by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/fsbo/{{ID}}/media"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/uk/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Long text Listings attributes for Listing with the given id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/uk/{{ID}}/extra"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing media by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/uk/{{ID}}/media"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Long text Listings attributes for Listing with the given id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/{{ID}}/extra"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing media by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/car/{{ID}}/media"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Heavy equipment listing by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/heavy-equipment/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Long text Heavy equipment Listings attributes for Listing with the given id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/heavy-equipment/{{ID}}/extra"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing media by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/heavy-equipment/{{ID}}/media"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Motorcycle listing by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/motorcycle/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Long text Motorcycle Listings attributes for Listing with the given id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/motorcycle/{{ID}}/extra"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Motorcycle listing media by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/motorcycle/{{ID}}/media"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "RV listing by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/rv/uk/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Long text RV Listings attributes for Listing with the given id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/rv/uk/{{ID}}/extra"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing media by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/rv/uk/{{ID}}/media"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "RV listing by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/rv/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Long text RV Listings attributes for Listing with the given id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/rv/{{ID}}/extra"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Listing media by id",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://marketcheck-prod.apigee.net/v2/listing/rv/{{ID}}/media"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Market Days Supply",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/mds/car"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get make model wise top 50 popular cars on national, state, city level",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/popular/cars"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Predict car price based on it's specifications",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/predict/car/price"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Predict fare value of car for UK based on YMMT & miles",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/predict/car/uk/fmv"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{MARKETCHECK_APIS_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Predict car price for UK based on it's specifications",
+      "note": "Replace {{MARKETCHECK_APIS_API_KEY}} with your API key",
+      "url": "https://marketcheck-prod.apigee.net/v2/predict/car/uk/price"
+    }
+  ]
+}

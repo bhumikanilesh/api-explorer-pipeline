@@ -1,0 +1,490 @@
+{
+  "id": "fire.com",
+  "info": {
+    "base_url": "https://api.fire.com/business",
+    "description": "Retrieve a list of transactions against an account. Initially, use the optional `limit`, `dateRangeFrom` and `dateRangeTo` query params to limit your query, then use the embedded `next` or `prev`...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "embedding",
+      "finance"
+    ],
+    "title": "Fire Financial Services Business API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all fire.com Accounts",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/accounts"
+    },
+    {
+      "body": {
+        "acceptFeesAndCharges": false,
+        "accountName": "Operating Account",
+        "currency": "EUR"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a new account",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the details of a fire.com Account",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/accounts/{{ICAN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List transactions for an account (v1)",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/accounts/{{ICAN}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Filtered list of transactions for an account (v1)",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/accounts/{{ICAN}}/transactions/filter"
+    },
+    {
+      "body": {
+        "applicationName": "Batch Processing API",
+        "enabled": true,
+        "expiry": "2019-08-22T07:48:56.460Z",
+        "ican": 0,
+        "numberOfPayeeApprovalsRequired": 1,
+        "numberOfPaymentApprovalsRequired": 1,
+        "permissions": [
+          "PERM_BUSINESS_POST_PAYMENT_REQUEST",
+          "PERM_BUSINESS_GET_ASPSPS"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new API Application",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/apps"
+    },
+    {
+      "body": {
+        "clientId": "4ADFB67A-0F5B-4A9A-9D74-34437250045C",
+        "clientSecret": "4ADFB67A-0F5B-4A9A-9D74-34437250045C",
+        "grantType": "AccessToken",
+        "nonce": 728345638475,
+        "refreshToken": "4ADFB67A-0F5B-4A9A-9D74-34437250045C"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Authenticate with the API.",
+      "url": "https://api.fire.com/business/v1/apps/accesstokens"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get list of ASPSPs / Banks",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/aspsps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List batches",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/batches"
+    },
+    {
+      "body": {
+        "batchName": "January 2018 Payroll",
+        "callbackUrl": "https://my.webserver.com/cb/payroll",
+        "currency": "EUR",
+        "jobNumber": "2022-01-PR",
+        "type": "BANK_TRANSFER"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new batch of payments",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/batches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Cancel a batch",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get details of a single Batch",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Submit a batch for approval",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Approvers for a Batch",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}/approvals"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List items in a Batch",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}/banktransfers"
+    },
+    {
+      "body": {
+        "amount": 500,
+        "destAccountHolderName": "John Smith",
+        "destAccountNumber": "12345678",
+        "destIban": "IE00AIBK93123412341234",
+        "destNsc": "123456",
+        "icanFrom": 2001,
+        "myRef": "Payment to John Smith for Consultancy in device.",
+        "payeeType": "ACCOUNT_DETAILS",
+        "yourRef": "ACME LTD - INV 23434"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a bank transfer payment to the batch.",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}/banktransfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a Payment from the Batch (Bank Transfers)",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}/banktransfers/{{ITEM_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List items in a Batch",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}/internaltransfers"
+    },
+    {
+      "body": {
+        "amount": 10000,
+        "icanFrom": 2001,
+        "icanTo": 3221,
+        "ref": "Moving funds to Operating Account"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add an internal transfer payment to the batch",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}/internaltransfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a Payment from the Batch (Internal Transfer)",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/batches/{{BATCH_UUID}}/internaltransfers/{{ITEM_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "View List of Cards.",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/cards"
+    },
+    {
+      "body": {
+        "acceptFeesAndCharges": true,
+        "addressType": "BUSINESS",
+        "cardPin": 5345,
+        "eurIcan": 2150,
+        "gbpIcan": 2152,
+        "userId": 3245
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new debit card.",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/cards"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Block a card",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/cards/{{CARD_ID}}/block"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List Card Transactions.",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/cards/{{CARD_ID}}/transactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Unblock a card",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/cards/{{CARD_ID}}/unblock"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all DD payments associated with a direct debit mandate",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/directdebits"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get the details of a direct debit",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/directdebits/{{DIRECT_DEBIT_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reject a direct debit payment",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/directdebits/{{DIRECT_DEBIT_UUID}}/reject"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all direct debit mandates",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/mandates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get direct debit mandate details",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/mandates/{{MANDATE_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update a direct debit mandate alias",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/mandates/{{MANDATE_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Activate a direct debit mandate",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/mandates/{{MANDATE_UUID}}/activate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel a direct debit mandate",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/mandates/{{MANDATE_UUID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all Payee Bank Accounts",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/payees"
+    },
+    {
+      "body": {
+        "additionalFields": "ORDER_ID|PRODUCT_ID|CUSTOMER_ID|CUSTOMER_NUMBER|COMMENT2",
+        "amount": 1000,
+        "collectFields": "ADDRESS|REFERENCE|COMMENT1",
+        "currency": "EUR",
+        "description": "Gym Fees Oct 2020",
+        "expiry": "2020-10-22T07:48:56.460Z",
+        "icanTo": 42,
+        "mandatoryFields": "ADDRESS|REFERENCE|COMMENT1",
+        "maxNumberPayments": 1,
+        "myRef": "Fees",
+        "orderDetails": {
+          "comment1": "Additional comments about the transaction",
+          "comment2": "Additional comments about the transaction",
+          "customerNumber": "123645",
+          "deliveryAddressLine1": "12 The Street",
+          "deliveryAddressLine2": "The Way",
+          "deliveryCity": "London",
+          "deliveryCountry": "GB",
+          "deliveryPostCode": "EC15155",
+          "merchantCustomerIdentification": 8303863544,
+          "merchantNumber": "1234567",
+          "orderId": "6c28a47d-4502-4111",
+          "productId": "ZFDAA-1221",
+          "variableReference": "John Doe"
+        },
+        "returnUrl": "https://example.com/callback",
+        "type": "OTHER"
+      },
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Fire Open Payment request",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/paymentrequests"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Payment Details",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/payments/{{PAYMENT_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns details of a specific fire.com user.",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v1/user/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns list of all users on your fire.com account",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key",
+      "url": "https://api.fire.com/business/v1/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List transactions for an account (v3)",
+      "note": "Replace {{FIRE_FINANCIAL_SERVICES_BUSINESS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.fire.com/business/v3/accounts/{{ICAN}}/transactions"
+    }
+  ]
+}

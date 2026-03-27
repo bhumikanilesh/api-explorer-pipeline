@@ -1,0 +1,704 @@
+{
+  "id": "izettle.com_products",
+  "info": {
+    "base_url": "https://products.izettle.com",
+    "description": "Product Library API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Product Library API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all categories",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/categories/v2"
+    },
+    {
+      "body": {
+        "categories": [
+          {
+            "name": "",
+            "uuid": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new category",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/categories/v2"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a category",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/categories/v2/{{CATEGORY_UUID}}"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Rename a category",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/categories/v2/{{CATEGORY_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all discounts",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/discounts"
+    },
+    {
+      "body": {
+        "amount": {
+          "amount": 0,
+          "currencyId": "AED"
+        },
+        "description": "",
+        "externalReference": "",
+        "imageLookupKeys": [
+          ""
+        ],
+        "name": "",
+        "percentage": 0.0,
+        "uuid": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a discount",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/discounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a single discount ",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/discounts/{{DISCOUNT_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a single discount",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/discounts/{{DISCOUNT_UUID}}"
+    },
+    {
+      "body": {
+        "amount": {
+          "amount": 0,
+          "currencyId": "AED"
+        },
+        "description": "",
+        "externalReference": "",
+        "imageLookupKeys": [
+          ""
+        ],
+        "name": "",
+        "percentage": 0.0,
+        "uuid": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a single discount",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/discounts/{{DISCOUNT_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all library item images",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/images"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get status for latest import",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/import/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get status for an import",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/import/status/{{IMPORT_UUID}}"
+    },
+    {
+      "body": {
+        "products": [
+          {
+            "categories": [
+              ""
+            ],
+            "category": {
+              "name": "",
+              "uuid": ""
+            },
+            "description": "",
+            "externalReference": "",
+            "imageLookupKeys": [
+              ""
+            ],
+            "metadata": {
+              "inPos": false,
+              "source": {
+                "external": false,
+                "name": ""
+              }
+            },
+            "name": "",
+            "online": {
+              "description": "",
+              "presentation": {
+                "additionalImageUrls": [
+                  {}
+                ],
+                "displayImageUrl": "",
+                "mediaUrls": [
+                  {}
+                ]
+              },
+              "seo": {
+                "metaDescription": "",
+                "slug": "",
+                "title": ""
+              },
+              "shipping": {
+                "shippingPricingModel": "FREE",
+                "weight": {
+                  "unit": {},
+                  "weight": {}
+                },
+                "weightInGrams": 0
+              },
+              "status": "ACTIVE",
+              "title": ""
+            },
+            "presentation": {
+              "backgroundColor": "",
+              "imageUrl": "",
+              "textColor": ""
+            },
+            "taxCode": "",
+            "taxExempt": false,
+            "taxRates": [
+              ""
+            ],
+            "unitName": "",
+            "uuid": "",
+            "variantOptionDefinitions": {
+              "definitions": [
+                {
+                  "name": {},
+                  "properties": {}
+                }
+              ]
+            },
+            "variants": [
+              {
+                "barcode": "",
+                "costPrice": {
+                  "amount": {},
+                  "currencyId": {}
+                },
+                "description": "",
+                "name": "",
+                "options": [
+                  {}
+                ],
+                "presentation": {
+                  "backgroundColor": {},
+                  "imageUrl": {},
+                  "textColor": {}
+                },
+                "price": {
+                  "amount": {},
+                  "currencyId": {}
+                },
+                "sku": "",
+                "uuid": "",
+                "vatPercentage": 0.0
+              }
+            ],
+            "vatPercentage": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Import library items",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/import/v2"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the entire library",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/library"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a list of products",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all products visible in POS",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products"
+    },
+    {
+      "body": {
+        "categories": [
+          ""
+        ],
+        "category": {
+          "name": "",
+          "uuid": ""
+        },
+        "createWithDefaultTax": false,
+        "description": "",
+        "externalReference": "",
+        "imageLookupKeys": [
+          ""
+        ],
+        "metadata": {
+          "inPos": false,
+          "source": {
+            "external": false,
+            "name": ""
+          }
+        },
+        "name": "",
+        "online": {
+          "description": "",
+          "presentation": {
+            "additionalImageUrls": [
+              ""
+            ],
+            "displayImageUrl": "",
+            "mediaUrls": [
+              ""
+            ]
+          },
+          "seo": {
+            "metaDescription": "",
+            "slug": "",
+            "title": ""
+          },
+          "shipping": {
+            "shippingPricingModel": "FREE",
+            "weight": {
+              "unit": "kg",
+              "weight": 0.0
+            },
+            "weightInGrams": 0
+          },
+          "status": "ACTIVE",
+          "title": ""
+        },
+        "presentation": {
+          "backgroundColor": "",
+          "imageUrl": "",
+          "textColor": ""
+        },
+        "taxCode": "",
+        "taxExempt": false,
+        "taxRates": [
+          ""
+        ],
+        "unitName": "",
+        "uuid": "",
+        "variantOptionDefinitions": {
+          "definitions": [
+            {
+              "name": "",
+              "properties": [
+                {
+                  "imageUrl": {},
+                  "value": {}
+                }
+              ]
+            }
+          ]
+        },
+        "variants": [
+          {
+            "barcode": "",
+            "costPrice": {
+              "amount": 0,
+              "currencyId": "AED"
+            },
+            "description": "",
+            "name": "",
+            "options": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "presentation": {
+              "backgroundColor": "",
+              "imageUrl": "",
+              "textColor": ""
+            },
+            "price": {
+              "amount": 0,
+              "currencyId": "AED"
+            },
+            "sku": "",
+            "uuid": "",
+            "vatPercentage": 0.0
+          }
+        ],
+        "vatPercentage": 0.0
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new product",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products"
+    },
+    {
+      "body": {
+        "productName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a product identifier",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products/online/slug"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an aggregate of active Options in the library",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products/options"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all products visible in POS – v2",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products/v2"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the count of existing products",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products/v2/count"
+    },
+    {
+      "body": {
+        "categories": [
+          ""
+        ],
+        "category": {
+          "name": "",
+          "uuid": ""
+        },
+        "description": "",
+        "externalReference": "",
+        "imageLookupKeys": [
+          ""
+        ],
+        "metadata": {
+          "inPos": false,
+          "source": {
+            "external": false,
+            "name": ""
+          }
+        },
+        "name": "",
+        "online": {
+          "description": "",
+          "presentation": {
+            "additionalImageUrls": [
+              ""
+            ],
+            "displayImageUrl": "",
+            "mediaUrls": [
+              ""
+            ]
+          },
+          "seo": {
+            "metaDescription": "",
+            "slug": "",
+            "title": ""
+          },
+          "shipping": {
+            "shippingPricingModel": "FREE",
+            "weight": {
+              "unit": "kg",
+              "weight": 0.0
+            },
+            "weightInGrams": 0
+          },
+          "status": "ACTIVE",
+          "title": ""
+        },
+        "presentation": {
+          "backgroundColor": "",
+          "imageUrl": "",
+          "textColor": ""
+        },
+        "taxCode": "",
+        "taxExempt": false,
+        "taxRates": [
+          ""
+        ],
+        "unitName": "",
+        "uuid": "",
+        "variantOptionDefinitions": {
+          "definitions": [
+            {
+              "name": "",
+              "properties": [
+                {
+                  "imageUrl": {},
+                  "value": {}
+                }
+              ]
+            }
+          ]
+        },
+        "variants": [
+          {
+            "barcode": "",
+            "costPrice": {
+              "amount": 0,
+              "currencyId": "AED"
+            },
+            "description": "",
+            "name": "",
+            "options": [
+              {
+                "name": "",
+                "value": ""
+              }
+            ],
+            "presentation": {
+              "backgroundColor": "",
+              "imageUrl": "",
+              "textColor": ""
+            },
+            "price": {
+              "amount": 0,
+              "currencyId": "AED"
+            },
+            "sku": "",
+            "uuid": "",
+            "vatPercentage": 0.0
+          }
+        ],
+        "vatPercentage": 0.0
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a single product",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products/v2/{{PRODUCT_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a single product",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products/{{PRODUCT_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a single product",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/organizations/{{ORGANIZATION_UUID}}/products/{{PRODUCT_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all available tax rates",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key",
+      "url": "https://products.izettle.com/v1/taxes"
+    },
+    {
+      "body": {
+        "taxRates": [
+          {
+            "default": false,
+            "label": "",
+            "percentage": 0.0,
+            "uuid": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create new tax rates",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key",
+      "url": "https://products.izettle.com/v1/taxes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all tax rates and a count of products associated with each",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key",
+      "url": "https://products.izettle.com/v1/taxes/count"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the organization tax settings ",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key",
+      "url": "https://products.izettle.com/v1/taxes/settings"
+    },
+    {
+      "body": {
+        "taxationMode": "EXCLUSIVE"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update the organization tax settings",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key",
+      "url": "https://products.izettle.com/v1/taxes/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a single tax rate",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/v1/taxes/{{TAX_RATE_UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a single tax rate",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/v1/taxes/{{TAX_RATE_UUID}}"
+    },
+    {
+      "body": {
+        "default": false,
+        "label": "",
+        "percentage": 0.0
+      },
+      "headers": {
+        "Authorization": "Bearer {{PRODUCT_LIBRARY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a single tax rate",
+      "note": "Replace {{PRODUCT_LIBRARY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://products.izettle.com/v1/taxes/{{TAX_RATE_UUID}}"
+    }
+  ]
+}

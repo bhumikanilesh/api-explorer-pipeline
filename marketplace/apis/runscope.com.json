@@ -1,0 +1,513 @@
+{
+  "id": "runscope.com",
+  "info": {
+    "base_url": "https://api.runscope.com/",
+    "description": "List people and integrations associated with a given team.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Runscope API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Account Resource",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key",
+      "url": "https://api.runscope.com//account"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of buckets.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key",
+      "url": "https://api.runscope.com//buckets"
+    },
+    {
+      "body": {
+        "name": "",
+        "team_id": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new bucket",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key",
+      "url": "https://api.runscope.com//buckets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a single bucket resource.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns a single bucket resource.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns list of shared environments for a specified bucket.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/environments"
+    },
+    {
+      "body": {
+        "auth": "",
+        "client_certificate": "",
+        "emails": {},
+        "exported_at": 0,
+        "headers": {},
+        "id": "",
+        "initial_script_hash": "",
+        "initial_variables": {},
+        "integrations": [
+          {
+            "description": "",
+            "id": "",
+            "type": "",
+            "uuid": ""
+          }
+        ],
+        "name": "",
+        "parent_environment_id": "",
+        "preserve_cookies": false,
+        "regions": [
+          ""
+        ],
+        "remote_agents": [
+          {
+            "agent_id": "",
+            "name": "",
+            "version": ""
+          }
+        ],
+        "retry_on_failure": false,
+        "script": "",
+        "script_library": [
+          ""
+        ],
+        "stop_on_failure": false,
+        "test_id": "",
+        "verify_ssl": false,
+        "version": "",
+        "webhooks": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create new shared environment.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/environments"
+    },
+    {
+      "body": {
+        "auth": "",
+        "client_certificate": "",
+        "emails": {},
+        "exported_at": 0,
+        "headers": {},
+        "id": "",
+        "initial_script_hash": "",
+        "initial_variables": {},
+        "integrations": [
+          {
+            "description": "",
+            "id": "",
+            "type": "",
+            "uuid": ""
+          }
+        ],
+        "name": "",
+        "parent_environment_id": "",
+        "preserve_cookies": false,
+        "regions": [
+          ""
+        ],
+        "remote_agents": [
+          {
+            "agent_id": "",
+            "name": "",
+            "version": ""
+          }
+        ],
+        "retry_on_failure": false,
+        "script": "",
+        "script_library": [
+          ""
+        ],
+        "stop_on_failure": false,
+        "test_id": "",
+        "verify_ssl": false,
+        "version": "",
+        "webhooks": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update the details of a shared environment.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of error messages in a bucket",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/errors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Clear a bucket (remove all messages).",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of messages in a bucket",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/messages"
+    },
+    {
+      "body": {
+        "request": {
+          "body": "",
+          "body_encoding": "",
+          "form": "",
+          "headers": "",
+          "method": "",
+          "timestamp": 0.0,
+          "url": ""
+        },
+        "response": {
+          "body": "",
+          "body_encoding": "",
+          "headers": "",
+          "reason": "",
+          "response_time": 0.0,
+          "status": 0,
+          "timestamp": 0.0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a message",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the details for a single message.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/messages/{{MESSAGE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of tests.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests"
+    },
+    {
+      "body": {
+        "created_at": 0,
+        "created_by": {
+          "email": "",
+          "id": "",
+          "name": ""
+        },
+        "default_environment_id": "",
+        "description": "",
+        "id": "",
+        "last_run": {},
+        "name": "",
+        "trigger_url": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a test.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a test, including all steps, schedules, test-specific environments and results.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the details of a given test by ID.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Modify a test's name, description, default environment and its steps. To modify other individual properties of a test, make requests to the steps, environments, and schedules subresources of the test.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Return details of the test's environments (only those that belong to the specified test)",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}/environments"
+    },
+    {
+      "body": {
+        "auth": "",
+        "client_certificate": "",
+        "emails": {},
+        "exported_at": 0,
+        "headers": {},
+        "id": "",
+        "initial_script_hash": "",
+        "initial_variables": {},
+        "integrations": [
+          {
+            "description": "",
+            "id": "",
+            "type": "",
+            "uuid": ""
+          }
+        ],
+        "name": "",
+        "parent_environment_id": "",
+        "preserve_cookies": false,
+        "regions": [
+          ""
+        ],
+        "remote_agents": [
+          {
+            "agent_id": "",
+            "name": "",
+            "version": ""
+          }
+        ],
+        "retry_on_failure": false,
+        "script": "",
+        "script_library": [
+          ""
+        ],
+        "stop_on_failure": false,
+        "test_id": "",
+        "verify_ssl": false,
+        "version": "",
+        "webhooks": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create new test environment.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}/environments"
+    },
+    {
+      "body": {
+        "auth": "",
+        "client_certificate": "",
+        "emails": {},
+        "exported_at": 0,
+        "headers": {},
+        "id": "",
+        "initial_script_hash": "",
+        "initial_variables": {},
+        "integrations": [
+          {
+            "description": "",
+            "id": "",
+            "type": "",
+            "uuid": ""
+          }
+        ],
+        "name": "",
+        "parent_environment_id": "",
+        "preserve_cookies": false,
+        "regions": [
+          ""
+        ],
+        "remote_agents": [
+          {
+            "agent_id": "",
+            "name": "",
+            "version": ""
+          }
+        ],
+        "retry_on_failure": false,
+        "script": "",
+        "script_library": [
+          ""
+        ],
+        "stop_on_failure": false,
+        "test_id": "",
+        "verify_ssl": false,
+        "version": "",
+        "webhooks": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update the details of a test environment.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}/environments/{{ENVIRONMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Return details of the test metrics for the specified timeframe.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}/metrics"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List test steps for a test.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}/steps"
+    },
+    {
+      "body": {
+        "step_type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add new test step.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}/steps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a step from a test.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}/steps/{{STEP_ID}}"
+    },
+    {
+      "body": {
+        "step_type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update the details of a single test step.",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//buckets/{{BUCKET_KEY}}/tests/{{TEST_ID}}/steps/{{STEP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Team agents list",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//teams/{{TEAM_ID}}/agents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Team integrations list",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//teams/{{TEAM_ID}}/integrations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RUNSCOPE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Teams Resource",
+      "note": "Replace {{RUNSCOPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.runscope.com//teams/{{TEAM_ID}}/people"
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "id": "api.video",
+  "info": {
+    "base_url": "https://ws.api.video",
+    "description": "This call provides the same JSON information provided on Webjhook creation.",
+    "source": "apis.guru",
+    "tags": [
+      "video"
+    ],
+    "title": "api.video",
+    "version": "1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show account",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/account"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List live stream player sessions",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/analytics/live-streams/{{LIVE_STREAM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List player session events",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/analytics/sessions/{{SESSION_ID}}/events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List video player sessions",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/analytics/videos/{{VIDEO_ID}}"
+    },
+    {
+      "body": {
+        "apiKey": "9VxMaPgsaFg7EBqmuspSzF7"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Authenticate",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/auth/api-key"
+    },
+    {
+      "body": {
+        "refreshToken": "def502005346d9cc2bd79a7793ab5bdabfefcaabfbb8c253f14733f1262077e1a3f38c4751d6d20f590c3784e531a82adc11f05fc1949aa46d5575aaa99cb84b9334ba66ac773576b5d7a418937ae337de62811d086dd42ad1164b12f87d67be6ffea18f2d50be9b95697b21c4d3c4372849bdb2287259cb80541570e913691a08b2fa33c85885930de15cebea627fc09f0255562ab3d39d87d4ff8fc02b00e252afcd480421dec7de9d1411176bcf669c527762e22294b453bc9ea06e9fa8ba5b873feb2ee14ce0a6a6ddd4b78c580631e210e9b9387265dc2bec9478a66a09dcdce1c40d2f856689e9d81742c9628a0b87b359e0b218ea1f07427eef89f999e47af89792f598e05847bd008fddc32ee63f4a601ffb4cd2ad08977f1c854ec358238322c918f05aa5a41f8a171dee497218408abc8283473f6112aeed7310815416a0fa36c63667e0ed014fa40b8992891bf58bae400d901c01450101c88f4978938ad138adc19cfe5698d60fd82cb27c586f6a8f70f4393c7c9e579df8739d46d249fb76d7"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Refresh token",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/auth/refresh"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all live streams",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/live-streams"
+    },
+    {
+      "body": {
+        "name": "Test live",
+        "playerId": "pl4f4ferf5erfr5zed4fsdd",
+        "record": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create live stream",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/live-streams"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a live stream",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/live-streams/{{LIVE_STREAM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show live stream",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/live-streams/{{LIVE_STREAM_ID}}"
+    },
+    {
+      "body": {
+        "name": "My Live Stream Video",
+        "playerId": "pl45KFKdlddgk654dspkze",
+        "public": false,
+        "record": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "Update a live stream",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/live-streams/{{LIVE_STREAM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a thumbnail",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/live-streams/{{LIVE_STREAM_ID}}/thumbnail"
+    },
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a thumbnail",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/live-streams/{{LIVE_STREAM_ID}}/thumbnail"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all players",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/players"
+    },
+    {
+      "body": {
+        "assets": {
+          "link": "https://api.video",
+          "logo": "https://cdn.api.video/player/pl14Db6oMJRH6SRVoOwORacK/logo.png"
+        },
+        "backgroundBottom": "rgba(94, 95, 89, 1)",
+        "backgroundText": "rgba(255, 255, 255, .95)",
+        "backgroundTop": "rgba(72, 4, 45, 1)",
+        "enableApi": true,
+        "enableControls": true,
+        "forceAutoplay": false,
+        "forceLoop": false,
+        "hideTitle": false,
+        "language": "en",
+        "link": "rgba(255, 0, 0, .95)",
+        "linkActive": "rgba(255, 0, 0, .75)",
+        "linkHover": "rgba(255, 255, 255, .75)",
+        "shapeAspect": "flat",
+        "shapeBackgroundBottom": "rgba(50, 50, 50, .8)",
+        "shapeBackgroundTop": "rgba(50, 50, 50, .7)",
+        "shapeMargin": 10,
+        "shapeRadius": 3,
+        "text": "rgba(255, 255, 255, .95)",
+        "trackBackground": "rgba(0, 0, 0, 0)",
+        "trackPlayed": "rgba(255, 255, 255, .95)",
+        "trackUnplayed": "rgba(255, 255, 255, .1)"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a player",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/players"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a player",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/players/{{PLAYER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show a player",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/players/{{PLAYER_ID}}"
+    },
+    {
+      "body": {
+        "assets": {
+          "link": "https://api.video",
+          "logo": "https://cdn.api.video/player/pl14Db6oMJRH6SRVoOwORacK/logo.png"
+        },
+        "backgroundBottom": "rgba(94, 95, 89, 1)",
+        "backgroundText": "rgba(255, 255, 255, .95)",
+        "backgroundTop": "rgba(72, 4, 45, 1)",
+        "enableApi": true,
+        "enableControls": true,
+        "forceAutoplay": false,
+        "forceLoop": false,
+        "hideTitle": false,
+        "language": "en",
+        "link": "rgba(255, 0, 0, .95)",
+        "linkActive": "rgba(255, 0, 0, .75)",
+        "linkHover": "rgba(255, 255, 255, .75)",
+        "shapeAspect": "flat",
+        "shapeBackgroundBottom": "rgba(50, 50, 50, .8)",
+        "shapeBackgroundTop": "rgba(50, 50, 50, .7)",
+        "shapeMargin": 10,
+        "shapeRadius": 3,
+        "text": "rgba(255, 255, 255, .95)",
+        "trackBackground": "rgba(0, 0, 0, 0)",
+        "trackPlayed": "rgba(255, 255, 255, .95)",
+        "trackUnplayed": "rgba(255, 255, 255, .1)"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "Update a player",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/players/{{PLAYER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete logo",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/players/{{PLAYER_ID}}/logo"
+    },
+    {
+      "body": {
+        "file": "mylogo.jpg",
+        "link": "path/to/my/logo/mylogo.jpg"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a logo",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/players/{{PLAYER_ID}}/logo"
+    },
+    {
+      "body": {
+        "file": "path/to/video/video.mp4",
+        "videoId": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload with an upload token",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/upload"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all active upload tokens.",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/upload-tokens"
+    },
+    {
+      "body": {
+        "ttl": 3600
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Generate an upload token",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/upload-tokens"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an upload token",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/upload-tokens/{{UPLOAD_TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show upload token",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/upload-tokens/{{UPLOAD_TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all videos",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/videos"
+    },
+    {
+      "body": {
+        "description": "An amazing video explaining string theory.",
+        "metadata": [
+          {
+            "key": "Author",
+            "value": "John Doe"
+          },
+          {
+            "key": "Format",
+            "value": "Tutorial"
+          }
+        ],
+        "mp4Support": true,
+        "panoramic": false,
+        "playerId": "pl45KFKdlddgk654dspkze",
+        "public": false,
+        "tags": [
+          "maths",
+          "string theory",
+          "video"
+        ],
+        "title": "Maths video"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a video",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/videos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a video",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show a video",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}"
+    },
+    {
+      "body": {
+        "description": "An amazing video explaining the string theory",
+        "metadata": [
+          {
+            "key": "Author",
+            "value": "John Doe"
+          },
+          {
+            "key": "Format",
+            "value": "Tutorial"
+          }
+        ],
+        "mp4Support": true,
+        "panoramic": false,
+        "playerId": "pl45KFKdlddgk654dspkze",
+        "public": false,
+        "tags": [
+          "maths",
+          "string theory",
+          "video"
+        ],
+        "title": "String theory"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "Update a video",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List video captions",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/captions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a caption",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/captions/{{LANGUAGE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show a caption",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/captions/{{LANGUAGE}}"
+    },
+    {
+      "body": {
+        "default": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "Update caption",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/captions/{{LANGUAGE}}"
+    },
+    {
+      "body": {
+        "file": "https://cdn.api.video/vod/vi3N6cDinStg3oBbN79GklWS/captions/en.vtt"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a caption",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/captions/{{LANGUAGE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List video chapters",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/chapters"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a chapter",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/chapters/{{LANGUAGE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show a chapter",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/chapters/{{LANGUAGE}}"
+    },
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a chapter",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/chapters/{{LANGUAGE}}"
+    },
+    {
+      "body": {
+        "file": "@/path/to/video.mp4"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a video",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/source"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show video status",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/status"
+    },
+    {
+      "body": {
+        "timecode": "00:00:00.000"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "Pick a thumbnail",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/thumbnail"
+    },
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload a thumbnail",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/videos/{{VIDEO_ID}}/thumbnail"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all webhooks",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/webhooks"
+    },
+    {
+      "body": {
+        "events": [
+          "video.encoding.quality.completed"
+        ],
+        "url": "http://clientnotificationserver.com/notif?myquery=query"
+      },
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create Webhook",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://ws.api.video/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Webhook",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/webhooks/{{WEBHOOK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APIVIDEO_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show Webhook details",
+      "note": "Replace {{APIVIDEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://ws.api.video/webhooks/{{WEBHOOK_ID}}"
+    }
+  ]
+}

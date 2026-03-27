@@ -1,0 +1,241 @@
+{
+  "id": "redhat.local_patchman-engine",
+  "info": {
+    "base_url": "http://redhat.local",
+    "description": "View system-advisory pairs for selected systems and advisories",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Patchman-engine API",
+    "version": "v1.15.3"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me all applicable advisories for all my systems",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key",
+      "url": "http://redhat.local/api/patch/v1/advisories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me details an advisory by given advisory name",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/advisories/{{ADVISORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me systems on which the given advisory is applicable",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/advisories/{{ADVISORY_ID}}/systems"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Export applicable advisories for all my systems",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key",
+      "url": "http://redhat.local/api/patch/v1/export/advisories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Export systems for my account",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/export/advisories/{{ADVISORY_ID}}/systems"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me all installed packages across my systems",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key",
+      "url": "http://redhat.local/api/patch/v1/export/packages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me all my systems which have a package installed",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/export/packages/{{PACKAGE_NAME}}/systems"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Export systems for my account",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key",
+      "url": "http://redhat.local/api/patch/v1/export/systems"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Export applicable advisories for all my systems",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/export/systems/{{INVENTORY_ID}}/advisories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me details about a system packages by given inventory id",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/export/systems/{{INVENTORY_ID}}/packages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me all installed packages across my systems",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key",
+      "url": "http://redhat.local/api/patch/v1/packages/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me metadata of selected package",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/packages/{{PACKAGE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me all my systems which have a package installed",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/packages/{{PACKAGE_NAME}}/systems"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me all package versions installed on some system",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/packages/{{PACKAGE_NAME}}/versions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me all my systems",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key",
+      "url": "http://redhat.local/api/patch/v1/systems"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete system by inventory id",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/systems/{{INVENTORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me details about a system by given inventory id",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/systems/{{INVENTORY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me advisories for a system by given inventory id",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/systems/{{INVENTORY_ID}}/advisories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show me details about a system packages by given inventory id",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://redhat.local/api/patch/v1/systems/{{INVENTORY_ID}}/packages"
+    },
+    {
+      "body": {
+        "advisories": [
+          ""
+        ],
+        "systems": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "View advisory-system pairs for selected systems and advisories",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key",
+      "url": "http://redhat.local/api/patch/v1/views/advisories/systems"
+    },
+    {
+      "body": {
+        "advisories": [
+          ""
+        ],
+        "systems": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PATCHMANENGINE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "View system-advisory pairs for selected systems and advisories",
+      "note": "Replace {{PATCHMANENGINE_API_KEY}} with your API key",
+      "url": "http://redhat.local/api/patch/v1/views/systems/advisories"
+    }
+  ]
+}

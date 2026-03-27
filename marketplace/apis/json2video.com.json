@@ -1,0 +1,46 @@
+{
+  "id": "json2video.com",
+  "info": {
+    "base_url": "https://api.json2video.com/v2",
+    "description": "Submit a new movie rendering job.",
+    "source": "apis.guru",
+    "tags": [
+      "video"
+    ],
+    "title": "JSON2Video API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the status of your movies",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.json2video.com/v2/movies"
+    },
+    {
+      "body": {
+        "comment": "MyProject",
+        "resolution": "640x360",
+        "scenes": [
+          {
+            "elements": [
+              {
+                "src": "https://example.com/path/to/my/video.mp4",
+                "type": "video"
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Create a new movie",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.json2video.com/v2/movies"
+    }
+  ]
+}

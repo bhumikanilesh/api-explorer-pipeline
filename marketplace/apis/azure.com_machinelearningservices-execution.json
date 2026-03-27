@@ -1,0 +1,199 @@
+{
+  "id": "azure.com_machinelearningservices-execution",
+  "info": {
+    "base_url": "https://azure.local",
+    "description": "Starts an experiment run using the provided definition.json file to define the run.\r\n            The source code and configuration is defined in a zip archive in project.zip.",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Execution Service",
+    "version": "2019-09-30"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EXECUTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Cancel a run.",
+      "note": "Replace {{EXECUTION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/execution/v1.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/experiments/{{EXPERIMENT_NAME}}/runId/{{RUN_ID}}/cancel"
+    },
+    {
+      "body": {
+        "configuration": {
+          "arguments": "[\"234\"]",
+          "communicator": "None",
+          "dataReferences": {},
+          "environment": {
+            "docker": {
+              "arguments": [
+                ""
+              ],
+              "baseDockerfile": "FROM ubuntu:latest\r\nRUN echo \"Hello world!\"",
+              "baseImage": "ubuntu:latest",
+              "baseImageRegistry": {
+                "address": "",
+                "password": "",
+                "username": ""
+              },
+              "enabled": false,
+              "sharedVolumes": false
+            },
+            "environmentVariables": {},
+            "inferencingStackVersion": "latest",
+            "name": "mydevenvironment",
+            "python": {
+              "baseCondaEnvironment": "",
+              "condaDependencies": {},
+              "interpreterPath": "",
+              "userManagedDependencies": false
+            },
+            "spark": {
+              "packages": [
+                {
+                  "artifact": {},
+                  "group": {},
+                  "version": {}
+                }
+              ],
+              "precachePackages": false,
+              "repositories": [
+                ""
+              ]
+            },
+            "version": "1"
+          },
+          "framework": "Python",
+          "hdi": {
+            "yarnDeployMode": "None"
+          },
+          "history": {
+            "directoriesToWatch": "[\"logs\", \"outputs\"]",
+            "outputCollection": false
+          },
+          "jobName": "FindSquaresJob",
+          "maxRunDurationSeconds": "84000",
+          "mpi": {
+            "processCountPerNode": "2"
+          },
+          "nodeCount": "1",
+          "script": "findsquare.py",
+          "spark": {
+            "configuration": {}
+          },
+          "target": "amlcompute",
+          "tensorflow": {
+            "parameterServerCount": "1",
+            "workerCount": "2"
+          }
+        },
+        "parentRunId": "myexperiment_155000000001_0",
+        "runType": "experiment",
+        "snapshotId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EXECUTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start a run from a snapshot on a remote compute target.",
+      "note": "Replace {{EXECUTION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/execution/v1.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/experiments/{{EXPERIMENT_NAME}}/snapshotrun"
+    },
+    {
+      "body": {
+        "configuration": {
+          "arguments": "[\"234\"]",
+          "communicator": "None",
+          "dataReferences": {},
+          "environment": {
+            "docker": {
+              "arguments": [
+                ""
+              ],
+              "baseDockerfile": "FROM ubuntu:latest\r\nRUN echo \"Hello world!\"",
+              "baseImage": "ubuntu:latest",
+              "baseImageRegistry": {
+                "address": "",
+                "password": "",
+                "username": ""
+              },
+              "enabled": false,
+              "sharedVolumes": false
+            },
+            "environmentVariables": {},
+            "inferencingStackVersion": "latest",
+            "name": "mydevenvironment",
+            "python": {
+              "baseCondaEnvironment": "",
+              "condaDependencies": {},
+              "interpreterPath": "",
+              "userManagedDependencies": false
+            },
+            "spark": {
+              "packages": [
+                {
+                  "artifact": {},
+                  "group": {},
+                  "version": {}
+                }
+              ],
+              "precachePackages": false,
+              "repositories": [
+                ""
+              ]
+            },
+            "version": "1"
+          },
+          "framework": "Python",
+          "hdi": {
+            "yarnDeployMode": "None"
+          },
+          "history": {
+            "directoriesToWatch": "[\"logs\", \"outputs\"]",
+            "outputCollection": false
+          },
+          "jobName": "FindSquaresJob",
+          "maxRunDurationSeconds": "84000",
+          "mpi": {
+            "processCountPerNode": "2"
+          },
+          "nodeCount": "1",
+          "script": "findsquare.py",
+          "spark": {
+            "configuration": {}
+          },
+          "target": "amlcompute",
+          "tensorflow": {
+            "parameterServerCount": "1",
+            "workerCount": "2"
+          }
+        },
+        "parentRunId": "myexperiment_155000000001_0",
+        "runType": "experiment",
+        "snapshotId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{EXECUTION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start a run on a local machine.",
+      "note": "Replace {{EXECUTION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/execution/v1.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/experiments/{{EXPERIMENT_NAME}}/startlocalrun"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{EXECUTION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Start a run on a remote compute target.",
+      "note": "Replace {{EXECUTION_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/execution/v1.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/experiments/{{EXPERIMENT_NAME}}/startrun"
+    }
+  ]
+}

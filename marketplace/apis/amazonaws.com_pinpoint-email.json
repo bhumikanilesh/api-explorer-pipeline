@@ -1,0 +1,640 @@
+{
+  "id": "amazonaws.com_pinpoint-email",
+  "info": {
+    "base_url": "http://email.{region}.amazonaws.com",
+    "description": "Remove one or more tags (keys and values) from a specified resource.",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "communication"
+    ],
+    "title": "Amazon Pinpoint Email Service",
+    "version": "2018-07-26"
+  },
+  "requests": [
+    {
+      "body": {
+        "ConfigurationSetName": "",
+        "DeliveryOptions": {
+          "SendingPoolName": {},
+          "TlsPolicy": {}
+        },
+        "ReputationOptions": {
+          "LastFreshStart": {},
+          "ReputationMetricsEnabled": {}
+        },
+        "SendingOptions": {
+          "SendingEnabled": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ],
+        "TrackingOptions": {
+          "CustomRedirectDomain": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/email/configuration-sets",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/configuration-sets",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets"
+    },
+    {
+      "body": {
+        "EventDestination": {
+          "CloudWatchDestination": {
+            "DimensionConfigurations": {}
+          },
+          "Enabled": {},
+          "KinesisFirehoseDestination": {
+            "DeliveryStreamArn": {},
+            "IamRoleArn": {}
+          },
+          "MatchingEventTypes": {},
+          "PinpointDestination": {
+            "ApplicationArn": {}
+          },
+          "SnsDestination": {
+            "TopicArn": {}
+          }
+        },
+        "EventDestinationName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/email/configuration-sets/{ConfigurationSetName}/event-destinations",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}/event-destinations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/configuration-sets/{ConfigurationSetName}/event-destinations",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}/event-destinations"
+    },
+    {
+      "body": {
+        "PoolName": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/email/dedicated-ip-pools",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/dedicated-ip-pools"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/dedicated-ip-pools",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/dedicated-ip-pools"
+    },
+    {
+      "body": {
+        "Content": {
+          "Raw": {
+            "Data": {}
+          },
+          "Simple": {
+            "Body": {
+              "Html": {},
+              "Text": {}
+            },
+            "Subject": {
+              "Charset": {},
+              "Data": {}
+            }
+          },
+          "Template": {
+            "TemplateArn": {},
+            "TemplateData": {}
+          }
+        },
+        "FromEmailAddress": "",
+        "ReportName": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/email/deliverability-dashboard/test",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard/test"
+    },
+    {
+      "body": {
+        "EmailIdentity": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/email/identities",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/identities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/identities",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/identities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/email/configuration-sets/{ConfigurationSetName}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/configuration-sets/{ConfigurationSetName}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/email/configuration-sets/{ConfigurationSetName}/event-destinations/{EventDestinationName}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}/event-destinations/{{EVENT_DESTINATION_NAME}}"
+    },
+    {
+      "body": {
+        "EventDestination": {
+          "CloudWatchDestination": {
+            "DimensionConfigurations": {}
+          },
+          "Enabled": {},
+          "KinesisFirehoseDestination": {
+            "DeliveryStreamArn": {},
+            "IamRoleArn": {}
+          },
+          "MatchingEventTypes": {},
+          "PinpointDestination": {
+            "ApplicationArn": {}
+          },
+          "SnsDestination": {
+            "TopicArn": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/configuration-sets/{ConfigurationSetName}/event-destinations/{EventDestinationName}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}/event-destinations/{{EVENT_DESTINATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/email/dedicated-ip-pools/{PoolName}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/dedicated-ip-pools/{{POOL_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/email/identities/{EmailIdentity}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/identities/{{EMAIL_IDENTITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/identities/{EmailIdentity}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/identities/{{EMAIL_IDENTITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/account",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/account"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/deliverability-dashboard/blacklist-report#BlacklistItemNames",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard/blacklist-report#BlacklistItemNames"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/dedicated-ips/{IP}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/dedicated-ips/{{I_P}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/dedicated-ips",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/dedicated-ips"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/deliverability-dashboard",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard"
+    },
+    {
+      "body": {
+        "DashboardEnabled": false,
+        "SubscribedDomains": [
+          {
+            "Domain": {},
+            "InboxPlacementTrackingOption": {
+              "Global": {},
+              "TrackedIsps": {}
+            },
+            "SubscriptionStartDate": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/deliverability-dashboard",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/deliverability-dashboard/test-reports/{ReportId}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard/test-reports/{{REPORT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/deliverability-dashboard/campaigns/{CampaignId}",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard/campaigns/{{CAMPAIGN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/deliverability-dashboard/statistics-report/{Domain}#StartDate&EndDate",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard/statistics-report/{{DOMAIN}}#StartDate&EndDate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/deliverability-dashboard/test-reports",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard/test-reports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/deliverability-dashboard/domains/{SubscribedDomain}/campaigns#StartDate&EndDate",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/deliverability-dashboard/domains/{{SUBSCRIBED_DOMAIN}}/campaigns#StartDate&EndDate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/email/tags#ResourceArn",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/tags#ResourceArn"
+    },
+    {
+      "body": {
+        "AutoWarmupEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/account/dedicated-ips/warmup",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/account/dedicated-ips/warmup"
+    },
+    {
+      "body": {
+        "SendingEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/account/sending",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/account/sending"
+    },
+    {
+      "body": {
+        "SendingPoolName": "",
+        "TlsPolicy": "REQUIRE"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/configuration-sets/{ConfigurationSetName}/delivery-options",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}/delivery-options"
+    },
+    {
+      "body": {
+        "ReputationMetricsEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/configuration-sets/{ConfigurationSetName}/reputation-options",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}/reputation-options"
+    },
+    {
+      "body": {
+        "SendingEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/configuration-sets/{ConfigurationSetName}/sending",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}/sending"
+    },
+    {
+      "body": {
+        "CustomRedirectDomain": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/configuration-sets/{ConfigurationSetName}/tracking-options",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/configuration-sets/{{CONFIGURATION_SET_NAME}}/tracking-options"
+    },
+    {
+      "body": {
+        "DestinationPoolName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/dedicated-ips/{IP}/pool",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/dedicated-ips/{{I_P}}/pool"
+    },
+    {
+      "body": {
+        "WarmupPercentage": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/dedicated-ips/{IP}/warmup",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/dedicated-ips/{{I_P}}/warmup"
+    },
+    {
+      "body": {
+        "SigningEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/identities/{EmailIdentity}/dkim",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/identities/{{EMAIL_IDENTITY}}/dkim"
+    },
+    {
+      "body": {
+        "EmailForwardingEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/identities/{EmailIdentity}/feedback",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/identities/{{EMAIL_IDENTITY}}/feedback"
+    },
+    {
+      "body": {
+        "BehaviorOnMxFailure": "USE_DEFAULT_VALUE",
+        "MailFromDomain": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /v1/email/identities/{EmailIdentity}/mail-from",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/identities/{{EMAIL_IDENTITY}}/mail-from"
+    },
+    {
+      "body": {
+        "ConfigurationSetName": "",
+        "Content": {
+          "Raw": {
+            "Data": {}
+          },
+          "Simple": {
+            "Body": {
+              "Html": {},
+              "Text": {}
+            },
+            "Subject": {
+              "Charset": {},
+              "Data": {}
+            }
+          },
+          "Template": {
+            "TemplateArn": {},
+            "TemplateData": {}
+          }
+        },
+        "Destination": {
+          "BccAddresses": {},
+          "CcAddresses": {},
+          "ToAddresses": {}
+        },
+        "EmailTags": [
+          {
+            "Name": {},
+            "Value": {}
+          }
+        ],
+        "FeedbackForwardingEmailAddress": "",
+        "FromEmailAddress": "",
+        "ReplyToAddresses": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/email/outbound-emails",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/outbound-emails"
+    },
+    {
+      "body": {
+        "ResourceArn": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/email/tags",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_PINPOINT_EMAIL_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/email/tags#ResourceArn&TagKeys",
+      "note": "Replace {{AMAZON_PINPOINT_EMAIL_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://email.{{REGION}}.amazonaws.com/v1/email/tags#ResourceArn&TagKeys"
+    }
+  ]
+}

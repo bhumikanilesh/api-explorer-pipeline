@@ -1,0 +1,334 @@
+{
+  "id": "ably.net_control",
+  "info": {
+    "base_url": "https://control.ably.net/v1",
+    "description": "Control API v1 provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Control API v1",
+    "version": "1.0.14"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Lists apps",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/accounts/{{ACCOUNT_ID}}/apps"
+    },
+    {
+      "body": {
+        "apnsCertificate": "",
+        "apnsPrivateKey": "",
+        "apnsUseSandboxEndpoint": false,
+        "fcmKey": false,
+        "name": "My App",
+        "status": "enabled",
+        "tlsOnly": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates an app",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/accounts/{{ACCOUNT_ID}}/apps"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Lists app keys",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/keys"
+    },
+    {
+      "body": {
+        "capabilities": [
+          "publish"
+        ],
+        "channels": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a key",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/keys"
+    },
+    {
+      "body": {
+        "capabilities": [
+          "publish"
+        ],
+        "channels": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates a key",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/keys/{{KEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Revokes a key",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/keys/{{KEY_ID}}/revoke"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Lists namespaces",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/namespaces"
+    },
+    {
+      "body": {
+        "authenticated": false,
+        "id": "namespace",
+        "persistLast": false,
+        "persisted": false,
+        "pushEnabled": false,
+        "tlsOnly": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a namespace",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/namespaces"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a namespace",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/namespaces/{{NAMESPACE_ID}}"
+    },
+    {
+      "body": {
+        "authenticated": false,
+        "persistLast": false,
+        "persisted": false,
+        "pushEnabled": false,
+        "tlsOnly": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates a namespace",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/namespaces/{{NAMESPACE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Lists queues",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/queues"
+    },
+    {
+      "body": {
+        "maxLength": 10000,
+        "name": "My queue",
+        "region": "us-east-1-a",
+        "ttl": 60
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a queue",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/queues"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a queue",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/queues/{{QUEUE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Lists Reactor rules",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/rules"
+    },
+    {
+      "body": {
+        "requestMode": "single",
+        "ruleType": "http",
+        "source": {
+          "channelFilter": "",
+          "type": "channel.message"
+        },
+        "status": "enabled",
+        "target": {
+          "enveloped": false,
+          "format": "json",
+          "headers": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "signingKeyId": "",
+          "url": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a Reactor rule",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/rules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a Reactor rule",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/rules/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Gets a reactor rule by rule ID",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/rules/{{RULE_ID}}"
+    },
+    {
+      "body": {
+        "requestMode": "single",
+        "ruleType": "http",
+        "source": {
+          "channelFilter": "",
+          "type": "channel.message"
+        },
+        "status": "enabled",
+        "target": {
+          "enveloped": false,
+          "format": "json",
+          "headers": [
+            {
+              "name": "",
+              "value": ""
+            }
+          ],
+          "signingKeyId": "",
+          "url": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates a Reactor rule",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{APP_ID}}/rules/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes an app",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{ID}}"
+    },
+    {
+      "body": {
+        "apnsCertificate": "",
+        "apnsPrivateKey": "",
+        "apnsUseSandboxEndpoint": false,
+        "fcmKey": false,
+        "name": "My App",
+        "status": "enabled",
+        "tlsOnly": true
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates an app",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{ID}}"
+    },
+    {
+      "body": {
+        "p12File": "",
+        "p12Pass": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates app's APNs info from a `.p12` file",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://control.ably.net/v1/apps/{{ID}}/pkcs12"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CONTROL_API_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get token details",
+      "note": "Replace {{CONTROL_API_V1_API_KEY}} with your API key",
+      "url": "https://control.ably.net/v1/me"
+    }
+  ]
+}

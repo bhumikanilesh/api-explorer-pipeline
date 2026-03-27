@@ -1,0 +1,669 @@
+{
+  "id": "amazonaws.com_auditmanager",
+  "info": {
+    "base_url": "http://auditmanager.{region}.amazonaws.com",
+    "description": "Returns a list of tags for the specified resource in Audit Manager.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Audit Manager",
+    "version": "2017-07-25"
+  },
+  "requests": [
+    {
+      "body": {
+        "evidenceFolderId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assessments/{assessmentId}/associateToAssessmentReport",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/associateToAssessmentReport"
+    },
+    {
+      "body": {
+        "evidenceFolderId": "",
+        "evidenceIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assessments/{assessmentId}/batchAssociateToAssessmentReport",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/batchAssociateToAssessmentReport"
+    },
+    {
+      "body": {
+        "createDelegationRequests": [
+          {
+            "comment": {},
+            "controlSetId": {},
+            "roleArn": {},
+            "roleType": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /assessments/{assessmentId}/delegations",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/delegations"
+    },
+    {
+      "body": {
+        "delegationIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assessments/{assessmentId}/delegations",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/delegations"
+    },
+    {
+      "body": {
+        "evidenceFolderId": "",
+        "evidenceIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assessments/{assessmentId}/batchDisassociateFromAssessmentReport",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/batchDisassociateFromAssessmentReport"
+    },
+    {
+      "body": {
+        "manualEvidence": [
+          {
+            "s3ResourcePath": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /assessments/{assessmentId}/controlSets/{controlSetId}/controls/{controlId}/evidence",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/controlSets/{{CONTROL_SET_ID}}/controls/{{CONTROL_ID}}/evidence"
+    },
+    {
+      "body": {
+        "assessmentReportsDestination": {
+          "destination": {},
+          "destinationType": {}
+        },
+        "description": "",
+        "frameworkId": "",
+        "name": "",
+        "roles": [
+          {
+            "roleArn": {},
+            "roleType": {}
+          }
+        ],
+        "scope": {
+          "awsAccounts": {},
+          "awsServices": {}
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /assessments",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments"
+    },
+    {
+      "body": {
+        "complianceType": "",
+        "controlSets": [
+          {
+            "controls": {},
+            "name": {}
+          }
+        ],
+        "description": "",
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /assessmentFrameworks",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessmentFrameworks"
+    },
+    {
+      "body": {
+        "description": "",
+        "name": "",
+        "queryStatement": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /assessments/{assessmentId}/reports",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/reports"
+    },
+    {
+      "body": {
+        "actionPlanInstructions": "",
+        "actionPlanTitle": "",
+        "controlMappingSources": [
+          {
+            "sourceDescription": {},
+            "sourceFrequency": {},
+            "sourceKeyword": {
+              "keywordInputType": {},
+              "keywordValue": {}
+            },
+            "sourceName": {},
+            "sourceSetUpOption": {},
+            "sourceType": {},
+            "troubleshootingText": {}
+          }
+        ],
+        "description": "",
+        "name": "",
+        "tags": {},
+        "testingInformation": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /controls",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/controls"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /assessments/{assessmentId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments/{assessmentId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}"
+    },
+    {
+      "body": {
+        "assessmentDescription": "",
+        "assessmentName": "",
+        "assessmentReportsDestination": {
+          "destination": {},
+          "destinationType": {}
+        },
+        "roles": [
+          {
+            "roleArn": {},
+            "roleType": {}
+          }
+        ],
+        "scope": {
+          "awsAccounts": {},
+          "awsServices": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assessments/{assessmentId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /assessmentFrameworks/{frameworkId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessmentFrameworks/{{FRAMEWORK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessmentFrameworks/{frameworkId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessmentFrameworks/{{FRAMEWORK_ID}}"
+    },
+    {
+      "body": {
+        "complianceType": "",
+        "controlSets": [
+          {
+            "controls": {},
+            "id": {},
+            "name": {}
+          }
+        ],
+        "description": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assessmentFrameworks/{frameworkId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessmentFrameworks/{{FRAMEWORK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /assessmentFrameworkShareRequests/{requestId}#requestType",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessmentFrameworkShareRequests/{{REQUEST_ID}}#requestType"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /assessments/{assessmentId}/reports/{assessmentReportId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/reports/{{ASSESSMENT_REPORT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /controls/{controlId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/controls/{{CONTROL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /controls/{controlId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/controls/{{CONTROL_ID}}"
+    },
+    {
+      "body": {
+        "actionPlanInstructions": "",
+        "actionPlanTitle": "",
+        "controlMappingSources": [
+          {
+            "sourceDescription": {},
+            "sourceFrequency": {},
+            "sourceId": {},
+            "sourceKeyword": {
+              "keywordInputType": {},
+              "keywordValue": {}
+            },
+            "sourceName": {},
+            "sourceSetUpOption": {},
+            "sourceType": {},
+            "troubleshootingText": {}
+          }
+        ],
+        "description": "",
+        "name": "",
+        "testingInformation": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /controls/{controlId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/controls/{{CONTROL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /account/deregisterAccount",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/account/deregisterAccount"
+    },
+    {
+      "body": {
+        "adminAccountId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /account/deregisterOrganizationAdminAccount",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/account/deregisterOrganizationAdminAccount"
+    },
+    {
+      "body": {
+        "evidenceFolderId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assessments/{assessmentId}/disassociateFromAssessmentReport",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/disassociateFromAssessmentReport"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /account/status",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/account/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments/{assessmentId}/reports/{assessmentReportId}/url",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/reports/{{ASSESSMENT_REPORT_ID}}/url"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments/{assessmentId}/changelogs",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/changelogs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /delegations",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/delegations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments/{assessmentId}/controlSets/{controlSetId}/evidenceFolders/{evidenceFolderId}/evidence/{evidenceId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/controlSets/{{CONTROL_SET_ID}}/evidenceFolders/{{EVIDENCE_FOLDER_ID}}/evidence/{{EVIDENCE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments/{assessmentId}/controlSets/{controlSetId}/evidenceFolders/{evidenceFolderId}/evidence",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/controlSets/{{CONTROL_SET_ID}}/evidenceFolders/{{EVIDENCE_FOLDER_ID}}/evidence"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments/{assessmentId}/controlSets/{controlSetId}/evidenceFolders/{evidenceFolderId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/controlSets/{{CONTROL_SET_ID}}/evidenceFolders/{{EVIDENCE_FOLDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments/{assessmentId}/evidenceFolders",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/evidenceFolders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessments/{assessmentId}/evidenceFolders-by-assessment-control/{controlSetId}/{controlId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessments/{{ASSESSMENT_ID}}/evidenceFolders-by-assessment-control/{{CONTROL_SET_ID}}/{{CONTROL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /insights",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/insights"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /insights/assessments/{assessmentId}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/insights/assessments/{{ASSESSMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /account/organizationAdminAccount",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/account/organizationAdminAccount"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /services",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/services"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /settings/{attribute}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/settings/{{ATTRIBUTE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /insights/controls-by-assessment#controlDomainId&assessmentId",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/insights/controls-by-assessment#controlDomainId&assessmentId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessmentFrameworkShareRequests#requestType",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessmentFrameworkShareRequests#requestType"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessmentFrameworks#frameworkType",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessmentFrameworks#frameworkType"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assessmentReports",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/assessmentReports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /insights/control-domains",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/insights/control-domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /insights/control-domains-by-assessment#assessmentId",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/insights/control-domains-by-assessment#assessmentId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /insights/controls#controlDomainId",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/insights/controls#controlDomainId"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /controls#controlType",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/controls#controlType"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /dataSourceKeywords#source",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/dataSourceKeywords#source"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /notifications",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/notifications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_AUDIT_MANAGER_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /tags/{resourceArn}",
+      "note": "Replace {{AWS_AUDIT_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://auditmanager.{{REGION}}.amazonaws.com/tags/{{RESOURCE_ARN}}"
+    }
+  ]
+}

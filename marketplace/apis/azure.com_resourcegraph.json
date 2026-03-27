@@ -1,0 +1,58 @@
+{
+  "id": "azure.com_resourcegraph",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Queries the resources managed by Azure Resource Manager for all subscriptions specified in the request.",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Azure Resource Graph",
+    "version": "2019-04-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESOURCE_GRAPH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.ResourceGraph/operations",
+      "note": "Replace {{AZURE_RESOURCE_GRAPH_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.ResourceGraph/operations"
+    },
+    {
+      "body": {
+        "facets": [
+          {
+            "expression": "",
+            "options": {
+              "$top": 0,
+              "filter": "",
+              "sortBy": "",
+              "sortOrder": "asc"
+            }
+          }
+        ],
+        "options": {
+          "$skip": 0,
+          "$skipToken": "",
+          "$top": 0,
+          "resultFormat": "table"
+        },
+        "query": "",
+        "subscriptions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_RESOURCE_GRAPH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.ResourceGraph/resources",
+      "note": "Replace {{AZURE_RESOURCE_GRAPH_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.ResourceGraph/resources"
+    }
+  ]
+}

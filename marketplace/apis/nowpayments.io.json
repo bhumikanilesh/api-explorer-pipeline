@@ -1,0 +1,148 @@
+{
+  "id": "nowpayments.io",
+  "info": {
+    "base_url": "https://api.nowpayments.io",
+    "description": "Get information about a particular recurring payment via its ID.\n\nHere’s the list of available statuses:  \n\\- WAITING_PAY  \n\\- PAID  \n\\- PARTIALLY_PAID  \n\\- EXPIRED",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "finance"
+    ],
+    "title": "NOWPayments API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get estimated price",
+      "url": "https://api.nowpayments.io/v1/estimate"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the minimum payment amount",
+      "url": "https://api.nowpayments.io/v1/min-amount"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get list of payments",
+      "url": "https://api.nowpayments.io/v1/payment/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Get/Update payment estimate",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/payment/{{ID}}/update-merchant-estimate"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get payment status",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/payment/{{PAYMENT_ID}}"
+    },
+    {
+      "body": {
+        "verification_code": "123456"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Verify payout",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/payout/{{WITHDRAWALS-ID}}/verify"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get sub-partners",
+      "url": "https://api.nowpayments.io/v1/sub-partner"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get sub-partner balance",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/sub-partner/balance/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get transfer",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/sub-partner/transfer/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all transfers",
+      "url": "https://api.nowpayments.io/v1/sub-partner/transfers"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get many recurring payments",
+      "url": "https://api.nowpayments.io/v1/subscriptions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get many plans",
+      "url": "https://api.nowpayments.io/v1/subscriptions/plans"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get one plan",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/subscriptions/plans/{{PLAN-ID}}"
+    },
+    {
+      "body": {
+        "amount": 2,
+        "currency": "usd",
+        "interval_day": 1,
+        "title": "test plan"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update plan",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/subscriptions/plans/{{PLAN-ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete recurring payment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/subscriptions/{{SUB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get one recurring payment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.nowpayments.io/v1/subscriptions/{{SUB_ID}}"
+    }
+  ]
+}

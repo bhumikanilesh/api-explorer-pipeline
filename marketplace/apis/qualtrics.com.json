@@ -1,0 +1,101 @@
+{
+  "id": "qualtrics.com",
+  "info": {
+    "base_url": "https://fra1.qualtrics.com/API/v3",
+    "description": "Gets a single Qualtrics survey speficied by its ID",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Qualtrics API",
+    "version": "0.2"
+  },
+  "requests": [
+    {
+      "body": {
+        "email": "",
+        "firstName": "",
+        "lastName": "",
+        "unsubscribed": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create contact in mailing list",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://fra1.qualtrics.com/API/v3/directories/{{DIRECTORY_ID}}/mailinglists/{{MAILING_LIST_ID}}/contacts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get distributions for survey",
+      "url": "https://fra1.qualtrics.com/API/v3/distributions"
+    },
+    {
+      "body": {
+        "action": "CreateDistribution",
+        "description": "",
+        "expirationDate": "2021-01-21 00:00:00",
+        "linkType": "",
+        "mailingListId": "",
+        "surveyId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Generate distribution links",
+      "url": "https://fra1.qualtrics.com/API/v3/distributions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve distribution links",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://fra1.qualtrics.com/API/v3/distributions/{{DISTRIBUTION_ID}}/links"
+    },
+    {
+      "body": {
+        "encrypt": false,
+        "publicationUrl": "",
+        "topics": "surveyengine.completedResponse.<Insert SurveyID>"
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove subscription to response event",
+      "url": "https://fra1.qualtrics.com/API/v3/eventsubscriptions/"
+    },
+    {
+      "body": {
+        "encrypt": false,
+        "publicationUrl": "",
+        "topics": "surveyengine.completedResponse.<Insert SurveyID>"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Triggers when a response is submitted to a qualtrics survey",
+      "url": "https://fra1.qualtrics.com/API/v3/eventsubscriptions/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get event subscriptions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://fra1.qualtrics.com/API/v3/eventsubscriptions/{{SUBSCRIPTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get survey",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://fra1.qualtrics.com/API/v3/survey-definitions/{{SURVEY_ID}}"
+    }
+  ]
+}

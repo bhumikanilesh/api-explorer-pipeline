@@ -1,0 +1,596 @@
+{
+  "id": "brex.io",
+  "info": {
+    "base_url": "https://api.kompany.com/",
+    "description": "Performs an EIN name match using provided TIN Number",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "KYC API Documentation",
+    "version": "2021.12"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves announcement data",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/announcement/{{ID}}"
+    },
+    {
+      "body": {
+        "isin": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Retrieves a list of stock exchange listings",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/company/deepsearch/isin"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of companies",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/deepsearch/lei/{{NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of companies from the official business register",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/deepsearch/name/{{COUNTRY}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of companies from the official business register",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/deepsearch/number/{{COUNTRY}}/{{NUMBER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get available ChangeTypes",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/company/monitoring/changeTypes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of registered monitors",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/company/monitoring/list"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get monitor status for specific company id",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/monitoring/list/{{ID}}"
+    },
+    {
+      "body": {
+        "callbackUrl": "",
+        "changeType": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Register a Company for monitoring",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/monitoring/register/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Deactivates an active notification",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/monitoring/unregister/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of registered notifications",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/company/notification/list"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of registered notifications",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/notification/list/{{ID}}"
+    },
+    {
+      "body": {
+        "callbackUrl": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Creates a new notification",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/notification/register/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Unregister a company from Monitoring",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/notification/unregister/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of companies from the KYC API company index",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/search/name/{{COUNTRY}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of companies from the KYC API company index",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/search/number/{{COUNTRY}}/{{NUMBER}}"
+    },
+    {
+      "body": {
+        "address": "",
+        "name": "",
+        "number": "",
+        "phone": "",
+        "url": "",
+        "vat": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Retrieves a list of companies from the KYC API company index",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/search/{{COUNTRY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves company announcements",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/{{ID}}/announcements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves structured data extracted from a company document",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/{{ID}}/super/{{COUNTRY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves company details",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/company/{{ID}}/{{DATASET}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Verifies an EIN number",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/ein-verification/basic-check"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Verifies EIN number and retrieves company data",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/ein-verification/comprehensive-check"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of EIN numbers",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/ein-verification/lookup"
+    },
+    {
+      "body": {
+        "ibanNumber": "AT483200000012345864"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Checks validity of an IBAN number",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/iban-verification/check-iban"
+    },
+    {
+      "body": {
+        "ibanNumber": "AT483200000012345864"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Checks validity of an IBAN number",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/iban-verification/comprehensive-check-iban"
+    },
+    {
+      "body": {
+        "companyAddress": "",
+        "companyName": "",
+        "nifNumber": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Verifies a NIF number",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/nif-verification/basic-check/{{COUNTRY}}"
+    },
+    {
+      "body": {
+        "companyAddress": "",
+        "companyName": "",
+        "nifNumber": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Verifies a NIF number and retrieves company data",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/nif-verification/comprehensive-check/{{COUNTRY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a list of monitor entries",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/pepsanction/monitor/list"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Deactive a pep sanction monitor",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/pepsanction/monitor/unregister/{{ID}}"
+    },
+    {
+      "body": {
+        "Webhook": "null"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update details of active Pep Sanction monitor",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/pepsanction/monitor/update/{{ID}}"
+    },
+    {
+      "body": {
+        "Aliases": "null",
+        "Country": "null",
+        "DOB": "null",
+        "FamilyName": "null",
+        "Filters": "null",
+        "GivenName": "null",
+        "LEI": "null",
+        "Locale": "null",
+        "Medialists": "NMEDIA",
+        "MiddleName": "null",
+        "Monitoring": false,
+        "Peplists": "GOV,PEPD,SOE",
+        "Region": "null",
+        "SmartMatch": false,
+        "Watchlists": "SANCTIONS,FINANCE,TERRORISM,CRIME,SMAGOV,OFAC,MEDICAL",
+        "Webhook": "null"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Orders a new Pep Sanction Check Report",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/pepsanction/order/{{TYPE}}/{{SEARCH}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a json or pdf report",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/pepsanction/retrieve/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a document availability result",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/availability/{{SKU}}/{{SUBJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a catalog of products",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/catalog/{{COUNTRY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns metadata for a notifier",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/notifier/{{NOTIFIER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Creates a notifier for an order",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/notifier/{{ORDER_ID}}/{{TYPE}}/{{URI}}"
+    },
+    {
+      "body": {
+        "companyName": "null",
+        "contactEmail": "null",
+        "contactPhone": "null",
+        "costConfirmation": false,
+        "country": "null",
+        "financialData": false,
+        "historicInformation": false,
+        "informationRequirements": "null",
+        "locationInvestigation": false,
+        "priority": "standard",
+        "registerData": false,
+        "registerNumber": "null",
+        "subjectId": "null"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Places a concierge order",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/product/order/concierge"
+    },
+    {
+      "body": {
+        "callbackUrl": "null",
+        "credits": -1,
+        "includeDocs": false,
+        "levels": "25,50",
+        "strategy": "FULL",
+        "subjectId": "null"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Places a UBO order",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/product/order/ubo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Places a product order",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/order/{{SKU}}/{{OPTION}}/{{SUBJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Places a product order",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/order/{{SKU}}/{{SUBJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of products",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/search/{{SUBJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns metadata for a order",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/status/{{ORDER_ID}}"
+    },
+    {
+      "body": {
+        "credits": 100
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Updates metadata of an order",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/update/{{ACTION}}/{{ORDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieves the result of an order",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.kompany.com//api/v1/product/{{ORDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of countries",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/system/countries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the health information for the official business registers based on usage.",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/system/health"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns a list of products with prices",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/system/pricelist"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Verifies a TIN number",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/tin-verification/basic-check"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "EIN Name Lookup with TIN number and retrieves company data",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/tin-verification/comprehensive-check"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{KYC_API_DOCUMENTATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "EIN Name Lookup with TIN number",
+      "note": "Replace {{KYC_API_DOCUMENTATION_API_KEY}} with your API key",
+      "url": "https://api.kompany.com//api/v1/tin-verification/name-lookup"
+    }
+  ]
+}

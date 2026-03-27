@@ -1,0 +1,629 @@
+{
+  "id": "graphhopper.com",
+  "info": {
+    "base_url": "https://graphhopper.com/api/1",
+    "description": "Take the job id and fetch the solution for the vehicle routing problem from this URL:\n\n```\nhttps://graphhopper.com/api/1/vrp/solution/?key=\n```\n\nYou get the job id by sending a vehicle routing...",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "GraphHopper Directions API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "configuration": {
+          "clustering": {
+            "max_quantity": 50,
+            "min_quantity": 30,
+            "num_clusters": 10
+          },
+          "response_type": "json",
+          "routing": {
+            "cost_per_meter": 0,
+            "cost_per_second": 1,
+            "profile": "car"
+          }
+        },
+        "customers": [
+          {
+            "address": {
+              "lat": 48.118434,
+              "lon": 11.53941,
+              "street_hint": "Lindenschmitstraße 52"
+            },
+            "id": "GraphHopper GmbH",
+            "quantity": 10
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST Cluster Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/cluster"
+    },
+    {
+      "body": {
+        "configuration": {
+          "clustering": {
+            "max_quantity": 50,
+            "min_quantity": 30,
+            "num_clusters": 10
+          },
+          "response_type": "json",
+          "routing": {
+            "cost_per_meter": 0,
+            "cost_per_second": 1,
+            "profile": "car"
+          }
+        },
+        "customers": [
+          {
+            "address": {
+              "lat": 48.118434,
+              "lon": 11.53941,
+              "street_hint": "Lindenschmitstraße 52"
+            },
+            "id": "GraphHopper GmbH",
+            "quantity": 10
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Batch Cluster Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/cluster/calculate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET Batch Solution Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://graphhopper.com/api/1/cluster/solution/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Geocoding Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/geocode"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Isochrone Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/isochrone"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Map-match a GPX file",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/match"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET Matrix Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/matrix"
+    },
+    {
+      "body": {
+        "from_point_hints": [
+          "Copenhagen Street",
+          "Richmond Avenue",
+          "White Lion Street"
+        ],
+        "from_points": [
+          [
+            -0.11379003524780275,
+            51.53664617804063
+          ],
+          [
+            -0.10866165161132814,
+            51.538621486960956
+          ],
+          [
+            -0.11059284210205078,
+            51.53245503603458
+          ]
+        ],
+        "out_arrays": [
+          "weights",
+          "times",
+          "distances"
+        ],
+        "to_point_hints": [
+          "Cannon",
+          "Cornhill"
+        ],
+        "to_points": [
+          [
+            -0.09576559066772462,
+            51.512882367963456
+          ],
+          [
+            -0.08797645568847656,
+            51.51317615367198
+          ]
+        ],
+        "vehicle": "car"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST Matrix Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/matrix"
+    },
+    {
+      "body": {
+        "from_point_hints": [
+          "Copenhagen Street",
+          "Richmond Avenue",
+          "White Lion Street"
+        ],
+        "from_points": [
+          [
+            -0.11379003524780275,
+            51.53664617804063
+          ],
+          [
+            -0.10866165161132814,
+            51.538621486960956
+          ],
+          [
+            -0.11059284210205078,
+            51.53245503603458
+          ]
+        ],
+        "out_arrays": [
+          "weights",
+          "times",
+          "distances"
+        ],
+        "to_point_hints": [
+          "Cannon",
+          "Cornhill"
+        ],
+        "to_points": [
+          [
+            -0.09576559066772462,
+            51.512882367963456
+          ],
+          [
+            -0.08797645568847656,
+            51.51317615367198
+          ]
+        ],
+        "vehicle": "car"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Batch Matrix Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/matrix/calculate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET Batch Matrix Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://graphhopper.com/api/1/matrix/solution/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET Route Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/route"
+    },
+    {
+      "body": {
+        "calc_points": true,
+        "details": [
+          "road_class",
+          "surface"
+        ],
+        "instructions": true,
+        "locale": "en",
+        "point_hints": [
+          "Lindenschmitstraße",
+          "Thalkirchener Str."
+        ],
+        "points": [
+          [
+            11.539421,
+            48.118477
+          ],
+          [
+            11.559023,
+            48.12228
+          ]
+        ],
+        "points_encoded": false,
+        "snap_preventions": [
+          "motorway",
+          "ferry",
+          "tunnel"
+        ],
+        "vehicle": "bike"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST Route Endpoint",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/route"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Coverage information",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/route/info"
+    },
+    {
+      "body": {
+        "configuration": {
+          "routing": {
+            "calc_points": true,
+            "snap_preventions": [
+              "motorway",
+              "trunk",
+              "tunnel",
+              "bridge",
+              "ferry"
+            ]
+          }
+        },
+        "objectives": [
+          {
+            "type": "min",
+            "value": "vehicles"
+          },
+          {
+            "type": "min",
+            "value": "completion_time"
+          }
+        ],
+        "services": [
+          {
+            "address": {
+              "lat": 52.537338,
+              "location_id": "13.375854_52.537338",
+              "lon": 13.375854
+            },
+            "id": "s-1",
+            "name": "visit-Joe",
+            "size": [
+              1
+            ],
+            "time_windows": [
+              {
+                "earliest": 1554805329,
+                "latest": 1554806329
+              }
+            ]
+          },
+          {
+            "address": {
+              "lat": 52.525851,
+              "location_id": "13.393364_52.525851",
+              "lon": 13.393364
+            },
+            "id": "s-2",
+            "name": "serve-Peter",
+            "size": [
+              1
+            ]
+          },
+          {
+            "address": {
+              "lat": 52.523543,
+              "location_id": "13.416882_52.523543",
+              "lon": 13.416882
+            },
+            "id": "s-3",
+            "name": "visit-Michael",
+            "size": [
+              1
+            ]
+          },
+          {
+            "address": {
+              "lat": 52.514038,
+              "location_id": "13.395767_52.514038",
+              "lon": 13.395767
+            },
+            "id": "s-4",
+            "name": "do nothing",
+            "size": [
+              1
+            ]
+          }
+        ],
+        "shipments": [
+          {
+            "delivery": {
+              "address": {
+                "lat": 52.513614,
+                "location_id": "13.380575_52.513614",
+                "lon": 13.380575
+              }
+            },
+            "id": "7fe77504-7df8-4497-843c-02d70b6490ce",
+            "name": "pickup and deliver pizza to Peter",
+            "pickup": {
+              "address": {
+                "lat": 52.529961,
+                "location_id": "13.387613_52.529961",
+                "lon": 13.387613
+              }
+            },
+            "priority": 1,
+            "required_skills": [
+              "physical strength"
+            ],
+            "size": [
+              1
+            ]
+          }
+        ],
+        "vehicle_types": [
+          {
+            "capacity": [
+              10
+            ],
+            "profile": "bike",
+            "type_id": "cargo-bike"
+          }
+        ],
+        "vehicles": [
+          {
+            "earliest_start": 1554804329,
+            "latest_end": 1554808329,
+            "max_jobs": 3,
+            "start_address": {
+              "lat": 52.537,
+              "location_id": "berlin",
+              "lon": 13.406
+            },
+            "type_id": "cargo-bike",
+            "vehicle_id": "vehicle-1"
+          },
+          {
+            "earliest_start": 1554804329,
+            "latest_end": 1554808329,
+            "max_jobs": 3,
+            "skills": [
+              "physical strength"
+            ],
+            "start_address": {
+              "lat": 52.537,
+              "location_id": "berlin",
+              "lon": 13.406
+            },
+            "type_id": "cargo-bike",
+            "vehicle_id": "vehicle-2"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST route optimization problem",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/vrp"
+    },
+    {
+      "body": {
+        "configuration": {
+          "routing": {
+            "calc_points": true,
+            "snap_preventions": [
+              "motorway",
+              "trunk",
+              "tunnel",
+              "bridge",
+              "ferry"
+            ]
+          }
+        },
+        "objectives": [
+          {
+            "type": "min",
+            "value": "vehicles"
+          },
+          {
+            "type": "min",
+            "value": "completion_time"
+          }
+        ],
+        "services": [
+          {
+            "address": {
+              "lat": 52.537338,
+              "location_id": "13.375854_52.537338",
+              "lon": 13.375854
+            },
+            "id": "s-1",
+            "name": "visit-Joe",
+            "size": [
+              1
+            ],
+            "time_windows": [
+              {
+                "earliest": 1554805329,
+                "latest": 1554806329
+              }
+            ]
+          },
+          {
+            "address": {
+              "lat": 52.525851,
+              "location_id": "13.393364_52.525851",
+              "lon": 13.393364
+            },
+            "id": "s-2",
+            "name": "serve-Peter",
+            "size": [
+              1
+            ]
+          },
+          {
+            "address": {
+              "lat": 52.523543,
+              "location_id": "13.416882_52.523543",
+              "lon": 13.416882
+            },
+            "id": "s-3",
+            "name": "visit-Michael",
+            "size": [
+              1
+            ]
+          },
+          {
+            "address": {
+              "lat": 52.514038,
+              "location_id": "13.395767_52.514038",
+              "lon": 13.395767
+            },
+            "id": "s-4",
+            "name": "do nothing",
+            "size": [
+              1
+            ]
+          }
+        ],
+        "shipments": [
+          {
+            "delivery": {
+              "address": {
+                "lat": 52.513614,
+                "location_id": "13.380575_52.513614",
+                "lon": 13.380575
+              }
+            },
+            "id": "7fe77504-7df8-4497-843c-02d70b6490ce",
+            "name": "pickup and deliver pizza to Peter",
+            "pickup": {
+              "address": {
+                "lat": 52.529961,
+                "location_id": "13.387613_52.529961",
+                "lon": 13.387613
+              }
+            },
+            "priority": 1,
+            "required_skills": [
+              "physical strength"
+            ],
+            "size": [
+              1
+            ]
+          }
+        ],
+        "vehicle_types": [
+          {
+            "capacity": [
+              10
+            ],
+            "profile": "bike",
+            "type_id": "cargo-bike"
+          }
+        ],
+        "vehicles": [
+          {
+            "earliest_start": 1554804329,
+            "latest_end": 1554808329,
+            "max_jobs": 3,
+            "start_address": {
+              "lat": 52.537,
+              "location_id": "berlin",
+              "lon": 13.406
+            },
+            "type_id": "cargo-bike",
+            "vehicle_id": "vehicle-1"
+          },
+          {
+            "earliest_start": 1554804329,
+            "latest_end": 1554808329,
+            "max_jobs": 3,
+            "skills": [
+              "physical strength"
+            ],
+            "start_address": {
+              "lat": 52.537,
+              "location_id": "berlin",
+              "lon": 13.406
+            },
+            "type_id": "cargo-bike",
+            "vehicle_id": "vehicle-2"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST route optimization problem (batch mode)",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key",
+      "url": "https://graphhopper.com/api/1/vrp/optimize"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{GRAPHHOPPER_DIRECTIONS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET the solution (batch mode)",
+      "note": "Replace {{GRAPHHOPPER_DIRECTIONS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://graphhopper.com/api/1/vrp/solution/{{JOB_ID}}"
+    }
+  ]
+}

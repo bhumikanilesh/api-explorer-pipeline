@@ -1,0 +1,942 @@
+{
+  "id": "rebilly.com",
+  "info": {
+    "base_url": "https://api-sandbox.rebilly.com",
+    "description": "Create a customer without a predefined ID.\nThe customer's primary address\nwill be used as the default address for payment\ninstruments, subscriptions and invoices if none\nare provided.\n\nIf you wish to...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation",
+      "finance",
+      "maps",
+      "voice"
+    ],
+    "title": "Rebilly REST API",
+    "version": "2.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of ThreeDSecure entries",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/3dsecure"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "amount": 0.0,
+        "cavv": "",
+        "createdTime": {},
+        "currency": {},
+        "customerId": {},
+        "eci": 0,
+        "enrolled": "Y",
+        "enrollmentEci": "",
+        "gatewayAccountId": {},
+        "id": {},
+        "payerAuthResponseStatus": "Y",
+        "paymentCardId": {},
+        "signatureVerification": "Y",
+        "websiteId": {},
+        "xid": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a ThreeDSecure entry",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/3dsecure"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a ThreeDSecure entry",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/3dsecure/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Search PEP/Sanctions/Adverse Media lists",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/aml"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of Attachments",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/attachments"
+    },
+    {
+      "body": {
+        "_embedded": [
+          {
+            "file": {
+              "_links": [
+                {}
+              ],
+              "createdTime": {},
+              "description": "",
+              "extension": "",
+              "height": 0,
+              "id": {},
+              "isPublic": false,
+              "mime": "image/png",
+              "name": "",
+              "sha1": "",
+              "size": 0,
+              "tags": [
+                {}
+              ],
+              "updatedTime": {},
+              "width": 0
+            }
+          }
+        ],
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "createdTime": {},
+        "description": "",
+        "fileId": "",
+        "id": {},
+        "name": "",
+        "relatedId": "",
+        "relatedType": "customer",
+        "updatedTime": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create an Attachment",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/attachments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an Attachment",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/attachments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an Attachment",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/attachments/{{ID}}"
+    },
+    {
+      "body": {
+        "_embedded": [
+          {
+            "file": {
+              "_links": [
+                {}
+              ],
+              "createdTime": {},
+              "description": "",
+              "extension": "",
+              "height": 0,
+              "id": {},
+              "isPublic": false,
+              "mime": "image/png",
+              "name": "",
+              "sha1": "",
+              "size": 0,
+              "tags": [
+                {}
+              ],
+              "updatedTime": {},
+              "width": 0
+            }
+          }
+        ],
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "createdTime": {},
+        "description": "",
+        "fileId": "",
+        "id": {},
+        "name": "",
+        "relatedId": "",
+        "relatedType": "customer",
+        "updatedTime": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update the Attachment with predefined ID",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/attachments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Read current authentication options",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/authentication-options"
+    },
+    {
+      "body": {
+        "authTokenTtl": 0,
+        "credentialTtl": 0,
+        "otpRequired": false,
+        "passwordPattern": "",
+        "resetTokenTtl": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Change authentication options",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/authentication-options"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of auth tokens",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/authentication-tokens"
+    },
+    {
+      "body": {
+        "credentialId": {},
+        "mode": "password",
+        "otpRequired": false,
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Login",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/authentication-tokens"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Logout a customer",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/authentication-tokens/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Verify",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/authentication-tokens/{{TOKEN}}"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "acl": [
+          {
+            "permissions": {},
+            "scope": {
+              "organizationId": [
+                "organizationId-id-1"
+              ]
+            }
+          }
+        ],
+        "createdTime": "",
+        "customClaims": {
+          "documents": [
+            "identity-proof",
+            "address-proof"
+          ],
+          "redirectUrl": "https://mywebsite.com"
+        },
+        "customerId": {},
+        "expiredTime": "",
+        "id": {},
+        "invalidate": true,
+        "oneTimePassword": "123456",
+        "token": "",
+        "type": "customer",
+        "updatedTime": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Exchange",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/authentication-tokens/{{TOKEN}}/exchange"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of bank accounts",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/bank-accounts"
+    },
+    {
+      "body": {
+        "customFields": {
+          "foo": "bar"
+        },
+        "customerId": {},
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a Bank Account",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/bank-accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Bank Account",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/bank-accounts/{{ID}}"
+    },
+    {
+      "body": {
+        "accountType": "checking",
+        "bankName": "",
+        "billingAddress": {
+          "address": "36 Craven St",
+          "address2": "",
+          "city": "London",
+          "country": "GB",
+          "emails": [
+            {
+              "label": "main",
+              "primary": true,
+              "value": "rebilly@example.com"
+            }
+          ],
+          "firstName": "Benjamin",
+          "hash": "056ae6d97c788b9e98b049ebafd7b229bf852221",
+          "lastName": "Franklin",
+          "organization": {},
+          "phoneNumbers": [
+            {
+              "label": "main",
+              "primary": true,
+              "value": "512-710-1640"
+            }
+          ],
+          "postalCode": "WC2N 5NF",
+          "region": "London"
+        },
+        "customFields": {
+          "foo": "bar"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a bank account's values",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/bank-accounts/{{ID}}"
+    },
+    {
+      "body": {
+        "customFields": {
+          "foo": "bar"
+        },
+        "customerId": {},
+        "token": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create a Bank Account with predefined ID",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/bank-accounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Deactivate a Bank Account",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/bank-accounts/{{ID}}/deactivation"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of blocklists",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/blocklists"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "createdTime": {},
+        "expirationTime": "",
+        "id": {},
+        "type": "payment-card",
+        "updatedTime": {},
+        "value": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a blocklist",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/blocklists"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a blocklist",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/blocklists/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a blocklist",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/blocklists/{{ID}}"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "createdTime": {},
+        "expirationTime": "",
+        "id": {},
+        "type": "payment-card",
+        "updatedTime": {},
+        "value": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create a blocklist with predefined ID",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/blocklists/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of coupons",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/coupons"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "createdTime": {},
+        "description": "",
+        "discount": {
+          "type": "fixed"
+        },
+        "expiredTime": "",
+        "id": {},
+        "issuedTime": "",
+        "redemptionsCount": 0,
+        "restrictions": [
+          {
+            "type": "discounts-per-redemption"
+          }
+        ],
+        "status": "draft",
+        "updatedTime": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a coupon",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/coupons"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of coupon redemptions",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/coupons-redemptions"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "additionalRestrictions": [
+          {
+            "type": "discounts-per-redemption"
+          }
+        ],
+        "canceledTime": {},
+        "couponId": {},
+        "createdTime": {},
+        "customerId": {},
+        "id": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Redeem a coupon",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/coupons-redemptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a coupon redemption with specified identifier string",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/coupons-redemptions/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel a coupon redemption",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/coupons-redemptions/{{ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a coupon",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/coupons/{{ID}}"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "createdTime": {},
+        "description": "",
+        "discount": {
+          "type": "fixed"
+        },
+        "expiredTime": "",
+        "id": {},
+        "issuedTime": "",
+        "redemptionsCount": 0,
+        "restrictions": [
+          {
+            "type": "discounts-per-redemption"
+          }
+        ],
+        "status": "draft",
+        "updatedTime": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create or update a coupon with predefined coupon ID",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/coupons/{{ID}}"
+    },
+    {
+      "body": {
+        "expiredTime": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Set a coupon's expiration time",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/coupons/{{ID}}/expiration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of credentials",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/credentials"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "customerId": "",
+        "expiredTime": "",
+        "id": {},
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a credential",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/credentials"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a credential",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/credentials/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a credential",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/credentials/{{ID}}"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "customerId": "",
+        "expiredTime": "",
+        "id": {},
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create or update a credential with predefined ID",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/credentials/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Custom Fields",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/custom-fields/{{RESOURCE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Custom Field",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/custom-fields/{{RESOURCE}}/{{NAME}}"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "additionalSchema": {},
+        "description": "",
+        "name": "",
+        "type": "array"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create or alter a Custom Field",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/custom-fields/{{RESOURCE}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of customer timeline custom event types",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/customer-timeline-custom-events"
+    },
+    {
+      "body": {
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "createdTime": {},
+        "id": {},
+        "name": "",
+        "updatedTime": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create Customer Timeline custom event type",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/customer-timeline-custom-events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve customer timeline custom event type with specified identifier string",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api-sandbox.rebilly.com/customer-timeline-custom-events/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of customer timeline messages for all customers",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/customer-timeline-events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of customers",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/customers"
+    },
+    {
+      "body": {
+        "_embedded": [
+          {
+            "leadSource": {
+              "_links": {},
+              "affiliate": {},
+              "campaign": {},
+              "clickId": {},
+              "content": {},
+              "createdTime": {},
+              "medium": {},
+              "original": {},
+              "path": {},
+              "referrer": {},
+              "salesAgent": {},
+              "source": {},
+              "subAffiliate": {},
+              "term": {}
+            }
+          }
+        ],
+        "_links": [
+          {
+            "href": ""
+          }
+        ],
+        "averageValue": {
+          "amount": 0.0,
+          "amountUsd": 0.0,
+          "currency": {}
+        },
+        "createdTime": {},
+        "customFields": {
+          "foo": "bar"
+        },
+        "defaultPaymentInstrument": {
+          "method": {},
+          "paymentInstrumentId": {}
+        },
+        "email": "",
+        "firstName": "",
+        "id": {},
+        "invoiceCount": 0,
+        "lastName": "",
+        "lastPaymentTime": {},
+        "lifetimeRevenue": {
+          "amount": 0.0,
+          "amountUsd": 0.0,
+          "currency": {}
+        },
+        "paymentCount": 0,
+        "paymentToken": "",
+        "primaryAddress": {
+          "address": "36 Craven St",
+          "address2": "",
+          "city": "London",
+          "country": "GB",
+          "emails": [
+            {
+              "label": "main",
+              "primary": true,
+              "value": "rebilly@example.com"
+            }
+          ],
+          "firstName": "Benjamin",
+          "hash": "056ae6d97c788b9e98b049ebafd7b229bf852221",
+          "lastName": "Franklin",
+          "organization": {},
+          "phoneNumbers": [
+            {
+              "label": "main",
+              "primary": true,
+              "value": "512-710-1640"
+            }
+          ],
+          "postalCode": "WC2N 5NF",
+          "region": "London"
+        },
+        "revision": 0,
+        "tags": [
+          {
+            "_links": [
+              {}
+            ],
+            "createdTime": {},
+            "id": {},
+            "name": "New",
+            "updatedTime": {}
+          }
+        ],
+        "updatedTime": {},
+        "websiteId": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{REBILLY_REST_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a customer (without an ID)",
+      "note": "Replace {{REBILLY_REST_API_KEY}} with your API key",
+      "url": "https://api-sandbox.rebilly.com/customers"
+    }
+  ]
+}

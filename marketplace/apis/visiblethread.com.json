@@ -1,0 +1,153 @@
+{
+  "id": "visiblethread.com",
+  "info": {
+    "base_url": "https://api.visiblethread.com/api/v1",
+    "description": "Get detailed results for a scan/url (readability, long sentence and passive language instances), identified by **scanId** & **urlId**",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "text-generation",
+      "translation"
+    ],
+    "title": "VisibleThread API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get your list of dictionaries",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key",
+      "url": "https://api.visiblethread.com/api/v1/dictionaries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upload a dictionary (CSV)",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key",
+      "url": "https://api.visiblethread.com/api/v1/dictionaries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get your list of documents",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key",
+      "url": "https://api.visiblethread.com/api/v1/documents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upload a document",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key",
+      "url": "https://api.visiblethread.com/api/v1/documents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get data from a previously submitted document",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.visiblethread.com/api/v1/documents/{{DOC_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get your list of searches",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key",
+      "url": "https://api.visiblethread.com/api/v1/searches"
+    },
+    {
+      "body": {
+        "dictId": 47364,
+        "docId": 56487
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Run a search",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key",
+      "url": "https://api.visiblethread.com/api/v1/searches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Gets search results for a particular document/dictionary",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.visiblethread.com/api/v1/searches/{{DOC_ID}}/{{DICTIONARY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get your list of scans",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key",
+      "url": "https://api.visiblethread.com/api/v1/webscans"
+    },
+    {
+      "body": {
+        "scanSettings": {
+          "longSentenceWordCount": 20,
+          "veryLongSentenceWordCount": 30
+        },
+        "title": "My fancy scan title",
+        "webUrls": [
+          {
+            "url": "http://visiblethread.com"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Run a new scan",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key",
+      "url": "https://api.visiblethread.com/api/v1/webscans"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get data from a previously run scan",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.visiblethread.com/api/v1/webscans/{{SCAN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{VISIBLETHREAD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Gets data for a particular scan/webUrl",
+      "note": "Replace {{VISIBLETHREAD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.visiblethread.com/api/v1/webscans/{{SCAN_ID}}/webUrls/{{URL_ID}}"
+    }
+  ]
+}

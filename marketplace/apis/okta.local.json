@@ -1,0 +1,204 @@
+{
+  "id": "okta.local",
+  "info": {
+    "base_url": "http://okta.local",
+    "description": "Clear User Sessions",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Users (Okta API)",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Find User",
+      "url": "http://okta.local/api/v1/users"
+    },
+    {
+      "body": {
+        "groupIds": [
+          "{{groupId}}"
+        ],
+        "profile": {
+          "email": "isaac@{{email-suffix}}",
+          "firstName": "Isaac",
+          "lastName": "Brock",
+          "login": "isaac@{{email-suffix}}"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create User in Group",
+      "url": "http://okta.local/api/v1/users"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Current User",
+      "url": "http://okta.local/api/v1/users/me"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}"
+    },
+    {
+      "body": {
+        "credentials": {
+          "recovery_question": {
+            "answer": "Annie Oakley",
+            "question": "Who's a major player in the cowboy scene?"
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Set Recovery Credential",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Assigned App Links",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/appLinks"
+    },
+    {
+      "body": {
+        "newPassword": {
+          "value": "uTVM,TPw55"
+        },
+        "oldPassword": {
+          "value": "{{password}}"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Change Password",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/credentials/change_password"
+    },
+    {
+      "body": {
+        "password": {
+          "value": "{{password}}"
+        },
+        "recovery_question": {
+          "answer": "My recovery credentials are updated",
+          "question": "What happens when I update my question"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Change Recovery Question",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/credentials/change_recovery_question"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Forgot Password (One Time Code)",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/credentials/forgot_password"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Groups for User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/groups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Activate User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/lifecycle/activate"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Deactivate User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/lifecycle/deactivate"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Set Temp Password",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/lifecycle/expire_password"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Reset Factors",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/lifecycle/reset_factors"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Reset Password",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/lifecycle/reset_password"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Suspend User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/lifecycle/suspend"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Unlock User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/lifecycle/unlock"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Unsuspend User",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/lifecycle/unsuspend"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Clear User Sessions",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://okta.local/api/v1/users/{{USER_ID}}/sessions"
+    }
+  ]
+}

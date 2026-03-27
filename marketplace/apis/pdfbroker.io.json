@@ -1,0 +1,169 @@
+{
+  "id": "pdfbroker.io",
+  "info": {
+    "base_url": "",
+    "description": "PdfBroker.io API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "PdfBroker.io API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PDFBROKERIO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Basic method to verify api is up and running",
+      "note": "Replace {{PDFBROKERIO_API_KEY}} with your API key",
+      "url": "/api/pdf"
+    },
+    {
+      "body": {
+        "PdfDocumentsAsBase64String": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{PDFBROKERIO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Concatenate multiple pdf files into single pdf file..",
+      "note": "Replace {{PDFBROKERIO_API_KEY}} with your API key",
+      "url": "/api/pdf/pdfconcat"
+    },
+    {
+      "body": {
+        "Options": {
+          "Height": 0,
+          "HorizontalResolution": 0.0,
+          "ImageFormat": "",
+          "JpegQuality": 0,
+          "PageNumber": 0,
+          "PngCompressionLevel": 0,
+          "Transparent": false,
+          "VerticalResolution": 0.0,
+          "Width": 0
+        },
+        "PdfFileBase64String": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PDFBROKERIO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Generate an image of to provided pdf file",
+      "note": "Replace {{PDFBROKERIO_API_KEY}} with your API key",
+      "url": "/api/pdf/pdftoimage"
+    },
+    {
+      "body": {
+        "FontFileBase64String": "",
+        "Options": {
+          "Font": {
+            "Name": "",
+            "Size": 0.0,
+            "Style": 0
+          },
+          "PageNumber": 0,
+          "Text": "",
+          "TextColor": {
+            "B": 0,
+            "G": 0,
+            "R": 0
+          },
+          "XOrigin": 0,
+          "XPosition": 0.0,
+          "YOrigin": 0,
+          "YPosition": 0.0
+        },
+        "PdfFileBase64String": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PDFBROKERIO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Write text on a page in a pdf document.",
+      "note": "Replace {{PDFBROKERIO_API_KEY}} with your API key",
+      "url": "/api/pdf/pdfwritestring"
+    },
+    {
+      "body": {
+        "HtmlBase64String": "",
+        "Resources": {},
+        "Url": "",
+        "WkHtmlToPdfArguments": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{PDFBROKERIO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Generate pdf file from url using the excellent tool wkhtmltopdf.",
+      "note": "Replace {{PDFBROKERIO_API_KEY}} with your API key",
+      "url": "/api/pdf/wkhtmltopdf"
+    },
+    {
+      "body": {
+        "FoDocumentBase64String": "",
+        "Metadata": {
+          "Author": "",
+          "EnableAdd": false,
+          "EnableCopy": false,
+          "EnableModify": false,
+          "EnablePrinting": false,
+          "Keywords": [
+            ""
+          ],
+          "OwnerPassword": "",
+          "Subject": "",
+          "Title": "",
+          "UserPassword": ""
+        },
+        "Resources": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{PDFBROKERIO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create pdf-file from complete XSL-FO document.",
+      "note": "Replace {{PDFBROKERIO_API_KEY}} with your API key",
+      "url": "/api/pdf/xslfo"
+    },
+    {
+      "body": {
+        "FoDocumentBase64String": "",
+        "Metadata": {
+          "Author": "",
+          "EnableAdd": false,
+          "EnableCopy": false,
+          "EnableModify": false,
+          "EnablePrinting": false,
+          "Keywords": [
+            ""
+          ],
+          "OwnerPassword": "",
+          "Subject": "",
+          "Title": "",
+          "UserPassword": ""
+        },
+        "Resources": {},
+        "XmlDataDocumentBase64String": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PDFBROKERIO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "Create pdf-file from transforming xml document with Xsl-Fo transform document.",
+      "note": "Replace {{PDFBROKERIO_API_KEY}} with your API key",
+      "url": "/api/pdf/xslfowithtransform"
+    }
+  ]
+}

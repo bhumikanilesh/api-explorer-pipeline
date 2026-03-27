@@ -1,0 +1,107 @@
+{
+  "id": "vtex.local_Orders-API-(PII-version)",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "Send a payment notification of a given order, by order ID and payment ID.\n\r\n\r> The `Notify payment` resource is needed to use this API request. This is included in `OMS - Full access` and...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "communication",
+      "finance",
+      "text-generation"
+    ],
+    "title": "Orders API (PII version)",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "f_creationDate": "creationDate:[2021-11-01T00:00:00.000Z TO 2022-11-10T02:00:00.000Z]",
+        "page": 1,
+        "per_page": 15,
+        "q": "Postman Test"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_PII_VERSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "List orders",
+      "note": "Replace {{ORDERS_API_PII_VERSION_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/extendsearch/orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_PII_VERSION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get order",
+      "note": "Replace {{ORDERS_API_PII_VERSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/orders/pvt/document/{{ORDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_PII_VERSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Start handling order",
+      "note": "Replace {{ORDERS_API_PII_VERSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/orders/pvt/document/{{ORDER_ID}}/actions/start-handling"
+    },
+    {
+      "body": {
+        "reason": "Unexpected stock shortage"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_PII_VERSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel order",
+      "note": "Replace {{ORDERS_API_PII_VERSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/orders/pvt/document/{{ORDER_ID}}/cancel"
+    },
+    {
+      "body": {
+        "courier": null,
+        "extraValue": 100,
+        "invoiceKey": null,
+        "invoiceNumber": "9999",
+        "invoiceUrl": null,
+        "invoiceValue": 2499,
+        "issuedDate": "2019-01-30",
+        "items": [
+          {
+            "id": "1234",
+            "price": 10000,
+            "quantity": 1
+          }
+        ],
+        "trackingNumber": null,
+        "trackingUrl": null,
+        "type": "Output"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_PII_VERSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Order invoice notification",
+      "note": "Replace {{ORDERS_API_PII_VERSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/orders/pvt/document/{{ORDER_ID}}/invoices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_PII_VERSION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Send payment notification",
+      "note": "Replace {{ORDERS_API_PII_VERSION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/orders/pvt/document/{{ORDER_ID}}/payment/{{PAYMENT_ID}}/notify-payment"
+    }
+  ]
+}

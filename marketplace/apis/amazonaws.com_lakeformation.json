@@ -1,0 +1,1139 @@
+{
+  "id": "amazonaws.com_lakeformation",
+  "info": {
+    "base_url": "http://lakeformation.{region}.amazonaws.com",
+    "description": "Updates the configuration of the storage optimizers for a table.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Lake Formation",
+    "version": "2017-03-31"
+  },
+  "requests": [
+    {
+      "body": {
+        "CatalogId": "",
+        "LFTags": [
+          {
+            "CatalogId": {},
+            "TagKey": {},
+            "TagValues": {}
+          }
+        ],
+        "Resource": {
+          "Catalog": {},
+          "DataCellsFilter": {
+            "DatabaseName": {},
+            "Name": {},
+            "TableCatalogId": {},
+            "TableName": {}
+          },
+          "DataLocation": {
+            "CatalogId": {},
+            "ResourceArn": {}
+          },
+          "Database": {
+            "CatalogId": {},
+            "Name": {}
+          },
+          "LFTag": {
+            "CatalogId": {},
+            "TagKey": {},
+            "TagValues": {}
+          },
+          "LFTagPolicy": {
+            "CatalogId": {},
+            "Expression": {},
+            "ResourceType": {}
+          },
+          "Table": {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "Name": {},
+            "TableWildcard": {}
+          },
+          "TableWithColumns": {
+            "CatalogId": {},
+            "ColumnNames": {},
+            "ColumnWildcard": {
+              "ExcludedColumnNames": {}
+            },
+            "DatabaseName": {},
+            "Name": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /AddLFTagsToResource",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/AddLFTagsToResource"
+    },
+    {
+      "body": {
+        "DurationSeconds": 0,
+        "PrincipalArn": "",
+        "RoleArn": "",
+        "SAMLAssertion": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /AssumeDecoratedRoleWithSAML",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/AssumeDecoratedRoleWithSAML"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "Entries": [
+          {
+            "Id": {},
+            "Permissions": {},
+            "PermissionsWithGrantOption": {},
+            "Principal": {
+              "DataLakePrincipalIdentifier": {}
+            },
+            "Resource": {
+              "Catalog": {},
+              "DataCellsFilter": {},
+              "DataLocation": {},
+              "Database": {},
+              "LFTag": {},
+              "LFTagPolicy": {},
+              "Table": {},
+              "TableWithColumns": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /BatchGrantPermissions",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/BatchGrantPermissions"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "Entries": [
+          {
+            "Id": {},
+            "Permissions": {},
+            "PermissionsWithGrantOption": {},
+            "Principal": {
+              "DataLakePrincipalIdentifier": {}
+            },
+            "Resource": {
+              "Catalog": {},
+              "DataCellsFilter": {},
+              "DataLocation": {},
+              "Database": {},
+              "LFTag": {},
+              "LFTagPolicy": {},
+              "Table": {},
+              "TableWithColumns": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /BatchRevokePermissions",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/BatchRevokePermissions"
+    },
+    {
+      "body": {
+        "TransactionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CancelTransaction",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/CancelTransaction"
+    },
+    {
+      "body": {
+        "TransactionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CommitTransaction",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/CommitTransaction"
+    },
+    {
+      "body": {
+        "TableData": {
+          "ColumnNames": {},
+          "ColumnWildcard": {
+            "ExcludedColumnNames": {}
+          },
+          "DatabaseName": {},
+          "Name": {},
+          "RowFilter": {
+            "AllRowsWildcard": {},
+            "FilterExpression": {}
+          },
+          "TableCatalogId": {},
+          "TableName": {},
+          "VersionId": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateDataCellsFilter",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/CreateDataCellsFilter"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "TagKey": "",
+        "TagValues": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /CreateLFTag",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/CreateLFTag"
+    },
+    {
+      "body": {
+        "DatabaseName": "",
+        "Name": "",
+        "TableCatalogId": "",
+        "TableName": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteDataCellsFilter",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/DeleteDataCellsFilter"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "TagKey": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteLFTag",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/DeleteLFTag"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "DatabaseName": "",
+        "Objects": [
+          {
+            "ETag": {},
+            "Uri": {}
+          }
+        ],
+        "TableName": "",
+        "TransactionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeleteObjectsOnCancel",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/DeleteObjectsOnCancel"
+    },
+    {
+      "body": {
+        "ResourceArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DeregisterResource",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/DeregisterResource"
+    },
+    {
+      "body": {
+        "ResourceArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeResource",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/DescribeResource"
+    },
+    {
+      "body": {
+        "TransactionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /DescribeTransaction",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/DescribeTransaction"
+    },
+    {
+      "body": {
+        "TransactionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ExtendTransaction",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/ExtendTransaction"
+    },
+    {
+      "body": {
+        "DatabaseName": "",
+        "Name": "",
+        "TableCatalogId": "",
+        "TableName": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetDataCellsFilter",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetDataCellsFilter"
+    },
+    {
+      "body": {
+        "CatalogId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetDataLakeSettings",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetDataLakeSettings"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "ResourceArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetEffectivePermissionsForPath",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetEffectivePermissionsForPath"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "TagKey": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetLFTag",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetLFTag"
+    },
+    {
+      "body": {
+        "QueryId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetQueryState",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetQueryState"
+    },
+    {
+      "body": {
+        "QueryId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetQueryStatistics",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetQueryStatistics"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "Resource": {
+          "Catalog": {},
+          "DataCellsFilter": {
+            "DatabaseName": {},
+            "Name": {},
+            "TableCatalogId": {},
+            "TableName": {}
+          },
+          "DataLocation": {
+            "CatalogId": {},
+            "ResourceArn": {}
+          },
+          "Database": {
+            "CatalogId": {},
+            "Name": {}
+          },
+          "LFTag": {
+            "CatalogId": {},
+            "TagKey": {},
+            "TagValues": {}
+          },
+          "LFTagPolicy": {
+            "CatalogId": {},
+            "Expression": {},
+            "ResourceType": {}
+          },
+          "Table": {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "Name": {},
+            "TableWildcard": {}
+          },
+          "TableWithColumns": {
+            "CatalogId": {},
+            "ColumnNames": {},
+            "ColumnWildcard": {
+              "ExcludedColumnNames": {}
+            },
+            "DatabaseName": {},
+            "Name": {}
+          }
+        },
+        "ShowAssignedLFTags": false
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetResourceLFTags",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetResourceLFTags"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "DatabaseName": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "PartitionPredicate": "",
+        "QueryAsOfTime": "",
+        "TableName": "",
+        "TransactionId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetTableObjects",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetTableObjects"
+    },
+    {
+      "body": {
+        "AuditContext": {
+          "AdditionalAuditContext": {}
+        },
+        "DurationSeconds": 0,
+        "Partition": {
+          "Values": {}
+        },
+        "Permissions": [
+          "ALL"
+        ],
+        "SupportedPermissionTypes": [
+          "COLUMN_PERMISSION"
+        ],
+        "TableArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetTemporaryGluePartitionCredentials",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetTemporaryGluePartitionCredentials"
+    },
+    {
+      "body": {
+        "AuditContext": {
+          "AdditionalAuditContext": {}
+        },
+        "DurationSeconds": 0,
+        "Permissions": [
+          "ALL"
+        ],
+        "SupportedPermissionTypes": [
+          "COLUMN_PERMISSION"
+        ],
+        "TableArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetTemporaryGlueTableCredentials",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetTemporaryGlueTableCredentials"
+    },
+    {
+      "body": {
+        "QueryId": "",
+        "WorkUnitId": 0,
+        "WorkUnitToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetWorkUnitResults",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetWorkUnitResults"
+    },
+    {
+      "body": {
+        "NextToken": "",
+        "PageSize": 0,
+        "QueryId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GetWorkUnits",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GetWorkUnits"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "Permissions": [
+          "ALL"
+        ],
+        "PermissionsWithGrantOption": [
+          "ALL"
+        ],
+        "Principal": {
+          "DataLakePrincipalIdentifier": {}
+        },
+        "Resource": {
+          "Catalog": {},
+          "DataCellsFilter": {
+            "DatabaseName": {},
+            "Name": {},
+            "TableCatalogId": {},
+            "TableName": {}
+          },
+          "DataLocation": {
+            "CatalogId": {},
+            "ResourceArn": {}
+          },
+          "Database": {
+            "CatalogId": {},
+            "Name": {}
+          },
+          "LFTag": {
+            "CatalogId": {},
+            "TagKey": {},
+            "TagValues": {}
+          },
+          "LFTagPolicy": {
+            "CatalogId": {},
+            "Expression": {},
+            "ResourceType": {}
+          },
+          "Table": {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "Name": {},
+            "TableWildcard": {}
+          },
+          "TableWithColumns": {
+            "CatalogId": {},
+            "ColumnNames": {},
+            "ColumnWildcard": {
+              "ExcludedColumnNames": {}
+            },
+            "DatabaseName": {},
+            "Name": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /GrantPermissions",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/GrantPermissions"
+    },
+    {
+      "body": {
+        "MaxResults": 0,
+        "NextToken": "",
+        "Table": {
+          "CatalogId": {},
+          "DatabaseName": {},
+          "Name": {},
+          "TableWildcard": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListDataCellsFilter",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/ListDataCellsFilter"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "ResourceShareType": "FOREIGN"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListLFTags",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/ListLFTags"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "IncludeRelated": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "Principal": {
+          "DataLakePrincipalIdentifier": {}
+        },
+        "Resource": {
+          "Catalog": {},
+          "DataCellsFilter": {
+            "DatabaseName": {},
+            "Name": {},
+            "TableCatalogId": {},
+            "TableName": {}
+          },
+          "DataLocation": {
+            "CatalogId": {},
+            "ResourceArn": {}
+          },
+          "Database": {
+            "CatalogId": {},
+            "Name": {}
+          },
+          "LFTag": {
+            "CatalogId": {},
+            "TagKey": {},
+            "TagValues": {}
+          },
+          "LFTagPolicy": {
+            "CatalogId": {},
+            "Expression": {},
+            "ResourceType": {}
+          },
+          "Table": {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "Name": {},
+            "TableWildcard": {}
+          },
+          "TableWithColumns": {
+            "CatalogId": {},
+            "ColumnNames": {},
+            "ColumnWildcard": {
+              "ExcludedColumnNames": {}
+            },
+            "DatabaseName": {},
+            "Name": {}
+          }
+        },
+        "ResourceType": "CATALOG"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListPermissions",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/ListPermissions"
+    },
+    {
+      "body": {
+        "FilterConditionList": [
+          {
+            "ComparisonOperator": {},
+            "Field": {},
+            "StringValueList": {}
+          }
+        ],
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListResources",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/ListResources"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "DatabaseName": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "StorageOptimizerType": "COMPACTION",
+        "TableName": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListTableStorageOptimizers",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/ListTableStorageOptimizers"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "MaxResults": 0,
+        "NextToken": "",
+        "StatusFilter": "ALL"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /ListTransactions",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/ListTransactions"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "DataLakeSettings": {
+          "AllowExternalDataFiltering": {},
+          "AuthorizedSessionTagValueList": {},
+          "CreateDatabaseDefaultPermissions": {},
+          "CreateTableDefaultPermissions": {},
+          "DataLakeAdmins": {},
+          "ExternalDataFilteringAllowList": {},
+          "Parameters": {},
+          "TrustedResourceOwners": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /PutDataLakeSettings",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/PutDataLakeSettings"
+    },
+    {
+      "body": {
+        "ResourceArn": "",
+        "RoleArn": "",
+        "UseServiceLinkedRole": false,
+        "WithFederation": false
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /RegisterResource",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/RegisterResource"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "LFTags": [
+          {
+            "CatalogId": {},
+            "TagKey": {},
+            "TagValues": {}
+          }
+        ],
+        "Resource": {
+          "Catalog": {},
+          "DataCellsFilter": {
+            "DatabaseName": {},
+            "Name": {},
+            "TableCatalogId": {},
+            "TableName": {}
+          },
+          "DataLocation": {
+            "CatalogId": {},
+            "ResourceArn": {}
+          },
+          "Database": {
+            "CatalogId": {},
+            "Name": {}
+          },
+          "LFTag": {
+            "CatalogId": {},
+            "TagKey": {},
+            "TagValues": {}
+          },
+          "LFTagPolicy": {
+            "CatalogId": {},
+            "Expression": {},
+            "ResourceType": {}
+          },
+          "Table": {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "Name": {},
+            "TableWildcard": {}
+          },
+          "TableWithColumns": {
+            "CatalogId": {},
+            "ColumnNames": {},
+            "ColumnWildcard": {
+              "ExcludedColumnNames": {}
+            },
+            "DatabaseName": {},
+            "Name": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /RemoveLFTagsFromResource",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/RemoveLFTagsFromResource"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "Permissions": [
+          "ALL"
+        ],
+        "PermissionsWithGrantOption": [
+          "ALL"
+        ],
+        "Principal": {
+          "DataLakePrincipalIdentifier": {}
+        },
+        "Resource": {
+          "Catalog": {},
+          "DataCellsFilter": {
+            "DatabaseName": {},
+            "Name": {},
+            "TableCatalogId": {},
+            "TableName": {}
+          },
+          "DataLocation": {
+            "CatalogId": {},
+            "ResourceArn": {}
+          },
+          "Database": {
+            "CatalogId": {},
+            "Name": {}
+          },
+          "LFTag": {
+            "CatalogId": {},
+            "TagKey": {},
+            "TagValues": {}
+          },
+          "LFTagPolicy": {
+            "CatalogId": {},
+            "Expression": {},
+            "ResourceType": {}
+          },
+          "Table": {
+            "CatalogId": {},
+            "DatabaseName": {},
+            "Name": {},
+            "TableWildcard": {}
+          },
+          "TableWithColumns": {
+            "CatalogId": {},
+            "ColumnNames": {},
+            "ColumnWildcard": {
+              "ExcludedColumnNames": {}
+            },
+            "DatabaseName": {},
+            "Name": {}
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /RevokePermissions",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/RevokePermissions"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "Expression": [
+          {
+            "TagKey": {},
+            "TagValues": {}
+          }
+        ],
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /SearchDatabasesByLFTags",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/SearchDatabasesByLFTags"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "Expression": [
+          {
+            "TagKey": {},
+            "TagValues": {}
+          }
+        ],
+        "MaxResults": 0,
+        "NextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /SearchTablesByLFTags",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/SearchTablesByLFTags"
+    },
+    {
+      "body": {
+        "QueryPlanningContext": {
+          "CatalogId": {},
+          "DatabaseName": {},
+          "QueryAsOfTime": {},
+          "QueryParameters": {},
+          "TransactionId": {}
+        },
+        "QueryString": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /StartQueryPlanning",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/StartQueryPlanning"
+    },
+    {
+      "body": {
+        "TransactionType": "READ_AND_WRITE"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /StartTransaction",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/StartTransaction"
+    },
+    {
+      "body": {
+        "TableData": {
+          "ColumnNames": {},
+          "ColumnWildcard": {
+            "ExcludedColumnNames": {}
+          },
+          "DatabaseName": {},
+          "Name": {},
+          "RowFilter": {
+            "AllRowsWildcard": {},
+            "FilterExpression": {}
+          },
+          "TableCatalogId": {},
+          "TableName": {},
+          "VersionId": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateDataCellsFilter",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/UpdateDataCellsFilter"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "TagKey": "",
+        "TagValuesToAdd": [
+          ""
+        ],
+        "TagValuesToDelete": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateLFTag",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/UpdateLFTag"
+    },
+    {
+      "body": {
+        "ResourceArn": "",
+        "RoleArn": "",
+        "WithFederation": false
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateResource",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/UpdateResource"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "DatabaseName": "",
+        "TableName": "",
+        "TransactionId": "",
+        "WriteOperations": [
+          {
+            "AddObject": {
+              "ETag": {},
+              "PartitionValues": {},
+              "Size": {},
+              "Uri": {}
+            },
+            "DeleteObject": {
+              "ETag": {},
+              "PartitionValues": {},
+              "Uri": {}
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateTableObjects",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/UpdateTableObjects"
+    },
+    {
+      "body": {
+        "CatalogId": "",
+        "DatabaseName": "",
+        "StorageOptimizerConfig": {},
+        "TableName": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{AWS_LAKE_FORMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /UpdateTableStorageOptimizer",
+      "note": "Replace {{AWS_LAKE_FORMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://lakeformation.{{REGION}}.amazonaws.com/UpdateTableStorageOptimizer"
+    }
+  ]
+}

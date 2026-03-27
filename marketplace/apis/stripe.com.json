@@ -1,0 +1,1755 @@
+{
+  "id": "stripe.com",
+  "info": {
+    "base_url": "https://api.stripe.com/",
+    "description": "Returns a list of transactions that have contributed to the Stripe account balance (e.g., charges, transfers, and so forth). The transactions are returned in sorted order, with the most recent...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation",
+      "finance"
+    ],
+    "title": "Stripe API",
+    "version": "2022-11-15"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/account",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/account"
+    },
+    {
+      "body": {
+        "account": "",
+        "collect": "currently_due",
+        "expand": [
+          ""
+        ],
+        "refresh_url": "",
+        "return_url": "",
+        "type": "account_onboarding"
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/account_links",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/account_links"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/accounts"
+    },
+    {
+      "body": {
+        "account_token": "",
+        "bank_account": {
+          "account_holder_name": "",
+          "account_holder_type": "company",
+          "account_number": "",
+          "account_type": "checking",
+          "country": "",
+          "currency": "",
+          "object": "bank_account",
+          "routing_number": ""
+        },
+        "business_profile": {
+          "mcc": "",
+          "name": "",
+          "product_description": "",
+          "support_address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": ""
+          },
+          "support_email": "",
+          "support_phone": "",
+          "support_url": "",
+          "url": ""
+        },
+        "business_type": "company",
+        "capabilities": {
+          "acss_debit_payments": {
+            "requested": false
+          },
+          "affirm_payments": {
+            "requested": false
+          },
+          "afterpay_clearpay_payments": {
+            "requested": false
+          },
+          "au_becs_debit_payments": {
+            "requested": false
+          },
+          "bacs_debit_payments": {
+            "requested": false
+          },
+          "bancontact_payments": {
+            "requested": false
+          },
+          "bank_transfer_payments": {
+            "requested": false
+          },
+          "blik_payments": {
+            "requested": false
+          },
+          "boleto_payments": {
+            "requested": false
+          },
+          "card_issuing": {
+            "requested": false
+          },
+          "card_payments": {
+            "requested": false
+          },
+          "cartes_bancaires_payments": {
+            "requested": false
+          },
+          "eps_payments": {
+            "requested": false
+          },
+          "fpx_payments": {
+            "requested": false
+          },
+          "giropay_payments": {
+            "requested": false
+          },
+          "grabpay_payments": {
+            "requested": false
+          },
+          "ideal_payments": {
+            "requested": false
+          },
+          "india_international_payments": {
+            "requested": false
+          },
+          "jcb_payments": {
+            "requested": false
+          },
+          "klarna_payments": {
+            "requested": false
+          },
+          "konbini_payments": {
+            "requested": false
+          },
+          "legacy_payments": {
+            "requested": false
+          },
+          "link_payments": {
+            "requested": false
+          },
+          "oxxo_payments": {
+            "requested": false
+          },
+          "p24_payments": {
+            "requested": false
+          },
+          "paynow_payments": {
+            "requested": false
+          },
+          "promptpay_payments": {
+            "requested": false
+          },
+          "sepa_debit_payments": {
+            "requested": false
+          },
+          "sofort_payments": {
+            "requested": false
+          },
+          "tax_reporting_us_1099_k": {
+            "requested": false
+          },
+          "tax_reporting_us_1099_misc": {
+            "requested": false
+          },
+          "transfers": {
+            "requested": false
+          },
+          "treasury": {
+            "requested": false
+          },
+          "us_bank_account_ach_payments": {
+            "requested": false
+          }
+        },
+        "company": {
+          "address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": ""
+          },
+          "address_kana": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": "",
+            "town": ""
+          },
+          "address_kanji": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": "",
+            "town": ""
+          },
+          "directors_provided": false,
+          "executives_provided": false,
+          "name": "",
+          "name_kana": "",
+          "name_kanji": "",
+          "owners_provided": false,
+          "ownership_declaration": {
+            "date": 0,
+            "ip": "",
+            "user_agent": ""
+          },
+          "phone": "",
+          "registration_number": "",
+          "structure": "",
+          "tax_id": "",
+          "tax_id_registrar": "",
+          "vat_id": "",
+          "verification": {
+            "document": {
+              "back": "",
+              "front": ""
+            }
+          }
+        },
+        "country": "",
+        "default_currency": "",
+        "documents": {
+          "bank_account_ownership_verification": {
+            "files": [
+              ""
+            ]
+          },
+          "company_license": {
+            "files": [
+              ""
+            ]
+          },
+          "company_memorandum_of_association": {
+            "files": [
+              ""
+            ]
+          },
+          "company_ministerial_decree": {
+            "files": [
+              ""
+            ]
+          },
+          "company_registration_verification": {
+            "files": [
+              ""
+            ]
+          },
+          "company_tax_id_verification": {
+            "files": [
+              ""
+            ]
+          },
+          "proof_of_registration": {
+            "files": [
+              ""
+            ]
+          }
+        },
+        "email": "",
+        "expand": [
+          ""
+        ],
+        "external_account": "",
+        "individual": {
+          "address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": ""
+          },
+          "address_kana": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": "",
+            "town": ""
+          },
+          "address_kanji": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": "",
+            "town": ""
+          },
+          "dob": {
+            "day": 0,
+            "month": 0,
+            "year": 0
+          },
+          "email": "",
+          "first_name": "",
+          "first_name_kana": "",
+          "first_name_kanji": "",
+          "full_name_aliases": [
+            ""
+          ],
+          "gender": "",
+          "id_number": "",
+          "id_number_secondary": "",
+          "last_name": "",
+          "last_name_kana": "",
+          "last_name_kanji": "",
+          "maiden_name": "",
+          "metadata": {},
+          "phone": "",
+          "political_exposure": "existing",
+          "registered_address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": ""
+          },
+          "ssn_last_4": "",
+          "verification": {
+            "additional_document": {
+              "back": "",
+              "front": ""
+            },
+            "document": {
+              "back": "",
+              "front": ""
+            }
+          }
+        },
+        "metadata": {},
+        "settings": {
+          "branding": {
+            "icon": "",
+            "logo": "",
+            "primary_color": "",
+            "secondary_color": ""
+          },
+          "card_issuing": {
+            "tos_acceptance": {
+              "date": 0,
+              "ip": "",
+              "user_agent": ""
+            }
+          },
+          "card_payments": {
+            "decline_on": {
+              "avs_failure": false,
+              "cvc_failure": false
+            },
+            "statement_descriptor_prefix": "",
+            "statement_descriptor_prefix_kana": "",
+            "statement_descriptor_prefix_kanji": ""
+          },
+          "payments": {
+            "statement_descriptor": "",
+            "statement_descriptor_kana": "",
+            "statement_descriptor_kanji": ""
+          },
+          "payouts": {
+            "debit_negative_balances": false,
+            "schedule": {
+              "delay_days": "minimum",
+              "interval": "daily",
+              "monthly_anchor": 0,
+              "weekly_anchor": "friday"
+            },
+            "statement_descriptor": ""
+          },
+          "treasury": {
+            "tos_acceptance": {
+              "date": 0,
+              "ip": "",
+              "user_agent": ""
+            }
+          }
+        },
+        "tos_acceptance": {
+          "date": 0,
+          "ip": "",
+          "service_agreement": "",
+          "user_agent": ""
+        },
+        "type": "custom"
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/accounts/{account}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}"
+    },
+    {
+      "body": {
+        "account_token": "",
+        "business_profile": {
+          "mcc": "",
+          "name": "",
+          "product_description": "",
+          "support_address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": ""
+          },
+          "support_email": "",
+          "support_phone": "",
+          "support_url": "",
+          "url": ""
+        },
+        "business_type": "company",
+        "capabilities": {
+          "acss_debit_payments": {
+            "requested": false
+          },
+          "affirm_payments": {
+            "requested": false
+          },
+          "afterpay_clearpay_payments": {
+            "requested": false
+          },
+          "au_becs_debit_payments": {
+            "requested": false
+          },
+          "bacs_debit_payments": {
+            "requested": false
+          },
+          "bancontact_payments": {
+            "requested": false
+          },
+          "bank_transfer_payments": {
+            "requested": false
+          },
+          "blik_payments": {
+            "requested": false
+          },
+          "boleto_payments": {
+            "requested": false
+          },
+          "card_issuing": {
+            "requested": false
+          },
+          "card_payments": {
+            "requested": false
+          },
+          "cartes_bancaires_payments": {
+            "requested": false
+          },
+          "eps_payments": {
+            "requested": false
+          },
+          "fpx_payments": {
+            "requested": false
+          },
+          "giropay_payments": {
+            "requested": false
+          },
+          "grabpay_payments": {
+            "requested": false
+          },
+          "ideal_payments": {
+            "requested": false
+          },
+          "india_international_payments": {
+            "requested": false
+          },
+          "jcb_payments": {
+            "requested": false
+          },
+          "klarna_payments": {
+            "requested": false
+          },
+          "konbini_payments": {
+            "requested": false
+          },
+          "legacy_payments": {
+            "requested": false
+          },
+          "link_payments": {
+            "requested": false
+          },
+          "oxxo_payments": {
+            "requested": false
+          },
+          "p24_payments": {
+            "requested": false
+          },
+          "paynow_payments": {
+            "requested": false
+          },
+          "promptpay_payments": {
+            "requested": false
+          },
+          "sepa_debit_payments": {
+            "requested": false
+          },
+          "sofort_payments": {
+            "requested": false
+          },
+          "tax_reporting_us_1099_k": {
+            "requested": false
+          },
+          "tax_reporting_us_1099_misc": {
+            "requested": false
+          },
+          "transfers": {
+            "requested": false
+          },
+          "treasury": {
+            "requested": false
+          },
+          "us_bank_account_ach_payments": {
+            "requested": false
+          }
+        },
+        "company": {
+          "address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": ""
+          },
+          "address_kana": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": "",
+            "town": ""
+          },
+          "address_kanji": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": "",
+            "town": ""
+          },
+          "directors_provided": false,
+          "executives_provided": false,
+          "name": "",
+          "name_kana": "",
+          "name_kanji": "",
+          "owners_provided": false,
+          "ownership_declaration": {
+            "date": 0,
+            "ip": "",
+            "user_agent": ""
+          },
+          "phone": "",
+          "registration_number": "",
+          "structure": "",
+          "tax_id": "",
+          "tax_id_registrar": "",
+          "vat_id": "",
+          "verification": {
+            "document": {
+              "back": "",
+              "front": ""
+            }
+          }
+        },
+        "default_currency": "",
+        "documents": {
+          "bank_account_ownership_verification": {
+            "files": [
+              ""
+            ]
+          },
+          "company_license": {
+            "files": [
+              ""
+            ]
+          },
+          "company_memorandum_of_association": {
+            "files": [
+              ""
+            ]
+          },
+          "company_ministerial_decree": {
+            "files": [
+              ""
+            ]
+          },
+          "company_registration_verification": {
+            "files": [
+              ""
+            ]
+          },
+          "company_tax_id_verification": {
+            "files": [
+              ""
+            ]
+          },
+          "proof_of_registration": {
+            "files": [
+              ""
+            ]
+          }
+        },
+        "email": "",
+        "expand": [
+          ""
+        ],
+        "external_account": "",
+        "individual": {
+          "address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": ""
+          },
+          "address_kana": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": "",
+            "town": ""
+          },
+          "address_kanji": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": "",
+            "town": ""
+          },
+          "dob": {
+            "day": 0,
+            "month": 0,
+            "year": 0
+          },
+          "email": "",
+          "first_name": "",
+          "first_name_kana": "",
+          "first_name_kanji": "",
+          "full_name_aliases": [
+            ""
+          ],
+          "gender": "",
+          "id_number": "",
+          "id_number_secondary": "",
+          "last_name": "",
+          "last_name_kana": "",
+          "last_name_kanji": "",
+          "maiden_name": "",
+          "metadata": {},
+          "phone": "",
+          "political_exposure": "existing",
+          "registered_address": {
+            "city": "",
+            "country": "",
+            "line1": "",
+            "line2": "",
+            "postal_code": "",
+            "state": ""
+          },
+          "ssn_last_4": "",
+          "verification": {
+            "additional_document": {
+              "back": "",
+              "front": ""
+            },
+            "document": {
+              "back": "",
+              "front": ""
+            }
+          }
+        },
+        "metadata": {},
+        "settings": {
+          "branding": {
+            "icon": "",
+            "logo": "",
+            "primary_color": "",
+            "secondary_color": ""
+          },
+          "card_issuing": {
+            "tos_acceptance": {
+              "date": 0,
+              "ip": "",
+              "user_agent": ""
+            }
+          },
+          "card_payments": {
+            "decline_on": {
+              "avs_failure": false,
+              "cvc_failure": false
+            },
+            "statement_descriptor_prefix": "",
+            "statement_descriptor_prefix_kana": "",
+            "statement_descriptor_prefix_kanji": ""
+          },
+          "payments": {
+            "statement_descriptor": "",
+            "statement_descriptor_kana": "",
+            "statement_descriptor_kanji": ""
+          },
+          "payouts": {
+            "debit_negative_balances": false,
+            "schedule": {
+              "delay_days": "minimum",
+              "interval": "daily",
+              "monthly_anchor": 0,
+              "weekly_anchor": "friday"
+            },
+            "statement_descriptor": ""
+          },
+          "treasury": {
+            "tos_acceptance": {
+              "date": 0,
+              "ip": "",
+              "user_agent": ""
+            }
+          }
+        },
+        "tos_acceptance": {
+          "date": 0,
+          "ip": "",
+          "service_agreement": "",
+          "user_agent": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}"
+    },
+    {
+      "body": {
+        "bank_account": {
+          "account_holder_name": "",
+          "account_holder_type": "company",
+          "account_number": "",
+          "account_type": "checking",
+          "country": "",
+          "currency": "",
+          "object": "bank_account",
+          "routing_number": ""
+        },
+        "default_for_currency": false,
+        "expand": [
+          ""
+        ],
+        "external_account": "",
+        "metadata": {}
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/bank_accounts",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/bank_accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/accounts/{account}/bank_accounts/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/bank_accounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/bank_accounts/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/bank_accounts/{{ID}}"
+    },
+    {
+      "body": {
+        "account_holder_name": "",
+        "account_holder_type": "",
+        "account_type": "checking",
+        "address_city": "",
+        "address_country": "",
+        "address_line1": "",
+        "address_line2": "",
+        "address_state": "",
+        "address_zip": "",
+        "default_for_currency": false,
+        "exp_month": "",
+        "exp_year": "",
+        "expand": [
+          ""
+        ],
+        "metadata": {},
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/bank_accounts/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/bank_accounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/capabilities",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/capabilities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/capabilities/{capability}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/capabilities/{{CAPABILITY}}"
+    },
+    {
+      "body": {
+        "expand": [
+          ""
+        ],
+        "requested": false
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/capabilities/{capability}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/capabilities/{{CAPABILITY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/external_accounts",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/external_accounts"
+    },
+    {
+      "body": {
+        "bank_account": {
+          "account_holder_name": "",
+          "account_holder_type": "company",
+          "account_number": "",
+          "account_type": "checking",
+          "country": "",
+          "currency": "",
+          "object": "bank_account",
+          "routing_number": ""
+        },
+        "default_for_currency": false,
+        "expand": [
+          ""
+        ],
+        "external_account": "",
+        "metadata": {}
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/external_accounts",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/external_accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/accounts/{account}/external_accounts/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/external_accounts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/external_accounts/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/external_accounts/{{ID}}"
+    },
+    {
+      "body": {
+        "account_holder_name": "",
+        "account_holder_type": "",
+        "account_type": "checking",
+        "address_city": "",
+        "address_country": "",
+        "address_line1": "",
+        "address_line2": "",
+        "address_state": "",
+        "address_zip": "",
+        "default_for_currency": false,
+        "exp_month": "",
+        "exp_year": "",
+        "expand": [
+          ""
+        ],
+        "metadata": {},
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/external_accounts/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/external_accounts/{{ID}}"
+    },
+    {
+      "body": {
+        "expand": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/login_links",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/login_links"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/people",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/people"
+    },
+    {
+      "body": {
+        "address": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": ""
+        },
+        "address_kana": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": "",
+          "town": ""
+        },
+        "address_kanji": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": "",
+          "town": ""
+        },
+        "dob": {
+          "day": 0,
+          "month": 0,
+          "year": 0
+        },
+        "documents": {
+          "company_authorization": {
+            "files": [
+              ""
+            ]
+          },
+          "passport": {
+            "files": [
+              ""
+            ]
+          },
+          "visa": {
+            "files": [
+              ""
+            ]
+          }
+        },
+        "email": "",
+        "expand": [
+          ""
+        ],
+        "first_name": "",
+        "first_name_kana": "",
+        "first_name_kanji": "",
+        "full_name_aliases": [
+          ""
+        ],
+        "gender": "",
+        "id_number": "",
+        "id_number_secondary": "",
+        "last_name": "",
+        "last_name_kana": "",
+        "last_name_kanji": "",
+        "maiden_name": "",
+        "metadata": {},
+        "nationality": "",
+        "person_token": "",
+        "phone": "",
+        "political_exposure": "",
+        "registered_address": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": ""
+        },
+        "relationship": {
+          "director": false,
+          "executive": false,
+          "owner": false,
+          "percent_ownership": 0.0,
+          "representative": false,
+          "title": ""
+        },
+        "ssn_last_4": "",
+        "verification": {
+          "additional_document": {
+            "back": "",
+            "front": ""
+          },
+          "document": {
+            "back": "",
+            "front": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/people",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/people"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/accounts/{account}/people/{person}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/people/{{PERSON}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/people/{person}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/people/{{PERSON}}"
+    },
+    {
+      "body": {
+        "address": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": ""
+        },
+        "address_kana": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": "",
+          "town": ""
+        },
+        "address_kanji": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": "",
+          "town": ""
+        },
+        "dob": {
+          "day": 0,
+          "month": 0,
+          "year": 0
+        },
+        "documents": {
+          "company_authorization": {
+            "files": [
+              ""
+            ]
+          },
+          "passport": {
+            "files": [
+              ""
+            ]
+          },
+          "visa": {
+            "files": [
+              ""
+            ]
+          }
+        },
+        "email": "",
+        "expand": [
+          ""
+        ],
+        "first_name": "",
+        "first_name_kana": "",
+        "first_name_kanji": "",
+        "full_name_aliases": [
+          ""
+        ],
+        "gender": "",
+        "id_number": "",
+        "id_number_secondary": "",
+        "last_name": "",
+        "last_name_kana": "",
+        "last_name_kanji": "",
+        "maiden_name": "",
+        "metadata": {},
+        "nationality": "",
+        "person_token": "",
+        "phone": "",
+        "political_exposure": "",
+        "registered_address": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": ""
+        },
+        "relationship": {
+          "director": false,
+          "executive": false,
+          "owner": false,
+          "percent_ownership": 0.0,
+          "representative": false,
+          "title": ""
+        },
+        "ssn_last_4": "",
+        "verification": {
+          "additional_document": {
+            "back": "",
+            "front": ""
+          },
+          "document": {
+            "back": "",
+            "front": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/people/{person}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/people/{{PERSON}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/persons",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/persons"
+    },
+    {
+      "body": {
+        "address": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": ""
+        },
+        "address_kana": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": "",
+          "town": ""
+        },
+        "address_kanji": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": "",
+          "town": ""
+        },
+        "dob": {
+          "day": 0,
+          "month": 0,
+          "year": 0
+        },
+        "documents": {
+          "company_authorization": {
+            "files": [
+              ""
+            ]
+          },
+          "passport": {
+            "files": [
+              ""
+            ]
+          },
+          "visa": {
+            "files": [
+              ""
+            ]
+          }
+        },
+        "email": "",
+        "expand": [
+          ""
+        ],
+        "first_name": "",
+        "first_name_kana": "",
+        "first_name_kanji": "",
+        "full_name_aliases": [
+          ""
+        ],
+        "gender": "",
+        "id_number": "",
+        "id_number_secondary": "",
+        "last_name": "",
+        "last_name_kana": "",
+        "last_name_kanji": "",
+        "maiden_name": "",
+        "metadata": {},
+        "nationality": "",
+        "person_token": "",
+        "phone": "",
+        "political_exposure": "",
+        "registered_address": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": ""
+        },
+        "relationship": {
+          "director": false,
+          "executive": false,
+          "owner": false,
+          "percent_ownership": 0.0,
+          "representative": false,
+          "title": ""
+        },
+        "ssn_last_4": "",
+        "verification": {
+          "additional_document": {
+            "back": "",
+            "front": ""
+          },
+          "document": {
+            "back": "",
+            "front": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/persons",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/persons"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/accounts/{account}/persons/{person}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/persons/{{PERSON}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/accounts/{account}/persons/{person}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/persons/{{PERSON}}"
+    },
+    {
+      "body": {
+        "address": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": ""
+        },
+        "address_kana": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": "",
+          "town": ""
+        },
+        "address_kanji": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": "",
+          "town": ""
+        },
+        "dob": {
+          "day": 0,
+          "month": 0,
+          "year": 0
+        },
+        "documents": {
+          "company_authorization": {
+            "files": [
+              ""
+            ]
+          },
+          "passport": {
+            "files": [
+              ""
+            ]
+          },
+          "visa": {
+            "files": [
+              ""
+            ]
+          }
+        },
+        "email": "",
+        "expand": [
+          ""
+        ],
+        "first_name": "",
+        "first_name_kana": "",
+        "first_name_kanji": "",
+        "full_name_aliases": [
+          ""
+        ],
+        "gender": "",
+        "id_number": "",
+        "id_number_secondary": "",
+        "last_name": "",
+        "last_name_kana": "",
+        "last_name_kanji": "",
+        "maiden_name": "",
+        "metadata": {},
+        "nationality": "",
+        "person_token": "",
+        "phone": "",
+        "political_exposure": "",
+        "registered_address": {
+          "city": "",
+          "country": "",
+          "line1": "",
+          "line2": "",
+          "postal_code": "",
+          "state": ""
+        },
+        "relationship": {
+          "director": false,
+          "executive": false,
+          "owner": false,
+          "percent_ownership": 0.0,
+          "representative": false,
+          "title": ""
+        },
+        "ssn_last_4": "",
+        "verification": {
+          "additional_document": {
+            "back": "",
+            "front": ""
+          },
+          "document": {
+            "back": "",
+            "front": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/persons/{person}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/persons/{{PERSON}}"
+    },
+    {
+      "body": {
+        "expand": [
+          ""
+        ],
+        "reason": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/accounts/{account}/reject",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/accounts/{{ACCOUNT}}/reject"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/apple_pay/domains",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/apple_pay/domains"
+    },
+    {
+      "body": {
+        "domain_name": "",
+        "expand": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/apple_pay/domains",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/apple_pay/domains"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/apple_pay/domains/{domain}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/apple_pay/domains/{{DOMAIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/apple_pay/domains/{domain}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/apple_pay/domains/{{DOMAIN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/application_fees",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/application_fees"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/application_fees/{fee}/refunds/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/application_fees/{{FEE}}/refunds/{{ID}}"
+    },
+    {
+      "body": {
+        "expand": [
+          ""
+        ],
+        "metadata": {}
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/application_fees/{fee}/refunds/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/application_fees/{{FEE}}/refunds/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/application_fees/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/application_fees/{{ID}}"
+    },
+    {
+      "body": {
+        "amount": 0,
+        "directive": "",
+        "expand": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/application_fees/{id}/refund",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/application_fees/{{ID}}/refund"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/application_fees/{id}/refunds",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/application_fees/{{ID}}/refunds"
+    },
+    {
+      "body": {
+        "amount": 0,
+        "expand": [
+          ""
+        ],
+        "metadata": {}
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/application_fees/{id}/refunds",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/application_fees/{{ID}}/refunds"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/apps/secrets",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/apps/secrets"
+    },
+    {
+      "body": {
+        "expand": [
+          ""
+        ],
+        "expires_at": 0,
+        "name": "",
+        "payload": "",
+        "scope": {
+          "type": "account",
+          "user": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/apps/secrets",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/apps/secrets"
+    },
+    {
+      "body": {
+        "expand": [
+          ""
+        ],
+        "name": "",
+        "scope": {
+          "type": "account",
+          "user": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/apps/secrets/delete",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/apps/secrets/delete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/apps/secrets/find",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/apps/secrets/find"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/balance",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/balance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/balance/history",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/balance/history"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/balance/history/{id}",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.stripe.com//v1/balance/history/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{STRIPE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/balance_transactions",
+      "note": "Replace {{STRIPE_API_KEY}} with your API key",
+      "url": "https://api.stripe.com//v1/balance_transactions"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "id": "googleapis.com_analyticsadmin",
+  "info": {
+    "base_url": "https://analyticsadmin.googleapis.com/",
+    "description": "Acknowledges the terms of user data collection for the specified property. This acknowledgement must be completed (either in the Google Analytics UI or through this API) before...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Google Analytics Admin API",
+    "version": "v1beta"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/accountSummaries",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/accountSummaries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/accounts",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/accounts"
+    },
+    {
+      "body": {
+        "account": {
+          "createTime": "",
+          "deleted": false,
+          "displayName": "",
+          "name": "",
+          "regionCode": "",
+          "updateTime": ""
+        },
+        "redirectUri": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/accounts:provisionAccountTicket",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/accounts:provisionAccountTicket"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/properties",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/properties"
+    },
+    {
+      "body": {
+        "account": "",
+        "createTime": "",
+        "currencyCode": "",
+        "deleteTime": "",
+        "displayName": "",
+        "expireTime": "",
+        "industryCategory": "INDUSTRY_CATEGORY_UNSPECIFIED",
+        "name": "",
+        "parent": "",
+        "propertyType": "PROPERTY_TYPE_UNSPECIFIED",
+        "serviceLevel": "SERVICE_LEVEL_UNSPECIFIED",
+        "timeZone": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/properties",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/properties"
+    },
+    {
+      "body": {
+        "action": [
+          "ACTION_TYPE_UNSPECIFIED"
+        ],
+        "actorEmail": [
+          ""
+        ],
+        "earliestChangeTime": "",
+        "latestChangeTime": "",
+        "pageSize": 0,
+        "pageToken": "",
+        "property": "",
+        "resourceType": [
+          "CHANGE_HISTORY_RESOURCE_TYPE_UNSPECIFIED"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{account}:searchChangeHistoryEvents",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{ACCOUNT}}:searchChangeHistoryEvents"
+    },
+    {
+      "body": {
+        "dateRanges": [
+          {
+            "endDate": "",
+            "startDate": ""
+          }
+        ],
+        "dimensionFilter": {
+          "accessFilter": {
+            "betweenFilter": {
+              "fromValue": {
+                "doubleValue": 0.0,
+                "int64Value": ""
+              },
+              "toValue": {
+                "doubleValue": 0.0,
+                "int64Value": ""
+              }
+            },
+            "fieldName": "",
+            "inListFilter": {
+              "caseSensitive": false,
+              "values": [
+                ""
+              ]
+            },
+            "numericFilter": {
+              "operation": "OPERATION_UNSPECIFIED",
+              "value": {
+                "doubleValue": 0.0,
+                "int64Value": ""
+              }
+            },
+            "stringFilter": {
+              "caseSensitive": false,
+              "matchType": "MATCH_TYPE_UNSPECIFIED",
+              "value": ""
+            }
+          },
+          "andGroup": {
+            "expressions": [
+              {}
+            ]
+          },
+          "notExpression": {},
+          "orGroup": {
+            "expressions": [
+              {}
+            ]
+          }
+        },
+        "dimensions": [
+          {
+            "dimensionName": ""
+          }
+        ],
+        "limit": "",
+        "metricFilter": {
+          "accessFilter": {
+            "betweenFilter": {
+              "fromValue": {
+                "doubleValue": 0.0,
+                "int64Value": ""
+              },
+              "toValue": {
+                "doubleValue": 0.0,
+                "int64Value": ""
+              }
+            },
+            "fieldName": "",
+            "inListFilter": {
+              "caseSensitive": false,
+              "values": [
+                ""
+              ]
+            },
+            "numericFilter": {
+              "operation": "OPERATION_UNSPECIFIED",
+              "value": {
+                "doubleValue": 0.0,
+                "int64Value": ""
+              }
+            },
+            "stringFilter": {
+              "caseSensitive": false,
+              "matchType": "MATCH_TYPE_UNSPECIFIED",
+              "value": ""
+            }
+          },
+          "andGroup": {
+            "expressions": [
+              {}
+            ]
+          },
+          "notExpression": {},
+          "orGroup": {
+            "expressions": [
+              {}
+            ]
+          }
+        },
+        "metrics": [
+          {
+            "metricName": ""
+          }
+        ],
+        "offset": "",
+        "orderBys": [
+          {
+            "desc": false,
+            "dimension": {
+              "dimensionName": "",
+              "orderType": "ORDER_TYPE_UNSPECIFIED"
+            },
+            "metric": {
+              "metricName": ""
+            }
+          }
+        ],
+        "returnEntityQuota": false,
+        "timeZone": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{entity}:runAccessReport",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{ENTITY}}:runAccessReport"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta/{name}",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{name}",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{NAME}}"
+    },
+    {
+      "body": {
+        "adsPersonalizationEnabled": false,
+        "canManageClients": false,
+        "createTime": "",
+        "creatorEmailAddress": "",
+        "customerId": "",
+        "name": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1beta/{name}",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{name}:archive",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{NAME}}:archive"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/conversionEvents",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/conversionEvents"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "custom": false,
+        "deletable": false,
+        "eventName": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/conversionEvents",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/conversionEvents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/customDimensions",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/customDimensions"
+    },
+    {
+      "body": {
+        "description": "",
+        "disallowAdsPersonalization": false,
+        "displayName": "",
+        "name": "",
+        "parameterName": "",
+        "scope": "DIMENSION_SCOPE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/customDimensions",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/customDimensions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/customMetrics",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/customMetrics"
+    },
+    {
+      "body": {
+        "description": "",
+        "displayName": "",
+        "measurementUnit": "MEASUREMENT_UNIT_UNSPECIFIED",
+        "name": "",
+        "parameterName": "",
+        "restrictedMetricType": [
+          "RESTRICTED_METRIC_TYPE_UNSPECIFIED"
+        ],
+        "scope": "METRIC_SCOPE_UNSPECIFIED"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/customMetrics",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/customMetrics"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/dataStreams",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/dataStreams"
+    },
+    {
+      "body": {
+        "androidAppStreamData": {
+          "firebaseAppId": "",
+          "packageName": ""
+        },
+        "createTime": "",
+        "displayName": "",
+        "iosAppStreamData": {
+          "bundleId": "",
+          "firebaseAppId": ""
+        },
+        "name": "",
+        "type": "DATA_STREAM_TYPE_UNSPECIFIED",
+        "updateTime": "",
+        "webStreamData": {
+          "defaultUri": "",
+          "firebaseAppId": "",
+          "measurementId": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/dataStreams",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/dataStreams"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/firebaseLinks",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/firebaseLinks"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "name": "",
+        "project": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/firebaseLinks",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/firebaseLinks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/googleAdsLinks",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/googleAdsLinks"
+    },
+    {
+      "body": {
+        "adsPersonalizationEnabled": false,
+        "canManageClients": false,
+        "createTime": "",
+        "creatorEmailAddress": "",
+        "customerId": "",
+        "name": "",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/googleAdsLinks",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/googleAdsLinks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/measurementProtocolSecrets",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/measurementProtocolSecrets"
+    },
+    {
+      "body": {
+        "displayName": "",
+        "name": "",
+        "secretValue": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/measurementProtocolSecrets",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PARENT}}/measurementProtocolSecrets"
+    },
+    {
+      "body": {
+        "acknowledgement": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_ANALYTICS_ADMIN_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{property}:acknowledgeUserDataCollection",
+      "note": "Replace {{GOOGLE_ANALYTICS_ADMIN_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://analyticsadmin.googleapis.com//v1beta/{{PROPERTY}}:acknowledgeUserDataCollection"
+    }
+  ]
+}

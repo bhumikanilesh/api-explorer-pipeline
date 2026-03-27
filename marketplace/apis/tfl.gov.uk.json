@@ -1,0 +1,394 @@
+{
+  "id": "tfl.gov.uk",
+  "info": {
+    "base_url": "https://api.digital.tfl.gov.uk",
+    "description": "Transport for London Unified API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Transport for London Unified API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all accident details for accidents occuring in the specified year",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/AccidentStats/{{YEAR}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets air quality data feed",
+      "url": "https://api.digital.tfl.gov.uk/AirQuality"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all bike point locations. The Place object has an addtionalProperties array which contains the nbBikes, nbDocks and nbSpaces\r\n            numbers which give the status of the BikePoint. A mismatch in these numbers i.e. nbDocks - (nbBikes + nbSpaces) != 0 indicates broken docks.",
+      "url": "https://api.digital.tfl.gov.uk/BikePoint"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Search for bike stations by their name, a bike point's name often contains information about the name of the street\r\n            or nearby landmarks, for example. Note that the search result does not contain the PlaceProperties i.e. the status\r\n            or occupancy of the BikePoint, to get that information you should retrieve the BikePoint by its id on /BikePoint/id.",
+      "url": "https://api.digital.tfl.gov.uk/BikePoint/Search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the bike point with the given id.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/BikePoint/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets taxis and minicabs contact information",
+      "url": "https://api.digital.tfl.gov.uk/Cabwise/search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Perform a Journey Planner search from the parameters specified in simple types",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Journey/JourneyResults/{{FROM}}/to/{{TO}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of all of the available journey planner modes",
+      "url": "https://api.digital.tfl.gov.uk/Journey/Meta/Modes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of valid disruption categories",
+      "url": "https://api.digital.tfl.gov.uk/Line/Meta/DisruptionCategories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of valid modes",
+      "url": "https://api.digital.tfl.gov.uk/Line/Meta/Modes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of valid ServiceTypes to filter on",
+      "url": "https://api.digital.tfl.gov.uk/Line/Meta/ServiceTypes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of valid severity codes",
+      "url": "https://api.digital.tfl.gov.uk/Line/Meta/Severity"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets lines that serve the given modes.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/Mode/{{MODES}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get disruptions for all lines of the given modes.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/Mode/{{MODES}}/Disruption"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all lines and their valid routes for given modes, including the name and id of the originating and terminating stops for each route",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/Mode/{{MODES}}/Route"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the line status of for all lines for the given modes",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/Mode/{{MODES}}/Status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all valid routes for all lines, including the name and id of the originating and terminating stops for each route.",
+      "url": "https://api.digital.tfl.gov.uk/Line/Route"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Search for lines or routes matching the query string",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/Search/{{QUERY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the line status for all lines with a given severity\r\n            A list of valid severity codes can be obtained from a call to Line/Meta/Severity",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/Status/{{SEVERITY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets lines that match the specified line ids.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{IDS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the list of arrival predictions for given line ids based at the given stop",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{IDS}}/Arrivals/{{STOP_POINT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get disruptions for the given line ids",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{IDS}}/Disruption"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all valid routes for given line ids, including the name and id of the originating and terminating stops for each route.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{IDS}}/Route"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the line status of for given line ids e.g Minor Delays",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{IDS}}/Status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the line status for given line ids during the provided dates e.g Minor Delays",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{IDS}}/Status/{{START_DATE}}/to/{{END_DATE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all valid routes for given line id, including the sequence of stops on each route.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{ID}}/Route/Sequence/{{DIRECTION}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of the stations that serve the given line id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{ID}}/StopPoints"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the timetable for a specified station on the give line",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{ID}}/Timetable/{{FROM_STOP_POINT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the timetable for a specified station on the give line with specified destination",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Line/{{ID}}/Timetable/{{FROM_STOP_POINT_ID}}/to/{{TO_STOP_POINT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns the service type active for a mode.\r\n            Currently only supports tube",
+      "url": "https://api.digital.tfl.gov.uk/Mode/ActiveServiceTypes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the next arrival predictions for all stops of a given mode",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Mode/{{MODE}}/Arrivals"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the occupancy for bike points.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Occupancy/BikePoints/{{IDS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the occupancy for all car parks that have occupancy data",
+      "url": "https://api.digital.tfl.gov.uk/Occupancy/CarPark"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the occupancy for a car park with a given id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Occupancy/CarPark/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the occupancy for all charge connectors",
+      "url": "https://api.digital.tfl.gov.uk/Occupancy/ChargeConnector"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the occupancy for a charge connectors with a given id (sourceSystemPlaceId)",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Occupancy/ChargeConnector/{{IDS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the places that lie within a geographic region. The geographic region of interest can either be specified\r\n            by using a lat/lon geo-point and a radius in metres to return places within the locus defined by the lat/lon of\r\n            its centre or alternatively, by the use of a bounding box defined by the lat/lon of its north-west and south-east corners.\r\n            Optionally filters on type and can strip properties for a smaller payload.",
+      "url": "https://api.digital.tfl.gov.uk/Place"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the set of streets associated with a post code.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Place/Address/Streets/{{POSTCODE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of all of the available place property categories and keys.",
+      "url": "https://api.digital.tfl.gov.uk/Place/Meta/Categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of the available types of Place.",
+      "url": "https://api.digital.tfl.gov.uk/Place/Meta/PlaceTypes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all places that matches the given query",
+      "url": "https://api.digital.tfl.gov.uk/Place/Search"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all places of a given type",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Place/Type/{{TYPES}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the place with the given id.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Place/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets any places of the given type whose geography intersects the given latitude and longitude. In practice this means the Place\r\n            must be polygonal e.g. a BoroughBoundary.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Place/{{TYPE}}/At/{{LAT}}/{{LON}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the place overlay for a given set of co-ordinates and a given width/height.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Place/{{TYPE}}/overlay/{{Z}}/{{LAT}}/{{LON}}/{{WIDTH}}/{{HEIGHT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all roads managed by TfL",
+      "url": "https://api.digital.tfl.gov.uk/Road"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of valid RoadDisruption categories",
+      "url": "https://api.digital.tfl.gov.uk/Road/Meta/Categories"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of valid RoadDisruption severity codes",
+      "url": "https://api.digital.tfl.gov.uk/Road/Meta/Severities"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of active disruptions filtered by disruption Ids.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.digital.tfl.gov.uk/Road/all/Disruption/{{DISRUPTION_IDS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of disrupted streets. If no date filters are provided, current disruptions are returned.",
+      "url": "https://api.digital.tfl.gov.uk/Road/all/Street/Disruption"
+    }
+  ]
+}

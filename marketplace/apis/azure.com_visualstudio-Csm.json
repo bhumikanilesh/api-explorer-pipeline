@@ -1,0 +1,210 @@
+{
+  "id": "azure.com_visualstudio-Csm",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Creates or updates a Visual Studio Team Services account resource.",
+    "source": "apis.guru",
+    "tags": [
+      "image-generation"
+    ],
+    "title": "Visual Studio Resource Provider Client",
+    "version": "2017-11-01-preview"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Operations_List",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/microsoft.visualstudio/operations"
+    },
+    {
+      "body": {
+        "resourceName": "",
+        "resourceType": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Accounts_CheckNameAvailability",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/microsoft.visualstudio/checkNameAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Projects_ListByAccountResource",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ROOT_RESOURCE_NAME}}/project"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Projects_Get",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ROOT_RESOURCE_NAME}}/project/{{RESOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Projects_Update",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ROOT_RESOURCE_NAME}}/project/{{RESOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "name": "",
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Projects_Create",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ROOT_RESOURCE_NAME}}/project/{{RESOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Accounts_ListByResourceGroup",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Extensions_ListByAccount",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ACCOUNT_RESOURCE_NAME}}/extension"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Extensions_Delete",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ACCOUNT_RESOURCE_NAME}}/extension/{{EXTENSION_RESOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Extensions_Get",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ACCOUNT_RESOURCE_NAME}}/extension/{{EXTENSION_RESOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "plan": {
+          "name": "",
+          "product": "",
+          "promotionCode": "",
+          "publisher": "",
+          "version": ""
+        },
+        "properties": {},
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Extensions_Update",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ACCOUNT_RESOURCE_NAME}}/extension/{{EXTENSION_RESOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "plan": {
+          "name": "",
+          "product": "",
+          "promotionCode": "",
+          "publisher": "",
+          "version": ""
+        },
+        "properties": {},
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Extensions_Create",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{ACCOUNT_RESOURCE_NAME}}/extension/{{EXTENSION_RESOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Accounts_Delete",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{RESOURCE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Accounts_Get",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{RESOURCE_NAME}}"
+    },
+    {
+      "body": {
+        "accountName": "",
+        "location": "",
+        "operationType": {},
+        "properties": {},
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Accounts_CreateOrUpdate",
+      "note": "Replace {{VISUAL_STUDIO_RESOURCE_PROVIDER_CLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/microsoft.visualstudio/account/{{RESOURCE_NAME}}"
+    }
+  ]
+}

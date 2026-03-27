@@ -1,0 +1,532 @@
+{
+  "id": "orbit.love",
+  "info": {
+    "base_url": "https://app.orbit.love/api/v1",
+    "description": "Orbit API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Orbit API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get info about the current user",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key",
+      "url": "https://app.orbit.love/api/v1/user"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get all workspaces for the current user",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key",
+      "url": "https://app.orbit.love/api/v1/workspaces"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a workspace",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/workspaces/{{WORKSPACE_SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List activities for a workspace",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/activities"
+    },
+    {
+      "body": {
+        "activity": {
+          "activity_type": "",
+          "activity_type_key": "",
+          "description": "",
+          "key": "",
+          "link": "",
+          "link_text": "",
+          "member": {
+            "bio": "",
+            "birthday": "",
+            "company": "",
+            "devto": "",
+            "email": "",
+            "github": "",
+            "linkedin": "",
+            "location": "",
+            "name": "",
+            "pronouns": "",
+            "shipping_address": "",
+            "slug": "",
+            "tag_list": "",
+            "tags": "",
+            "tags_to_add": "",
+            "teammate": false,
+            "title": "",
+            "tshirt": "",
+            "twitter": "",
+            "url": ""
+          },
+          "occurred_at": "",
+          "properties": {},
+          "title": "",
+          "weight": ""
+        },
+        "identity": {
+          "email": "",
+          "name": "",
+          "source": "",
+          "source_host": "",
+          "uid": "",
+          "url": "",
+          "username": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Custom or a Content activity for a new or existing member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/activities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get an activity in the workspace",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/activities/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List all activity types for a workspace",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/activity_types"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List members in a workspace",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members"
+    },
+    {
+      "body": {
+        "identity": {
+          "email": "",
+          "name": "",
+          "source": "",
+          "source_host": "",
+          "uid": "",
+          "url": "",
+          "username": ""
+        },
+        "member": {
+          "bio": "",
+          "birthday": "",
+          "company": "",
+          "devto": "",
+          "email": "",
+          "github": "",
+          "linkedin": "",
+          "location": "",
+          "name": "",
+          "pronouns": "",
+          "shipping_address": "",
+          "slug": "",
+          "tag_list": "",
+          "tags": "",
+          "tags_to_add": "",
+          "teammate": false,
+          "title": "",
+          "tshirt": "",
+          "twitter": "",
+          "url": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create or update a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Find a member by an identity",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/find"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}"
+    },
+    {
+      "body": {
+        "bio": "",
+        "birthday": "",
+        "company": "",
+        "devto": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "location": "",
+        "name": "",
+        "pronouns": "",
+        "shipping_address": "",
+        "slug": "",
+        "tag_list": "",
+        "tags": "",
+        "tags_to_add": "",
+        "teammate": false,
+        "title": "",
+        "tshirt": "",
+        "twitter": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List activities for a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/activities"
+    },
+    {
+      "body": {
+        "activity_type": "",
+        "activity_type_key": "",
+        "description": "",
+        "key": "",
+        "link": "",
+        "link_text": "",
+        "occurred_at": "",
+        "properties": {},
+        "title": "",
+        "weight": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a Custom or a Content activity for a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/activities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a post activity",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/activities/{{ID}}"
+    },
+    {
+      "body": {
+        "activity_type": "",
+        "activity_type_key": "",
+        "description": "",
+        "key": "",
+        "link": "",
+        "link_text": "",
+        "occurred_at": "",
+        "properties": {},
+        "title": "",
+        "weight": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a custom activity for a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/activities/{{ID}}"
+    },
+    {
+      "body": {
+        "email": "",
+        "name": "",
+        "source": "",
+        "source_host": "",
+        "uid": "",
+        "url": "",
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove identity from a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/identities"
+    },
+    {
+      "body": {
+        "email": "",
+        "name": "",
+        "source": "",
+        "source_host": "",
+        "uid": "",
+        "url": "",
+        "username": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add identity to a member",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/identities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get the member's notes",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/notes"
+    },
+    {
+      "body": {
+        "body": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a note",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/notes"
+    },
+    {
+      "body": {
+        "body": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a note",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/members/{{MEMBER_SLUG}}/notes/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List organizations in a workspace",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/organizations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get an organization",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/organizations/{{ORGANIZATION_ID}}"
+    },
+    {
+      "body": {
+        "crm_uid": "",
+        "crm_url": "",
+        "deal_closed_date": "",
+        "lifecycle_stage": "",
+        "owner_email": "",
+        "owner_name": "",
+        "price_plan": "",
+        "source": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an organization",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/organizations/{{ORGANIZATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List member activities in an organization",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/organizations/{{ORGANIZATION_ID}}/activities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List members in an organization",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/organizations/{{ORGANIZATION_ID}}/members"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a workspace stats",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/reports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List webhooks in a workspace",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/webhooks"
+    },
+    {
+      "body": {
+        "activity_tags": [
+          ""
+        ],
+        "activity_types": [
+          ""
+        ],
+        "event_type": "",
+        "member_tags": [
+          ""
+        ],
+        "name": "",
+        "secret": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a webhook",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/webhooks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a webhook",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/webhooks/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a webhook",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/webhooks/{{ID}}"
+    },
+    {
+      "body": {
+        "activity_tags": [
+          ""
+        ],
+        "activity_types": [
+          ""
+        ],
+        "event_type": "",
+        "member_tags": [
+          ""
+        ],
+        "name": "",
+        "secret": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ORBIT_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a webhook",
+      "note": "Replace {{ORBIT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.orbit.love/api/v1/{{WORKSPACE_SLUG}}/webhooks/{{ID}}"
+    }
+  ]
+}

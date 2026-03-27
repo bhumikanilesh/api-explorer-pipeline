@@ -1,0 +1,563 @@
+{
+  "id": "clicksend.com",
+  "info": {
+    "base_url": "https://rest.clicksend.com/v3",
+    "description": "ClickSend REST API v3 provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "ClickSend REST API v3",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get account",
+      "url": "https://rest.clicksend.com/v3/account"
+    },
+    {
+      "body": {
+        "account_name": "The Awesome Company",
+        "country": "US",
+        "password": "pass",
+        "user_email": "johndoe1@awesome.com",
+        "user_first_name": "John",
+        "user_last_name": "Doe",
+        "user_phone": "518-481-1001",
+        "username": "johndoe1"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new account",
+      "url": "https://rest.clicksend.com/v3/account"
+    },
+    {
+      "body": {
+        "account_name": "The Awesome Company",
+        "country": "AU",
+        "password": "pass",
+        "private_uploads": 1,
+        "setting_sms_hide_business_name": 1,
+        "setting_sms_hide_your_number": 0,
+        "timezone": "Australia/Melbourne",
+        "user_email": "johndoe@awesome.com",
+        "user_first_name": "John",
+        "user_last_name": "Doe",
+        "user_phone": "518-481-1002",
+        "username": "johndoe"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Account",
+      "url": "https://rest.clicksend.com/v3/account"
+    },
+    {
+      "body": {
+        "country": "US",
+        "type": "sms",
+        "user_phone": "352-394-4199"
+      },
+      "headers": {
+        "Authorization": "Basic {{CLICKSEND_REST_API_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Send account activation token",
+      "note": "Replace {{CLICKSEND_REST_API_V3_API_KEY}} with your API key",
+      "url": "https://rest.clicksend.com/v3/account-verify/send"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Verify new account",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/account-verify/verify/{{ACTIVATION_TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Account Usage",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/account/usage/{{YEAR}}/{{MONTH}}/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Rules",
+      "url": "https://rest.clicksend.com/v3/automations/email/receipt"
+    },
+    {
+      "body": {
+        "action": "URL",
+        "action_address": "http://yourdomain.com",
+        "enabled": 1,
+        "match_type": 0,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a New Rule",
+      "url": "https://rest.clicksend.com/v3/automations/email/receipt"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/email/receipt/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a Specific Rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/email/receipt/{{RULE_ID}}"
+    },
+    {
+      "body": {
+        "action": "URL",
+        "action_address": "http://yourdomain.com",
+        "enabled": 1,
+        "match_type": 0,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a Rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/email/receipt/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List rules",
+      "url": "https://rest.clicksend.com/v3/automations/fax/inbound"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "email@domain.com",
+        "dedicated_number": "+61298441484",
+        "enabled": 1,
+        "rule_name": "Rule Name"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new rule",
+      "url": "https://rest.clicksend.com/v3/automations/fax/inbound"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/fax/inbound/{{INBOUND_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/fax/inbound/{{INBOUND_RULE_ID}}"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "email@domain.com",
+        "dedicated_number": "+61298441484",
+        "enabled": 1,
+        "rule_name": "Rule Name"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/fax/inbound/{{INBOUND_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Rules",
+      "url": "https://rest.clicksend.com/v3/automations/fax/receipts"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "john@doe.com",
+        "enabled": 1,
+        "match_type": 2,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a New Rule",
+      "url": "https://rest.clicksend.com/v3/automations/fax/receipts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a Rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/fax/receipts/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a Specific Rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/fax/receipts/{{RULE_ID}}"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "john@doe.com",
+        "enabled": 1,
+        "match_type": 1,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a Rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/fax/receipts/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List rules",
+      "url": "https://rest.clicksend.com/v3/automations/sms/inbound"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "john@doe.com",
+        "dedicated_number": "+61298441484",
+        "enabled": 1,
+        "message_search_term": "My Search Term",
+        "message_search_type": 3,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new rule",
+      "url": "https://rest.clicksend.com/v3/automations/sms/inbound/"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/sms/inbound/{{INBOUND_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/sms/inbound/{{INBOUND_RULE_ID}}"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "john@doe.com",
+        "dedicated_number": "+61298441484",
+        "enabled": 1,
+        "message_search_term": "My Search Term",
+        "message_search_type": 3,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/sms/inbound/{{INBOUND_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List rules",
+      "url": "https://rest.clicksend.com/v3/automations/sms/receipts"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "john@doe.com",
+        "enabled": 1,
+        "match_type": 3,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new rule",
+      "url": "https://rest.clicksend.com/v3/automations/sms/receipts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/sms/receipts/{{RECEIPT_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/sms/receipts/{{RECEIPT_RULE_ID}}"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "john@doe.com",
+        "enabled": 1,
+        "match_type": 3,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/sms/receipts/{{RECEIPT_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List rules",
+      "url": "https://rest.clicksend.com/v3/automations/voice/receipts"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "john@doe.com",
+        "enabled": 1,
+        "match_type": 3,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new rule",
+      "url": "https://rest.clicksend.com/v3/automations/voice/receipts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/voice/receipts/{{RECEIPT_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a specific rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/voice/receipts/{{RECEIPT_RULE_ID}}"
+    },
+    {
+      "body": {
+        "action": "EMAIL_FIXED",
+        "action_address": "john@doe.com",
+        "enabled": 1,
+        "match_type": 3,
+        "rule_name": "My Rule"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a rule",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/automations/voice/receipts/{{RECEIPT_RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List Contact Suggestions",
+      "url": "https://rest.clicksend.com/v3/contact-suggestions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Countries",
+      "url": "https://rest.clicksend.com/v3/countries"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Delivery Issues",
+      "url": "https://rest.clicksend.com/v3/delivery-issues"
+    },
+    {
+      "body": {
+        "client_comments": "test",
+        "description": "This is a test",
+        "email_address": "john_doe@user.com",
+        "message_id": "B388828B-AD46-4366-8AD3-0305FF5E3FE5",
+        "type": "SMS"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Delivery Issue",
+      "url": "https://rest.clicksend.com/v3/delivery-issues"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get All Email Campaigns",
+      "url": "https://rest.clicksend.com/v3/email-campaigns"
+    },
+    {
+      "body": {
+        "body": "<p>This is a test</p>",
+        "from_email_address_id": 2,
+        "from_name": "From name",
+        "list_id": 456,
+        "name": "John Doe",
+        "subject": "Lorem Ipsum",
+        "template_id": 31
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Calculate Price",
+      "url": "https://rest.clicksend.com/v3/email-campaigns/price"
+    },
+    {
+      "body": {
+        "body": "<p>This is a test</p>",
+        "from_email_address_id": 2,
+        "from_name": "From name",
+        "list_id": 456,
+        "name": "John Doe",
+        "subject": "Lorem Ipsum",
+        "template_id": 31
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Email Campaign",
+      "url": "https://rest.clicksend.com/v3/email-campaigns/send"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Specific Email Campaign History",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/email-campaigns/{{CAMPAIGN_ID}}/history"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Specific Email Campaign",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/email-campaigns/{{EMAIL_CAMPAIGN_ID}}"
+    },
+    {
+      "body": {
+        "body": "<p>This is a test</p>",
+        "from_email_address_id": 2,
+        "from_name": "From name",
+        "list_id": 456,
+        "name": "John Doe",
+        "subject": "Lorem Ipsum",
+        "template_id": 31
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update Email Campaign",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/email-campaigns/{{EMAIL_CAMPAIGN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Cancel Email Campaign",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/email-campaigns/{{EMAIL_CAMPAIGN_ID}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Send Verification Token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/email/address-verify/{{EMAIL_ADDRESS_ID}}/send"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Verify Allowed Email Address",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://rest.clicksend.com/v3/email/address-verify/{{EMAIL_ADDRESS_ID}}/verify/{{ACTIVATION_TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get All Allowed Email Addresses",
+      "url": "https://rest.clicksend.com/v3/email/addresses"
+    }
+  ]
+}

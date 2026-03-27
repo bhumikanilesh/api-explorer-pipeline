@@ -1,0 +1,39 @@
+{
+  "id": "googleapis.com_verifiedaccess",
+  "info": {
+    "base_url": "https://verifiedaccess.googleapis.com/",
+    "description": "Verifies the challenge response.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Chrome Verified Access API",
+    "version": "v2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CHROME_VERIFIED_ACCESS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v2/challenge:generate",
+      "note": "Replace {{CHROME_VERIFIED_ACCESS_API_KEY}} with your API key",
+      "url": "https://verifiedaccess.googleapis.com//v2/challenge:generate"
+    },
+    {
+      "body": {
+        "challengeResponse": "",
+        "expectedIdentity": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CHROME_VERIFIED_ACCESS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v2/challenge:verify",
+      "note": "Replace {{CHROME_VERIFIED_ACCESS_API_KEY}} with your API key",
+      "url": "https://verifiedaccess.googleapis.com//v2/challenge:verify"
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "id": "vtex.local_Marketplace-Protocol",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "This request is sent by the external seller to the VTEX marketplace to update a given order's tracking status.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Marketplace Protocol",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "clientProfileData": {
+          "corporateDocument": "",
+          "corporateName": "",
+          "corporatePhone": "",
+          "customerClass": "",
+          "document": "12345678900",
+          "documentType": "cpf",
+          "email": "clark.kent@example.com",
+          "firstName": "Clark",
+          "isCorporate": false,
+          "lastName": "Kent",
+          "phone": "+552199999999",
+          "profileCompleteOnLoading": false,
+          "profileErrorOnLoading": false,
+          "stateInscription": "",
+          "tradeName": ""
+        },
+        "country": "BRA",
+        "geoCoordinates": [
+          -47.924747467041016
+        ],
+        "isCheckedIn": false,
+        "items": [
+          {
+            "id": "1",
+            "quantity": 1,
+            "seller": "1"
+          }
+        ],
+        "marketingData": {
+          "coupon": "free-shipping",
+          "utmCampaign": "Black friday",
+          "utmMedium": "CPC",
+          "utmSource": "Facebook",
+          "utmiCampaign": "utmi_campaign-example",
+          "utmiPage": "utmi_page-example",
+          "utmiPart": "utmi_part-example"
+        },
+        "postalCode": "12345-000",
+        "selectedSla": "Normal",
+        "storeId": ""
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Fulfillment simulation - External Marketplace",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/checkout/pub/orderForms/simulation"
+    },
+    {
+      "body": {
+        "categories": [
+          {
+            "children": [
+              {
+                "children": [
+                  {}
+                ],
+                "id": "1a",
+                "name": "Kitchen",
+                "specifications": [
+                  {}
+                ]
+              }
+            ],
+            "id": "1",
+            "name": "Appliances"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Send Category Mapping to VTEX Mapper",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/portal.vtexcommercestable.com.br/api/mkp-category-mapper/categories/marketplace/{{ID}}"
+    },
+    {
+      "body": {
+        "CategoryTreeProcessingNotificationEndpoint": "https://CategoryTreeProcessingNotificationEndpoint.com/api",
+        "categoryTreeEndPoint": "http://api.vtexinternal.com.br/api/{{marketplaceName}}/mapper/categories",
+        "displayName": "Marketplace A",
+        "mappingEndPoint": "http://api.vtexinternal.com.br/api/{{marketplaceName}}/mapper/mapping",
+        "properties": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "VTEX Mapper Registration",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key",
+      "url": "https://vtex.local/portal.vtexcommercestable.com.br/api/mkp-category-mapper/connector/register"
+    },
+    {
+      "body": {
+        "allowFranchises": false,
+        "clientProfileData": {
+          "corporateDocument": null,
+          "corporateName": null,
+          "corporatePhone": null,
+          "document": "99999999999",
+          "email": "email@email.com.br",
+          "firstName": "John",
+          "lastName": "Doe",
+          "phone": "99999999999",
+          "stateInscription": null,
+          "tradeName": null
+        },
+        "connectorEndpoint": "https://connector-endpoint.com/api/vtex",
+        "connectorName": "SkyHub",
+        "customData": {
+          "customApps": [
+            {
+              "fields": {
+                "marketplacePaymentMethod": "credit card"
+              },
+              "id": "marketplace-integration",
+              "major": 1
+            }
+          ]
+        },
+        "invoiceData": {
+          "userPaymentInfo": {
+            "paymentMethods": [
+              "creditCardPaymentGroup"
+            ]
+          }
+        },
+        "items": [
+          {
+            "id": "1",
+            "price": 975,
+            "quantity": 1
+          }
+        ],
+        "marketplaceOrderId": "{{$guid}}",
+        "marketplaceOrderStatus": "NEW",
+        "marketplacePaymentValue": 3025,
+        "pickupAccountName": "",
+        "shippingData": {
+          "isFob": true,
+          "isMarketplaceFulfillment": true,
+          "logisticsInfo": [
+            {
+              "deliveryIds": {
+                "warehouseId": "AR1"
+              },
+              "lockTTL": "1d",
+              "price": 2050,
+              "selectedDeliveryChannel": "delivery",
+              "selectedSla": "Express",
+              "shippingEstimate": "2d"
+            }
+          ],
+          "selectedAddresses": [
+            {
+              "addressId": "1",
+              "addressType": "Residential",
+              "city": "Curitiba",
+              "complement": "101",
+              "country": "BRA",
+              "geoCoordinates": {
+                "latitude": "-29.5",
+                "longitude": "-45.8"
+              },
+              "neighborhood": "Portão",
+              "number": "4125",
+              "postalCode": "81020-235",
+              "receiverName": "John Doe",
+              "state": "PR",
+              "street": "Rua Eduardo Carlos Pereira"
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "New Order Integration",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{ACCOUNT_NAME}}.vtexcommercestable.com.br/api/order-integration/orders"
+    },
+    {
+      "body": {
+        "connectorEndpoint": "https://connector-endpoint.com/api/vtex",
+        "connectorName": "Skyhub",
+        "marketplaceOrderId": "{{$guid}}",
+        "marketplaceOrderStatus": "APPROVED"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update Order Status",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{ACCOUNT_NAME}}.vtexcommercestable.com.br/api/order-integration/orders/status"
+    },
+    {
+      "body": {
+        "clientProfileData": {
+          "corporateDocument": "12345678000100",
+          "corporateName": "company-name",
+          "corporatePhone": "+551100988887777",
+          "document": "123456789",
+          "documentType": "cpf",
+          "email": "customer@examplemail.com",
+          "firstName": "first-name",
+          "isCorporate": false,
+          "lastName": "last-name",
+          "phone": "+55110988887777",
+          "stateInscription": "12345678",
+          "tradeName": "trade-name"
+        },
+        "isCreatedAsync": false,
+        "items": [
+          {
+            "id": "123456789",
+            "quantity": 1,
+            "seller": "1"
+          }
+        ],
+        "marketingData": {
+          "utmCampaign": "Black friday",
+          "utmMedium": "CPC",
+          "utmSource": "Facebook",
+          "utmiCampaign": "utmi_campaign-exmaple",
+          "utmiPage": "utmi_page-example",
+          "utmiPart": "utmi_part-exmaple"
+        },
+        "marketplaceOrderId": "123456789",
+        "marketplacePaymentValue": 100,
+        "marketplaceServicesEndpoint": "https://exampleseller.marketplaceservices.com",
+        "openTextField": "open-text-example",
+        "paymentData": {},
+        "shippingData": {
+          "address": {
+            "addressId": "Home",
+            "addressType": "residential",
+            "city": "Rio de Janeiro",
+            "complement": "3rd floor",
+            "country": "BRA",
+            "geoCoordinates": [
+              "00.00000"
+            ],
+            "neighborhood": "Botafogo",
+            "number": "300",
+            "postalCode": "12345000",
+            "receiverName": "receiver-name",
+            "reference": "Grey building",
+            "state": "Rio de Janeiro",
+            "street": "Praia de Botafogo"
+          },
+          "logisticsInfo": [
+            {
+              "deliveryWindow": {
+                "endDateUtc": "2021-07-13T23:59:59+00:00",
+                "lisPrice": 0,
+                "price": 0,
+                "startDateUtc": "2021-07-13T00:00:00+00:00",
+                "tax": 0
+              },
+              "itemIndex": 0,
+              "lockTTL": "8d",
+              "price": 1099,
+              "selectedSla": "Express",
+              "shippingEstimate": "7d"
+            }
+          ],
+          "updateStatus": "updated"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Place fulfillment order",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{ACCOUNT_NAME}}.{{ENVIRONMENT}}.com.br/api/fulfillment/pvt/orders"
+    },
+    {
+      "body": {
+        "marketplaceOrderId": "123"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authorize dispatch for fulfillment order",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{ACCOUNT_NAME}}.{{ENVIRONMENT}}.com.br/api/fulfillment/pvt/orders/{{ORDER_ID}}/fulfill"
+    },
+    {
+      "body": {
+        "country": "USA",
+        "geoCoordinates": [
+          "00.00000000"
+        ],
+        "items": [
+          {
+            "id": "6",
+            "quantity": 1,
+            "seller": "01"
+          }
+        ],
+        "postalCode": "12345678",
+        "sc": "1"
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Fulfillment simulation - External Seller",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{FULFILLMENT_ENDPOINT}}/pvt/orderForms/simulation"
+    },
+    {
+      "body": {
+        "clientProfileData": {
+          "corporateDocument": "12345678000100",
+          "corporateName": "company-name",
+          "corporatePhone": "+551100988887777",
+          "document": "123456789",
+          "documentType": "cpf",
+          "email": "customer@examplemail.com",
+          "firstName": "first-name",
+          "isCorporate": false,
+          "lastName": "last-name",
+          "phone": "+55110988887777",
+          "stateInscription": "12345678",
+          "tradeName": "trade-name"
+        },
+        "items": [
+          {
+            "attachments": [
+              {}
+            ],
+            "bundleItems": [
+              {
+                "id": 7436,
+                "name": "name",
+                "price": 10,
+                "type": "type"
+              }
+            ],
+            "commission": 0,
+            "freightCommission": 0,
+            "id": "123456789abc",
+            "isGift": false,
+            "itemsAttachment": [
+              {
+                "content": "content-example",
+                "name": "name-example"
+              }
+            ],
+            "measurementUnit": "g",
+            "price": 2499,
+            "priceTags": [
+              {
+                "identifier": "1234abc-5678b-1234c",
+                "isPercentual": false,
+                "name": "discount@name-1234abc-5678b-1234c",
+                "rawValue": -12,
+                "value": -1200
+              }
+            ],
+            "quantity": 1,
+            "seller": "seller-example",
+            "unitMultiplier": 1
+          }
+        ],
+        "marketingData": {
+          "utmCampaign": "Black friday",
+          "utmMedium": "CPC",
+          "utmSource": "Facebook",
+          "utmiCampaign": "utmi_campaign-exmaple",
+          "utmiPage": "utmi_page-example",
+          "utmiPart": "utmi_part-exmaple"
+        },
+        "marketplaceOrderId": "1138342255777-01",
+        "marketplacePaymentValue": 2499,
+        "marketplaceServicesEndpoint": "https://marketplaceservicesendpoint.myvtex.com/",
+        "openTextField": "open-text-example",
+        "paymentData": {},
+        "shippingData": {
+          "address": {
+            "addressId": "Home",
+            "addressType": "residential",
+            "city": "Rio de Janeiro",
+            "complement": "3rd floor",
+            "country": "BRA",
+            "geoCoordinates": [
+              "00.00000"
+            ],
+            "neighborhood": "Botafogo",
+            "number": "300",
+            "postalCode": "12345-000",
+            "receiverName": "receiver-name",
+            "reference": "Grey building",
+            "state": "Rio de Janeiro",
+            "street": "Praia de Botafogo"
+          },
+          "logisticsInfo": [
+            {
+              "deliveryWindow": {
+                "endDateUtc": "2016-04-20T12:00:00+00:00",
+                "listPrice": 10,
+                "startDateUtc": "2016-04-20T08:00:00+00:00"
+              },
+              "itemIndex": 0,
+              "lockTTL": "8d",
+              "price": 1099,
+              "selectedSla": "Express",
+              "shippingEstimate": "7d"
+            }
+          ],
+          "updateStatus": "updated"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Order placement",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{FULFILLMENT_ENDPOINT}}/pvt/orders"
+    },
+    {
+      "body": {
+        "marketplaceOrderId": "1138342255777-01"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Marketplace order cancellation",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{FULFILLMENT_ENDPOINT}}/pvt/orders/{{ORDER_ID}}/cancel"
+    },
+    {
+      "body": {
+        "marketplaceOrderId": "1138342255777-01"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authorize fulfillment",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{FULFILLMENT_ENDPOINT}}/pvt/orders/{{SELLER_ORDER_ID}}/fulfill"
+    },
+    {
+      "body": {
+        "reason": "Product is unavailable"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel order in marketplace",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{MARKETPLACE_SERVICES_ENDPOINT}}/pvt/orders/{{MARKETPLACE_ORDER_ID}}/cancel"
+    },
+    {
+      "body": {
+        "courier": "courier-example",
+        "invoiceNumber": "NFe-00002",
+        "invoiceValue": 6000,
+        "issuanceDate": "2021-05-21T10:00:00",
+        "items": [
+          {
+            "id": "6",
+            "price": 5500,
+            "quantity": 1
+          }
+        ],
+        "trackingNumber": "12345678abc",
+        "trackingUrl": "https://courier-example.com/tracking",
+        "type": "Output"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Send invoice",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{MARKETPLACE_SERVICES_ENDPOINT}}/pvt/orders/{{MARKETPLACE_ORDER_ID}}/invoice"
+    },
+    {
+      "body": {
+        "courier": "courier-example",
+        "dispatchedDate": "2021-06-09",
+        "trackingNumber": "12345678abc",
+        "trackingUrl": "https://courier-example.com/tracking"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Send tracking information",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{MARKETPLACE_SERVICES_ENDPOINT}}/pvt/orders/{{MARKETPLACE_ORDER_ID}}/invoice/{{INVOICE_NUMBER}}"
+    },
+    {
+      "body": {
+        "events": [
+          {
+            "city": "Rio de Janeiro",
+            "date": "2021-03-16",
+            "description": "Order delivered.",
+            "state": "Rio de Janeiro"
+          }
+        ],
+        "isDelivered": true
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MARKETPLACE_PROTOCOL_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update tracking status",
+      "note": "Replace {{MARKETPLACE_PROTOCOL_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/{{MARKETPLACE_SERVICES_ENDPOINT}}/pvt/orders/{{MARKETPLACE_ORDER_ID}}/invoice/{{INVOICE_NUMBER}}/tracking"
+    }
+  ]
+}

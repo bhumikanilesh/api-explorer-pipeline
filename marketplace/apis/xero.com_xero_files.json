@@ -1,0 +1,217 @@
+{
+  "id": "xero.com_xero_files",
+  "info": {
+    "base_url": "https://api.xero.com/files.xro/1.0/",
+    "description": "Search for the user inbox",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "Xero Files API",
+    "version": "2.9.4"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves an association object using a unique object ID",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Associations/{{OBJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves files",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.xero.com/files.xro/1.0//Files"
+    },
+    {
+      "body": {
+        "body": "",
+        "filename": "",
+        "mimeType": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Uploads a File",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.xero.com/files.xro/1.0//Files"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a specific file",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a file by a unique file ID",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Files/{{FILE_ID}}"
+    },
+    {
+      "body": {
+        "CreatedDateUtc": "2020-12-03T19:04:58.6970000",
+        "FolderId": "0f8ccf21-7267-4268-9167-a1e2c40c84c8",
+        "Id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+        "MimeType": "image/jpeg",
+        "Name": "File2.jpg",
+        "Size": 3615,
+        "UpdatedDateUtc": "2020-12-03T19:04:58.6970000",
+        "User": {
+          "FirstName": "John",
+          "FullName": "Smith",
+          "Id": "4ff1e5cc-9835-40d5-bb18-09fdb118db9c",
+          "LastName": "Smith",
+          "Name": "john.smith@mail.com"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update a file",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a specific file associations",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Files/{{FILE_ID}}/Associations"
+    },
+    {
+      "body": {
+        "FileId": "",
+        "ObjectGroup": "Account",
+        "ObjectId": "",
+        "ObjectType": "Unknown"
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Creates a new file association",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Files/{{FILE_ID}}/Associations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes an existing file association",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Files/{{FILE_ID}}/Associations/{{OBJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves the content of a specific file",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Files/{{FILE_ID}}/Content"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves folders",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.xero.com/files.xro/1.0//Folders"
+    },
+    {
+      "body": {
+        "Email": "foo@bar.com",
+        "FileCount": 5,
+        "Id": "4ff1e5cc-9835-40d5-bb18-09fdb118db9c",
+        "IsInbox": true,
+        "Name": "assets"
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Creates a new folder",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.xero.com/files.xro/1.0//Folders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a folder",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Folders/{{FOLDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves specific folder by using a unique folder ID",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Folders/{{FOLDER_ID}}"
+    },
+    {
+      "body": {
+        "Email": "foo@bar.com",
+        "FileCount": 5,
+        "Id": "4ff1e5cc-9835-40d5-bb18-09fdb118db9c",
+        "IsInbox": true,
+        "Name": "assets"
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Updates an existing folder",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/files.xro/1.0//Folders/{{FOLDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_FILES_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves inbox folder",
+      "note": "Replace {{XERO_FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.xero.com/files.xro/1.0//Inbox"
+    }
+  ]
+}

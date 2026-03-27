@@ -1,0 +1,582 @@
+{
+  "id": "googleapis.com_cloudidentity",
+  "info": {
+    "base_url": "https://cloudidentity.googleapis.com/",
+    "description": "Looks up resource names of the DeviceUsers associated with the caller's credentials, as well as the properties provided in the request. This method must be called with end-user credentials with the...",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Cloud Identity API",
+    "version": "v1beta1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/devices",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/devices"
+    },
+    {
+      "body": {
+        "customer": "",
+        "device": {
+          "androidSpecificAttributes": {
+            "enabledUnknownSources": false,
+            "ownerProfileAccount": false,
+            "ownershipPrivilege": "OWNERSHIP_PRIVILEGE_UNSPECIFIED",
+            "supportsWorkProfile": false
+          },
+          "assetTag": "",
+          "basebandVersion": "",
+          "bootloaderVersion": "",
+          "brand": "",
+          "buildNumber": "",
+          "clientTypes": [
+            "CLIENT_TYPE_UNSPECIFIED"
+          ],
+          "compromisedState": "COMPROMISED_STATE_UNSPECIFIED",
+          "createTime": "",
+          "deviceId": "",
+          "deviceType": "DEVICE_TYPE_UNSPECIFIED",
+          "enabledDeveloperOptions": false,
+          "enabledUsbDebugging": false,
+          "encryptionState": "ENCRYPTION_STATE_UNSPECIFIED",
+          "endpointVerificationSpecificAttributes": {
+            "certificateAttributes": [
+              {
+                "certificateTemplate": {
+                  "id": {},
+                  "majorVersion": {},
+                  "minorVersion": {}
+                },
+                "fingerprint": "",
+                "issuer": "",
+                "serialNumber": "",
+                "subject": "",
+                "thumbprint": "",
+                "validationState": "CERTIFICATE_VALIDATION_STATE_UNSPECIFIED",
+                "validityExpirationTime": "",
+                "validityStartTime": ""
+              }
+            ]
+          },
+          "hostname": "",
+          "imei": "",
+          "kernelVersion": "",
+          "lastSyncTime": "",
+          "managementState": "MANAGEMENT_STATE_UNSPECIFIED",
+          "manufacturer": "",
+          "meid": "",
+          "model": "",
+          "name": "",
+          "networkOperator": "",
+          "osVersion": "",
+          "otherAccounts": [
+            ""
+          ],
+          "ownerType": "DEVICE_OWNERSHIP_UNSPECIFIED",
+          "releaseVersion": "",
+          "securityPatchTime": "",
+          "serialNumber": "",
+          "wifiMacAddresses": [
+            ""
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/devices",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/devices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/groups",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/groups"
+    },
+    {
+      "body": {
+        "additionalGroupKeys": [
+          {
+            "id": "",
+            "namespace": ""
+          }
+        ],
+        "createTime": "",
+        "description": "",
+        "displayName": "",
+        "dynamicGroupMetadata": {
+          "queries": [
+            {
+              "query": "",
+              "resourceType": "RESOURCE_TYPE_UNSPECIFIED"
+            }
+          ],
+          "status": {
+            "status": "STATUS_UNSPECIFIED",
+            "statusTime": ""
+          }
+        },
+        "groupKey": {
+          "id": "",
+          "namespace": ""
+        },
+        "labels": {},
+        "name": "",
+        "parent": "",
+        "posixGroups": [
+          {
+            "gid": "",
+            "name": "",
+            "systemId": ""
+          }
+        ],
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/groups",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/groups:lookup",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/groups:lookup"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/groups:search",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/groups:search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/inboundSamlSsoProfiles",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/inboundSamlSsoProfiles"
+    },
+    {
+      "body": {
+        "customer": "",
+        "displayName": "",
+        "idpConfig": {
+          "changePasswordUri": "",
+          "entityId": "",
+          "logoutRedirectUri": "",
+          "singleSignOnServiceUri": ""
+        },
+        "name": "",
+        "spConfig": {
+          "assertionConsumerServiceUri": "",
+          "entityId": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/inboundSamlSsoProfiles",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/inboundSamlSsoProfiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/inboundSsoAssignments",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/inboundSsoAssignments"
+    },
+    {
+      "body": {
+        "customer": "",
+        "name": "",
+        "rank": 0,
+        "samlSsoInfo": {
+          "inboundSamlSsoProfile": ""
+        },
+        "signInBehavior": {
+          "redirectCondition": "REDIRECT_CONDITION_UNSPECIFIED"
+        },
+        "ssoMode": "SSO_MODE_UNSPECIFIED",
+        "targetGroup": "",
+        "targetOrgUnit": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/inboundSsoAssignments",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/inboundSsoAssignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta1/{name}",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {
+        "customer": "",
+        "name": "",
+        "rank": 0,
+        "samlSsoInfo": {
+          "inboundSamlSsoProfile": ""
+        },
+        "signInBehavior": {
+          "redirectCondition": "REDIRECT_CONDITION_UNSPECIFIED"
+        },
+        "ssoMode": "SSO_MODE_UNSPECIFIED",
+        "targetGroup": "",
+        "targetOrgUnit": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1beta1/{name}",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {
+        "customer": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:approve",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:approve"
+    },
+    {
+      "body": {
+        "customer": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:block",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:block"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:cancel",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:cancel"
+    },
+    {
+      "body": {
+        "customer": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:cancelWipe",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:cancelWipe"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1beta1/{name}:isInvitableUser",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:isInvitableUser"
+    },
+    {
+      "body": {
+        "addRoles": [
+          {
+            "expiryDetail": {
+              "expireTime": ""
+            },
+            "name": "",
+            "restrictionEvaluations": {
+              "memberRestrictionEvaluation": {
+                "state": "STATE_UNSPECIFIED"
+              }
+            }
+          }
+        ],
+        "removeRoles": [
+          ""
+        ],
+        "updateRolesParams": [
+          {
+            "fieldMask": "",
+            "membershipRole": {
+              "expiryDetail": {
+                "expireTime": ""
+              },
+              "name": "",
+              "restrictionEvaluations": {
+                "memberRestrictionEvaluation": {
+                  "state": {}
+                }
+              }
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:modifyMembershipRoles",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:modifyMembershipRoles"
+    },
+    {
+      "body": {
+        "customer": "",
+        "destinationOrgUnit": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:move",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:move"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:send",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:send"
+    },
+    {
+      "body": {
+        "customer": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:wipe",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{NAME}}:wipe"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/deviceUsers",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/deviceUsers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/idpCredentials",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/idpCredentials"
+    },
+    {
+      "body": {
+        "pemData": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/idpCredentials:add",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/idpCredentials:add"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/memberships",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/memberships"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "deliverySetting": "DELIVERY_SETTING_UNSPECIFIED",
+        "memberKey": {
+          "id": "",
+          "namespace": ""
+        },
+        "name": "",
+        "preferredMemberKey": {
+          "id": "",
+          "namespace": ""
+        },
+        "roles": [
+          {
+            "expiryDetail": {
+              "expireTime": ""
+            },
+            "name": "",
+            "restrictionEvaluations": {
+              "memberRestrictionEvaluation": {
+                "state": "STATE_UNSPECIFIED"
+              }
+            }
+          }
+        ],
+        "type": "TYPE_UNSPECIFIED",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/memberships",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/memberships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/memberships:checkTransitiveMembership",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/memberships:checkTransitiveMembership"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/memberships:getMembershipGraph",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/memberships:getMembershipGraph"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/memberships:lookup",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/memberships:lookup"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/memberships:searchDirectGroups",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/memberships:searchDirectGroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/memberships:searchTransitiveGroups",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/memberships:searchTransitiveGroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/memberships:searchTransitiveMemberships",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/memberships:searchTransitiveMemberships"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/userinvitations",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}/userinvitations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_IDENTITY_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}:lookup",
+      "note": "Replace {{CLOUD_IDENTITY_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudidentity.googleapis.com//v1beta1/{{PARENT}}:lookup"
+    }
+  ]
+}

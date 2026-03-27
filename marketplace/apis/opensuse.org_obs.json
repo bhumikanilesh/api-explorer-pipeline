@@ -1,0 +1,541 @@
+{
+  "id": "opensuse.org_obs",
+  "info": {
+    "base_url": "/",
+    "description": "Delete an issue tracker.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Open Build Service API",
+    "version": "2.10.50"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get information about API.",
+      "url": "//about"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all known architectures.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//architectures"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Show one architecture.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//architectures/{{ARCHITECTURE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all attribute namespaces.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//attribute"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an attribute namespace and all attributes below.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all attributes below a namespace.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an attribute namespace and all attributes below.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/_meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Show attribute namespace.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/_meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Change attribute namespace. Create an attribute namespace if it doesn't exist.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/_meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Change attribute namespace. Create an attribute namespace if it doesn't exist.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/_meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an attribute and all its values in projects or packages.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/{{ATTRIBUTE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an attribute and all its values in projects or packages.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/{{ATTRIBUTE_NAME}}/_meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Shows attribute.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/{{ATTRIBUTE_NAME}}/_meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Change attribute data. Create an attribute if it doesn't exist.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/{{ATTRIBUTE_NAME}}/_meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Change attribute data. Create an attribute if it doesn't exist.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//attribute/{{NAMESPACE}}/{{ATTRIBUTE_NAME}}/_meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a simple directory listing of all projects",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//build"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get a simple directory listing of all repositories for the specified project",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Apply different actions on builds/build processes of the specified project",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the build results for packages, architectures and repositories of the specified project.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/_result"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List of all architectures the specified project builds against a given repository.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Show the build configuration for the specified repository.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/_buildconfig"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Show the build dependencies of packages that are part of the project.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/_builddepinfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all binaries (produced by all packages of the given project).",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/_repository"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List binaries built by the sources of the specified package.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /build/{project_name}/{repository_name}/{architecture_name}/{package_name}/_buildinfo",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/_buildinfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /build/{project_name}/{repository_name}/{architecture_name}/{package_name}/_history",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/_history"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Show the build status of a currently running build job.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/_jobstatus"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /build/{project_name}/{repository_name}/{architecture_name}/{package_name}/_log",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/_log"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Show the reason for the lastly triggered build.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/_reason"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "GET /build/{project_name}/{repository_name}/{architecture_name}/{package_name}/_status",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/_status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Return a specific artifact file contents",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/{{FILE_NAME}}"
+    },
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Update a specific artifact file contents",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "This endpoint returns details about an specific artifact",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//build/{{PROJECT_NAME}}/{{REPOSITORY_NAME}}/{{ARCHITECTURE_NAME}}/{{PACKAGE_NAME}}/{{FILE_NAME}}?view=fileinfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Display the configuration of this Open Build Service instance",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Update the configuration of this Open Build Service instance",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all distributions.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//distributions"
+    },
+    {
+      "body": {
+        "architecture": [
+          "i586",
+          "x86_64"
+        ],
+        "icon": [
+          {
+            "height": 8,
+            "url": "https://static.opensuse.org/distributions/logos/opensuse.png",
+            "width": 8
+          },
+          {
+            "height": 16,
+            "url": "https://static.opensuse.org/distributions/logos/opensuse.png",
+            "width": 16
+          }
+        ],
+        "id": 16626,
+        "link": "http://www.opensuse.org/",
+        "name": "openSUSE Tumbleweed",
+        "project": "openSUSE:Factory",
+        "reponame": "openSUSE_Tumbleweed",
+        "repository": "snapshot",
+        "vendor": "opensuse",
+        "version": "Tumbleweed"
+      },
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a distribution.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//distributions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Bulk replace all distributions.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//distributions/bulk_replace"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List all distributions including remote.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//distributions/include_remotes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a distribution.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//distributions/{{DISTRIBUTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Show a distribution.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//distributions/{{DISTRIBUTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Update a distribution.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//distributions/{{DISTRIBUTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "List available groups.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//group"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a group.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//group/{{GROUP_TITLE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Read group data.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//group/{{GROUP_TITLE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Modify group data.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//group/{{GROUP_TITLE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Write group data.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//group/{{GROUP_TITLE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the list of issue trackers.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//issue_trackers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "POST",
+      "name": "Create an issue tracker.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key",
+      "url": "//issue_trackers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{OPEN_BUILD_SERVICE_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an issue tracker.",
+      "note": "Replace {{OPEN_BUILD_SERVICE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "//issue_trackers/{{ISSUE_TRACKER_NAME}}"
+    }
+  ]
+}

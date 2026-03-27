@@ -1,0 +1,409 @@
+{
+  "id": "vtex.local_Orders-API",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "Configures filtering rules applied to orders hook. Learn more with the [orders hook guide](https://developers.vtex.com/vtex-rest-api/docs/orders-feed#hook).\n\r\n\rThere are two types of filtering that...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Orders API",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get window to change seller",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/checkout/pvt/configuration/window-to-change-seller"
+    },
+    {
+      "body": {
+        "waitingTime": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update window to change seller",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/checkout/pvt/configuration/window-to-change-seller"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Export order report with status 'Completed'",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/oms/pvt/admin/reports/completed"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Export order report with status 'In Progress'",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/oms/pvt/admin/reports/inprogress"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get feed order status",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/oms/pvt/feed/orders/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List orders",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/oms/pvt/orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get order",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}"
+    },
+    {
+      "body": {
+        "reason": "Unexpected stock shortage"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cancel order",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/cancel"
+    },
+    {
+      "body": {
+        "discountValue": 1000,
+        "incrementValue": 0,
+        "itemsAdded": [
+          {
+            "id": "234788",
+            "price": 200,
+            "quantity": 1
+          }
+        ],
+        "itemsRemoved": [
+          {
+            "id": "234794",
+            "price": 600,
+            "quantity": 2
+          }
+        ],
+        "reason": "Promoção dada por telefone",
+        "requestId": "change-request-0123"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Register change on order",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/changes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve order conversation",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/conversation-message"
+    },
+    {
+      "body": {
+        "message": "Teste add interactions",
+        "source": "Postman"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add log in orders",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/interactions"
+    },
+    {
+      "body": {
+        "courier": null,
+        "dispatchedDate": "2019-01-31T18:25:43-05:00",
+        "invoiceKey": null,
+        "invoiceNumber": "9999",
+        "invoiceUrl": null,
+        "invoiceValue": "10000",
+        "issuanceDate": "2019-01-302019-01-31T18:25:43-05:00",
+        "items": [
+          {
+            "id": "1234",
+            "price": 10000,
+            "quantity": 1
+          }
+        ],
+        "trackingNumber": null,
+        "trackingUrl": null,
+        "type": "Output"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Order invoice notification",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/invoice"
+    },
+    {
+      "body": {
+        "courier": "carrierOne",
+        "dispatchedDate": "2022-02-08T13:16:13.4617653+00:00",
+        "trackingNumber": "87658",
+        "trackingUrl": "https://www.tracking.com/url"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update order's partial invoice (send tracking number)",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/invoice/{{INVOICE_NUMBER}}"
+    },
+    {
+      "body": {
+        "deliveredDate": null,
+        "events": [
+          {
+            "city": "Rio de Janeiro",
+            "date": "2015-06-23",
+            "description": "Coletado pela transportadora",
+            "state": "RJ"
+          },
+          {
+            "city": "Sao Paulo",
+            "date": "2015-06-24",
+            "description": "A caminho de Curitiba",
+            "state": "SP"
+          }
+        ],
+        "isDelivered": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update order tracking status",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/invoice/{{INVOICE_NUMBER}}/tracking"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve payment transaction",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/payment-transaction"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Send payment notification",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/payments/{{PAYMENT_ID}}/payment-notification"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Start handling order",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/pvt/orders/{{ORDER_ID}}/start-handling"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve user's orders",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/oms/user/orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve user order details",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/oms/user/orders/{{ORDER_ID}}"
+    },
+    {
+      "body": {
+        "Document": "",
+        "Expression": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Test JSONata expression",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/expressions/jsonata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve feed items",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/feed"
+    },
+    {
+      "body": {
+        "handles": [
+          "AQEBSM/bSqonHYtx+UrHdbuJ0i7M9yMbI2jtYwMIPdEc4BenuneaCTC9VEJ3dgAy1XtfQvHBvgwZTO8LvGObIKNqiKXDZiMKY25vK+pblZEqf1pWdLMugu5XoHA5ZAd4IcBcXrBcrlr1GU8uvPEBoVLOsVBP9IAxIZkkeEedIDg3K6GPyEXVuPlTEYb/0OCunEGxWF+AZ1frFdXh7ulORTcuqO5oDlBGbpD+QYzCmF4mUZtQ0VVWh9icM1QBVh6PlJ0D/lfwnJKWpBn3jf8c+DTm7sD7wb1Lcz9uWMLhDtPwvH9vue4MvKU9sCahEQe7K5jWuwwb54szGbFKdfcACsTSQ9WlyBfMdbV83c27k68G3cnaBFExkC1MLHHE9UzpQ6l4s43BT4k95ocgMXffnj/HMUYXn+OCvlvjytY59x1OCRE="
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Commit feed items",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/feed"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete feed configuration",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/feed/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get feed configuration",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/feed/config"
+    },
+    {
+      "body": {
+        "filter": {
+          "disableSingleFire": false,
+          "expression": "",
+          "status": [
+            ""
+          ],
+          "type": "FromWorkflow"
+        },
+        "queue": {
+          "MessageRetentionPeriodInSeconds": 3456000,
+          "visibilityTimeoutInSeconds": 250
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create or update feed configuration",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/feed/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete hook configuration",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/hook/config"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get hook configuration",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/hook/config"
+    },
+    {
+      "body": {
+        "filter": {
+          "status": [
+            "order-completed",
+            "handling",
+            "ready-for-handling",
+            "waiting-ffmt-authorization",
+            "cancel"
+          ],
+          "type": "FromWorkflow"
+        },
+        "hook": {
+          "headers": {
+            "key": "value"
+          },
+          "url": "https://endpoint.example/path"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ORDERS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create or update hook configuration",
+      "note": "Replace {{ORDERS_API_KEY}} with your API key",
+      "url": "https://vtex.local/api/orders/hook/config"
+    }
+  ]
+}

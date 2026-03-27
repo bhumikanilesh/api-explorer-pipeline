@@ -1,0 +1,52 @@
+{
+  "id": "whapi.com_sessions",
+  "info": {
+    "base_url": "https://sandbox.whapi.com/v2/sessions",
+    "description": "Obtains a one-time Service Ticket that can be used to access other CAS enabled William Hill services that are not available through the standard suite of APIs. You first need to have logged in a...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Sessions API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "extended": false,
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Logs in a customer and obtains an authentication ticket.",
+      "url": "https://sandbox.whapi.com/v2/sessions/tickets"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Log out a customer.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.whapi.com/v2/sessions/tickets/{{TGT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Checks the validity of a session ticket.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.whapi.com/v2/sessions/tickets/{{TGT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Obtains a one-time Service Ticket that can be used to access other William Hill services.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.whapi.com/v2/sessions/tickets/{{TGT}}/serviceTicket"
+    }
+  ]
+}

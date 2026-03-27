@@ -1,0 +1,186 @@
+{
+  "id": "xero.com_xero_bankfeeds",
+  "info": {
+    "base_url": "https://api.xero.com/bankfeeds.xro/1.0",
+    "description": "By passing in a statement id, you can search for matching statements",
+    "source": "apis.guru",
+    "tags": [
+      "embedding",
+      "finance"
+    ],
+    "title": "Xero Bank Feeds API",
+    "version": "2.9.4"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_BANK_FEEDS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Searches for feed connections",
+      "note": "Replace {{XERO_BANK_FEEDS_API_KEY}} with your API key",
+      "url": "https://api.xero.com/bankfeeds.xro/1.0/FeedConnections"
+    },
+    {
+      "body": {
+        "items": [
+          {
+            "accountId": "079a88ea-276d-41fb-a1f1-366ef3e22921",
+            "accountName": "Joe's Savings Account",
+            "accountNumber": "3809087654321500",
+            "accountToken": "10000123",
+            "accountType": "BANK",
+            "country": "GB",
+            "currency": "AUD",
+            "error": {
+              "detail": "The application has not been configured to use these API endpoints.",
+              "status": 403,
+              "title": "Invalid Application",
+              "type": "invalid-application"
+            },
+            "id": "0d3cf8d-95dc-4466-8dc0-47e6d1197e28",
+            "status": "REJECTED"
+          }
+        ],
+        "pagination": {
+          "itemCount": 2,
+          "page": 1,
+          "pageCount": 1,
+          "pageSize": 10
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_BANK_FEEDS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create one or more new feed connection",
+      "note": "Replace {{XERO_BANK_FEEDS_API_KEY}} with your API key",
+      "url": "https://api.xero.com/bankfeeds.xro/1.0/FeedConnections"
+    },
+    {
+      "body": {
+        "items": [
+          {
+            "accountId": "079a88ea-276d-41fb-a1f1-366ef3e22921",
+            "accountName": "Joe's Savings Account",
+            "accountNumber": "3809087654321500",
+            "accountToken": "10000123",
+            "accountType": "BANK",
+            "country": "GB",
+            "currency": "AUD",
+            "error": {
+              "detail": "The application has not been configured to use these API endpoints.",
+              "status": 403,
+              "title": "Invalid Application",
+              "type": "invalid-application"
+            },
+            "id": "0d3cf8d-95dc-4466-8dc0-47e6d1197e28",
+            "status": "REJECTED"
+          }
+        ],
+        "pagination": {
+          "itemCount": 2,
+          "page": 1,
+          "pageCount": 1,
+          "pageSize": 10
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_BANK_FEEDS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete an existing feed connection",
+      "note": "Replace {{XERO_BANK_FEEDS_API_KEY}} with your API key",
+      "url": "https://api.xero.com/bankfeeds.xro/1.0/FeedConnections/DeleteRequests"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_BANK_FEEDS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve single feed connection based on a unique id provided",
+      "note": "Replace {{XERO_BANK_FEEDS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/bankfeeds.xro/1.0/FeedConnections/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_BANK_FEEDS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all statements",
+      "note": "Replace {{XERO_BANK_FEEDS_API_KEY}} with your API key",
+      "url": "https://api.xero.com/bankfeeds.xro/1.0/Statements"
+    },
+    {
+      "body": {
+        "items": [
+          {
+            "endBalance": {
+              "amount": "10.1340",
+              "creditDebitIndicator": "CREDIT"
+            },
+            "endDate": "2018-07-27",
+            "errors": [
+              {
+                "detail": "The application has not been configured to use these API endpoints.",
+                "status": 403,
+                "title": "Invalid Application",
+                "type": "invalid-application"
+              }
+            ],
+            "feedConnectionId": "87cb0dc8-fa32-409c-b622-19f8de8dcc83",
+            "id": "ba4f3127-5e46-427d-80ea-dea2fcd26afe",
+            "startBalance": {
+              "amount": "9.0000",
+              "creditDebitIndicator": "CREDIT"
+            },
+            "startDate": "2018-07-27",
+            "statementLineCount": 1,
+            "statementLines": [
+              {
+                "amount": "5.00",
+                "chequeNumber": "021",
+                "creditDebitIndicator": "CREDIT",
+                "description": "Description for statement line 2",
+                "payeeName": "Payee name for statement line 2",
+                "postedDate": "2018-06-10",
+                "reference": "Reference for statement line 2",
+                "transactionId": "transaction-id-2"
+              }
+            ],
+            "status": "PENDING"
+          }
+        ],
+        "pagination": {
+          "itemCount": 2,
+          "page": 1,
+          "pageCount": 1,
+          "pageSize": 10
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_BANK_FEEDS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates one or more new statements",
+      "note": "Replace {{XERO_BANK_FEEDS_API_KEY}} with your API key",
+      "url": "https://api.xero.com/bankfeeds.xro/1.0/Statements"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_BANK_FEEDS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve single statement based on unique id provided",
+      "note": "Replace {{XERO_BANK_FEEDS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/bankfeeds.xro/1.0/Statements/{{STATEMENT_I_D}}"
+    }
+  ]
+}

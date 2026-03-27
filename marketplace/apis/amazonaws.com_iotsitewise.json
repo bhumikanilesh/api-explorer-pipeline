@@ -1,0 +1,839 @@
+{
+  "id": "amazonaws.com_iotsitewise",
+  "info": {
+    "base_url": "http://iotsitewise.{region}.amazonaws.com",
+    "description": "Retrieves information about a gateway capability configuration. Each gateway capability defines data sources for a gateway. A capability configuration can contain multiple data source configurations....",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "AWS IoT SiteWise",
+    "version": "2019-12-02"
+  },
+  "requests": [
+    {
+      "body": {
+        "childAssetId": "",
+        "clientToken": "",
+        "hierarchyId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /assets/{assetId}/associate",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/assets/{{ASSET_ID}}/associate"
+    },
+    {
+      "body": {
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /timeseries/associate/#alias&assetId&propertyId",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/timeseries/associate/#alias&assetId&propertyId"
+    },
+    {
+      "body": {
+        "assetIds": [
+          ""
+        ],
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /projects/{projectId}/assets/associate",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/projects/{{PROJECT_ID}}/assets/associate"
+    },
+    {
+      "body": {
+        "assetIds": [
+          ""
+        ],
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /projects/{projectId}/assets/disassociate",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/projects/{{PROJECT_ID}}/assets/disassociate"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "aggregateTypes": {},
+            "assetId": {},
+            "endDate": {},
+            "entryId": {},
+            "propertyAlias": {},
+            "propertyId": {},
+            "qualities": {},
+            "resolution": {},
+            "startDate": {},
+            "timeOrdering": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /properties/batch/aggregates",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/properties/batch/aggregates"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "assetId": {},
+            "entryId": {},
+            "propertyAlias": {},
+            "propertyId": {}
+          }
+        ],
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /properties/batch/latest",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/properties/batch/latest"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "assetId": {},
+            "endDate": {},
+            "entryId": {},
+            "propertyAlias": {},
+            "propertyId": {},
+            "qualities": {},
+            "startDate": {},
+            "timeOrdering": {}
+          }
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /properties/batch/history",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/properties/batch/history"
+    },
+    {
+      "body": {
+        "entries": [
+          {
+            "assetId": {},
+            "entryId": {},
+            "propertyAlias": {},
+            "propertyId": {},
+            "propertyValues": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /properties",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/properties"
+    },
+    {
+      "body": {
+        "accessPolicyIdentity": {
+          "group": {
+            "id": {}
+          },
+          "iamRole": {
+            "arn": {}
+          },
+          "iamUser": {
+            "arn": {}
+          },
+          "user": {
+            "id": {}
+          }
+        },
+        "accessPolicyPermission": "ADMINISTRATOR",
+        "accessPolicyResource": {
+          "portal": {
+            "id": {}
+          },
+          "project": {
+            "id": {}
+          }
+        },
+        "clientToken": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /access-policies",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/access-policies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /access-policies",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/access-policies"
+    },
+    {
+      "body": {
+        "assetDescription": "",
+        "assetModelId": "",
+        "assetName": "",
+        "clientToken": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /assets",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/assets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assets",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/assets"
+    },
+    {
+      "body": {
+        "assetModelCompositeModels": [
+          {
+            "description": {},
+            "name": {},
+            "properties": {},
+            "type": {}
+          }
+        ],
+        "assetModelDescription": "",
+        "assetModelHierarchies": [
+          {
+            "childAssetModelId": {},
+            "name": {}
+          }
+        ],
+        "assetModelName": "",
+        "assetModelProperties": [
+          {
+            "dataType": {},
+            "dataTypeSpec": {},
+            "name": {},
+            "type": {
+              "attribute": {},
+              "measurement": {},
+              "metric": {},
+              "transform": {}
+            },
+            "unit": {}
+          }
+        ],
+        "clientToken": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /asset-models",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/asset-models"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /asset-models",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/asset-models"
+    },
+    {
+      "body": {
+        "errorReportLocation": {
+          "bucket": {},
+          "prefix": {}
+        },
+        "files": [
+          {
+            "bucket": {},
+            "key": {},
+            "versionId": {}
+          }
+        ],
+        "jobConfiguration": {
+          "fileFormat": {
+            "csv": {
+              "columnNames": {}
+            }
+          }
+        },
+        "jobName": "",
+        "jobRoleArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /jobs",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /jobs",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/jobs"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "dashboardDefinition": "",
+        "dashboardDescription": "",
+        "dashboardName": "",
+        "projectId": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /dashboards",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/dashboards"
+    },
+    {
+      "body": {
+        "gatewayName": "",
+        "gatewayPlatform": {
+          "greengrass": {
+            "groupArn": {}
+          },
+          "greengrassV2": {
+            "coreDeviceThingName": {}
+          }
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /20200301/gateways",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/20200301/gateways"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /20200301/gateways",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/20200301/gateways"
+    },
+    {
+      "body": {
+        "alarms": {
+          "alarmRoleArn": {},
+          "notificationLambdaArn": {}
+        },
+        "clientToken": "",
+        "notificationSenderEmail": "",
+        "portalAuthMode": "IAM",
+        "portalContactEmail": "",
+        "portalDescription": "",
+        "portalLogoImageFile": {
+          "data": {},
+          "type": {}
+        },
+        "portalName": "",
+        "roleArn": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /portals",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/portals"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /portals",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/portals"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "portalId": "",
+        "projectDescription": "",
+        "projectName": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /projects",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/projects"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /access-policies/{accessPolicyId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/access-policies/{{ACCESS_POLICY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /access-policies/{accessPolicyId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/access-policies/{{ACCESS_POLICY_ID}}"
+    },
+    {
+      "body": {
+        "accessPolicyIdentity": {
+          "group": {
+            "id": {}
+          },
+          "iamRole": {
+            "arn": {}
+          },
+          "iamUser": {
+            "arn": {}
+          },
+          "user": {
+            "id": {}
+          }
+        },
+        "accessPolicyPermission": "ADMINISTRATOR",
+        "accessPolicyResource": {
+          "portal": {
+            "id": {}
+          },
+          "project": {
+            "id": {}
+          }
+        },
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /access-policies/{accessPolicyId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/access-policies/{{ACCESS_POLICY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /assets/{assetId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/assets/{{ASSET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assets/{assetId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/assets/{{ASSET_ID}}"
+    },
+    {
+      "body": {
+        "assetDescription": "",
+        "assetName": "",
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assets/{assetId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/assets/{{ASSET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /asset-models/{assetModelId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/asset-models/{{ASSET_MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /asset-models/{assetModelId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/asset-models/{{ASSET_MODEL_ID}}"
+    },
+    {
+      "body": {
+        "assetModelCompositeModels": [
+          {
+            "description": {},
+            "id": {},
+            "name": {},
+            "properties": {},
+            "type": {}
+          }
+        ],
+        "assetModelDescription": "",
+        "assetModelHierarchies": [
+          {
+            "childAssetModelId": {},
+            "id": {},
+            "name": {}
+          }
+        ],
+        "assetModelName": "",
+        "assetModelProperties": [
+          {
+            "dataType": {},
+            "dataTypeSpec": {},
+            "id": {},
+            "name": {},
+            "type": {
+              "attribute": {},
+              "measurement": {},
+              "metric": {},
+              "transform": {}
+            },
+            "unit": {}
+          }
+        ],
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /asset-models/{assetModelId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/asset-models/{{ASSET_MODEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /dashboards/{dashboardId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/dashboards/{{DASHBOARD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /dashboards/{dashboardId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/dashboards/{{DASHBOARD_ID}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "dashboardDefinition": "",
+        "dashboardDescription": "",
+        "dashboardName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /dashboards/{dashboardId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/dashboards/{{DASHBOARD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /20200301/gateways/{gatewayId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/20200301/gateways/{{GATEWAY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /20200301/gateways/{gatewayId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/20200301/gateways/{{GATEWAY_ID}}"
+    },
+    {
+      "body": {
+        "gatewayName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /20200301/gateways/{gatewayId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/20200301/gateways/{{GATEWAY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /portals/{portalId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/portals/{{PORTAL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /portals/{portalId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/portals/{{PORTAL_ID}}"
+    },
+    {
+      "body": {
+        "alarms": {
+          "alarmRoleArn": {},
+          "notificationLambdaArn": {}
+        },
+        "clientToken": "",
+        "notificationSenderEmail": "",
+        "portalContactEmail": "",
+        "portalDescription": "",
+        "portalLogoImage": {
+          "file": {
+            "data": {},
+            "type": {}
+          },
+          "id": {}
+        },
+        "portalName": "",
+        "roleArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /portals/{portalId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/portals/{{PORTAL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /projects/{projectId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /projects/{projectId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "projectDescription": "",
+        "projectName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /projects/{projectId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/projects/{{PROJECT_ID}}"
+    },
+    {
+      "body": {
+        "clientToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /timeseries/delete/",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/timeseries/delete/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /assets/{assetId}/properties/{propertyId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/assets/{{ASSET_ID}}/properties/{{PROPERTY_ID}}"
+    },
+    {
+      "body": {
+        "clientToken": "",
+        "propertyAlias": "",
+        "propertyNotificationState": "ENABLED",
+        "propertyUnit": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /assets/{assetId}/properties/{propertyId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/assets/{{ASSET_ID}}/properties/{{PROPERTY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /jobs/{jobId}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /configuration/account/encryption",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/configuration/account/encryption"
+    },
+    {
+      "body": {
+        "encryptionType": "SITEWISE_DEFAULT_ENCRYPTION",
+        "kmsKeyId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /configuration/account/encryption",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/configuration/account/encryption"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_SITEWISE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /20200301/gateways/{gatewayId}/capability/{capabilityNamespace}",
+      "note": "Replace {{AWS_IOT_SITEWISE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://iotsitewise.{{REGION}}.amazonaws.com/20200301/gateways/{{GATEWAY_ID}}/capability/{{CAPABILITY_NAMESPACE}}"
+    }
+  ]
+}

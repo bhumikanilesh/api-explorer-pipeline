@@ -1,0 +1,75 @@
+{
+  "id": "amazonaws.com_streams.dynamodb",
+  "info": {
+    "base_url": "http://streams.dynamodb.{region}.amazonaws.com",
+    "description": "Returns an array of stream ARNs associated with the current account and endpoint. If the TableName parameter is present, then ListStreams will return only the streams ARNs for that table.  You can...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Amazon DynamoDB Streams",
+    "version": "2012-08-10"
+  },
+  "requests": [
+    {
+      "body": {
+        "ExclusiveStartShardId": {},
+        "Limit": {},
+        "StreamArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_DYNAMODB_STREAMS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=DynamoDBStreams_20120810.DescribeStream",
+      "note": "Replace {{AMAZON_DYNAMODB_STREAMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://streams.dynamodb.{{REGION}}.amazonaws.com/#X-Amz-Target=DynamoDBStreams_20120810.DescribeStream"
+    },
+    {
+      "body": {
+        "Limit": {},
+        "ShardIterator": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_DYNAMODB_STREAMS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=DynamoDBStreams_20120810.GetRecords",
+      "note": "Replace {{AMAZON_DYNAMODB_STREAMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://streams.dynamodb.{{REGION}}.amazonaws.com/#X-Amz-Target=DynamoDBStreams_20120810.GetRecords"
+    },
+    {
+      "body": {
+        "SequenceNumber": {},
+        "ShardId": {},
+        "ShardIteratorType": {},
+        "StreamArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_DYNAMODB_STREAMS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=DynamoDBStreams_20120810.GetShardIterator",
+      "note": "Replace {{AMAZON_DYNAMODB_STREAMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://streams.dynamodb.{{REGION}}.amazonaws.com/#X-Amz-Target=DynamoDBStreams_20120810.GetShardIterator"
+    },
+    {
+      "body": {
+        "ExclusiveStartStreamArn": {},
+        "Limit": {},
+        "TableName": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_DYNAMODB_STREAMS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=DynamoDBStreams_20120810.ListStreams",
+      "note": "Replace {{AMAZON_DYNAMODB_STREAMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://streams.dynamodb.{{REGION}}.amazonaws.com/#X-Amz-Target=DynamoDBStreams_20120810.ListStreams"
+    }
+  ]
+}

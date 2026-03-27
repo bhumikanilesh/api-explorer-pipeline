@@ -1,0 +1,997 @@
+{
+  "id": "atlassian.com_jira",
+  "info": {
+    "base_url": "https://your-domain.atlassian.net",
+    "description": "Deletes a dashboard.\n\n**[Permissions](#permissions) required:** None\n\nThe dashboard to be deleted must be owned by the user.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "The Jira Cloud platform REST API",
+    "version": "1001.0.0-SNAPSHOT"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get announcement banner configuration",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/announcementBanner"
+    },
+    {
+      "body": {
+        "isDismissible": false,
+        "isEnabled": false,
+        "message": "",
+        "visibility": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update announcement banner configuration",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/announcementBanner"
+    },
+    {
+      "body": {
+        "updates": [
+          {
+            "customField": "",
+            "issueIds": [
+              0
+            ],
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update custom fields",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/app/field/value"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get custom field configurations",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/app/field/{{FIELD_ID_OR_KEY}}/context/configuration"
+    },
+    {
+      "body": {
+        "configurations": [
+          {
+            "configuration": {},
+            "fieldContextId": "",
+            "id": "",
+            "schema": {}
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update custom field configurations",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/app/field/{{FIELD_ID_OR_KEY}}/context/configuration"
+    },
+    {
+      "body": {
+        "updates": [
+          {
+            "issueIds": [
+              0
+            ],
+            "value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update custom field value",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/app/field/{{FIELD_ID_OR_KEY}}/value"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get application property",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/application-properties"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get advanced settings",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/application-properties/advanced-settings"
+    },
+    {
+      "body": {
+        "id": "",
+        "value": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Set application property",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/application-properties/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all application roles",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/applicationrole"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get application role",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/applicationrole/{{KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get attachment content",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/attachment/content/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get Jira attachment settings",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/attachment/meta"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get attachment thumbnail",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/attachment/thumbnail/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete attachment",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/attachment/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get attachment metadata",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/attachment/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all metadata for an expanded attachment",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/attachment/{{ID}}/expand/human"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get contents metadata for an expanded attachment",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/attachment/{{ID}}/expand/raw"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get audit records",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/auditing/record"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get system avatars by type",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/avatar/{{TYPE}}/system"
+    },
+    {
+      "body": {
+        "ids": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get comments by IDs",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/comment/list"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get comment property keys",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/comment/{{COMMENT_ID}}/properties"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete comment property",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/comment/{{COMMENT_ID}}/properties/{{PROPERTY_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get comment property",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/comment/{{COMMENT_ID}}/properties/{{PROPERTY_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Set comment property",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/comment/{{COMMENT_ID}}/properties/{{PROPERTY_KEY}}"
+    },
+    {
+      "body": {
+        "assignee": {
+          "accountId": "",
+          "accountType": "atlassian",
+          "active": false,
+          "applicationRoles": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "avatarUrls": {
+            "16x16": "",
+            "24x24": "",
+            "32x32": "",
+            "48x48": ""
+          },
+          "displayName": "",
+          "emailAddress": "",
+          "expand": "",
+          "groups": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "key": "",
+          "locale": "",
+          "name": "",
+          "self": "",
+          "timeZone": ""
+        },
+        "assigneeType": "PROJECT_DEFAULT",
+        "description": "",
+        "id": "",
+        "isAssigneeTypeValid": false,
+        "lead": {
+          "accountId": "",
+          "accountType": "atlassian",
+          "active": false,
+          "applicationRoles": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "avatarUrls": {
+            "16x16": "",
+            "24x24": "",
+            "32x32": "",
+            "48x48": ""
+          },
+          "displayName": "",
+          "emailAddress": "",
+          "expand": "",
+          "groups": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "key": "",
+          "locale": "",
+          "name": "",
+          "self": "",
+          "timeZone": ""
+        },
+        "leadAccountId": "",
+        "leadUserName": "",
+        "name": "",
+        "project": "",
+        "projectId": 0,
+        "realAssignee": {
+          "accountId": "",
+          "accountType": "atlassian",
+          "active": false,
+          "applicationRoles": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "avatarUrls": {
+            "16x16": "",
+            "24x24": "",
+            "32x32": "",
+            "48x48": ""
+          },
+          "displayName": "",
+          "emailAddress": "",
+          "expand": "",
+          "groups": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "key": "",
+          "locale": "",
+          "name": "",
+          "self": "",
+          "timeZone": ""
+        },
+        "realAssigneeType": "PROJECT_DEFAULT",
+        "self": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create component",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/component"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete component",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/component/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get component",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/component/{{ID}}"
+    },
+    {
+      "body": {
+        "assignee": {
+          "accountId": "",
+          "accountType": "atlassian",
+          "active": false,
+          "applicationRoles": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "avatarUrls": {
+            "16x16": "",
+            "24x24": "",
+            "32x32": "",
+            "48x48": ""
+          },
+          "displayName": "",
+          "emailAddress": "",
+          "expand": "",
+          "groups": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "key": "",
+          "locale": "",
+          "name": "",
+          "self": "",
+          "timeZone": ""
+        },
+        "assigneeType": "PROJECT_DEFAULT",
+        "description": "",
+        "id": "",
+        "isAssigneeTypeValid": false,
+        "lead": {
+          "accountId": "",
+          "accountType": "atlassian",
+          "active": false,
+          "applicationRoles": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "avatarUrls": {
+            "16x16": "",
+            "24x24": "",
+            "32x32": "",
+            "48x48": ""
+          },
+          "displayName": "",
+          "emailAddress": "",
+          "expand": "",
+          "groups": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "key": "",
+          "locale": "",
+          "name": "",
+          "self": "",
+          "timeZone": ""
+        },
+        "leadAccountId": "",
+        "leadUserName": "",
+        "name": "",
+        "project": "",
+        "projectId": 0,
+        "realAssignee": {
+          "accountId": "",
+          "accountType": "atlassian",
+          "active": false,
+          "applicationRoles": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "avatarUrls": {
+            "16x16": "",
+            "24x24": "",
+            "32x32": "",
+            "48x48": ""
+          },
+          "displayName": "",
+          "emailAddress": "",
+          "expand": "",
+          "groups": {
+            "callback": {},
+            "items": [
+              {}
+            ],
+            "max-results": 0,
+            "pagingCallback": {},
+            "size": 0
+          },
+          "key": "",
+          "locale": "",
+          "name": "",
+          "self": "",
+          "timeZone": ""
+        },
+        "realAssigneeType": "PROJECT_DEFAULT",
+        "self": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update component",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/component/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get component issues count",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/component/{{ID}}/relatedIssueCounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get global settings",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/configuration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get selected time tracking provider",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/configuration/timetracking"
+    },
+    {
+      "body": {
+        "key": "",
+        "name": "",
+        "url": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Select time tracking provider",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/configuration/timetracking"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all time tracking providers",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/configuration/timetracking/list"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get time tracking settings",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/configuration/timetracking/options"
+    },
+    {
+      "body": {
+        "defaultUnit": "minute",
+        "timeFormat": "pretty",
+        "workingDaysPerWeek": 0.0,
+        "workingHoursPerDay": 0.0
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Set time tracking settings",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/configuration/timetracking/options"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get custom field option",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/customFieldOption/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get all dashboards",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard"
+    },
+    {
+      "body": {
+        "description": "",
+        "editPermissions": [
+          {
+            "group": {
+              "groupId": "",
+              "name": "",
+              "self": ""
+            },
+            "id": 0,
+            "project": {
+              "archived": false,
+              "archivedBy": {},
+              "archivedDate": "",
+              "assigneeType": "PROJECT_LEAD",
+              "avatarUrls": {},
+              "components": [
+                {}
+              ],
+              "deleted": false,
+              "deletedBy": {},
+              "deletedDate": "",
+              "description": "",
+              "email": "",
+              "expand": "",
+              "favourite": false,
+              "id": "",
+              "insight": {},
+              "isPrivate": false,
+              "issueTypeHierarchy": {},
+              "issueTypes": [
+                {}
+              ],
+              "key": "",
+              "landingPageInfo": {},
+              "lead": {},
+              "name": "",
+              "permissions": {},
+              "projectCategory": {},
+              "projectTypeKey": "software",
+              "properties": {},
+              "retentionTillDate": "",
+              "roles": {},
+              "self": "",
+              "simplified": false,
+              "style": "classic",
+              "url": "",
+              "uuid": "",
+              "versions": [
+                {}
+              ]
+            },
+            "role": {
+              "actors": [
+                {}
+              ],
+              "admin": false,
+              "currentUserRole": false,
+              "default": false,
+              "description": "",
+              "id": 0,
+              "name": "",
+              "roleConfigurable": false,
+              "scope": {},
+              "self": "",
+              "translatedName": ""
+            },
+            "type": "user",
+            "user": {
+              "accountId": "",
+              "active": false,
+              "avatarUrls": {},
+              "displayName": "",
+              "key": "",
+              "name": "",
+              "self": ""
+            }
+          }
+        ],
+        "name": "",
+        "sharePermissions": [
+          {
+            "group": {
+              "groupId": "",
+              "name": "",
+              "self": ""
+            },
+            "id": 0,
+            "project": {
+              "archived": false,
+              "archivedBy": {},
+              "archivedDate": "",
+              "assigneeType": "PROJECT_LEAD",
+              "avatarUrls": {},
+              "components": [
+                {}
+              ],
+              "deleted": false,
+              "deletedBy": {},
+              "deletedDate": "",
+              "description": "",
+              "email": "",
+              "expand": "",
+              "favourite": false,
+              "id": "",
+              "insight": {},
+              "isPrivate": false,
+              "issueTypeHierarchy": {},
+              "issueTypes": [
+                {}
+              ],
+              "key": "",
+              "landingPageInfo": {},
+              "lead": {},
+              "name": "",
+              "permissions": {},
+              "projectCategory": {},
+              "projectTypeKey": "software",
+              "properties": {},
+              "retentionTillDate": "",
+              "roles": {},
+              "self": "",
+              "simplified": false,
+              "style": "classic",
+              "url": "",
+              "uuid": "",
+              "versions": [
+                {}
+              ]
+            },
+            "role": {
+              "actors": [
+                {}
+              ],
+              "admin": false,
+              "currentUserRole": false,
+              "default": false,
+              "description": "",
+              "id": 0,
+              "name": "",
+              "roleConfigurable": false,
+              "scope": {},
+              "self": "",
+              "translatedName": ""
+            },
+            "type": "user",
+            "user": {
+              "accountId": "",
+              "active": false,
+              "avatarUrls": {},
+              "displayName": "",
+              "key": "",
+              "name": "",
+              "self": ""
+            }
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create dashboard",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get available gadgets",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/gadgets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Search for dashboards",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get gadgets",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{DASHBOARD_ID}}/gadget"
+    },
+    {
+      "body": {
+        "color": "",
+        "ignoreUriAndModuleKeyValidation": false,
+        "moduleKey": "",
+        "position": {
+          "The column position of the gadget.": 0,
+          "The row position of the gadget.": 0
+        },
+        "title": "",
+        "uri": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add gadget to dashboard",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{DASHBOARD_ID}}/gadget"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Remove gadget from dashboard",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{DASHBOARD_ID}}/gadget/{{GADGET_ID}}"
+    },
+    {
+      "body": {
+        "color": "",
+        "position": {
+          "The column position of the gadget.": 0,
+          "The row position of the gadget.": 0
+        },
+        "title": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update gadget on dashboard",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{DASHBOARD_ID}}/gadget/{{GADGET_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get dashboard item property keys",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{DASHBOARD_ID}}/items/{{ITEM_ID}}/properties"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete dashboard item property",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{DASHBOARD_ID}}/items/{{ITEM_ID}}/properties/{{PROPERTY_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get dashboard item property",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{DASHBOARD_ID}}/items/{{ITEM_ID}}/properties/{{PROPERTY_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "PUT",
+      "name": "Set dashboard item property",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{DASHBOARD_ID}}/items/{{ITEM_ID}}/properties/{{PROPERTY_KEY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY_BASE64}}"
+      },
+      "method": "DELETE",
+      "name": "Delete dashboard",
+      "note": "Replace {{THE_JIRA_CLOUD_PLATFORM_REST_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://your-domain.atlassian.net/rest/api/3/dashboard/{{ID}}"
+    }
+  ]
+}

@@ -1,0 +1,1029 @@
+{
+  "id": "zoom.us",
+  "info": {
+    "base_url": "https://api.zoom.us/v2",
+    "description": "If you're no longer interested in being a member of an existing channel, you can leave the channel at any time. Use this API to leave a specific channel. After leaving the channel, you can no longer...",
+    "source": "apis.guru",
+    "tags": [
+      "communication",
+      "text-generation"
+    ],
+    "title": "Zoom API",
+    "version": "2.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List sub accounts",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key",
+      "url": "https://api.zoom.us/v2/accounts"
+    },
+    {
+      "body": {
+        "account_name": "",
+        "email": "",
+        "first_name": "",
+        "last_name": "",
+        "options": {
+          "billing_auto_renew": false,
+          "meeting_connector_list": [
+            ""
+          ],
+          "pay_mode": "master",
+          "room_connector_list": [
+            ""
+          ],
+          "share_mc": false,
+          "share_rc": false
+        },
+        "password": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a sub account",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key",
+      "url": "https://api.zoom.us/v2/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Disassociate a sub account",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get sub account details",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get billing information",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/billing"
+    },
+    {
+      "body": {
+        "address": "",
+        "apt": "",
+        "city": "",
+        "country": "",
+        "email": "",
+        "first_name": "",
+        "last_name": "",
+        "phone_number": "",
+        "state": "",
+        "zip": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update billing information",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/billing"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List billing invoices",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/billing/invoices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get invoice details",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/billing/invoices/{{INVOICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get locked settings",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/lock_settings"
+    },
+    {
+      "body": {
+        "email_notification": {
+          "alternative_host_reminder": false,
+          "cancel_meeting_reminder": false,
+          "cloud_recording_available_reminder": false,
+          "jbh_reminder": false,
+          "schedule_for_host_reminder": false
+        },
+        "in_meeting": {
+          "alert_guest_join": false,
+          "allow_show_zoom_windows": false,
+          "annotation": false,
+          "anonymous_question_answer": false,
+          "attendee_on_hold": false,
+          "auto_answer": false,
+          "auto_saving_chat": false,
+          "breakout_room": false,
+          "chat": false,
+          "closed_caption": false,
+          "co_host": false,
+          "custom_data_center_regions": false,
+          "dscp_marking": false,
+          "e2e_encryption": false,
+          "entry_exit_chime": "",
+          "far_end_camera_control": false,
+          "feedback": false,
+          "file_transfer": false,
+          "group_hd": false,
+          "original_audio": false,
+          "polling": false,
+          "post_meeting_feedback": false,
+          "private_chat": false,
+          "remote_control": false,
+          "request_permission_to_unmute": false,
+          "screen_sharing": false,
+          "sending_default_email_invites": false,
+          "show_meeting_control_toolbar": false,
+          "stereo_audio": false,
+          "use_html_format_email": false,
+          "virtual_background": false,
+          "webinar_question_answer": false,
+          "whiteboard": false
+        },
+        "recording": {
+          "account_user_access_recording": false,
+          "auto_delete_cmr": false,
+          "auto_recording": "",
+          "cloud_recording": false,
+          "cloud_recording_download": false,
+          "host_delete_cloud_recording": false,
+          "ip_address_access_control": {
+            "enable": false,
+            "ip_addresses_or_ranges": ""
+          },
+          "local_recording": false,
+          "prevent_host_access_recording": false,
+          "recording_authentication": ""
+        },
+        "schedule_meeting": {
+          "audio_type": false,
+          "embed_password_in_join_link": false,
+          "enforce_login": false,
+          "enforce_login_domains": "",
+          "enforce_login_with_domains": false,
+          "host_video": false,
+          "join_before_host": false,
+          "meeting_authentication": false,
+          "not_store_meeting_topic": false,
+          "participant_video": false,
+          "personal_meeting": false,
+          "require_password_for_instant_meetings": false,
+          "require_password_for_pmi_meetings": false,
+          "require_password_for_scheduling_new_meetings": false
+        },
+        "telephony": {
+          "telephony_regions": false,
+          "third_party_audio": false
+        },
+        "tsp": {
+          "call_out": false,
+          "show_international_numbers_link": false
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update locked settings",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/lock_settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get managed domains",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/managed_domains"
+    },
+    {
+      "body": {
+        "billing_auto_renew": false,
+        "meeting_connector_list": [
+          ""
+        ],
+        "pay_mode": "master",
+        "room_connector_list": [
+          ""
+        ],
+        "share_mc": false,
+        "share_rc": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update options",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/options"
+    },
+    {
+      "body": {
+        "email": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update the account owner",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/owner"
+    },
+    {
+      "body": {
+        "byoc": {
+          "enable": false
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update BYOC settings",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/phone/settings"
+    },
+    {
+      "body": {
+        "emergency_address": {
+          "address_line1": "",
+          "address_line2": "",
+          "city": "",
+          "country": "",
+          "state_code": "",
+          "zip": ""
+        },
+        "extension_number": "800"
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Set up a Zoom Phone account",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/phone/setup"
+    },
+    {
+      "body": {
+        "sip_trunks": [
+          {
+            "carrier_account": "",
+            "id": "",
+            "name": "master SIP Trunk name"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Assign SIP trunks",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/phone/sip_trunk/trunks"
+    },
+    {
+      "body": {
+        "carrier_account": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update SIP trunk details",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/phone/sip_trunk/trunks/{{SIP_TRUNK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get plan Information",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/plans"
+    },
+    {
+      "body": {
+        "contact": {
+          "address": "",
+          "apt": "",
+          "city": "",
+          "country": "",
+          "email": "",
+          "first_name": "",
+          "last_name": "",
+          "phone_number": "",
+          "state": "",
+          "zip": ""
+        },
+        "plan_audio": {
+          "callout_countries": "",
+          "ddi_numbers": 0,
+          "premium_countries": "",
+          "tollfree_countries": "",
+          "type": ""
+        },
+        "plan_base": {
+          "hosts": 0,
+          "type": ""
+        },
+        "plan_large_meeting": [
+          {
+            "hosts": 0,
+            "type": ""
+          }
+        ],
+        "plan_phone": {
+          "plan_base": {
+            "callout_countries": "",
+            "type": ""
+          },
+          "plan_calling": [
+            {
+              "hosts": 0,
+              "type": ""
+            }
+          ],
+          "plan_number": [
+            {
+              "hosts": 0,
+              "type": ""
+            }
+          ]
+        },
+        "plan_recording": "",
+        "plan_room_connector": {
+          "hosts": 0,
+          "type": ""
+        },
+        "plan_webinar": [
+          {
+            "hosts": 0,
+            "type": ""
+          }
+        ],
+        "plan_zoom_rooms": {
+          "hosts": 0,
+          "type": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Subscribe plans",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/plans"
+    },
+    {
+      "body": {
+        "hosts": 0,
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Subscribe additional plan",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/plans/addons"
+    },
+    {
+      "body": {
+        "hosts": 0,
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an additional plan",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/plans/addons"
+    },
+    {
+      "body": {
+        "action": "cancel",
+        "comment": "",
+        "reason": 0,
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Cancel additional plans",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/plans/addons/status"
+    },
+    {
+      "body": {
+        "hosts": 0,
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a base plan",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/plans/base"
+    },
+    {
+      "body": {
+        "action": "",
+        "comment": "",
+        "reason": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Cancel a base plan",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/plans/base/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get plan usage",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/plans/usage"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List recordings of an account",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/recordings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get settings",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/settings"
+    },
+    {
+      "body": {
+        "email_notification": {
+          "alternative_host_reminder": false,
+          "cancel_meeting_reminder": false,
+          "cloud_recording_avaliable_reminder": false,
+          "jbh_reminder": false,
+          "low_host_count_reminder": false,
+          "schedule_for_reminder": false
+        },
+        "feature": {
+          "meeting_capacity": 0
+        },
+        "in_meeting": {
+          "alert_guest_join": false,
+          "allow_live_streaming": false,
+          "allow_participants_to_rename": false,
+          "allow_show_zoom_windows": false,
+          "annotation": false,
+          "anonymous_question_answer": false,
+          "attendee_on_hold": false,
+          "auto_answer": false,
+          "auto_saving_chat": false,
+          "breakout_room": false,
+          "chat": false,
+          "closed_caption": false,
+          "co_host": false,
+          "custom_data_center_regions": false,
+          "custom_live_streaming_service": false,
+          "custom_service_instructions": "",
+          "data_center_regions": [
+            ""
+          ],
+          "dscp_audio": 0,
+          "dscp_marking": false,
+          "dscp_video": 0,
+          "e2e_encryption": false,
+          "entry_exit_chime": "host",
+          "far_end_camera_control": false,
+          "feedback": false,
+          "file_transfer": false,
+          "group_hd": false,
+          "meeting_reactions": false,
+          "original_audio": false,
+          "p2p_connetion": false,
+          "p2p_ports": false,
+          "polling": false,
+          "ports_range": "",
+          "post_meeting_feedback": false,
+          "private_chat": false,
+          "record_play_own_voice": false,
+          "remote_control": false,
+          "request_permission_to_unmute": false,
+          "screen_sharing": false,
+          "sending_default_email_invites": false,
+          "show_a_join_from_your_browser_link": false,
+          "show_meeting_control_toolbar": false,
+          "stereo_audio": false,
+          "use_html_format_email": false,
+          "virtual_background": false,
+          "virtual_background_settings": {
+            "allow_upload_custom": false,
+            "allow_videos": false,
+            "enable": false,
+            "files": [
+              {
+                "id": {},
+                "is_default": {},
+                "name": {},
+                "size": {},
+                "type": {}
+              }
+            ]
+          },
+          "watermark": false,
+          "webinar_question_answer": false,
+          "whiteboard": false,
+          "who_can_share_screen": "host",
+          "who_can_share_screen_when_someone_is_sharing": "host",
+          "workplace_by_facebook": false
+        },
+        "integration": {
+          "box": false,
+          "dropbox": false,
+          "google_calendar": false,
+          "google_drive": false,
+          "kubi": false,
+          "microsoft_one_drive": false
+        },
+        "profile": {
+          "recording_storage_location": {
+            "allowed_values": [
+              ""
+            ],
+            "value": ""
+          }
+        },
+        "recording": {
+          "account_user_access_recording": false,
+          "allow_recovery_deleted_cloud_recordings": false,
+          "archive": {
+            "enable": false,
+            "settings": {
+              "audio_file": false,
+              "cc_transcript_file": false,
+              "chat_file": false,
+              "chat_with_sender_email": false,
+              "video_file": false
+            },
+            "type": 0
+          },
+          "auto_delete_cmr": false,
+          "auto_delete_cmr_days": 0,
+          "auto_recording": "local",
+          "cloud_recording": false,
+          "cloud_recording_download": false,
+          "cloud_recording_download_host": false,
+          "host_delete_cloud_recording": false,
+          "ip_address_access_control": {
+            "enable": false,
+            "ip_addresses_or_ranges": ""
+          },
+          "local_recording": false,
+          "prevent_host_access_recording": false,
+          "record_audio_file": false,
+          "record_gallery_view": false,
+          "record_speaker_view": false,
+          "recording_audio_transcript": false,
+          "recording_disclaimer": false,
+          "recording_password_requirement": {
+            "have_letter": false,
+            "have_number": false,
+            "have_special_character": false,
+            "length": 0,
+            "only_allow_numeric": false
+          },
+          "required_password_for_existing_cloud_recordings": false,
+          "save_chat_text": false,
+          "show_timestamp": false
+        },
+        "schedule_meeting": {
+          "audio_type": "both",
+          "enforce_login": false,
+          "enforce_login_domains": "",
+          "enforce_login_with_domains": false,
+          "force_pmi_jbh_password": false,
+          "host_video": false,
+          "join_before_host": false,
+          "meeting_password_requirement": {
+            "consecutive_characters_length": 0,
+            "have_letter": false,
+            "have_number": false,
+            "have_special_character": false,
+            "have_upper_and_lower_characters": false,
+            "length": 0,
+            "only_allow_numeric": false,
+            "weak_enhance_detection": false
+          },
+          "not_store_meeting_topic": false,
+          "participant_video": false,
+          "personal_meeting": false,
+          "require_password_for_instant_meetings": false,
+          "require_password_for_pmi_meetings": "jbh_only",
+          "require_password_for_scheduled_meetings": false,
+          "require_password_for_scheduling_new_meetings": false,
+          "use_pmi_for_instant_meetings": false,
+          "use_pmi_for_scheduled_meetings": false
+        },
+        "security": {
+          "admin_change_name_pic": false,
+          "hide_billing_info": false,
+          "import_photos_from_devices": false,
+          "password_requirement": {
+            "consecutive_characters_length": 0,
+            "have_special_character": false,
+            "minimum_password_length": 0,
+            "weak_enhance_detection": false
+          },
+          "sign_again_period_for_inactivity_on_client": 0,
+          "sign_again_period_for_inactivity_on_web": 0,
+          "sign_in_with_two_factor_auth": "all",
+          "sign_in_with_two_factor_auth_groups": [
+            ""
+          ],
+          "sign_in_with_two_factor_auth_roles": [
+            ""
+          ]
+        },
+        "telephony": {
+          "audio_conference_info": "",
+          "telephony_regions": {
+            "selection_values": [
+              ""
+            ]
+          },
+          "third_party_audio": false
+        },
+        "tsp": {
+          "call_out": false,
+          "call_out_countries": [
+            {}
+          ],
+          "display_toll_free_numbers": false,
+          "show_international_numbers_link": false
+        },
+        "zoom_rooms": {
+          "auto_start_stop_scheduled_meetings": false,
+          "cmr_for_instant_meeting": false,
+          "force_private_meeting": false,
+          "hide_host_information": false,
+          "list_meetings_with_calendar": false,
+          "start_airplay_manually": false,
+          "ultrasonic": false,
+          "upcoming_meeting_alert": false,
+          "weekly_system_restart": false,
+          "zr_post_meeting_feedback": false
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update settings",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete virtual background files",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/settings/virtual_backgrounds"
+    },
+    {
+      "body": {
+        "file": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Upload virtual background files",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/settings/virtual_backgrounds"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List internal call-out countries",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/callout_countries"
+    },
+    {
+      "body": {
+        "callout_countries": [
+          {
+            "id": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add internal call-out countries",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/callout_countries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete internal call-out country",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/callout_countries/{{COUNTRY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List internal numbers",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/internal_numbers"
+    },
+    {
+      "body": {
+        "internal_numbers": [
+          {
+            "allow_for_external_meetings": false,
+            "allow_join": false,
+            "country": "",
+            "display_number": "",
+            "labels": "",
+            "languages": "en-GB",
+            "number": "",
+            "type": 0,
+            "visible": false
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add internal numbers",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/internal_numbers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an internal number",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/internal_numbers/{{NUMBER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete all numbers",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/numbers"
+    },
+    {
+      "body": {
+        "phone_numbers": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Assign numbers",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/numbers"
+    },
+    {
+      "body": {
+        "enable": false,
+        "show_callout_internal_number": false,
+        "show_zoom_provided_callout_countries": 0,
+        "show_zoom_provided_numbers": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Assign SIP trunk configuration",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List SIP trunks",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/trunks"
+    },
+    {
+      "body": {
+        "sip_trunks": [
+          {
+            "dnis": "",
+            "id": "",
+            "outbound_caller_id": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Assign SIP trunks",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/trunks"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a SIP trunk",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/sip_trunk/trunks/{{TRUNK_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get trusted domains",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/trusted_domains"
+    },
+    {
+      "body": {
+        "account_id": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Switch a user's account",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/accounts/{{ACCOUNT_ID}}/users/{{USER_ID}}/account"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Download an invoice file",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/api/download/billing/invoices/{{INVOICE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List archived files",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.zoom.us/v2/archive_files"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a channel",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/chat/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a channel",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/chat/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a channel",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/chat/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ZOOM_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Leave a channel",
+      "note": "Replace {{ZOOM_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.zoom.us/v2/chat/channels/{{CHANNEL_ID}}/members/me"
+    }
+  ]
+}

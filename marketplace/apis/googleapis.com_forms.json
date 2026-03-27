@@ -1,0 +1,349 @@
+{
+  "id": "googleapis.com_forms",
+  "info": {
+    "base_url": "https://forms.googleapis.com/",
+    "description": "Change the form with a batch of updates.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Google Forms API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "formId": "",
+        "info": {
+          "description": "",
+          "documentTitle": "",
+          "title": ""
+        },
+        "items": [
+          {
+            "description": "",
+            "imageItem": {
+              "image": {
+                "altText": "",
+                "contentUri": "",
+                "properties": {
+                  "alignment": {},
+                  "width": {}
+                },
+                "sourceUri": ""
+              }
+            },
+            "itemId": "",
+            "pageBreakItem": {},
+            "questionGroupItem": {
+              "grid": {
+                "columns": {
+                  "options": {},
+                  "shuffle": {},
+                  "type": {}
+                },
+                "shuffleQuestions": false
+              },
+              "image": {
+                "altText": "",
+                "contentUri": "",
+                "properties": {
+                  "alignment": {},
+                  "width": {}
+                },
+                "sourceUri": ""
+              },
+              "questions": [
+                {
+                  "choiceQuestion": {},
+                  "dateQuestion": {},
+                  "fileUploadQuestion": {},
+                  "grading": {},
+                  "questionId": {},
+                  "required": {},
+                  "rowQuestion": {},
+                  "scaleQuestion": {},
+                  "textQuestion": {},
+                  "timeQuestion": {}
+                }
+              ]
+            },
+            "questionItem": {
+              "image": {
+                "altText": "",
+                "contentUri": "",
+                "properties": {
+                  "alignment": {},
+                  "width": {}
+                },
+                "sourceUri": ""
+              },
+              "question": {
+                "choiceQuestion": {
+                  "options": {},
+                  "shuffle": {},
+                  "type": {}
+                },
+                "dateQuestion": {
+                  "includeTime": {},
+                  "includeYear": {}
+                },
+                "fileUploadQuestion": {
+                  "folderId": {},
+                  "maxFileSize": {},
+                  "maxFiles": {},
+                  "types": {}
+                },
+                "grading": {
+                  "correctAnswers": {},
+                  "generalFeedback": {},
+                  "pointValue": {},
+                  "whenRight": {},
+                  "whenWrong": {}
+                },
+                "questionId": "",
+                "required": false,
+                "rowQuestion": {
+                  "title": {}
+                },
+                "scaleQuestion": {
+                  "high": {},
+                  "highLabel": {},
+                  "low": {},
+                  "lowLabel": {}
+                },
+                "textQuestion": {
+                  "paragraph": {}
+                },
+                "timeQuestion": {
+                  "duration": {}
+                }
+              }
+            },
+            "textItem": {},
+            "title": "",
+            "videoItem": {
+              "caption": "",
+              "video": {
+                "properties": {
+                  "alignment": {},
+                  "width": {}
+                },
+                "youtubeUri": ""
+              }
+            }
+          }
+        ],
+        "linkedSheetId": "",
+        "responderUri": "",
+        "revisionId": "",
+        "settings": {
+          "quizSettings": {
+            "isQuiz": false
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "POST /v1/forms",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key",
+      "url": "https://forms.googleapis.com//v1/forms"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/forms/{formId}",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://forms.googleapis.com//v1/forms/{{FORM_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/forms/{formId}/responses",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://forms.googleapis.com//v1/forms/{{FORM_ID}}/responses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/forms/{formId}/responses/{responseId}",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://forms.googleapis.com//v1/forms/{{FORM_ID}}/responses/{{RESPONSE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/forms/{formId}/watches",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://forms.googleapis.com//v1/forms/{{FORM_ID}}/watches"
+    },
+    {
+      "body": {
+        "watch": {
+          "createTime": "",
+          "errorType": "ERROR_TYPE_UNSPECIFIED",
+          "eventType": "EVENT_TYPE_UNSPECIFIED",
+          "expireTime": "",
+          "id": "",
+          "state": "STATE_UNSPECIFIED",
+          "target": {
+            "topic": {
+              "topicName": ""
+            }
+          }
+        },
+        "watchId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "POST /v1/forms/{formId}/watches",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://forms.googleapis.com//v1/forms/{{FORM_ID}}/watches"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/forms/{formId}/watches/{watchId}",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://forms.googleapis.com//v1/forms/{{FORM_ID}}/watches/{{WATCH_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/forms/{formId}/watches/{watchId}:renew",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://forms.googleapis.com//v1/forms/{{FORM_ID}}/watches/{{WATCH_ID}}:renew"
+    },
+    {
+      "body": {
+        "includeFormInResponse": false,
+        "requests": [
+          {
+            "createItem": {
+              "item": {
+                "description": "",
+                "imageItem": {
+                  "image": {}
+                },
+                "itemId": "",
+                "pageBreakItem": {},
+                "questionGroupItem": {
+                  "grid": {},
+                  "image": {},
+                  "questions": {}
+                },
+                "questionItem": {
+                  "image": {},
+                  "question": {}
+                },
+                "textItem": {},
+                "title": "",
+                "videoItem": {
+                  "caption": {},
+                  "video": {}
+                }
+              },
+              "location": {
+                "index": 0
+              }
+            },
+            "deleteItem": {
+              "location": {
+                "index": 0
+              }
+            },
+            "moveItem": {
+              "newLocation": {
+                "index": 0
+              },
+              "originalLocation": {
+                "index": 0
+              }
+            },
+            "updateFormInfo": {
+              "info": {
+                "description": "",
+                "documentTitle": "",
+                "title": ""
+              },
+              "updateMask": ""
+            },
+            "updateItem": {
+              "item": {
+                "description": "",
+                "imageItem": {
+                  "image": {}
+                },
+                "itemId": "",
+                "pageBreakItem": {},
+                "questionGroupItem": {
+                  "grid": {},
+                  "image": {},
+                  "questions": {}
+                },
+                "questionItem": {
+                  "image": {},
+                  "question": {}
+                },
+                "textItem": {},
+                "title": "",
+                "videoItem": {
+                  "caption": {},
+                  "video": {}
+                }
+              },
+              "location": {
+                "index": 0
+              },
+              "updateMask": ""
+            },
+            "updateSettings": {
+              "settings": {
+                "quizSettings": {
+                  "isQuiz": {}
+                }
+              },
+              "updateMask": ""
+            }
+          }
+        ],
+        "writeControl": {
+          "requiredRevisionId": "",
+          "targetRevisionId": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_FORMS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "method": "POST",
+      "name": "POST /v1/forms/{formId}:batchUpdate",
+      "note": "Replace {{GOOGLE_FORMS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://forms.googleapis.com//v1/forms/{{FORM_ID}}:batchUpdate"
+    }
+  ]
+}

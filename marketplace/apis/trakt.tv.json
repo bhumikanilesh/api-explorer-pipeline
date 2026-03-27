@@ -1,0 +1,484 @@
+{
+  "id": "trakt.tv",
+  "info": {
+    "base_url": "https://api.trakt.tv",
+    "description": "#### &#10024; Extended Info\n\nReturns all `cast` and `crew` for a movie. Each `cast` member will have a `characters` array and a standard `person` object.\n\nThe `crew` object will be broken up by...",
+    "source": "apis.guru",
+    "tags": [
+      "image-generation",
+      "text-generation",
+      "video",
+      "voice"
+    ],
+    "title": "Trakt API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get DVD releases",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/all/dvd/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get movies",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/all/movies/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get new shows",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/all/shows/new/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get season premieres",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/all/shows/premieres/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get shows",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/all/shows/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get DVD releases",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/my/dvd/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get movies",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/my/movies/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get new shows",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/my/shows/new/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get season premieres",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/my/shows/premieres/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get shows",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/calendars/my/shows/{{START_DATE}}/{{DAYS}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get certifications",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/certifications/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete any active checkins",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key",
+      "url": "https://api.trakt.tv/checkin"
+    },
+    {
+      "body": {
+        "app_date": "2014-09-22",
+        "app_version": "1.0",
+        "message": "Guardians of the Galaxy FTW!",
+        "movie": {
+          "ids": {
+            "imdb": "tt2015381",
+            "slug": "guardians-of-the-galaxy-2014",
+            "tmdb": 118340,
+            "trakt": 28
+          },
+          "title": "Guardians of the Galaxy",
+          "year": 2014
+        },
+        "sharing": {
+          "tumblr": false,
+          "twitter": true
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Check into an item",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key",
+      "url": "https://api.trakt.tv/checkin"
+    },
+    {
+      "body": {
+        "comment": "Oh, I wasn't really listening.",
+        "movie": {
+          "ids": {
+            "imdb": "tt2015381",
+            "slug": "guardians-of-the-galaxy-2014",
+            "tmdb": 118340,
+            "trakt": 28
+          },
+          "title": "Guardians of the Galaxy",
+          "year": 2014
+        },
+        "sharing": {
+          "medium": true,
+          "tumblr": false,
+          "twitter": true
+        },
+        "spoiler": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Post a comment",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key",
+      "url": "https://api.trakt.tv/comments"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get recently created comments",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/recent/{{COMMENT_TYPE}}/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get trending comments",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/trending/{{COMMENT_TYPE}}/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get recently updated comments",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/updates/{{COMMENT_TYPE}}/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a comment or reply",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a comment or reply",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}"
+    },
+    {
+      "body": {
+        "comment": "Agreed, this show is awesome. AMC in general has awesome shows and I can't wait to see what they come up with next.",
+        "spoiler": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a comment or reply",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the attached media item",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}/item"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove like on a comment",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}/like"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Like a comment",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}/like"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all users who liked a comment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}/likes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get replies for a comment",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}/replies"
+    },
+    {
+      "body": {
+        "comment": "Couldn't agree more with your review!",
+        "spoiler": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{TRAKT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Post a reply for a comment",
+      "note": "Replace {{TRAKT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/comments/{{ID}}/replies"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get countries",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/countries/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get genres",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/genres/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get languages",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/languages/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get popular lists",
+      "url": "https://api.trakt.tv/lists/popular"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get trending lists",
+      "url": "https://api.trakt.tv/lists/trending"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get list",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/lists/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all list comments",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/lists/{{ID}}/comments/{{SORT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get items on a list",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/lists/{{ID}}/items/{{TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all users who liked a list",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/lists/{{ID}}/likes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the most anticipated movies",
+      "url": "https://api.trakt.tv/movies/anticipated"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the weekend box office",
+      "url": "https://api.trakt.tv/movies/boxoffice"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the most Collected movies",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/collected/{{PERIOD}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the most played movies",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/played/{{PERIOD}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get popular movies",
+      "url": "https://api.trakt.tv/movies/popular"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the most recommended movies",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/recommended/{{PERIOD}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get trending movies",
+      "url": "https://api.trakt.tv/movies/trending"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get recently updated movie Trakt IDs",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/updates/id/{{START_DATE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get recently updated movies",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/updates/{{START_DATE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the most watched movies",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/watched/{{PERIOD}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a movie",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all movie aliases",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/{{ID}}/aliases"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all movie comments",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/{{ID}}/comments/{{SORT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get lists containing this movie",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/{{ID}}/lists/{{TYPE}}/{{SORT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all people for a movie",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.trakt.tv/movies/{{ID}}/people"
+    }
+  ]
+}

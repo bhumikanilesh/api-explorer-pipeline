@@ -1,0 +1,633 @@
+{
+  "id": "sendgrid.com",
+  "info": {
+    "base_url": "http://api.sendgrid.com/v3",
+    "description": "**This endpoint allows you to create a custom field.**\n\n**You can create up to 120 custom fields.**",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "communication"
+    ],
+    "title": "Email Activity (beta)",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all recent access attempts",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/access_settings/activity"
+    },
+    {
+      "body": {
+        "ids": [
+          1,
+          2,
+          3
+        ]
+      },
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove one or more IPs from the allow list",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/access_settings/whitelist"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of currently allowed IPs",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/access_settings/whitelist"
+    },
+    {
+      "body": {
+        "ips": [
+          {
+            "ip": "192.168.1.1"
+          },
+          {
+            "ip": "192.*.*.*"
+          },
+          {
+            "ip": "192.168.1.3/32"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add one or more IPs to the allow list",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/access_settings/whitelist"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a specific IP from the allowed list",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/access_settings/whitelist/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a specific allowed IP",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/access_settings/whitelist/{{RULE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all alerts",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/alerts"
+    },
+    {
+      "body": {
+        "email_to": "example@example.com",
+        "frequency": "daily",
+        "type": "stats_notification"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a new Alert",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/alerts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an alert",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/alerts/{{ALERT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a specific alert",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/alerts/{{ALERT_ID}}"
+    },
+    {
+      "body": {
+        "email_to": "example@example.com"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update an alert",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/alerts/{{ALERT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all API Keys belonging to the authenticated user",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/api_keys"
+    },
+    {
+      "body": {
+        "name": "My API Key",
+        "scopes": [
+          "mail.send",
+          "alerts.create",
+          "alerts.read"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create API keys",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/api_keys"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete API keys",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/api_keys/{{API_KEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve an existing API Key",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/api_keys/{{API_KEY_ID}}"
+    },
+    {
+      "body": {
+        "name": "A New Hope"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update API key name",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/api_keys/{{API_KEY_ID}}"
+    },
+    {
+      "body": {
+        "name": "Profiles key",
+        "scopes": [
+          "user.profile.read",
+          "user.profile.update"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update API key name and scopes",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/api_keys/{{API_KEY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all suppression groups associated with the user.",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/asm/groups"
+    },
+    {
+      "body": {
+        "description": "",
+        "is_default": false,
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a new suppression group",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/asm/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Suppression Group",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get information on a single suppression group.",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {
+        "description": "Suggestions for items our users might like.",
+        "id": 103,
+        "name": "Item Suggestions"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a suppression group.",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all suppressions for a suppression group",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/groups/{{GROUP_ID}}/suppressions"
+    },
+    {
+      "body": {
+        "recipient_emails": [
+          "test1@example.com",
+          "test2@example.com"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add suppressions to a suppression group",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/groups/{{GROUP_ID}}/suppressions"
+    },
+    {
+      "body": {
+        "recipient_emails": [
+          "test1@example.com",
+          "test2@example.com"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Search for suppressions within a group",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/groups/{{GROUP_ID}}/suppressions/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a suppression from a suppression group",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/groups/{{GROUP_ID}}/suppressions/{{EMAIL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all suppressions",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/asm/suppressions"
+    },
+    {
+      "body": {
+        "recipient_emails": [
+          "test1@example.com",
+          "test2@example.com"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add recipient addresses to the global suppression group.",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/asm/suppressions/global"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Global Suppression",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/suppressions/global/{{EMAIL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Global Suppression",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/suppressions/global/{{EMAIL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all suppression groups for an email address",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/asm/suppressions/{{EMAIL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve email statistics by browser.",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/browsers/stats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all Campaigns",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/campaigns"
+    },
+    {
+      "body": {
+        "categories": [
+          "summer line"
+        ],
+        "custom_unsubscribe_url": "",
+        "html_content": "<html><head><title></title></head><body><p>Check out our summer line!</p></body></html>",
+        "id": 986724,
+        "ip_pool": "marketing",
+        "list_ids": [
+          110,
+          124
+        ],
+        "plain_content": "Check out our summer line!",
+        "segment_ids": [
+          110
+        ],
+        "sender_id": 124451,
+        "status": "Draft",
+        "subject": "New Products for Summer!",
+        "suppression_group_id": 42,
+        "title": "May Newsletter"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/campaigns"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a single campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}"
+    },
+    {
+      "body": {
+        "categories": [
+          "summer line"
+        ],
+        "html_content": "<html><head><title></title></head><body><p>Check out our summer line!</p></body></html>",
+        "plain_content": "Check out our summer line!",
+        "subject": "New Products for Summer!",
+        "title": "May Newsletter"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Unschedule a Scheduled Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}/schedules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "View Scheduled Time of a Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}/schedules"
+    },
+    {
+      "body": {
+        "send_at": 1489451436
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update a Scheduled Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}/schedules"
+    },
+    {
+      "body": {
+        "send_at": 1489771528
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Schedule a Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}/schedules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Send a Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}/schedules/now"
+    },
+    {
+      "body": {
+        "to": "your.email@example.com"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Send a Test Campaign",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/campaigns/{{CAMPAIGN_ID}}/schedules/test"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all categories",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Email Statistics for Categories",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/categories/stats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve sums of email stats for each category [Needs: Stats object defined, has category ID?]",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/categories/stats/sums"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve email statistics by client type.",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/clients/stats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve stats by a specific client type.",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.sendgrid.com/v3/clients/{{CLIENT_TYPE}}/stats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve all custom fields",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/contactdb/custom_fields"
+    },
+    {
+      "body": {
+        "name": "pet",
+        "type": "text"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{EMAIL_ACTIVITY_BETA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create a Custom Field",
+      "note": "Replace {{EMAIL_ACTIVITY_BETA_API_KEY}} with your API key",
+      "url": "http://api.sendgrid.com/v3/contactdb/custom_fields"
+    }
+  ]
+}

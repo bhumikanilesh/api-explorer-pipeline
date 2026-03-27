@@ -1,0 +1,189 @@
+{
+  "id": "azure.com_managementgroups-management",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Gets tenant backfill status",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Management Groups",
+    "version": "2019-11-01"
+  },
+  "requests": [
+    {
+      "body": {
+        "name": "",
+        "type": "Microsoft.Management/managementGroups"
+      },
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Management/checkNameAvailability",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Management/checkNameAvailability"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Management/getEntities",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Management/getEntities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Management/managementGroups",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /providers/Microsoft.Management/managementGroups/{groupId}",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Management/managementGroups/{groupId}",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}"
+    },
+    {
+      "body": {
+        "displayName": "",
+        "parentId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /providers/Microsoft.Management/managementGroups/{groupId}",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "children": [
+            {
+              "children": [
+                {}
+              ],
+              "displayName": "",
+              "id": "",
+              "name": "",
+              "roles": [
+                ""
+              ],
+              "type": "Microsoft.Management/managementGroups"
+            }
+          ],
+          "details": {
+            "parent": {
+              "displayName": "",
+              "id": "",
+              "name": ""
+            },
+            "updatedBy": "",
+            "updatedTime": "",
+            "version": 0.0
+          },
+          "displayName": "",
+          "roles": [
+            ""
+          ],
+          "tenantId": ""
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /providers/Microsoft.Management/managementGroups/{groupId}",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Management/managementGroups/{groupId}/descendants",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/descendants"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /providers/Microsoft.Management/managementGroups/{groupId}/subscriptions/{subscriptionId}",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/subscriptions/{{SUBSCRIPTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "PUT /providers/Microsoft.Management/managementGroups/{groupId}/subscriptions/{subscriptionId}",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/subscriptions/{{SUBSCRIPTION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Management/operations",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Management/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Management/startTenantBackfill",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Management/startTenantBackfill"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{MANAGEMENT_GROUPS_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Management/tenantBackfillStatus",
+      "note": "Replace {{MANAGEMENT_GROUPS_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Management/tenantBackfillStatus"
+    }
+  ]
+}

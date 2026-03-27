@@ -1,0 +1,530 @@
+{
+  "id": "cpy.re_peertube",
+  "info": {
+    "base_url": "https://peertube2.cpy.re",
+    "description": "PeerTube provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "PeerTube",
+    "version": "5.1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List abuses",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/abuses"
+    },
+    {
+      "body": {
+        "account": {
+          "id": 0
+        },
+        "comment": {
+          "id": {}
+        },
+        "predefinedReasons": [
+          "violentOrAbusive"
+        ],
+        "reason": "",
+        "video": {
+          "endAt": 0,
+          "id": {},
+          "startAt": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Report an abuse",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/abuses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an abuse",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/abuses/{{ABUSE_ID}}"
+    },
+    {
+      "body": {
+        "moderationComment": "",
+        "state": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update an abuse",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/abuses/{{ABUSE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List messages of an abuse",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/abuses/{{ABUSE_ID}}/messages"
+    },
+    {
+      "body": {
+        "message": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add message to an abuse",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/abuses/{{ABUSE_ID}}/messages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete an abuse message",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/abuses/{{ABUSE_ID}}/messages/{{ABUSE_MESSAGE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List accounts",
+      "url": "https://peertube2.cpy.re/api/v1/accounts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get an account",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/accounts/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List followers of an account",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/accounts/{{NAME}}/followers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List ratings of an account",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/accounts/{{NAME}}/ratings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the synchronizations of video channels of an account",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/accounts/{{NAME}}/video-channel-syncs"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List video channels of an account",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/accounts/{{NAME}}/video-channels"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List playlists of an account",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/accounts/{{NAME}}/video-playlists"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List videos of an account",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/accounts/{{NAME}}/videos"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get block status of accounts/hosts",
+      "url": "https://peertube2.cpy.re/api/v1/blocklist/status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get instance public configuration",
+      "url": "https://peertube2.cpy.re/api/v1/config"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get instance \"About\" information",
+      "url": "https://peertube2.cpy.re/api/v1/config/about"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete instance runtime configuration",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/config/custom"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get instance runtime configuration",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/config/custom"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Set instance runtime configuration",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/config/custom"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get instance custom homepage",
+      "url": "https://peertube2.cpy.re/api/v1/custom-pages/homepage/instance"
+    },
+    {
+      "body": {
+        "content": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Set instance custom homepage",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/custom-pages/homepage/instance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Pause job queue",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/jobs/pause"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Resume job queue",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/jobs/resume"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List instance jobs",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/jobs/{{STATE}}"
+    },
+    {
+      "body": {
+        "downloadedBytesHTTP": 0.0,
+        "downloadedBytesP2P": 0.0,
+        "errors": 0.0,
+        "fps": 0.0,
+        "playerMode": "p2p-media-loader",
+        "resolution": 0.0,
+        "resolutionChanges": 0.0,
+        "uploadedBytesP2P": 0.0,
+        "videoId": 42
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create playback metrics",
+      "url": "https://peertube2.cpy.re/api/v1/metrics/playback"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Login prerequisite",
+      "url": "https://peertube2.cpy.re/api/v1/oauth-clients/local"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List plugins",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/plugins"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List available plugins",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/plugins/available"
+    },
+    {
+      "body": {
+        "npmName": "peertube-plugin-auth-ldap"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Install a plugin",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/plugins/install"
+    },
+    {
+      "body": {
+        "npmName": "peertube-plugin-auth-ldap"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Uninstall a plugin",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/plugins/uninstall"
+    },
+    {
+      "body": {
+        "npmName": "peertube-plugin-auth-ldap"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update a plugin",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/plugins/update"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a plugin",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/plugins/{{NPM_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a plugin's public settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/plugins/{{NPM_NAME}}/public-settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a plugin's registered settings",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/plugins/{{NPM_NAME}}/registered-settings"
+    },
+    {
+      "body": {
+        "settings": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Set a plugin's settings",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/plugins/{{NPM_NAME}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Search channels",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://peertube2.cpy.re/api/v1/search/video-channels"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Search playlists",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://peertube2.cpy.re/api/v1/search/video-playlists"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Search videos",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://peertube2.cpy.re/api/v1/search/videos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get instance audit logs",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/server/audit-logs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List account blocks",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/server/blocklist/accounts"
+    },
+    {
+      "body": {
+        "accountName": "chocobozzz@example.org"
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Block an account",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/server/blocklist/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unblock an account by its handle",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/server/blocklist/accounts/{{ACCOUNT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "List server blocks",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/server/blocklist/servers"
+    },
+    {
+      "body": {
+        "host": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Block a server",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key",
+      "url": "https://peertube2.cpy.re/api/v1/server/blocklist/servers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Unblock a server by its domain",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/server/blocklist/servers/{{HOST}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List instances following the server",
+      "url": "https://peertube2.cpy.re/api/v1/server/followers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove or reject a follower to your server",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/server/followers/{{NAME_WITH_HOST}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{PEERTUBE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Accept a pending follower to your server",
+      "note": "Replace {{PEERTUBE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://peertube2.cpy.re/api/v1/server/followers/{{NAME_WITH_HOST}}/accept"
+    }
+  ]
+}

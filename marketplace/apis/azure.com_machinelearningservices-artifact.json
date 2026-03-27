@@ -1,0 +1,273 @@
+{
+  "id": "azure.com_machinelearningservices-artifact",
+  "info": {
+    "base_url": "https://azure.local",
+    "description": "Get writable shared access signature for a specific Artifact.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Artifact",
+    "version": "2019-09-30"
+  },
+  "requests": [
+    {
+      "body": {
+        "artifactIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get Batch Artifacts by Ids.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/batch/metadata"
+    },
+    {
+      "body": {
+        "artifactId": "",
+        "container": "",
+        "createdTime": "",
+        "dataPath": {
+          "dataStoreName": "",
+          "relativePath": "",
+          "sqlDataPath": {
+            "sqlQuery": "",
+            "sqlStoredProcedureName": "",
+            "sqlStoredProcedureParams": [
+              {
+                "name": "",
+                "type": "String",
+                "value": ""
+              }
+            ],
+            "sqlTableName": ""
+          }
+        },
+        "etag": "",
+        "origin": "",
+        "path": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create Artifact.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/metadata"
+    },
+    {
+      "body": {
+        "artifactId": "",
+        "container": "",
+        "createdTime": "",
+        "dataPath": {
+          "dataStoreName": "",
+          "relativePath": "",
+          "sqlDataPath": {
+            "sqlQuery": "",
+            "sqlStoredProcedureName": "",
+            "sqlStoredProcedureParams": [
+              {
+                "name": "",
+                "type": "String",
+                "value": ""
+              }
+            ],
+            "sqlTableName": ""
+          }
+        },
+        "etag": "",
+        "origin": "",
+        "path": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an Artifact for an existing data location.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/register"
+    },
+    {
+      "body": {
+        "artifactIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get Batch Artifacts storage by Ids.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/storageuri/batch/metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Artifacts metadata in a container or path.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Artifact Metadata.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/batch"
+    },
+    {
+      "body": {
+        "artifactPrefix": "",
+        "containerSas": "",
+        "containerUri": "",
+        "prefix": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Batch ingest using shared access signature.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/batch/ingest/containersas"
+    },
+    {
+      "body": {
+        "paths": [
+          {
+            "path": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a batch of empty Artifacts.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/batch/metadata"
+    },
+    {
+      "body": {
+        "paths": [
+          {
+            "path": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete Batch of Artifact Metadata.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/batch/metadata:delete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Artifact content by Id.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/content"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Upload Artifact content.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/content"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Artifact content information.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/contentinfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Artifact storage content information.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/contentinfo/storageuri"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Artifact Metadata.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Artifact metadata by Id.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get shared access signature for an Artifact",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/prefix/contentinfo"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get storage Uri for Artifacts in a path.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/prefix/contentinfo/storageuri"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{ARTIFACT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get writable shared access signature for Artifact.",
+      "note": "Replace {{ARTIFACT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://azure.local/artifact/v2.0/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.MachineLearningServices/workspaces/{{WORKSPACE_NAME}}/artifacts/{{ORIGIN}}/{{CONTAINER}}/write"
+    }
+  ]
+}

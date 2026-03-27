@@ -1,0 +1,309 @@
+{
+  "id": "docker.com_hub",
+  "info": {
+    "base_url": "https://hub.docker.com/",
+    "description": "Creates and returns a bearer token in JWT format that you can use to\nauthenticate with Docker Hub APIs.\n\nThe returned token is used in the HTTP Authorization header like `Authorization: Bearer...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "image-generation"
+    ],
+    "title": "Docker HUB API",
+    "version": "beta"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of personal access tokens",
+      "url": "https://hub.docker.com//v2/access-tokens"
+    },
+    {
+      "body": {
+        "scopes": [
+          "repo:read"
+        ],
+        "token_label": "My read only token"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a personal access token",
+      "url": "https://hub.docker.com//v2/access-tokens"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a personal access token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/access-tokens/{{UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a personal access token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/access-tokens/{{UUID}}"
+    },
+    {
+      "body": {
+        "is_active": false,
+        "token_label": "My read only token"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a personal access token",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/access-tokens/{{UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns list of audit log  events.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/auditlogs/{{ACCOUNT}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns list of audit log actions.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/auditlogs/{{ACCOUNT}}/actions"
+    },
+    {
+      "body": {
+        "active_from": "2020-12-01T12:00:00Z",
+        "dry_run": false,
+        "ignore_warnings": [
+          {
+            "digest": "sha256:1234567890abcdefghijklmnopqrstuvwxyz1234567890abcdefghijklmnopqr",
+            "repository": "myrepo",
+            "tags": [
+              "latest"
+            ],
+            "warning": "current_tag"
+          }
+        ],
+        "manifests": [
+          {
+            "digest": "sha256:1234567890abcdefghijklmnopqrstuvwxyz1234567890abcdefghijklmnopqr",
+            "repository": "myrepo"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Delete images",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/namespaces/{{NAMESPACE}}/delete-images"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get details of repository's images",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/namespaces/{{NAMESPACE}}/repositories/{{REPOSITORY}}/images"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get summary of repository's images",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/namespaces/{{NAMESPACE}}/repositories/{{REPOSITORY}}/images-summary"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get image's tags",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/namespaces/{{NAMESPACE}}/repositories/{{REPOSITORY}}/images/{{DIGEST}}/tags"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List repository tags",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/namespaces/{{NAMESPACE}}/repositories/{{REPOSITORY}}/tags"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Read repository tag",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/namespaces/{{NAMESPACE}}/repositories/{{REPOSITORY}}/tags/{{TAG}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get organization settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/orgs/{{NAME}}/settings"
+    },
+    {
+      "body": {
+        "restricted_images": {
+          "allow_official_images": true,
+          "allow_verified_publishers": true,
+          "enabled": true
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update organization settings",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/orgs/{{NAME}}/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List resource types",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key",
+      "url": "https://hub.docker.com//v2/scim/2.0/ResourceTypes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a resource type",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/scim/2.0/ResourceTypes/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List schemas",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key",
+      "url": "https://hub.docker.com//v2/scim/2.0/Schemas"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a schema",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/scim/2.0/Schemas/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get service provider config",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key",
+      "url": "https://hub.docker.com//v2/scim/2.0/ServiceProviderConfig"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List users",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key",
+      "url": "https://hub.docker.com//v2/scim/2.0/Users"
+    },
+    {
+      "body": {
+        "name": {
+          "familyName": "Snow",
+          "givenName": "Jon"
+        },
+        "schemas": [
+          "urn:ietf:params:scim:schemas:core:2.0:User"
+        ],
+        "userName": "jon.snow@docker.com"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create user",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key",
+      "url": "https://hub.docker.com//v2/scim/2.0/Users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a user",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/scim/2.0/Users/{{ID}}"
+    },
+    {
+      "body": {
+        "enabled": false,
+        "name": {
+          "familyName": "Snow",
+          "givenName": "Jon"
+        },
+        "schemas": [
+          "urn:ietf:params:scim:schemas:core:2.0:User"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DOCKER_HUB_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update a user",
+      "note": "Replace {{DOCKER_HUB_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://hub.docker.com//v2/scim/2.0/Users/{{ID}}"
+    },
+    {
+      "body": {
+        "code": 123456,
+        "login_2fa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Second factor authentication.",
+      "url": "https://hub.docker.com//v2/users/2fa-login"
+    },
+    {
+      "body": {
+        "password": "hunter2",
+        "username": "myusername"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an authentication token",
+      "url": "https://hub.docker.com//v2/users/login"
+    }
+  ]
+}

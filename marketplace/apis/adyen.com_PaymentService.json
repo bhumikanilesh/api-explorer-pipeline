@@ -1,0 +1,1483 @@
+{
+  "id": "adyen.com_PaymentService",
+  "info": {
+    "base_url": "https://pal-test.adyen.com/pal/servlet/Payment/v68",
+    "description": "This endpoint allows you to cancel an unreferenced refund request before it has been completed.\n\nIn your call, you can refer to the original refund request either by using the `tenderReference`, or...",
+    "source": "apis.guru",
+    "tags": [
+      "finance",
+      "text-generation"
+    ],
+    "title": "Adyen Payment API",
+    "version": "68"
+  },
+  "requests": [
+    {
+      "body": {
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "merchantAccount": "",
+        "modificationAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "mpiData": {
+          "authenticationResponse": "Y",
+          "cavv": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "directoryResponse": "A",
+          "dsTransID": "",
+          "eci": "",
+          "riskScore": "",
+          "threeDSVersion": "",
+          "tokenAuthenticationVerificationValue": "",
+          "transStatusReason": "",
+          "xid": ""
+        },
+        "originalMerchantReference": "",
+        "originalReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "reference": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "tenderReference": "",
+        "uniqueTerminalId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Change the authorised amount",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/adjustAuthorisation"
+    },
+    {
+      "body": {
+        "accountInfo": {
+          "accountAgeIndicator": "notApplicable",
+          "accountChangeDate": "",
+          "accountChangeIndicator": "thisTransaction",
+          "accountCreationDate": "",
+          "accountType": "notApplicable",
+          "addCardAttemptsDay": 0,
+          "deliveryAddressUsageDate": "",
+          "deliveryAddressUsageIndicator": "thisTransaction",
+          "homePhone": "",
+          "mobilePhone": "",
+          "passwordChangeDate": "",
+          "passwordChangeIndicator": "notApplicable",
+          "pastTransactionsDay": 0,
+          "pastTransactionsYear": 0,
+          "paymentAccountAge": "",
+          "paymentAccountIndicator": "notApplicable",
+          "purchasesLast6Months": 0,
+          "suspiciousActivity": false,
+          "workPhone": ""
+        },
+        "additionalAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "applicationInfo": {
+          "adyenLibrary": {
+            "name": "",
+            "version": ""
+          },
+          "adyenPaymentSource": {
+            "name": "",
+            "version": ""
+          },
+          "externalPlatform": {
+            "integrator": "",
+            "name": "",
+            "version": ""
+          },
+          "merchantApplication": {
+            "name": "",
+            "version": ""
+          },
+          "merchantDevice": {
+            "os": "",
+            "osVersion": "",
+            "reference": ""
+          },
+          "shopperInteractionDevice": {
+            "locale": "",
+            "os": "",
+            "osVersion": ""
+          }
+        },
+        "bankAccount": {
+          "bankAccountNumber": "",
+          "bankCity": "",
+          "bankLocationId": "",
+          "bankName": "",
+          "bic": "",
+          "countryCode": "",
+          "iban": "",
+          "ownerName": "",
+          "taxId": ""
+        },
+        "billingAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "browserInfo": {
+          "acceptHeader": "",
+          "colorDepth": 0,
+          "javaEnabled": false,
+          "javaScriptEnabled": true,
+          "language": "",
+          "screenHeight": 0,
+          "screenWidth": 0,
+          "timeZoneOffset": 0,
+          "userAgent": ""
+        },
+        "captureDelayHours": 0,
+        "card": {
+          "cvc": "",
+          "expiryMonth": "",
+          "expiryYear": "",
+          "holderName": "",
+          "issueNumber": "",
+          "number": "",
+          "startMonth": "",
+          "startYear": ""
+        },
+        "dateOfBirth": "",
+        "dccQuote": {
+          "account": "",
+          "accountType": "",
+          "baseAmount": {
+            "currency": "",
+            "value": 0
+          },
+          "basePoints": 0,
+          "buy": {
+            "currency": "",
+            "value": 0
+          },
+          "interbank": {
+            "currency": "",
+            "value": 0
+          },
+          "reference": "",
+          "sell": {
+            "currency": "",
+            "value": 0
+          },
+          "signature": "",
+          "source": "",
+          "type": "",
+          "validTill": ""
+        },
+        "deliveryAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "deliveryDate": "",
+        "deviceFingerprint": "",
+        "entityType": "NaturalPerson",
+        "fraudOffset": 0,
+        "fundDestination": {
+          "additionalData": {},
+          "billingAddress": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "card": {
+            "cvc": "",
+            "expiryMonth": "",
+            "expiryYear": "",
+            "holderName": "",
+            "issueNumber": "",
+            "number": "",
+            "startMonth": "",
+            "startYear": ""
+          },
+          "selectedRecurringDetailReference": "",
+          "shopperEmail": "",
+          "shopperName": {
+            "firstName": "",
+            "lastName": ""
+          },
+          "shopperReference": "",
+          "subMerchant": {
+            "city": "",
+            "country": "",
+            "mcc": "",
+            "name": "",
+            "taxId": ""
+          },
+          "telephoneNumber": ""
+        },
+        "fundSource": {
+          "additionalData": {},
+          "billingAddress": {
+            "city": "",
+            "country": "",
+            "houseNumberOrName": "",
+            "postalCode": "",
+            "stateOrProvince": "",
+            "street": ""
+          },
+          "card": {
+            "cvc": "",
+            "expiryMonth": "",
+            "expiryYear": "",
+            "holderName": "",
+            "issueNumber": "",
+            "number": "",
+            "startMonth": "",
+            "startYear": ""
+          },
+          "shopperEmail": "",
+          "shopperName": {
+            "firstName": "",
+            "lastName": ""
+          },
+          "telephoneNumber": ""
+        },
+        "fundingSource": "debit",
+        "installments": {
+          "plan": "regular",
+          "value": 0
+        },
+        "localizedShopperStatement": {},
+        "mandate": {
+          "amount": "",
+          "amountRule": "max",
+          "billingAttemptsRule": "on",
+          "billingDay": "",
+          "endsAt": "",
+          "frequency": "adhoc",
+          "remarks": "",
+          "startsAt": ""
+        },
+        "mcc": "",
+        "merchantAccount": "",
+        "merchantOrderReference": "",
+        "merchantRiskIndicator": {
+          "addressMatch": false,
+          "deliveryAddressIndicator": "shipToBillingAddress",
+          "deliveryEmail": "",
+          "deliveryEmailAddress": "",
+          "deliveryTimeframe": "electronicDelivery",
+          "giftCardAmount": {
+            "currency": "",
+            "value": 0
+          },
+          "giftCardCount": 0,
+          "giftCardCurr": "",
+          "preOrderDate": "",
+          "preOrderPurchase": false,
+          "preOrderPurchaseInd": "",
+          "reorderItems": false,
+          "reorderItemsInd": "",
+          "shipIndicator": ""
+        },
+        "metadata": {},
+        "mpiData": {
+          "authenticationResponse": "Y",
+          "cavv": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "directoryResponse": "A",
+          "dsTransID": "",
+          "eci": "",
+          "riskScore": "",
+          "threeDSVersion": "",
+          "tokenAuthenticationVerificationValue": "",
+          "transStatusReason": "",
+          "xid": ""
+        },
+        "nationality": "",
+        "orderReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "recurringProcessingModel": "CardOnFile",
+        "reference": "",
+        "selectedBrand": "",
+        "selectedRecurringDetailReference": "",
+        "sessionId": "",
+        "shopperEmail": "",
+        "shopperIP": "",
+        "shopperInteraction": "Ecommerce",
+        "shopperLocale": "",
+        "shopperName": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "shopperReference": "",
+        "shopperStatement": "",
+        "socialSecurityNumber": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "store": "",
+        "telephoneNumber": "",
+        "threeDS2RequestData": {
+          "acctInfo": {
+            "chAccAgeInd": "01",
+            "chAccChange": "",
+            "chAccChangeInd": "01",
+            "chAccPwChange": "",
+            "chAccPwChangeInd": "01",
+            "chAccString": "",
+            "nbPurchaseAccount": "",
+            "paymentAccAge": "",
+            "paymentAccInd": "01",
+            "provisionAttemptsDay": "",
+            "shipAddressUsage": "",
+            "shipAddressUsageInd": "01",
+            "shipNameIndicator": "01",
+            "suspiciousAccActivity": "01",
+            "txnActivityDay": "",
+            "txnActivityYear": ""
+          },
+          "acctType": "01",
+          "acquirerBIN": "",
+          "acquirerMerchantID": "",
+          "addrMatch": "Y",
+          "authenticationOnly": false,
+          "challengeIndicator": "noPreference",
+          "deviceChannel": "",
+          "deviceRenderOptions": {
+            "sdkInterface": "native",
+            "sdkUiType": [
+              "multiSelect"
+            ]
+          },
+          "homePhone": {
+            "cc": "",
+            "subscriber": ""
+          },
+          "mcc": "",
+          "merchantName": "",
+          "messageVersion": "2.1.0",
+          "mobilePhone": {
+            "cc": "",
+            "subscriber": ""
+          },
+          "notificationURL": "",
+          "payTokenInd": false,
+          "paymentAuthenticationUseCase": "",
+          "purchaseInstalData": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "sdkAppID": "",
+          "sdkEncData": "",
+          "sdkEphemPubKey": {
+            "crv": "",
+            "kty": "",
+            "x": "",
+            "y": ""
+          },
+          "sdkMaxTimeout": 60,
+          "sdkReferenceNumber": "",
+          "sdkTransID": "",
+          "sdkVersion": "",
+          "threeDSCompInd": "",
+          "threeDSRequestorAuthenticationInd": "",
+          "threeDSRequestorAuthenticationInfo": {
+            "threeDSReqAuthData": "",
+            "threeDSReqAuthMethod": "01",
+            "threeDSReqAuthTimestamp": ""
+          },
+          "threeDSRequestorChallengeInd": "01",
+          "threeDSRequestorID": "",
+          "threeDSRequestorName": "",
+          "threeDSRequestorPriorAuthenticationInfo": {
+            "threeDSReqPriorAuthData": "",
+            "threeDSReqPriorAuthMethod": "01",
+            "threeDSReqPriorAuthTimestamp": "",
+            "threeDSReqPriorRef": ""
+          },
+          "threeDSRequestorURL": "",
+          "transType": "01",
+          "transactionType": "goodsOrServicePurchase",
+          "whiteListStatus": "",
+          "workPhone": {
+            "cc": "",
+            "subscriber": ""
+          }
+        },
+        "threeDSAuthenticationOnly": false,
+        "totalsGroup": "",
+        "trustedShopper": false
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an authorisation",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/authorise"
+    },
+    {
+      "body": {
+        "accountInfo": {
+          "accountAgeIndicator": "notApplicable",
+          "accountChangeDate": "",
+          "accountChangeIndicator": "thisTransaction",
+          "accountCreationDate": "",
+          "accountType": "notApplicable",
+          "addCardAttemptsDay": 0,
+          "deliveryAddressUsageDate": "",
+          "deliveryAddressUsageIndicator": "thisTransaction",
+          "homePhone": "",
+          "mobilePhone": "",
+          "passwordChangeDate": "",
+          "passwordChangeIndicator": "notApplicable",
+          "pastTransactionsDay": 0,
+          "pastTransactionsYear": 0,
+          "paymentAccountAge": "",
+          "paymentAccountIndicator": "notApplicable",
+          "purchasesLast6Months": 0,
+          "suspiciousActivity": false,
+          "workPhone": ""
+        },
+        "additionalAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "applicationInfo": {
+          "adyenLibrary": {
+            "name": "",
+            "version": ""
+          },
+          "adyenPaymentSource": {
+            "name": "",
+            "version": ""
+          },
+          "externalPlatform": {
+            "integrator": "",
+            "name": "",
+            "version": ""
+          },
+          "merchantApplication": {
+            "name": "",
+            "version": ""
+          },
+          "merchantDevice": {
+            "os": "",
+            "osVersion": "",
+            "reference": ""
+          },
+          "shopperInteractionDevice": {
+            "locale": "",
+            "os": "",
+            "osVersion": ""
+          }
+        },
+        "billingAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "browserInfo": {
+          "acceptHeader": "",
+          "colorDepth": 0,
+          "javaEnabled": false,
+          "javaScriptEnabled": true,
+          "language": "",
+          "screenHeight": 0,
+          "screenWidth": 0,
+          "timeZoneOffset": 0,
+          "userAgent": ""
+        },
+        "captureDelayHours": 0,
+        "dateOfBirth": "",
+        "dccQuote": {
+          "account": "",
+          "accountType": "",
+          "baseAmount": {
+            "currency": "",
+            "value": 0
+          },
+          "basePoints": 0,
+          "buy": {
+            "currency": "",
+            "value": 0
+          },
+          "interbank": {
+            "currency": "",
+            "value": 0
+          },
+          "reference": "",
+          "sell": {
+            "currency": "",
+            "value": 0
+          },
+          "signature": "",
+          "source": "",
+          "type": "",
+          "validTill": ""
+        },
+        "deliveryAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "deliveryDate": "",
+        "deviceFingerprint": "",
+        "fraudOffset": 0,
+        "installments": {
+          "plan": "regular",
+          "value": 0
+        },
+        "localizedShopperStatement": {},
+        "mcc": "",
+        "md": "",
+        "merchantAccount": "",
+        "merchantOrderReference": "",
+        "merchantRiskIndicator": {
+          "addressMatch": false,
+          "deliveryAddressIndicator": "shipToBillingAddress",
+          "deliveryEmail": "",
+          "deliveryEmailAddress": "",
+          "deliveryTimeframe": "electronicDelivery",
+          "giftCardAmount": {
+            "currency": "",
+            "value": 0
+          },
+          "giftCardCount": 0,
+          "giftCardCurr": "",
+          "preOrderDate": "",
+          "preOrderPurchase": false,
+          "preOrderPurchaseInd": "",
+          "reorderItems": false,
+          "reorderItemsInd": "",
+          "shipIndicator": ""
+        },
+        "metadata": {},
+        "orderReference": "",
+        "paResponse": "",
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "recurringProcessingModel": "CardOnFile",
+        "reference": "",
+        "selectedBrand": "",
+        "selectedRecurringDetailReference": "",
+        "sessionId": "",
+        "shopperEmail": "",
+        "shopperIP": "",
+        "shopperInteraction": "Ecommerce",
+        "shopperLocale": "",
+        "shopperName": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "shopperReference": "",
+        "shopperStatement": "",
+        "socialSecurityNumber": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "store": "",
+        "telephoneNumber": "",
+        "threeDS2RequestData": {
+          "acctInfo": {
+            "chAccAgeInd": "01",
+            "chAccChange": "",
+            "chAccChangeInd": "01",
+            "chAccPwChange": "",
+            "chAccPwChangeInd": "01",
+            "chAccString": "",
+            "nbPurchaseAccount": "",
+            "paymentAccAge": "",
+            "paymentAccInd": "01",
+            "provisionAttemptsDay": "",
+            "shipAddressUsage": "",
+            "shipAddressUsageInd": "01",
+            "shipNameIndicator": "01",
+            "suspiciousAccActivity": "01",
+            "txnActivityDay": "",
+            "txnActivityYear": ""
+          },
+          "acctType": "01",
+          "acquirerBIN": "",
+          "acquirerMerchantID": "",
+          "addrMatch": "Y",
+          "authenticationOnly": false,
+          "challengeIndicator": "noPreference",
+          "deviceChannel": "",
+          "deviceRenderOptions": {
+            "sdkInterface": "native",
+            "sdkUiType": [
+              "multiSelect"
+            ]
+          },
+          "homePhone": {
+            "cc": "",
+            "subscriber": ""
+          },
+          "mcc": "",
+          "merchantName": "",
+          "messageVersion": "2.1.0",
+          "mobilePhone": {
+            "cc": "",
+            "subscriber": ""
+          },
+          "notificationURL": "",
+          "payTokenInd": false,
+          "paymentAuthenticationUseCase": "",
+          "purchaseInstalData": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "sdkAppID": "",
+          "sdkEncData": "",
+          "sdkEphemPubKey": {
+            "crv": "",
+            "kty": "",
+            "x": "",
+            "y": ""
+          },
+          "sdkMaxTimeout": 60,
+          "sdkReferenceNumber": "",
+          "sdkTransID": "",
+          "sdkVersion": "",
+          "threeDSCompInd": "",
+          "threeDSRequestorAuthenticationInd": "",
+          "threeDSRequestorAuthenticationInfo": {
+            "threeDSReqAuthData": "",
+            "threeDSReqAuthMethod": "01",
+            "threeDSReqAuthTimestamp": ""
+          },
+          "threeDSRequestorChallengeInd": "01",
+          "threeDSRequestorID": "",
+          "threeDSRequestorName": "",
+          "threeDSRequestorPriorAuthenticationInfo": {
+            "threeDSReqPriorAuthData": "",
+            "threeDSReqPriorAuthMethod": "01",
+            "threeDSReqPriorAuthTimestamp": "",
+            "threeDSReqPriorRef": ""
+          },
+          "threeDSRequestorURL": "",
+          "transType": "01",
+          "transactionType": "goodsOrServicePurchase",
+          "whiteListStatus": "",
+          "workPhone": {
+            "cc": "",
+            "subscriber": ""
+          }
+        },
+        "threeDSAuthenticationOnly": false,
+        "totalsGroup": "",
+        "trustedShopper": false
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Complete a 3DS authorisation",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/authorise3d"
+    },
+    {
+      "body": {
+        "accountInfo": {
+          "accountAgeIndicator": "notApplicable",
+          "accountChangeDate": "",
+          "accountChangeIndicator": "thisTransaction",
+          "accountCreationDate": "",
+          "accountType": "notApplicable",
+          "addCardAttemptsDay": 0,
+          "deliveryAddressUsageDate": "",
+          "deliveryAddressUsageIndicator": "thisTransaction",
+          "homePhone": "",
+          "mobilePhone": "",
+          "passwordChangeDate": "",
+          "passwordChangeIndicator": "notApplicable",
+          "pastTransactionsDay": 0,
+          "pastTransactionsYear": 0,
+          "paymentAccountAge": "",
+          "paymentAccountIndicator": "notApplicable",
+          "purchasesLast6Months": 0,
+          "suspiciousActivity": false,
+          "workPhone": ""
+        },
+        "additionalAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "amount": {
+          "currency": "",
+          "value": 0
+        },
+        "applicationInfo": {
+          "adyenLibrary": {
+            "name": "",
+            "version": ""
+          },
+          "adyenPaymentSource": {
+            "name": "",
+            "version": ""
+          },
+          "externalPlatform": {
+            "integrator": "",
+            "name": "",
+            "version": ""
+          },
+          "merchantApplication": {
+            "name": "",
+            "version": ""
+          },
+          "merchantDevice": {
+            "os": "",
+            "osVersion": "",
+            "reference": ""
+          },
+          "shopperInteractionDevice": {
+            "locale": "",
+            "os": "",
+            "osVersion": ""
+          }
+        },
+        "billingAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "browserInfo": {
+          "acceptHeader": "",
+          "colorDepth": 0,
+          "javaEnabled": false,
+          "javaScriptEnabled": true,
+          "language": "",
+          "screenHeight": 0,
+          "screenWidth": 0,
+          "timeZoneOffset": 0,
+          "userAgent": ""
+        },
+        "captureDelayHours": 0,
+        "dateOfBirth": "",
+        "dccQuote": {
+          "account": "",
+          "accountType": "",
+          "baseAmount": {
+            "currency": "",
+            "value": 0
+          },
+          "basePoints": 0,
+          "buy": {
+            "currency": "",
+            "value": 0
+          },
+          "interbank": {
+            "currency": "",
+            "value": 0
+          },
+          "reference": "",
+          "sell": {
+            "currency": "",
+            "value": 0
+          },
+          "signature": "",
+          "source": "",
+          "type": "",
+          "validTill": ""
+        },
+        "deliveryAddress": {
+          "city": "",
+          "country": "",
+          "houseNumberOrName": "",
+          "postalCode": "",
+          "stateOrProvince": "",
+          "street": ""
+        },
+        "deliveryDate": "",
+        "deviceFingerprint": "",
+        "fraudOffset": 0,
+        "installments": {
+          "plan": "regular",
+          "value": 0
+        },
+        "localizedShopperStatement": {},
+        "mcc": "",
+        "merchantAccount": "",
+        "merchantOrderReference": "",
+        "merchantRiskIndicator": {
+          "addressMatch": false,
+          "deliveryAddressIndicator": "shipToBillingAddress",
+          "deliveryEmail": "",
+          "deliveryEmailAddress": "",
+          "deliveryTimeframe": "electronicDelivery",
+          "giftCardAmount": {
+            "currency": "",
+            "value": 0
+          },
+          "giftCardCount": 0,
+          "giftCardCurr": "",
+          "preOrderDate": "",
+          "preOrderPurchase": false,
+          "preOrderPurchaseInd": "",
+          "reorderItems": false,
+          "reorderItemsInd": "",
+          "shipIndicator": ""
+        },
+        "metadata": {},
+        "orderReference": "",
+        "recurring": {
+          "contract": "ONECLICK",
+          "recurringDetailName": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "tokenService": "VISATOKENSERVICE"
+        },
+        "recurringProcessingModel": "CardOnFile",
+        "reference": "",
+        "selectedBrand": "",
+        "selectedRecurringDetailReference": "",
+        "sessionId": "",
+        "shopperEmail": "",
+        "shopperIP": "",
+        "shopperInteraction": "Ecommerce",
+        "shopperLocale": "",
+        "shopperName": {
+          "firstName": "",
+          "lastName": ""
+        },
+        "shopperReference": "",
+        "shopperStatement": "",
+        "socialSecurityNumber": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "store": "",
+        "telephoneNumber": "",
+        "threeDS2RequestData": {
+          "acctInfo": {
+            "chAccAgeInd": "01",
+            "chAccChange": "",
+            "chAccChangeInd": "01",
+            "chAccPwChange": "",
+            "chAccPwChangeInd": "01",
+            "chAccString": "",
+            "nbPurchaseAccount": "",
+            "paymentAccAge": "",
+            "paymentAccInd": "01",
+            "provisionAttemptsDay": "",
+            "shipAddressUsage": "",
+            "shipAddressUsageInd": "01",
+            "shipNameIndicator": "01",
+            "suspiciousAccActivity": "01",
+            "txnActivityDay": "",
+            "txnActivityYear": ""
+          },
+          "acctType": "01",
+          "acquirerBIN": "",
+          "acquirerMerchantID": "",
+          "addrMatch": "Y",
+          "authenticationOnly": false,
+          "challengeIndicator": "noPreference",
+          "deviceChannel": "",
+          "deviceRenderOptions": {
+            "sdkInterface": "native",
+            "sdkUiType": [
+              "multiSelect"
+            ]
+          },
+          "homePhone": {
+            "cc": "",
+            "subscriber": ""
+          },
+          "mcc": "",
+          "merchantName": "",
+          "messageVersion": "2.1.0",
+          "mobilePhone": {
+            "cc": "",
+            "subscriber": ""
+          },
+          "notificationURL": "",
+          "payTokenInd": false,
+          "paymentAuthenticationUseCase": "",
+          "purchaseInstalData": "",
+          "recurringExpiry": "",
+          "recurringFrequency": "",
+          "sdkAppID": "",
+          "sdkEncData": "",
+          "sdkEphemPubKey": {
+            "crv": "",
+            "kty": "",
+            "x": "",
+            "y": ""
+          },
+          "sdkMaxTimeout": 60,
+          "sdkReferenceNumber": "",
+          "sdkTransID": "",
+          "sdkVersion": "",
+          "threeDSCompInd": "",
+          "threeDSRequestorAuthenticationInd": "",
+          "threeDSRequestorAuthenticationInfo": {
+            "threeDSReqAuthData": "",
+            "threeDSReqAuthMethod": "01",
+            "threeDSReqAuthTimestamp": ""
+          },
+          "threeDSRequestorChallengeInd": "01",
+          "threeDSRequestorID": "",
+          "threeDSRequestorName": "",
+          "threeDSRequestorPriorAuthenticationInfo": {
+            "threeDSReqPriorAuthData": "",
+            "threeDSReqPriorAuthMethod": "01",
+            "threeDSReqPriorAuthTimestamp": "",
+            "threeDSReqPriorRef": ""
+          },
+          "threeDSRequestorURL": "",
+          "transType": "01",
+          "transactionType": "goodsOrServicePurchase",
+          "whiteListStatus": "",
+          "workPhone": {
+            "cc": "",
+            "subscriber": ""
+          }
+        },
+        "threeDS2Result": {
+          "authenticationValue": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "challengeIndicator": "noPreference",
+          "dsTransID": "",
+          "eci": "",
+          "exemptionIndicator": "lowValue",
+          "messageVersion": "",
+          "riskScore": "",
+          "threeDSServerTransID": "",
+          "timestamp": "",
+          "transStatus": "",
+          "transStatusReason": "",
+          "whiteListStatus": ""
+        },
+        "threeDS2Token": "",
+        "threeDSAuthenticationOnly": false,
+        "totalsGroup": "",
+        "trustedShopper": false
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Complete a 3DS2 authorisation",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/authorise3ds2"
+    },
+    {
+      "body": {
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "merchantAccount": "",
+        "mpiData": {
+          "authenticationResponse": "Y",
+          "cavv": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "directoryResponse": "A",
+          "dsTransID": "",
+          "eci": "",
+          "riskScore": "",
+          "threeDSVersion": "",
+          "tokenAuthenticationVerificationValue": "",
+          "transStatusReason": "",
+          "xid": ""
+        },
+        "originalMerchantReference": "",
+        "originalReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "reference": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "tenderReference": "",
+        "uniqueTerminalId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cancel an authorisation",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/cancel"
+    },
+    {
+      "body": {
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "merchantAccount": "",
+        "mpiData": {
+          "authenticationResponse": "Y",
+          "cavv": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "directoryResponse": "A",
+          "dsTransID": "",
+          "eci": "",
+          "riskScore": "",
+          "threeDSVersion": "",
+          "tokenAuthenticationVerificationValue": "",
+          "transStatusReason": "",
+          "xid": ""
+        },
+        "originalMerchantReference": "",
+        "originalReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "reference": "",
+        "tenderReference": "",
+        "uniqueTerminalId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cancel or refund a payment",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/cancelOrRefund"
+    },
+    {
+      "body": {
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "merchantAccount": "",
+        "modificationAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "mpiData": {
+          "authenticationResponse": "Y",
+          "cavv": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "directoryResponse": "A",
+          "dsTransID": "",
+          "eci": "",
+          "riskScore": "",
+          "threeDSVersion": "",
+          "tokenAuthenticationVerificationValue": "",
+          "transStatusReason": "",
+          "xid": ""
+        },
+        "originalMerchantReference": "",
+        "originalReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "reference": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "tenderReference": "",
+        "uniqueTerminalId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Capture an authorisation",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/capture"
+    },
+    {
+      "body": {
+        "donationAccount": "",
+        "merchantAccount": "",
+        "modificationAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "originalReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "reference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a donation",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/donate"
+    },
+    {
+      "body": {
+        "merchantAccount": "",
+        "pspReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get the 3DS authentication result",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/getAuthenticationResult"
+    },
+    {
+      "body": {
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "merchantAccount": "",
+        "modificationAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "mpiData": {
+          "authenticationResponse": "Y",
+          "cavv": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "directoryResponse": "A",
+          "dsTransID": "",
+          "eci": "",
+          "riskScore": "",
+          "threeDSVersion": "",
+          "tokenAuthenticationVerificationValue": "",
+          "transStatusReason": "",
+          "xid": ""
+        },
+        "originalMerchantReference": "",
+        "originalReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "reference": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "tenderReference": "",
+        "uniqueTerminalId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Refund a captured payment",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/refund"
+    },
+    {
+      "body": {
+        "merchantAccount": "",
+        "pspReference": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get the 3DS2 authentication result",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/retrieve3ds2Result"
+    },
+    {
+      "body": {
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "merchantAccount": "",
+        "modificationAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "mpiData": {
+          "authenticationResponse": "Y",
+          "cavv": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "directoryResponse": "A",
+          "dsTransID": "",
+          "eci": "",
+          "riskScore": "",
+          "threeDSVersion": "",
+          "tokenAuthenticationVerificationValue": "",
+          "transStatusReason": "",
+          "xid": ""
+        },
+        "originalMerchantReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "reference": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "tenderReference": "",
+        "uniqueTerminalId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cancel an authorisation using your reference",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/technicalCancel"
+    },
+    {
+      "body": {
+        "additionalData": {
+          "allow3DS2": "",
+          "challengeWindowSize": "01",
+          "executeThreeD": "",
+          "mpiImplementationType": "",
+          "scaExemption": "",
+          "threeDSVersion": ""
+        },
+        "merchantAccount": "",
+        "modificationAmount": {
+          "currency": "",
+          "value": 0
+        },
+        "mpiData": {
+          "authenticationResponse": "Y",
+          "cavv": "",
+          "cavvAlgorithm": "",
+          "challengeCancel": "01",
+          "directoryResponse": "A",
+          "dsTransID": "",
+          "eci": "",
+          "riskScore": "",
+          "threeDSVersion": "",
+          "tokenAuthenticationVerificationValue": "",
+          "transStatusReason": "",
+          "xid": ""
+        },
+        "originalMerchantReference": "",
+        "originalReference": "",
+        "platformChargebackLogic": {
+          "behavior": "deductAccordingToSplitRatio",
+          "costAllocationAccount": "",
+          "targetAccount": ""
+        },
+        "reference": "",
+        "splits": [
+          {
+            "account": "",
+            "amount": {
+              "currency": "",
+              "value": 0
+            },
+            "description": "",
+            "reference": "",
+            "type": "BalanceAccount"
+          }
+        ],
+        "tenderReference": "",
+        "uniqueTerminalId": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_PAYMENT_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Cancel an in-person refund",
+      "note": "Replace {{ADYEN_PAYMENT_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/servlet/Payment/v68/voidPendingRefund"
+    }
+  ]
+}

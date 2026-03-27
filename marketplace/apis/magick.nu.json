@@ -1,0 +1,103 @@
+{
+  "id": "magick.nu",
+  "info": {
+    "base_url": "http://devui.magick.nu/rest",
+    "description": "Tradeworks provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Tradeworks",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Strategy by ID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://devui.magick.nu/rest/strategies/strategyId/{{STRATEGY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all Template Strategies",
+      "url": "http://devui.magick.nu/rest/strategies/templates"
+    },
+    {
+      "body": {
+        "brokerServer": "",
+        "magickUsername": "",
+        "password": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add a Trading Account",
+      "url": "http://devui.magick.nu/rest/tradingAccounts"
+    },
+    {
+      "body": {
+        "newPassword": "",
+        "oldPassword": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update MT4 Account Password",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://devui.magick.nu/rest/tradingAccounts/password/{{USERNAME}}/{{BROKERSERVER}}/{{MT4USERNAME}}"
+    },
+    {
+      "body": {
+        "affiliateId": "",
+        "email": "",
+        "firstName": "",
+        "lastName": "",
+        "password": "",
+        "subscriptionType": "",
+        "username": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new Tradeworks User",
+      "url": "http://devui.magick.nu/rest/users"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Check if email is available",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://devui.magick.nu/rest/users/email/{{EMAIL}}"
+    },
+    {
+      "body": {
+        "newPassword": "",
+        "oldPassword": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update user's password",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://devui.magick.nu/rest/users/password/{{USERNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Check if username is available",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://devui.magick.nu/rest/users/username/{{USERNAME}}"
+    }
+  ]
+}

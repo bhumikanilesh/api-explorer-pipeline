@@ -1,0 +1,793 @@
+{
+  "id": "googleapis.com_osconfig",
+  "info": {
+    "base_url": "https://osconfig.googleapis.com/",
+    "description": "Patch VM instances by creating and running a patch job.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "OS Config API",
+    "version": "v1beta"
+  },
+  "requests": [
+    {
+      "body": {
+        "osArchitecture": "",
+        "osShortName": "",
+        "osVersion": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{instance}:lookupEffectiveGuestPolicy",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{INSTANCE}}:lookupEffectiveGuestPolicy"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta/{name}",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{name}",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{NAME}}"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "description": "",
+        "duration": "",
+        "instanceFilter": {
+          "all": false,
+          "groupLabels": [
+            {
+              "labels": {}
+            }
+          ],
+          "instanceNamePrefixes": [
+            ""
+          ],
+          "instances": [
+            ""
+          ],
+          "zones": [
+            ""
+          ]
+        },
+        "lastExecuteTime": "",
+        "name": "",
+        "oneTimeSchedule": {
+          "executeTime": ""
+        },
+        "patchConfig": {
+          "apt": {
+            "excludes": [
+              ""
+            ],
+            "exclusivePackages": [
+              ""
+            ],
+            "type": "TYPE_UNSPECIFIED"
+          },
+          "goo": {},
+          "migInstancesAllowed": false,
+          "postStep": {
+            "linuxExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            },
+            "windowsExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            }
+          },
+          "preStep": {
+            "linuxExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            },
+            "windowsExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            }
+          },
+          "rebootConfig": "REBOOT_CONFIG_UNSPECIFIED",
+          "windowsUpdate": {
+            "classifications": [
+              "CLASSIFICATION_UNSPECIFIED"
+            ],
+            "excludes": [
+              ""
+            ],
+            "exclusivePatches": [
+              ""
+            ]
+          },
+          "yum": {
+            "excludes": [
+              ""
+            ],
+            "exclusivePackages": [
+              ""
+            ],
+            "minimal": false,
+            "security": false
+          },
+          "zypper": {
+            "categories": [
+              ""
+            ],
+            "excludes": [
+              ""
+            ],
+            "exclusivePatches": [
+              ""
+            ],
+            "severities": [
+              ""
+            ],
+            "withOptional": false,
+            "withUpdate": false
+          }
+        },
+        "recurringSchedule": {
+          "endTime": "",
+          "frequency": "FREQUENCY_UNSPECIFIED",
+          "lastExecuteTime": "",
+          "monthly": {
+            "monthDay": 0,
+            "weekDayOfMonth": {
+              "dayOfWeek": "DAY_OF_WEEK_UNSPECIFIED",
+              "dayOffset": 0,
+              "weekOrdinal": 0
+            }
+          },
+          "nextExecuteTime": "",
+          "startTime": "",
+          "timeOfDay": {
+            "hours": 0,
+            "minutes": 0,
+            "nanos": 0,
+            "seconds": 0
+          },
+          "timeZone": {
+            "id": "",
+            "version": ""
+          },
+          "weekly": {
+            "dayOfWeek": "DAY_OF_WEEK_UNSPECIFIED"
+          }
+        },
+        "rollout": {
+          "disruptionBudget": {
+            "fixed": 0,
+            "percent": 0
+          },
+          "mode": "MODE_UNSPECIFIED"
+        },
+        "state": "STATE_UNSPECIFIED",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1beta/{name}",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{name}:cancel",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{NAME}}:cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{name}:pause",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{NAME}}:pause"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{name}:resume",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{NAME}}:resume"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/guestPolicies",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{PARENT}}/guestPolicies"
+    },
+    {
+      "body": {
+        "assignment": {
+          "groupLabels": [
+            {
+              "labels": {}
+            }
+          ],
+          "instanceNamePrefixes": [
+            ""
+          ],
+          "instances": [
+            ""
+          ],
+          "osTypes": [
+            {
+              "osArchitecture": "",
+              "osShortName": "",
+              "osVersion": ""
+            }
+          ],
+          "zones": [
+            ""
+          ]
+        },
+        "createTime": "",
+        "description": "",
+        "etag": "",
+        "name": "",
+        "packageRepositories": [
+          {
+            "apt": {
+              "archiveType": "ARCHIVE_TYPE_UNSPECIFIED",
+              "components": [
+                ""
+              ],
+              "distribution": "",
+              "gpgKey": "",
+              "uri": ""
+            },
+            "goo": {
+              "name": "",
+              "url": ""
+            },
+            "yum": {
+              "baseUrl": "",
+              "displayName": "",
+              "gpgKeys": [
+                ""
+              ],
+              "id": ""
+            },
+            "zypper": {
+              "baseUrl": "",
+              "displayName": "",
+              "gpgKeys": [
+                ""
+              ],
+              "id": ""
+            }
+          }
+        ],
+        "packages": [
+          {
+            "desiredState": "DESIRED_STATE_UNSPECIFIED",
+            "manager": "MANAGER_UNSPECIFIED",
+            "name": ""
+          }
+        ],
+        "recipes": [
+          {
+            "artifacts": [
+              {
+                "allowInsecure": false,
+                "gcs": {
+                  "bucket": {},
+                  "generation": {},
+                  "object": {}
+                },
+                "id": "",
+                "remote": {
+                  "checksum": {},
+                  "uri": {}
+                }
+              }
+            ],
+            "desiredState": "DESIRED_STATE_UNSPECIFIED",
+            "installSteps": [
+              {
+                "archiveExtraction": {
+                  "artifactId": {},
+                  "destination": {},
+                  "type": {}
+                },
+                "dpkgInstallation": {
+                  "artifactId": {}
+                },
+                "fileCopy": {
+                  "artifactId": {},
+                  "destination": {},
+                  "overwrite": {},
+                  "permissions": {}
+                },
+                "fileExec": {
+                  "allowedExitCodes": {},
+                  "args": {},
+                  "artifactId": {},
+                  "localPath": {}
+                },
+                "msiInstallation": {
+                  "allowedExitCodes": {},
+                  "artifactId": {},
+                  "flags": {}
+                },
+                "rpmInstallation": {
+                  "artifactId": {}
+                },
+                "scriptRun": {
+                  "allowedExitCodes": {},
+                  "interpreter": {},
+                  "script": {}
+                }
+              }
+            ],
+            "name": "",
+            "updateSteps": [
+              {
+                "archiveExtraction": {
+                  "artifactId": {},
+                  "destination": {},
+                  "type": {}
+                },
+                "dpkgInstallation": {
+                  "artifactId": {}
+                },
+                "fileCopy": {
+                  "artifactId": {},
+                  "destination": {},
+                  "overwrite": {},
+                  "permissions": {}
+                },
+                "fileExec": {
+                  "allowedExitCodes": {},
+                  "args": {},
+                  "artifactId": {},
+                  "localPath": {}
+                },
+                "msiInstallation": {
+                  "allowedExitCodes": {},
+                  "artifactId": {},
+                  "flags": {}
+                },
+                "rpmInstallation": {
+                  "artifactId": {}
+                },
+                "scriptRun": {
+                  "allowedExitCodes": {},
+                  "interpreter": {},
+                  "script": {}
+                }
+              }
+            ],
+            "version": ""
+          }
+        ],
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/guestPolicies",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{PARENT}}/guestPolicies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/instanceDetails",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{PARENT}}/instanceDetails"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/patchDeployments",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{PARENT}}/patchDeployments"
+    },
+    {
+      "body": {
+        "createTime": "",
+        "description": "",
+        "duration": "",
+        "instanceFilter": {
+          "all": false,
+          "groupLabels": [
+            {
+              "labels": {}
+            }
+          ],
+          "instanceNamePrefixes": [
+            ""
+          ],
+          "instances": [
+            ""
+          ],
+          "zones": [
+            ""
+          ]
+        },
+        "lastExecuteTime": "",
+        "name": "",
+        "oneTimeSchedule": {
+          "executeTime": ""
+        },
+        "patchConfig": {
+          "apt": {
+            "excludes": [
+              ""
+            ],
+            "exclusivePackages": [
+              ""
+            ],
+            "type": "TYPE_UNSPECIFIED"
+          },
+          "goo": {},
+          "migInstancesAllowed": false,
+          "postStep": {
+            "linuxExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            },
+            "windowsExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            }
+          },
+          "preStep": {
+            "linuxExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            },
+            "windowsExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            }
+          },
+          "rebootConfig": "REBOOT_CONFIG_UNSPECIFIED",
+          "windowsUpdate": {
+            "classifications": [
+              "CLASSIFICATION_UNSPECIFIED"
+            ],
+            "excludes": [
+              ""
+            ],
+            "exclusivePatches": [
+              ""
+            ]
+          },
+          "yum": {
+            "excludes": [
+              ""
+            ],
+            "exclusivePackages": [
+              ""
+            ],
+            "minimal": false,
+            "security": false
+          },
+          "zypper": {
+            "categories": [
+              ""
+            ],
+            "excludes": [
+              ""
+            ],
+            "exclusivePatches": [
+              ""
+            ],
+            "severities": [
+              ""
+            ],
+            "withOptional": false,
+            "withUpdate": false
+          }
+        },
+        "recurringSchedule": {
+          "endTime": "",
+          "frequency": "FREQUENCY_UNSPECIFIED",
+          "lastExecuteTime": "",
+          "monthly": {
+            "monthDay": 0,
+            "weekDayOfMonth": {
+              "dayOfWeek": "DAY_OF_WEEK_UNSPECIFIED",
+              "dayOffset": 0,
+              "weekOrdinal": 0
+            }
+          },
+          "nextExecuteTime": "",
+          "startTime": "",
+          "timeOfDay": {
+            "hours": 0,
+            "minutes": 0,
+            "nanos": 0,
+            "seconds": 0
+          },
+          "timeZone": {
+            "id": "",
+            "version": ""
+          },
+          "weekly": {
+            "dayOfWeek": "DAY_OF_WEEK_UNSPECIFIED"
+          }
+        },
+        "rollout": {
+          "disruptionBudget": {
+            "fixed": 0,
+            "percent": 0
+          },
+          "mode": "MODE_UNSPECIFIED"
+        },
+        "state": "STATE_UNSPECIFIED",
+        "updateTime": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/patchDeployments",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{PARENT}}/patchDeployments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta/{parent}/patchJobs",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{PARENT}}/patchJobs"
+    },
+    {
+      "body": {
+        "description": "",
+        "displayName": "",
+        "dryRun": false,
+        "duration": "",
+        "instanceFilter": {
+          "all": false,
+          "groupLabels": [
+            {
+              "labels": {}
+            }
+          ],
+          "instanceNamePrefixes": [
+            ""
+          ],
+          "instances": [
+            ""
+          ],
+          "zones": [
+            ""
+          ]
+        },
+        "patchConfig": {
+          "apt": {
+            "excludes": [
+              ""
+            ],
+            "exclusivePackages": [
+              ""
+            ],
+            "type": "TYPE_UNSPECIFIED"
+          },
+          "goo": {},
+          "migInstancesAllowed": false,
+          "postStep": {
+            "linuxExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            },
+            "windowsExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            }
+          },
+          "preStep": {
+            "linuxExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            },
+            "windowsExecStepConfig": {
+              "allowedSuccessCodes": [
+                0
+              ],
+              "gcsObject": {
+                "bucket": "",
+                "generationNumber": "",
+                "object": ""
+              },
+              "interpreter": "INTERPRETER_UNSPECIFIED",
+              "localPath": ""
+            }
+          },
+          "rebootConfig": "REBOOT_CONFIG_UNSPECIFIED",
+          "windowsUpdate": {
+            "classifications": [
+              "CLASSIFICATION_UNSPECIFIED"
+            ],
+            "excludes": [
+              ""
+            ],
+            "exclusivePatches": [
+              ""
+            ]
+          },
+          "yum": {
+            "excludes": [
+              ""
+            ],
+            "exclusivePackages": [
+              ""
+            ],
+            "minimal": false,
+            "security": false
+          },
+          "zypper": {
+            "categories": [
+              ""
+            ],
+            "excludes": [
+              ""
+            ],
+            "exclusivePatches": [
+              ""
+            ],
+            "severities": [
+              ""
+            ],
+            "withOptional": false,
+            "withUpdate": false
+          }
+        },
+        "rollout": {
+          "disruptionBudget": {
+            "fixed": 0,
+            "percent": 0
+          },
+          "mode": "MODE_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{OS_CONFIG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta/{parent}/patchJobs:execute",
+      "note": "Replace {{OS_CONFIG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://osconfig.googleapis.com//v1beta/{{PARENT}}/patchJobs:execute"
+    }
+  ]
+}

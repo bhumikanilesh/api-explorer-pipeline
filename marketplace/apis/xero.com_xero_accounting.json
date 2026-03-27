@@ -1,0 +1,2082 @@
+{
+  "id": "xero.com_xero_accounting",
+  "info": {
+    "base_url": "https://api.xero.com/api.xro/2.0",
+    "description": "Xero Accounting API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Xero Accounting API",
+    "version": "2.9.4"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves the full chart of accounts",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts"
+    },
+    {
+      "body": {
+        "AccountID": "00000000-0000-0000-0000-000000000000",
+        "AddToWatchlist": false,
+        "BankAccountNumber": "",
+        "BankAccountType": "BANK",
+        "Class": "ASSET",
+        "Code": 4400,
+        "CurrencyCode": "AED",
+        "Description": "",
+        "EnablePaymentsToAccount": false,
+        "HasAttachments": "false",
+        "Name": "Food Sales",
+        "ReportingCode": "",
+        "ReportingCodeName": "",
+        "ShowInExpenseClaims": false,
+        "Status": "ACTIVE",
+        "SystemAccount": "DEBTORS",
+        "TaxType": "",
+        "Type": "BANK",
+        "UpdatedDateUTC": "/Date(1573755038314)/",
+        "ValidationErrors": [
+          {
+            "Message": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates a new chart of accounts",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a chart of accounts",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts/{{ACCOUNT_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a single chart of accounts by using a unique account Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts/{{ACCOUNT_I_D}}"
+    },
+    {
+      "body": {
+        "Accounts": [
+          {
+            "AccountID": "00000000-0000-0000-0000-000000000000",
+            "AddToWatchlist": false,
+            "BankAccountNumber": "",
+            "BankAccountType": "BANK",
+            "Class": "ASSET",
+            "Code": 4400,
+            "CurrencyCode": "AED",
+            "Description": "",
+            "EnablePaymentsToAccount": false,
+            "HasAttachments": "false",
+            "Name": "Food Sales",
+            "ReportingCode": "",
+            "ReportingCodeName": "",
+            "ShowInExpenseClaims": false,
+            "Status": "ACTIVE",
+            "SystemAccount": "DEBTORS",
+            "TaxType": "",
+            "Type": "BANK",
+            "UpdatedDateUTC": "/Date(1573755038314)/",
+            "ValidationErrors": [
+              {
+                "Message": ""
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates a chart of accounts",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts/{{ACCOUNT_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves attachments for a specific accounts by using a unique account Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts/{{ACCOUNT_I_D}}/Attachments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a specific attachment from a specific account using a unique attachment Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts/{{ACCOUNT_I_D}}/Attachments/{{ATTACHMENT_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves an attachment for a specific account by filename",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts/{{ACCOUNT_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Updates attachment on a specific account by filename",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts/{{ACCOUNT_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Creates an attachment on a specific account",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/Accounts/{{ACCOUNT_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves any spent or received money transactions",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions"
+    },
+    {
+      "body": {
+        "BankTransactions": [
+          {
+            "BankAccount": {
+              "AccountID": "00000000-0000-0000-0000-000000000000",
+              "AddToWatchlist": false,
+              "BankAccountNumber": "",
+              "BankAccountType": "BANK",
+              "Class": "ASSET",
+              "Code": 4400,
+              "CurrencyCode": "AED",
+              "Description": "",
+              "EnablePaymentsToAccount": false,
+              "HasAttachments": "false",
+              "Name": "Food Sales",
+              "ReportingCode": "",
+              "ReportingCodeName": "",
+              "ShowInExpenseClaims": false,
+              "Status": "ACTIVE",
+              "SystemAccount": "DEBTORS",
+              "TaxType": "",
+              "Type": "BANK",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ]
+            },
+            "BankTransactionID": "00000000-0000-0000-0000-000000000000",
+            "Contact": {
+              "AccountNumber": "",
+              "AccountsPayableTaxType": "",
+              "AccountsReceivableTaxType": "",
+              "Addresses": [
+                {
+                  "AddressLine1": {},
+                  "AddressLine2": {},
+                  "AddressLine3": {},
+                  "AddressLine4": {},
+                  "AddressType": {},
+                  "AttentionTo": {},
+                  "City": {},
+                  "Country": {},
+                  "PostalCode": {},
+                  "Region": {}
+                }
+              ],
+              "Attachments": [
+                {
+                  "AttachmentID": {},
+                  "ContentLength": {},
+                  "FileName": {},
+                  "IncludeOnline": {},
+                  "MimeType": {},
+                  "Url": {}
+                }
+              ],
+              "Balances": {
+                "AccountsPayable": {
+                  "Outstanding": {},
+                  "Overdue": {}
+                },
+                "AccountsReceivable": {
+                  "Outstanding": {},
+                  "Overdue": {}
+                }
+              },
+              "BankAccountDetails": "",
+              "BatchPayments": {
+                "BankAccountName": "ACME Bank",
+                "BankAccountNumber": "123-456-1111111",
+                "Code": "ABC",
+                "Details": "Hello World",
+                "Reference": "Foobar"
+              },
+              "BrandingTheme": {
+                "BrandingThemeID": "",
+                "CreatedDateUTC": "/Date(1573755038314)/",
+                "LogoUrl": "",
+                "Name": "",
+                "SortOrder": 0,
+                "Type": "INVOICE"
+              },
+              "ContactGroups": [
+                {
+                  "ContactGroupID": {},
+                  "Contacts": {},
+                  "Name": {},
+                  "Status": {}
+                }
+              ],
+              "ContactID": "",
+              "ContactNumber": "",
+              "ContactPersons": [
+                {
+                  "EmailAddress": {},
+                  "FirstName": {},
+                  "IncludeInEmails": {},
+                  "LastName": {}
+                }
+              ],
+              "ContactStatus": "ACTIVE",
+              "DefaultCurrency": "AED",
+              "Discount": 0.0,
+              "EmailAddress": "",
+              "FirstName": "",
+              "HasAttachments": "false",
+              "HasValidationErrors": "false",
+              "IsCustomer": false,
+              "IsSupplier": false,
+              "LastName": "",
+              "Name": "",
+              "PaymentTerms": {
+                "Bills": {
+                  "Day": {},
+                  "Type": {}
+                },
+                "Sales": {
+                  "Day": {},
+                  "Type": {}
+                }
+              },
+              "Phones": [
+                {
+                  "PhoneAreaCode": {},
+                  "PhoneCountryCode": {},
+                  "PhoneNumber": {},
+                  "PhoneType": {}
+                }
+              ],
+              "PurchasesDefaultAccountCode": "",
+              "PurchasesTrackingCategories": [
+                {
+                  "TrackingCategoryName": {},
+                  "TrackingOptionName": {}
+                }
+              ],
+              "SalesDefaultAccountCode": "",
+              "SalesTrackingCategories": [
+                {
+                  "TrackingCategoryName": {},
+                  "TrackingOptionName": {}
+                }
+              ],
+              "SkypeUserName": "",
+              "StatusAttributeString": "",
+              "TaxNumber": "",
+              "TrackingCategoryName": "",
+              "TrackingCategoryOption": "",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ],
+              "Website": "",
+              "XeroNetworkKey": ""
+            },
+            "CurrencyCode": "AED",
+            "CurrencyRate": 0.0,
+            "Date": "",
+            "HasAttachments": "false",
+            "IsReconciled": false,
+            "LineAmountTypes": "Exclusive",
+            "LineItems": [
+              {
+                "AccountCode": "",
+                "Description": "",
+                "DiscountAmount": 0.0,
+                "DiscountRate": 0.0,
+                "ItemCode": "",
+                "LineAmount": 0.0,
+                "LineItemID": "00000000-0000-0000-0000-000000000000",
+                "Quantity": 0.0,
+                "RepeatingInvoiceID": "00000000-0000-0000-0000-000000000000",
+                "TaxAmount": 0.0,
+                "TaxType": "",
+                "Tracking": [
+                  {}
+                ],
+                "UnitAmount": 0.0
+              }
+            ],
+            "OverpaymentID": "00000000-0000-0000-0000-000000000000",
+            "PrepaymentID": "00000000-0000-0000-0000-000000000000",
+            "Reference": "",
+            "Status": "AUTHORISED",
+            "StatusAttributeString": "",
+            "SubTotal": 0.0,
+            "Total": 0.0,
+            "TotalTax": 0.0,
+            "Type": "RECEIVE",
+            "UpdatedDateUTC": "/Date(1573755038314)/",
+            "Url": "",
+            "ValidationErrors": [
+              {
+                "Message": ""
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates or creates one or more spent or received money transaction",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions"
+    },
+    {
+      "body": {
+        "BankTransactions": [
+          {
+            "BankAccount": {
+              "AccountID": "00000000-0000-0000-0000-000000000000",
+              "AddToWatchlist": false,
+              "BankAccountNumber": "",
+              "BankAccountType": "BANK",
+              "Class": "ASSET",
+              "Code": 4400,
+              "CurrencyCode": "AED",
+              "Description": "",
+              "EnablePaymentsToAccount": false,
+              "HasAttachments": "false",
+              "Name": "Food Sales",
+              "ReportingCode": "",
+              "ReportingCodeName": "",
+              "ShowInExpenseClaims": false,
+              "Status": "ACTIVE",
+              "SystemAccount": "DEBTORS",
+              "TaxType": "",
+              "Type": "BANK",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ]
+            },
+            "BankTransactionID": "00000000-0000-0000-0000-000000000000",
+            "Contact": {
+              "AccountNumber": "",
+              "AccountsPayableTaxType": "",
+              "AccountsReceivableTaxType": "",
+              "Addresses": [
+                {
+                  "AddressLine1": {},
+                  "AddressLine2": {},
+                  "AddressLine3": {},
+                  "AddressLine4": {},
+                  "AddressType": {},
+                  "AttentionTo": {},
+                  "City": {},
+                  "Country": {},
+                  "PostalCode": {},
+                  "Region": {}
+                }
+              ],
+              "Attachments": [
+                {
+                  "AttachmentID": {},
+                  "ContentLength": {},
+                  "FileName": {},
+                  "IncludeOnline": {},
+                  "MimeType": {},
+                  "Url": {}
+                }
+              ],
+              "Balances": {
+                "AccountsPayable": {
+                  "Outstanding": {},
+                  "Overdue": {}
+                },
+                "AccountsReceivable": {
+                  "Outstanding": {},
+                  "Overdue": {}
+                }
+              },
+              "BankAccountDetails": "",
+              "BatchPayments": {
+                "BankAccountName": "ACME Bank",
+                "BankAccountNumber": "123-456-1111111",
+                "Code": "ABC",
+                "Details": "Hello World",
+                "Reference": "Foobar"
+              },
+              "BrandingTheme": {
+                "BrandingThemeID": "",
+                "CreatedDateUTC": "/Date(1573755038314)/",
+                "LogoUrl": "",
+                "Name": "",
+                "SortOrder": 0,
+                "Type": "INVOICE"
+              },
+              "ContactGroups": [
+                {
+                  "ContactGroupID": {},
+                  "Contacts": {},
+                  "Name": {},
+                  "Status": {}
+                }
+              ],
+              "ContactID": "",
+              "ContactNumber": "",
+              "ContactPersons": [
+                {
+                  "EmailAddress": {},
+                  "FirstName": {},
+                  "IncludeInEmails": {},
+                  "LastName": {}
+                }
+              ],
+              "ContactStatus": "ACTIVE",
+              "DefaultCurrency": "AED",
+              "Discount": 0.0,
+              "EmailAddress": "",
+              "FirstName": "",
+              "HasAttachments": "false",
+              "HasValidationErrors": "false",
+              "IsCustomer": false,
+              "IsSupplier": false,
+              "LastName": "",
+              "Name": "",
+              "PaymentTerms": {
+                "Bills": {
+                  "Day": {},
+                  "Type": {}
+                },
+                "Sales": {
+                  "Day": {},
+                  "Type": {}
+                }
+              },
+              "Phones": [
+                {
+                  "PhoneAreaCode": {},
+                  "PhoneCountryCode": {},
+                  "PhoneNumber": {},
+                  "PhoneType": {}
+                }
+              ],
+              "PurchasesDefaultAccountCode": "",
+              "PurchasesTrackingCategories": [
+                {
+                  "TrackingCategoryName": {},
+                  "TrackingOptionName": {}
+                }
+              ],
+              "SalesDefaultAccountCode": "",
+              "SalesTrackingCategories": [
+                {
+                  "TrackingCategoryName": {},
+                  "TrackingOptionName": {}
+                }
+              ],
+              "SkypeUserName": "",
+              "StatusAttributeString": "",
+              "TaxNumber": "",
+              "TrackingCategoryName": "",
+              "TrackingCategoryOption": "",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ],
+              "Website": "",
+              "XeroNetworkKey": ""
+            },
+            "CurrencyCode": "AED",
+            "CurrencyRate": 0.0,
+            "Date": "",
+            "HasAttachments": "false",
+            "IsReconciled": false,
+            "LineAmountTypes": "Exclusive",
+            "LineItems": [
+              {
+                "AccountCode": "",
+                "Description": "",
+                "DiscountAmount": 0.0,
+                "DiscountRate": 0.0,
+                "ItemCode": "",
+                "LineAmount": 0.0,
+                "LineItemID": "00000000-0000-0000-0000-000000000000",
+                "Quantity": 0.0,
+                "RepeatingInvoiceID": "00000000-0000-0000-0000-000000000000",
+                "TaxAmount": 0.0,
+                "TaxType": "",
+                "Tracking": [
+                  {}
+                ],
+                "UnitAmount": 0.0
+              }
+            ],
+            "OverpaymentID": "00000000-0000-0000-0000-000000000000",
+            "PrepaymentID": "00000000-0000-0000-0000-000000000000",
+            "Reference": "",
+            "Status": "AUTHORISED",
+            "StatusAttributeString": "",
+            "SubTotal": 0.0,
+            "Total": 0.0,
+            "TotalTax": 0.0,
+            "Type": "RECEIVE",
+            "UpdatedDateUTC": "/Date(1573755038314)/",
+            "Url": "",
+            "ValidationErrors": [
+              {
+                "Message": ""
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates one or more spent or received money transaction",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a single spent or received money transaction by using a unique bank transaction Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}"
+    },
+    {
+      "body": {
+        "BankTransactions": [
+          {
+            "BankAccount": {
+              "AccountID": "00000000-0000-0000-0000-000000000000",
+              "AddToWatchlist": false,
+              "BankAccountNumber": "",
+              "BankAccountType": "BANK",
+              "Class": "ASSET",
+              "Code": 4400,
+              "CurrencyCode": "AED",
+              "Description": "",
+              "EnablePaymentsToAccount": false,
+              "HasAttachments": "false",
+              "Name": "Food Sales",
+              "ReportingCode": "",
+              "ReportingCodeName": "",
+              "ShowInExpenseClaims": false,
+              "Status": "ACTIVE",
+              "SystemAccount": "DEBTORS",
+              "TaxType": "",
+              "Type": "BANK",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ]
+            },
+            "BankTransactionID": "00000000-0000-0000-0000-000000000000",
+            "Contact": {
+              "AccountNumber": "",
+              "AccountsPayableTaxType": "",
+              "AccountsReceivableTaxType": "",
+              "Addresses": [
+                {
+                  "AddressLine1": {},
+                  "AddressLine2": {},
+                  "AddressLine3": {},
+                  "AddressLine4": {},
+                  "AddressType": {},
+                  "AttentionTo": {},
+                  "City": {},
+                  "Country": {},
+                  "PostalCode": {},
+                  "Region": {}
+                }
+              ],
+              "Attachments": [
+                {
+                  "AttachmentID": {},
+                  "ContentLength": {},
+                  "FileName": {},
+                  "IncludeOnline": {},
+                  "MimeType": {},
+                  "Url": {}
+                }
+              ],
+              "Balances": {
+                "AccountsPayable": {
+                  "Outstanding": {},
+                  "Overdue": {}
+                },
+                "AccountsReceivable": {
+                  "Outstanding": {},
+                  "Overdue": {}
+                }
+              },
+              "BankAccountDetails": "",
+              "BatchPayments": {
+                "BankAccountName": "ACME Bank",
+                "BankAccountNumber": "123-456-1111111",
+                "Code": "ABC",
+                "Details": "Hello World",
+                "Reference": "Foobar"
+              },
+              "BrandingTheme": {
+                "BrandingThemeID": "",
+                "CreatedDateUTC": "/Date(1573755038314)/",
+                "LogoUrl": "",
+                "Name": "",
+                "SortOrder": 0,
+                "Type": "INVOICE"
+              },
+              "ContactGroups": [
+                {
+                  "ContactGroupID": {},
+                  "Contacts": {},
+                  "Name": {},
+                  "Status": {}
+                }
+              ],
+              "ContactID": "",
+              "ContactNumber": "",
+              "ContactPersons": [
+                {
+                  "EmailAddress": {},
+                  "FirstName": {},
+                  "IncludeInEmails": {},
+                  "LastName": {}
+                }
+              ],
+              "ContactStatus": "ACTIVE",
+              "DefaultCurrency": "AED",
+              "Discount": 0.0,
+              "EmailAddress": "",
+              "FirstName": "",
+              "HasAttachments": "false",
+              "HasValidationErrors": "false",
+              "IsCustomer": false,
+              "IsSupplier": false,
+              "LastName": "",
+              "Name": "",
+              "PaymentTerms": {
+                "Bills": {
+                  "Day": {},
+                  "Type": {}
+                },
+                "Sales": {
+                  "Day": {},
+                  "Type": {}
+                }
+              },
+              "Phones": [
+                {
+                  "PhoneAreaCode": {},
+                  "PhoneCountryCode": {},
+                  "PhoneNumber": {},
+                  "PhoneType": {}
+                }
+              ],
+              "PurchasesDefaultAccountCode": "",
+              "PurchasesTrackingCategories": [
+                {
+                  "TrackingCategoryName": {},
+                  "TrackingOptionName": {}
+                }
+              ],
+              "SalesDefaultAccountCode": "",
+              "SalesTrackingCategories": [
+                {
+                  "TrackingCategoryName": {},
+                  "TrackingOptionName": {}
+                }
+              ],
+              "SkypeUserName": "",
+              "StatusAttributeString": "",
+              "TaxNumber": "",
+              "TrackingCategoryName": "",
+              "TrackingCategoryOption": "",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ],
+              "Website": "",
+              "XeroNetworkKey": ""
+            },
+            "CurrencyCode": "AED",
+            "CurrencyRate": 0.0,
+            "Date": "",
+            "HasAttachments": "false",
+            "IsReconciled": false,
+            "LineAmountTypes": "Exclusive",
+            "LineItems": [
+              {
+                "AccountCode": "",
+                "Description": "",
+                "DiscountAmount": 0.0,
+                "DiscountRate": 0.0,
+                "ItemCode": "",
+                "LineAmount": 0.0,
+                "LineItemID": "00000000-0000-0000-0000-000000000000",
+                "Quantity": 0.0,
+                "RepeatingInvoiceID": "00000000-0000-0000-0000-000000000000",
+                "TaxAmount": 0.0,
+                "TaxType": "",
+                "Tracking": [
+                  {}
+                ],
+                "UnitAmount": 0.0
+              }
+            ],
+            "OverpaymentID": "00000000-0000-0000-0000-000000000000",
+            "PrepaymentID": "00000000-0000-0000-0000-000000000000",
+            "Reference": "",
+            "Status": "AUTHORISED",
+            "StatusAttributeString": "",
+            "SubTotal": 0.0,
+            "Total": 0.0,
+            "TotalTax": 0.0,
+            "Type": "RECEIVE",
+            "UpdatedDateUTC": "/Date(1573755038314)/",
+            "Url": "",
+            "ValidationErrors": [
+              {
+                "Message": ""
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates a single spent or received money transaction",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves any attachments from a specific bank transactions",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}/Attachments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves specific attachments from a specific BankTransaction using a unique attachment Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}/Attachments/{{ATTACHMENT_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a specific attachment from a specific bank transaction by filename",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Updates a specific attachment from a specific bank transaction by filename",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Creates an attachment for a specific bank transaction by filename",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves history from a specific bank transaction using a unique bank transaction Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}/History"
+    },
+    {
+      "body": {
+        "HistoryRecords": [
+          {
+            "Changes": "",
+            "DateUTC": "/Date(1573755038314)/",
+            "Details": "",
+            "User": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates a history record for a specific bank transactions",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransactions/{{BANK_TRANSACTION_I_D}}/History"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves all bank transfers",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers"
+    },
+    {
+      "body": {
+        "BankTransfers": [
+          {
+            "Amount": 0.0,
+            "BankTransferID": "",
+            "CreatedDateUTC": "/Date(1573755038314)/",
+            "CurrencyRate": 0.0,
+            "Date": "",
+            "FromBankAccount": {
+              "AccountID": "00000000-0000-0000-0000-000000000000",
+              "AddToWatchlist": false,
+              "BankAccountNumber": "",
+              "BankAccountType": "BANK",
+              "Class": "ASSET",
+              "Code": 4400,
+              "CurrencyCode": "AED",
+              "Description": "",
+              "EnablePaymentsToAccount": false,
+              "HasAttachments": "false",
+              "Name": "Food Sales",
+              "ReportingCode": "",
+              "ReportingCodeName": "",
+              "ShowInExpenseClaims": false,
+              "Status": "ACTIVE",
+              "SystemAccount": "DEBTORS",
+              "TaxType": "",
+              "Type": "BANK",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ]
+            },
+            "FromBankTransactionID": "",
+            "HasAttachments": "false",
+            "ToBankAccount": {
+              "AccountID": "00000000-0000-0000-0000-000000000000",
+              "AddToWatchlist": false,
+              "BankAccountNumber": "",
+              "BankAccountType": "BANK",
+              "Class": "ASSET",
+              "Code": 4400,
+              "CurrencyCode": "AED",
+              "Description": "",
+              "EnablePaymentsToAccount": false,
+              "HasAttachments": "false",
+              "Name": "Food Sales",
+              "ReportingCode": "",
+              "ReportingCodeName": "",
+              "ShowInExpenseClaims": false,
+              "Status": "ACTIVE",
+              "SystemAccount": "DEBTORS",
+              "TaxType": "",
+              "Type": "BANK",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ]
+            },
+            "ToBankTransactionID": "",
+            "ValidationErrors": [
+              {
+                "Message": ""
+              }
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates a bank transfer",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves specific bank transfers by using a unique bank transfer Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers/{{BANK_TRANSFER_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves attachments from a specific bank transfer",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers/{{BANK_TRANSFER_I_D}}/Attachments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a specific attachment from a specific bank transfer using a unique attachment ID",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers/{{BANK_TRANSFER_I_D}}/Attachments/{{ATTACHMENT_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a specific attachment on a specific bank transfer by file name",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers/{{BANK_TRANSFER_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /BankTransfers/{BankTransferID}/Attachments/{FileName}",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers/{{BANK_TRANSFER_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "PUT /BankTransfers/{BankTransferID}/Attachments/{FileName}",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers/{{BANK_TRANSFER_I_D}}/Attachments/{{FILE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves history from a specific bank transfer using a unique bank transfer Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers/{{BANK_TRANSFER_I_D}}/History"
+    },
+    {
+      "body": {
+        "HistoryRecords": [
+          {
+            "Changes": "",
+            "DateUTC": "/Date(1573755038314)/",
+            "Details": "",
+            "User": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates a history record for a specific bank transfer",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BankTransfers/{{BANK_TRANSFER_I_D}}/History"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves either one or many batch payments for invoices",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/BatchPayments"
+    },
+    {
+      "body": {
+        "BatchPayments": [
+          {
+            "Account": {
+              "AccountID": "00000000-0000-0000-0000-000000000000",
+              "AddToWatchlist": false,
+              "BankAccountNumber": "",
+              "BankAccountType": "BANK",
+              "Class": "ASSET",
+              "Code": 4400,
+              "CurrencyCode": "AED",
+              "Description": "",
+              "EnablePaymentsToAccount": false,
+              "HasAttachments": "false",
+              "Name": "Food Sales",
+              "ReportingCode": "",
+              "ReportingCodeName": "",
+              "ShowInExpenseClaims": false,
+              "Status": "ACTIVE",
+              "SystemAccount": "DEBTORS",
+              "TaxType": "",
+              "Type": "BANK",
+              "UpdatedDateUTC": "/Date(1573755038314)/",
+              "ValidationErrors": [
+                {
+                  "Message": {}
+                }
+              ]
+            },
+            "Amount": 0.0,
+            "BatchPaymentID": "",
+            "Code": "",
+            "Date": "",
+            "DateString": "",
+            "Details": "",
+            "IsReconciled": "",
+            "Narrative": "",
+            "Particulars": "",
+            "Payments": [
+              {
+                "Account": {
+                  "AccountID": {},
+                  "AddToWatchlist": {},
+                  "BankAccountNumber": {},
+                  "BankAccountType": {},
+                  "Class": {},
+                  "Code": {},
+                  "CurrencyCode": {},
+                  "Description": {},
+                  "EnablePaymentsToAccount": {},
+                  "HasAttachments": {},
+                  "Name": {},
+                  "ReportingCode": {},
+                  "ReportingCodeName": {},
+                  "ShowInExpenseClaims": {},
+                  "Status": {},
+                  "SystemAccount": {},
+                  "TaxType": {},
+                  "Type": {},
+                  "UpdatedDateUTC": {},
+                  "ValidationErrors": {}
+                },
+                "Amount": 0.0,
+                "BankAccountNumber": "",
+                "BatchPaymentID": "00000000-0000-0000-0000-000000000000",
+                "Code": "",
+                "CreditNote": {
+                  "Allocations": {},
+                  "AppliedAmount": {},
+                  "BrandingThemeID": {},
+                  "CISDeduction": {},
+                  "CISRate": {},
+                  "Contact": {},
+                  "CreditNoteID": {},
+                  "CreditNoteNumber": {},
+                  "CurrencyCode": {},
+                  "CurrencyRate": {},
+                  "Date": {},
+                  "DueDate": {},
+                  "FullyPaidOnDate": {},
+                  "HasAttachments": {},
+                  "HasErrors": {},
+                  "LineAmountTypes": {},
+                  "LineItems": {},
+                  "Payments": {},
+                  "Reference": {},
+                  "RemainingCredit": {},
+                  "SentToContact": {},
+                  "Status": {},
+                  "StatusAttributeString": {},
+                  "SubTotal": {},
+                  "Total": {},
+                  "TotalTax": {},
+                  "Type": {},
+                  "UpdatedDateUTC": {},
+                  "ValidationErrors": {},
+                  "Warnings": {}
+                },
+                "CreditNoteNumber": "",
+                "CurrencyRate": 0.0,
+                "Date": "",
+                "Details": "",
+                "HasAccount": "false",
+                "HasValidationErrors": "false",
+                "Invoice": {
+                  "AmountCredited": {},
+                  "AmountDue": {},
+                  "AmountPaid": {},
+                  "Attachments": {},
+                  "BrandingThemeID": {},
+                  "CISDeduction": {},
+                  "CISRate": {},
+                  "Contact": {},
+                  "CreditNotes": {},
+                  "CurrencyCode": {},
+                  "CurrencyRate": {},
+                  "Date": {},
+                  "DueDate": {},
+                  "ExpectedPaymentDate": {},
+                  "FullyPaidOnDate": {},
+                  "HasAttachments": {},
+                  "HasErrors": {},
+                  "InvoiceID": {},
+                  "InvoiceNumber": {},
+                  "IsDiscounted": {},
+                  "LineAmountTypes": {},
+                  "LineItems": {},
+                  "Overpayments": {},
+                  "Payments": {},
+                  "PlannedPaymentDate": {},
+                  "Prepayments": {},
+                  "Reference": {},
+                  "RepeatingInvoiceID": {},
+                  "SentToContact": {},
+                  "Status": {},
+                  "StatusAttributeString": {},
+                  "SubTotal": {},
+                  "Total": {},
+                  "TotalDiscount": {},
+                  "TotalTax": {},
+                  "Type": {},
+                  "UpdatedDateUTC": {},
+                  "Url": {},
+                  "ValidationErrors": {},
+                  "Warnings": {}
+                },
+                "InvoiceNumber": "",
+                "IsReconciled": false,
+                "Overpayment": {
+                  "Allocations": {},
+                  "AppliedAmount": {},
+                  "Attachments": {},
+                  "Contact": {},
+                  "CurrencyCode": {},
+                  "CurrencyRate": {},
+                  "Date": {},
+                  "HasAttachments": {},
+                  "LineAmountTypes": {},
+                  "LineItems": {},
+                  "OverpaymentID": {},
+                  "Payments": {},
+                  "RemainingCredit": {},
+                  "Status": {},
+                  "SubTotal": {},
+                  "Total": {},
+                  "TotalTax": {},
+                  "Type": {},
+                  "UpdatedDateUTC": {}
+                },
+                "Particulars": "",
+                "PaymentID": "00000000-0000-0000-0000-000000000000",
+                "PaymentType": "ACCRECPAYMENT",
+                "Prepayment": {
+                  "Allocations": {},
+                  "AppliedAmount": {},
+                  "Attachments": {},
+                  "Contact": {},
+                  "CurrencyCode": {},
+                  "CurrencyRate": {},
+                  "Date": {},
+                  "HasAttachments": {},
+                  "LineAmountTypes": {},
+                  "LineItems": {},
+                  "PrepaymentID": {},
+                  "Reference": {},
+                  "RemainingCredit": {},
+                  "Status": {},
+                  "SubTotal": {},
+                  "Total": {},
+                  "TotalTax": {},
+                  "Type": {},
+                  "UpdatedDateUTC": {}
+                },
+                "Reference": "",
+                "Status": "AUTHORISED",
+                "StatusAttributeString": "",
+                "UpdatedDateUTC": "/Date(1573755038314)/",
+                "ValidationErrors": [
+                  {}
+                ]
+              }
+            ],
+            "Reference": "",
+            "Status": "AUTHORISED",
+            "TotalAmount": "",
+            "Type": "PAYBATCH",
+            "UpdatedDateUTC": "/Date(1573755038314)/"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates one or many batch payments for invoices",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/BatchPayments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves history from a specific batch payment",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BatchPayments/{{BATCH_PAYMENT_I_D}}/History"
+    },
+    {
+      "body": {
+        "HistoryRecords": [
+          {
+            "Changes": "",
+            "DateUTC": "/Date(1573755038314)/",
+            "Details": "",
+            "User": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates a history record for a specific batch payment",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BatchPayments/{{BATCH_PAYMENT_I_D}}/History"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves all the branding themes",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/BrandingThemes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a specific branding theme using a unique branding theme Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BrandingThemes/{{BRANDING_THEME_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves the payment services for a specific branding theme",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BrandingThemes/{{BRANDING_THEME_I_D}}/PaymentServices"
+    },
+    {
+      "body": {
+        "PayNowText": "",
+        "PaymentServiceID": "",
+        "PaymentServiceName": "",
+        "PaymentServiceType": "",
+        "PaymentServiceUrl": "",
+        "ValidationErrors": [
+          {
+            "Message": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a new custom payment service for a specific branding theme",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/BrandingThemes/{{BRANDING_THEME_I_D}}/PaymentServices"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves the contact Id and name of all the contacts in a contact group",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/ContactGroups"
+    },
+    {
+      "body": {
+        "ContactGroups": [
+          {
+            "ContactGroupID": "",
+            "Contacts": [
+              {
+                "AccountNumber": "",
+                "AccountsPayableTaxType": "",
+                "AccountsReceivableTaxType": "",
+                "Addresses": [
+                  {}
+                ],
+                "Attachments": [
+                  {}
+                ],
+                "Balances": {
+                  "AccountsPayable": {},
+                  "AccountsReceivable": {}
+                },
+                "BankAccountDetails": "",
+                "BatchPayments": {
+                  "BankAccountName": {},
+                  "BankAccountNumber": {},
+                  "Code": {},
+                  "Details": {},
+                  "Reference": {}
+                },
+                "BrandingTheme": {
+                  "BrandingThemeID": {},
+                  "CreatedDateUTC": {},
+                  "LogoUrl": {},
+                  "Name": {},
+                  "SortOrder": {},
+                  "Type": {}
+                },
+                "ContactGroups": [
+                  {}
+                ],
+                "ContactID": "",
+                "ContactNumber": "",
+                "ContactPersons": [
+                  {}
+                ],
+                "ContactStatus": "ACTIVE",
+                "DefaultCurrency": "AED",
+                "Discount": 0.0,
+                "EmailAddress": "",
+                "FirstName": "",
+                "HasAttachments": "false",
+                "HasValidationErrors": "false",
+                "IsCustomer": false,
+                "IsSupplier": false,
+                "LastName": "",
+                "Name": "",
+                "PaymentTerms": {
+                  "Bills": {},
+                  "Sales": {}
+                },
+                "Phones": [
+                  {}
+                ],
+                "PurchasesDefaultAccountCode": "",
+                "PurchasesTrackingCategories": [
+                  {}
+                ],
+                "SalesDefaultAccountCode": "",
+                "SalesTrackingCategories": [
+                  {}
+                ],
+                "SkypeUserName": "",
+                "StatusAttributeString": "",
+                "TaxNumber": "",
+                "TrackingCategoryName": "",
+                "TrackingCategoryOption": "",
+                "UpdatedDateUTC": "/Date(1573755038314)/",
+                "ValidationErrors": [
+                  {}
+                ],
+                "Website": "",
+                "XeroNetworkKey": ""
+              }
+            ],
+            "Name": "",
+            "Status": "ACTIVE"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates a contact group",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/ContactGroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves a specific contact group by using a unique contact group Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/ContactGroups/{{CONTACT_GROUP_I_D}}"
+    },
+    {
+      "body": {
+        "ContactGroups": [
+          {
+            "ContactGroupID": "",
+            "Contacts": [
+              {
+                "AccountNumber": "",
+                "AccountsPayableTaxType": "",
+                "AccountsReceivableTaxType": "",
+                "Addresses": [
+                  {}
+                ],
+                "Attachments": [
+                  {}
+                ],
+                "Balances": {
+                  "AccountsPayable": {},
+                  "AccountsReceivable": {}
+                },
+                "BankAccountDetails": "",
+                "BatchPayments": {
+                  "BankAccountName": {},
+                  "BankAccountNumber": {},
+                  "Code": {},
+                  "Details": {},
+                  "Reference": {}
+                },
+                "BrandingTheme": {
+                  "BrandingThemeID": {},
+                  "CreatedDateUTC": {},
+                  "LogoUrl": {},
+                  "Name": {},
+                  "SortOrder": {},
+                  "Type": {}
+                },
+                "ContactGroups": [
+                  {}
+                ],
+                "ContactID": "",
+                "ContactNumber": "",
+                "ContactPersons": [
+                  {}
+                ],
+                "ContactStatus": "ACTIVE",
+                "DefaultCurrency": "AED",
+                "Discount": 0.0,
+                "EmailAddress": "",
+                "FirstName": "",
+                "HasAttachments": "false",
+                "HasValidationErrors": "false",
+                "IsCustomer": false,
+                "IsSupplier": false,
+                "LastName": "",
+                "Name": "",
+                "PaymentTerms": {
+                  "Bills": {},
+                  "Sales": {}
+                },
+                "Phones": [
+                  {}
+                ],
+                "PurchasesDefaultAccountCode": "",
+                "PurchasesTrackingCategories": [
+                  {}
+                ],
+                "SalesDefaultAccountCode": "",
+                "SalesTrackingCategories": [
+                  {}
+                ],
+                "SkypeUserName": "",
+                "StatusAttributeString": "",
+                "TaxNumber": "",
+                "TrackingCategoryName": "",
+                "TrackingCategoryOption": "",
+                "UpdatedDateUTC": "/Date(1573755038314)/",
+                "ValidationErrors": [
+                  {}
+                ],
+                "Website": "",
+                "XeroNetworkKey": ""
+              }
+            ],
+            "Name": "",
+            "Status": "ACTIVE"
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates a specific contact group",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/ContactGroups/{{CONTACT_GROUP_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes all contacts from a specific contact group",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/ContactGroups/{{CONTACT_GROUP_I_D}}/Contacts"
+    },
+    {
+      "body": {
+        "Contacts": [
+          {
+            "AccountNumber": "",
+            "AccountsPayableTaxType": "",
+            "AccountsReceivableTaxType": "",
+            "Addresses": [
+              {
+                "AddressLine1": "",
+                "AddressLine2": "",
+                "AddressLine3": "",
+                "AddressLine4": "",
+                "AddressType": "POBOX",
+                "AttentionTo": "",
+                "City": "",
+                "Country": "",
+                "PostalCode": "",
+                "Region": ""
+              }
+            ],
+            "Attachments": [
+              {
+                "AttachmentID": "00000000-0000-0000-0000-000000000000",
+                "ContentLength": 0,
+                "FileName": "xero-dev.jpg",
+                "IncludeOnline": false,
+                "MimeType": "image/jpg",
+                "Url": "https://api.xero.com/api.xro/2.0/Accounts/da962997-a8bd-4dff-9616-01cdc199283f/Attachments/sample5.jpg"
+              }
+            ],
+            "Balances": {
+              "AccountsPayable": {
+                "Outstanding": 0.0,
+                "Overdue": 0.0
+              },
+              "AccountsReceivable": {
+                "Outstanding": 0.0,
+                "Overdue": 0.0
+              }
+            },
+            "BankAccountDetails": "",
+            "BatchPayments": {
+              "BankAccountName": "ACME Bank",
+              "BankAccountNumber": "123-456-1111111",
+              "Code": "ABC",
+              "Details": "Hello World",
+              "Reference": "Foobar"
+            },
+            "BrandingTheme": {
+              "BrandingThemeID": "",
+              "CreatedDateUTC": "/Date(1573755038314)/",
+              "LogoUrl": "",
+              "Name": "",
+              "SortOrder": 0,
+              "Type": "INVOICE"
+            },
+            "ContactGroups": [
+              {
+                "ContactGroupID": "",
+                "Contacts": [
+                  {}
+                ],
+                "Name": "",
+                "Status": "ACTIVE"
+              }
+            ],
+            "ContactID": "",
+            "ContactNumber": "",
+            "ContactPersons": [
+              {
+                "EmailAddress": "",
+                "FirstName": "",
+                "IncludeInEmails": false,
+                "LastName": ""
+              }
+            ],
+            "ContactStatus": "ACTIVE",
+            "DefaultCurrency": "AED",
+            "Discount": 0.0,
+            "EmailAddress": "",
+            "FirstName": "",
+            "HasAttachments": "false",
+            "HasValidationErrors": "false",
+            "IsCustomer": false,
+            "IsSupplier": false,
+            "LastName": "",
+            "Name": "",
+            "PaymentTerms": {
+              "Bills": {
+                "Day": 0,
+                "Type": "DAYSAFTERBILLDATE"
+              },
+              "Sales": {
+                "Day": 0,
+                "Type": "DAYSAFTERBILLDATE"
+              }
+            },
+            "Phones": [
+              {
+                "PhoneAreaCode": "",
+                "PhoneCountryCode": "",
+                "PhoneNumber": "",
+                "PhoneType": "DEFAULT"
+              }
+            ],
+            "PurchasesDefaultAccountCode": "",
+            "PurchasesTrackingCategories": [
+              {
+                "TrackingCategoryName": "",
+                "TrackingOptionName": ""
+              }
+            ],
+            "SalesDefaultAccountCode": "",
+            "SalesTrackingCategories": [
+              {
+                "TrackingCategoryName": "",
+                "TrackingOptionName": ""
+              }
+            ],
+            "SkypeUserName": "",
+            "StatusAttributeString": "",
+            "TaxNumber": "",
+            "TrackingCategoryName": "",
+            "TrackingCategoryOption": "",
+            "UpdatedDateUTC": "/Date(1573755038314)/",
+            "ValidationErrors": [
+              {
+                "Message": ""
+              }
+            ],
+            "Website": "",
+            "XeroNetworkKey": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates contacts to a specific contact group",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/ContactGroups/{{CONTACT_GROUP_I_D}}/Contacts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a specific contact from a contact group using a unique contact Id",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.xero.com/api.xro/2.0/ContactGroups/{{CONTACT_GROUP_I_D}}/Contacts/{{CONTACT_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieves all contacts in a Xero organisation",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/Contacts"
+    },
+    {
+      "body": {
+        "Contacts": [
+          {
+            "AccountNumber": "",
+            "AccountsPayableTaxType": "",
+            "AccountsReceivableTaxType": "",
+            "Addresses": [
+              {
+                "AddressLine1": "",
+                "AddressLine2": "",
+                "AddressLine3": "",
+                "AddressLine4": "",
+                "AddressType": "POBOX",
+                "AttentionTo": "",
+                "City": "",
+                "Country": "",
+                "PostalCode": "",
+                "Region": ""
+              }
+            ],
+            "Attachments": [
+              {
+                "AttachmentID": "00000000-0000-0000-0000-000000000000",
+                "ContentLength": 0,
+                "FileName": "xero-dev.jpg",
+                "IncludeOnline": false,
+                "MimeType": "image/jpg",
+                "Url": "https://api.xero.com/api.xro/2.0/Accounts/da962997-a8bd-4dff-9616-01cdc199283f/Attachments/sample5.jpg"
+              }
+            ],
+            "Balances": {
+              "AccountsPayable": {
+                "Outstanding": 0.0,
+                "Overdue": 0.0
+              },
+              "AccountsReceivable": {
+                "Outstanding": 0.0,
+                "Overdue": 0.0
+              }
+            },
+            "BankAccountDetails": "",
+            "BatchPayments": {
+              "BankAccountName": "ACME Bank",
+              "BankAccountNumber": "123-456-1111111",
+              "Code": "ABC",
+              "Details": "Hello World",
+              "Reference": "Foobar"
+            },
+            "BrandingTheme": {
+              "BrandingThemeID": "",
+              "CreatedDateUTC": "/Date(1573755038314)/",
+              "LogoUrl": "",
+              "Name": "",
+              "SortOrder": 0,
+              "Type": "INVOICE"
+            },
+            "ContactGroups": [
+              {
+                "ContactGroupID": "",
+                "Contacts": [
+                  {}
+                ],
+                "Name": "",
+                "Status": "ACTIVE"
+              }
+            ],
+            "ContactID": "",
+            "ContactNumber": "",
+            "ContactPersons": [
+              {
+                "EmailAddress": "",
+                "FirstName": "",
+                "IncludeInEmails": false,
+                "LastName": ""
+              }
+            ],
+            "ContactStatus": "ACTIVE",
+            "DefaultCurrency": "AED",
+            "Discount": 0.0,
+            "EmailAddress": "",
+            "FirstName": "",
+            "HasAttachments": "false",
+            "HasValidationErrors": "false",
+            "IsCustomer": false,
+            "IsSupplier": false,
+            "LastName": "",
+            "Name": "",
+            "PaymentTerms": {
+              "Bills": {
+                "Day": 0,
+                "Type": "DAYSAFTERBILLDATE"
+              },
+              "Sales": {
+                "Day": 0,
+                "Type": "DAYSAFTERBILLDATE"
+              }
+            },
+            "Phones": [
+              {
+                "PhoneAreaCode": "",
+                "PhoneCountryCode": "",
+                "PhoneNumber": "",
+                "PhoneType": "DEFAULT"
+              }
+            ],
+            "PurchasesDefaultAccountCode": "",
+            "PurchasesTrackingCategories": [
+              {
+                "TrackingCategoryName": "",
+                "TrackingOptionName": ""
+              }
+            ],
+            "SalesDefaultAccountCode": "",
+            "SalesTrackingCategories": [
+              {
+                "TrackingCategoryName": "",
+                "TrackingOptionName": ""
+              }
+            ],
+            "SkypeUserName": "",
+            "StatusAttributeString": "",
+            "TaxNumber": "",
+            "TrackingCategoryName": "",
+            "TrackingCategoryOption": "",
+            "UpdatedDateUTC": "/Date(1573755038314)/",
+            "ValidationErrors": [
+              {
+                "Message": ""
+              }
+            ],
+            "Website": "",
+            "XeroNetworkKey": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates or creates one or more contacts in a Xero organisation",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/Contacts"
+    },
+    {
+      "body": {
+        "Contacts": [
+          {
+            "AccountNumber": "",
+            "AccountsPayableTaxType": "",
+            "AccountsReceivableTaxType": "",
+            "Addresses": [
+              {
+                "AddressLine1": "",
+                "AddressLine2": "",
+                "AddressLine3": "",
+                "AddressLine4": "",
+                "AddressType": "POBOX",
+                "AttentionTo": "",
+                "City": "",
+                "Country": "",
+                "PostalCode": "",
+                "Region": ""
+              }
+            ],
+            "Attachments": [
+              {
+                "AttachmentID": "00000000-0000-0000-0000-000000000000",
+                "ContentLength": 0,
+                "FileName": "xero-dev.jpg",
+                "IncludeOnline": false,
+                "MimeType": "image/jpg",
+                "Url": "https://api.xero.com/api.xro/2.0/Accounts/da962997-a8bd-4dff-9616-01cdc199283f/Attachments/sample5.jpg"
+              }
+            ],
+            "Balances": {
+              "AccountsPayable": {
+                "Outstanding": 0.0,
+                "Overdue": 0.0
+              },
+              "AccountsReceivable": {
+                "Outstanding": 0.0,
+                "Overdue": 0.0
+              }
+            },
+            "BankAccountDetails": "",
+            "BatchPayments": {
+              "BankAccountName": "ACME Bank",
+              "BankAccountNumber": "123-456-1111111",
+              "Code": "ABC",
+              "Details": "Hello World",
+              "Reference": "Foobar"
+            },
+            "BrandingTheme": {
+              "BrandingThemeID": "",
+              "CreatedDateUTC": "/Date(1573755038314)/",
+              "LogoUrl": "",
+              "Name": "",
+              "SortOrder": 0,
+              "Type": "INVOICE"
+            },
+            "ContactGroups": [
+              {
+                "ContactGroupID": "",
+                "Contacts": [
+                  {}
+                ],
+                "Name": "",
+                "Status": "ACTIVE"
+              }
+            ],
+            "ContactID": "",
+            "ContactNumber": "",
+            "ContactPersons": [
+              {
+                "EmailAddress": "",
+                "FirstName": "",
+                "IncludeInEmails": false,
+                "LastName": ""
+              }
+            ],
+            "ContactStatus": "ACTIVE",
+            "DefaultCurrency": "AED",
+            "Discount": 0.0,
+            "EmailAddress": "",
+            "FirstName": "",
+            "HasAttachments": "false",
+            "HasValidationErrors": "false",
+            "IsCustomer": false,
+            "IsSupplier": false,
+            "LastName": "",
+            "Name": "",
+            "PaymentTerms": {
+              "Bills": {
+                "Day": 0,
+                "Type": "DAYSAFTERBILLDATE"
+              },
+              "Sales": {
+                "Day": 0,
+                "Type": "DAYSAFTERBILLDATE"
+              }
+            },
+            "Phones": [
+              {
+                "PhoneAreaCode": "",
+                "PhoneCountryCode": "",
+                "PhoneNumber": "",
+                "PhoneType": "DEFAULT"
+              }
+            ],
+            "PurchasesDefaultAccountCode": "",
+            "PurchasesTrackingCategories": [
+              {
+                "TrackingCategoryName": "",
+                "TrackingOptionName": ""
+              }
+            ],
+            "SalesDefaultAccountCode": "",
+            "SalesTrackingCategories": [
+              {
+                "TrackingCategoryName": "",
+                "TrackingOptionName": ""
+              }
+            ],
+            "SkypeUserName": "",
+            "StatusAttributeString": "",
+            "TaxNumber": "",
+            "TrackingCategoryName": "",
+            "TrackingCategoryOption": "",
+            "UpdatedDateUTC": "/Date(1573755038314)/",
+            "ValidationErrors": [
+              {
+                "Message": ""
+              }
+            ],
+            "Website": "",
+            "XeroNetworkKey": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{XERO_ACCOUNTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates multiple contacts (bulk) in a Xero organisation",
+      "note": "Replace {{XERO_ACCOUNTING_API_KEY}} with your API key",
+      "url": "https://api.xero.com/api.xro/2.0/Contacts"
+    }
+  ]
+}

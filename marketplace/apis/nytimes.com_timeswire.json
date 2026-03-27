@@ -1,0 +1,45 @@
+{
+  "id": "nytimes.com_timeswire",
+  "info": {
+    "base_url": "http://api.nytimes.com/svc/news/v3",
+    "description": "Times Newswire API provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Times Newswire API",
+    "version": "3.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TIMES_NEWSWIRE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /content.json",
+      "note": "Replace {{TIMES_NEWSWIRE_API_KEY}} with your API key",
+      "url": "http://api.nytimes.com/svc/news/v3/content.json"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TIMES_NEWSWIRE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /content/{source}/{section}.json",
+      "note": "Replace {{TIMES_NEWSWIRE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.nytimes.com/svc/news/v3/content/{{SOURCE}}/{{SECTION}}.json"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{TIMES_NEWSWIRE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /content/{source}/{section}/{time-period}.json",
+      "note": "Replace {{TIMES_NEWSWIRE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://api.nytimes.com/svc/news/v3/content/{{SOURCE}}/{{SECTION}}/{{TIME-PERIOD}}.json"
+    }
+  ]
+}

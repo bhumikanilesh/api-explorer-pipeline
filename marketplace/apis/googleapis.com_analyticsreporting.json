@@ -1,0 +1,145 @@
+{
+  "id": "googleapis.com_analyticsreporting",
+  "info": {
+    "base_url": "https://analyticsreporting.googleapis.com/",
+    "description": "Returns User Activity data.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Analytics Reporting API",
+    "version": "v4"
+  },
+  "requests": [
+    {
+      "body": {
+        "reportRequests": [
+          {
+            "cohortGroup": {
+              "cohorts": [
+                {
+                  "dateRange": {},
+                  "name": {},
+                  "type": {}
+                }
+              ],
+              "lifetimeValue": false
+            },
+            "dateRanges": [
+              {
+                "endDate": "",
+                "startDate": ""
+              }
+            ],
+            "dimensionFilterClauses": [
+              {
+                "filters": [
+                  {}
+                ],
+                "operator": "OPERATOR_UNSPECIFIED"
+              }
+            ],
+            "dimensions": [
+              {
+                "histogramBuckets": [
+                  {}
+                ],
+                "name": ""
+              }
+            ],
+            "filtersExpression": "",
+            "hideTotals": false,
+            "hideValueRanges": false,
+            "includeEmptyRows": false,
+            "metricFilterClauses": [
+              {
+                "filters": [
+                  {}
+                ],
+                "operator": "OPERATOR_UNSPECIFIED"
+              }
+            ],
+            "metrics": [
+              {
+                "alias": "",
+                "expression": "",
+                "formattingType": "METRIC_TYPE_UNSPECIFIED"
+              }
+            ],
+            "orderBys": [
+              {
+                "fieldName": "",
+                "orderType": "ORDER_TYPE_UNSPECIFIED",
+                "sortOrder": "SORT_ORDER_UNSPECIFIED"
+              }
+            ],
+            "pageSize": 0,
+            "pageToken": "",
+            "pivots": [
+              {
+                "dimensionFilterClauses": [
+                  {}
+                ],
+                "dimensions": [
+                  {}
+                ],
+                "maxGroupCount": 0,
+                "metrics": [
+                  {}
+                ],
+                "startGroup": 0
+              }
+            ],
+            "samplingLevel": "SAMPLING_UNSPECIFIED",
+            "segments": [
+              {
+                "dynamicSegment": {
+                  "name": {},
+                  "sessionSegment": {},
+                  "userSegment": {}
+                },
+                "segmentId": ""
+              }
+            ],
+            "viewId": ""
+          }
+        ],
+        "useResourceQuotas": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{ANALYTICS_REPORTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v4/reports:batchGet",
+      "note": "Replace {{ANALYTICS_REPORTING_API_KEY}} with your API key",
+      "url": "https://analyticsreporting.googleapis.com//v4/reports:batchGet"
+    },
+    {
+      "body": {
+        "activityTypes": [
+          "ACTIVITY_TYPE_UNSPECIFIED"
+        ],
+        "dateRange": {
+          "endDate": "",
+          "startDate": ""
+        },
+        "pageSize": 0,
+        "pageToken": "",
+        "user": {
+          "type": "USER_ID_TYPE_UNSPECIFIED",
+          "userId": ""
+        },
+        "viewId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{ANALYTICS_REPORTING_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v4/userActivity:search",
+      "note": "Replace {{ANALYTICS_REPORTING_API_KEY}} with your API key",
+      "url": "https://analyticsreporting.googleapis.com//v4/userActivity:search"
+    }
+  ]
+}

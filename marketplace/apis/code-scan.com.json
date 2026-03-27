@@ -1,0 +1,43 @@
+{
+  "id": "code-scan.com",
+  "info": {
+    "base_url": "https://app.code-scan.com/api",
+    "description": "Creates a new job",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "CodeScan API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Basic {{CODESCAN_API_KEY_BASE64}}"
+      },
+      "method": "GET",
+      "name": "Get the status of a job",
+      "note": "Replace {{CODESCAN_API_KEY}} with your API key",
+      "url": "https://app.code-scan.com/api/job"
+    },
+    {
+      "body": {
+        "analysisMode": "",
+        "commitOverride": "",
+        "emailReportTo": "",
+        "projectBranch": "",
+        "projectKey": "",
+        "version": ""
+      },
+      "headers": {
+        "Authorization": "Basic {{CODESCAN_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Queues a job",
+      "note": "Replace {{CODESCAN_API_KEY}} with your API key",
+      "url": "https://app.code-scan.com/api/job"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "hubapi.com_files",
+  "info": {
+    "base_url": "https://api.hubapi.com/",
+    "description": "Get folder by path.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Files",
+    "version": "v3"
+  },
+  "requests": [
+    {
+      "body": {
+        "charsetHunch": "",
+        "file": "",
+        "fileName": "",
+        "folderId": "",
+        "folderPath": "",
+        "options": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upload file",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.hubapi.com//files/v3/files"
+    },
+    {
+      "body": {
+        "access": "PUBLIC_INDEXABLE",
+        "duplicateValidationScope": "ENTIRE_PORTAL",
+        "duplicateValidationStrategy": "NONE",
+        "folderId": "",
+        "folderPath": "",
+        "name": "",
+        "overwrite": false,
+        "ttl": "",
+        "url": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Import a file from a URL into the file manager.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.hubapi.com//files/v3/files/import-from-url/async"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Check import status.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/files/import-from-url/async/tasks/{{TASK_ID}}/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Search files",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.hubapi.com//files/v3/files/search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete file",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get file.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/files/{{FILE_ID}}"
+    },
+    {
+      "body": {
+        "access": "PUBLIC_INDEXABLE",
+        "isUsableInContent": false,
+        "name": "",
+        "parentFolderId": "",
+        "parentFolderPath": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "update file properties",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/files/{{FILE_ID}}"
+    },
+    {
+      "body": {
+        "charsetHunch": "",
+        "file": "",
+        "options": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Replace file.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/files/{{FILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "GDPR delete",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/files/{{FILE_ID}}/gdpr-delete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get signed URL to access private file.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/files/{{FILE_ID}}/signed-url"
+    },
+    {
+      "body": {
+        "name": "",
+        "parentFolderId": "",
+        "parentPath": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create folder.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.hubapi.com//files/v3/folders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Search folders",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.hubapi.com//files/v3/folders/search"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "parentFolderId": 0
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update folder properties",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.hubapi.com//files/v3/folders/update/async"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Check folder update status.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/folders/update/async/tasks/{{TASK_ID}}/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete folder.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/folders/{{FOLDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get folder",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/folders/{{FOLDER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete folder.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/folders/{{FOLDER_PATH}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{FILES_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get folder.",
+      "note": "Replace {{FILES_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hubapi.com//files/v3/folders/{{FOLDER_PATH}}"
+    }
+  ]
+}

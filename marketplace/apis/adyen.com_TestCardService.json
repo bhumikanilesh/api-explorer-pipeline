@@ -1,0 +1,46 @@
+{
+  "id": "adyen.com_TestCardService",
+  "info": {
+    "base_url": "https://pal-test.adyen.com/pal/services/TestCard/v1",
+    "description": "Creates one or more test card ranges.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Adyen Test Cards API",
+    "version": "1"
+  },
+  "requests": [
+    {
+      "body": {
+        "accountCode": "",
+        "accountTypeCode": "",
+        "testCardRanges": [
+          {
+            "address": {
+              "streetAddress": "",
+              "zip": ""
+            },
+            "cardHolderName": "",
+            "cvc": "",
+            "expiryMonth": "APRIL",
+            "expiryYear": 0,
+            "rangeEnd": "",
+            "rangeStart": "",
+            "threeDDirectoryServerResponse": "N",
+            "threeDPassword": "",
+            "threeDUsername": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Basic {{ADYEN_TEST_CARDS_API_KEY_BASE64}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates one or more test card ranges.",
+      "note": "Replace {{ADYEN_TEST_CARDS_API_KEY}} with your API key",
+      "url": "https://pal-test.adyen.com/pal/services/TestCard/v1/createTestCardRanges"
+    }
+  ]
+}

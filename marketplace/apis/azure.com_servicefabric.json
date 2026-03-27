@@ -1,0 +1,764 @@
+{
+  "id": "azure.com_servicefabric",
+  "info": {
+    "base_url": "http://azure.local:19080",
+    "description": "Gets the Service Fabric backup configuration information for the application and the services and partitions under this application.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Service Fabric Client APIs",
+    "version": "7.0.0.42"
+  },
+  "requests": [
+    {
+      "body": {
+        "RequestAbort": false,
+        "TaskId": "",
+        "Version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Requests the cancellation of the given repair task.",
+      "url": "http://azure.local:19080/$/CancelRepairTask"
+    },
+    {
+      "body": {
+        "Action": "",
+        "Description": "",
+        "Executor": "",
+        "ExecutorData": "",
+        "Flags": 0,
+        "History": {
+          "ApprovedUtcTimestamp": "",
+          "ClaimedUtcTimestamp": "",
+          "CompletedUtcTimestamp": "",
+          "CreatedUtcTimestamp": "",
+          "ExecutingUtcTimestamp": "",
+          "PreparingHealthCheckEndUtcTimestamp": "",
+          "PreparingHealthCheckStartUtcTimestamp": "",
+          "PreparingUtcTimestamp": "",
+          "RestoringHealthCheckEndUtcTimestamp": "",
+          "RestoringHealthCheckStartUtcTimestamp": "",
+          "RestoringUtcTimestamp": ""
+        },
+        "Impact": {
+          "Kind": "Invalid"
+        },
+        "PerformPreparingHealthCheck": false,
+        "PerformRestoringHealthCheck": false,
+        "PreparingHealthCheckState": "NotStarted",
+        "RestoringHealthCheckState": "NotStarted",
+        "ResultCode": 0,
+        "ResultDetails": "",
+        "ResultStatus": "Invalid",
+        "State": "Invalid",
+        "Target": {
+          "Kind": "Invalid"
+        },
+        "TaskId": "",
+        "Version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a new repair task.",
+      "url": "http://azure.local:19080/$/CreateRepairTask"
+    },
+    {
+      "body": {
+        "TaskId": "",
+        "Version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Deletes a completed repair task.",
+      "url": "http://azure.local:19080/$/DeleteRepairTask"
+    },
+    {
+      "body": {
+        "TaskId": "",
+        "Version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Forces the approval of the given repair task.",
+      "url": "http://azure.local:19080/$/ForceApproveRepairTask"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the Azure Active Directory metadata used for secured connection to cluster.",
+      "url": "http://azure.local:19080/$/GetAadMetadata"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the Service Fabric standalone cluster configuration.",
+      "url": "http://azure.local:19080/$/GetClusterConfiguration"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the cluster configuration upgrade status of a Service Fabric standalone cluster.",
+      "url": "http://azure.local:19080/$/GetClusterConfigurationUpgradeStatus"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the health of a Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/GetClusterHealth"
+    },
+    {
+      "body": {
+        "ApplicationHealthPolicyMap": [
+          {
+            "Key": "",
+            "Value": {
+              "ConsiderWarningAsError": false,
+              "DefaultServiceTypeHealthPolicy": {
+                "MaxPercentUnhealthyPartitionsPerService": 0,
+                "MaxPercentUnhealthyReplicasPerPartition": 0,
+                "MaxPercentUnhealthyServices": 0
+              },
+              "MaxPercentUnhealthyDeployedApplications": 0,
+              "ServiceTypeHealthPolicyMap": [
+                {
+                  "Key": {},
+                  "Value": {}
+                }
+              ]
+            }
+          }
+        ],
+        "ClusterHealthPolicy": {
+          "ApplicationTypeHealthPolicyMap": [
+            {
+              "Key": "",
+              "Value": 0
+            }
+          ],
+          "ConsiderWarningAsError": false,
+          "MaxPercentUnhealthyApplications": 0,
+          "MaxPercentUnhealthyNodes": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Gets the health of a Service Fabric cluster using the specified policy.",
+      "url": "http://azure.local:19080/$/GetClusterHealth"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the health of a Service Fabric cluster using health chunks.",
+      "url": "http://azure.local:19080/$/GetClusterHealthChunk"
+    },
+    {
+      "body": {
+        "ApplicationFilters": [
+          {
+            "ApplicationNameFilter": "",
+            "ApplicationTypeNameFilter": "",
+            "DeployedApplicationFilters": [
+              {
+                "DeployedServicePackageFilters": [
+                  {}
+                ],
+                "HealthStateFilter": 0,
+                "NodeNameFilter": ""
+              }
+            ],
+            "HealthStateFilter": 0,
+            "ServiceFilters": [
+              {
+                "HealthStateFilter": 0,
+                "PartitionFilters": [
+                  {}
+                ],
+                "ServiceNameFilter": ""
+              }
+            ]
+          }
+        ],
+        "ApplicationHealthPolicies": {
+          "ApplicationHealthPolicyMap": [
+            {
+              "Key": "",
+              "Value": {
+                "ConsiderWarningAsError": false,
+                "DefaultServiceTypeHealthPolicy": {},
+                "MaxPercentUnhealthyDeployedApplications": 0,
+                "ServiceTypeHealthPolicyMap": {}
+              }
+            }
+          ]
+        },
+        "ClusterHealthPolicy": {
+          "ApplicationTypeHealthPolicyMap": [
+            {
+              "Key": "",
+              "Value": 0
+            }
+          ],
+          "ConsiderWarningAsError": false,
+          "MaxPercentUnhealthyApplications": 0,
+          "MaxPercentUnhealthyNodes": 0
+        },
+        "NodeFilters": [
+          {
+            "HealthStateFilter": 0,
+            "NodeNameFilter": ""
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Gets the health of a Service Fabric cluster using health chunks.",
+      "url": "http://azure.local:19080/$/GetClusterHealthChunk"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the Service Fabric cluster manifest.",
+      "url": "http://azure.local:19080/$/GetClusterManifest"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the current Service Fabric cluster version.",
+      "url": "http://azure.local:19080/$/GetClusterVersion"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the load of a Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/GetLoadInformation"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of fabric code versions that are provisioned in a Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/GetProvisionedCodeVersions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of fabric config versions that are provisioned in a Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/GetProvisionedConfigVersions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of repair tasks matching the given filters.",
+      "url": "http://azure.local:19080/$/GetRepairTaskList"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get the service state of Service Fabric Upgrade Orchestration Service.",
+      "url": "http://azure.local:19080/$/GetUpgradeOrchestrationServiceState"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the progress of the current cluster upgrade.",
+      "url": "http://azure.local:19080/$/GetUpgradeProgress"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Invokes an administrative command on the given Infrastructure Service instance.",
+      "url": "http://azure.local:19080/$/InvokeInfrastructureCommand"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Invokes a read-only query on the given infrastructure service instance.",
+      "url": "http://azure.local:19080/$/InvokeInfrastructureQuery"
+    },
+    {
+      "body": {
+        "UpgradeDomain": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Make the cluster upgrade move on to the next upgrade domain.",
+      "url": "http://azure.local:19080/$/MoveToNextUpgradeDomain"
+    },
+    {
+      "body": {
+        "ClusterManifestFilePath": "",
+        "CodeFilePath": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Provision the code or configuration packages of a Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/Provision"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Indicates to the Service Fabric cluster that it should attempt to recover any services (including system services) which are currently stuck in quorum loss.",
+      "url": "http://azure.local:19080/$/RecoverAllPartitions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Indicates to the Service Fabric cluster that it should attempt to recover the system services that are currently stuck in quorum loss.",
+      "url": "http://azure.local:19080/$/RecoverSystemPartitions"
+    },
+    {
+      "body": {
+        "Description": "",
+        "HealthReportId": "",
+        "HealthState": "Invalid",
+        "Property": "",
+        "RemoveWhenExpired": false,
+        "SequenceNumber": "",
+        "SourceId": "",
+        "TimeToLiveInMilliSeconds": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Sends a health report on the Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/ReportClusterHealth"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Roll back the upgrade of a Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/RollbackUpgrade"
+    },
+    {
+      "body": {
+        "ServiceState": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update the service state of Service Fabric Upgrade Orchestration Service.",
+      "url": "http://azure.local:19080/$/SetUpgradeOrchestrationServiceState"
+    },
+    {
+      "body": {
+        "ApplicationHealthPolicies": {
+          "ApplicationHealthPolicyMap": [
+            {
+              "Key": "",
+              "Value": {
+                "ConsiderWarningAsError": false,
+                "DefaultServiceTypeHealthPolicy": {},
+                "MaxPercentUnhealthyDeployedApplications": 0,
+                "ServiceTypeHealthPolicyMap": {}
+              }
+            }
+          ]
+        },
+        "ClusterConfig": "",
+        "HealthCheckRetryTimeout": "PT0H0M0S",
+        "HealthCheckStableDurationInSeconds": "PT0H0M0S",
+        "HealthCheckWaitDurationInSeconds": "PT0H0M0S",
+        "MaxPercentDeltaUnhealthyNodes": 0,
+        "MaxPercentUnhealthyApplications": 0,
+        "MaxPercentUnhealthyNodes": 0,
+        "MaxPercentUpgradeDomainDeltaUnhealthyNodes": 0,
+        "UpgradeDomainTimeoutInSeconds": "PT0H0M0S",
+        "UpgradeTimeoutInSeconds": "PT0H0M0S"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start upgrading the configuration of a Service Fabric standalone cluster.",
+      "url": "http://azure.local:19080/$/StartClusterConfigurationUpgrade"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Changes the verbosity of service placement health reporting.",
+      "url": "http://azure.local:19080/$/ToggleVerboseServicePlacementHealthReporting"
+    },
+    {
+      "body": {
+        "CodeVersion": "",
+        "ConfigVersion": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Unprovision the code or configuration packages of a Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/Unprovision"
+    },
+    {
+      "body": {
+        "Action": "",
+        "Description": "",
+        "Executor": "",
+        "ExecutorData": "",
+        "Flags": 0,
+        "History": {
+          "ApprovedUtcTimestamp": "",
+          "ClaimedUtcTimestamp": "",
+          "CompletedUtcTimestamp": "",
+          "CreatedUtcTimestamp": "",
+          "ExecutingUtcTimestamp": "",
+          "PreparingHealthCheckEndUtcTimestamp": "",
+          "PreparingHealthCheckStartUtcTimestamp": "",
+          "PreparingUtcTimestamp": "",
+          "RestoringHealthCheckEndUtcTimestamp": "",
+          "RestoringHealthCheckStartUtcTimestamp": "",
+          "RestoringUtcTimestamp": ""
+        },
+        "Impact": {
+          "Kind": "Invalid"
+        },
+        "PerformPreparingHealthCheck": false,
+        "PerformRestoringHealthCheck": false,
+        "PreparingHealthCheckState": "NotStarted",
+        "RestoringHealthCheckState": "NotStarted",
+        "ResultCode": 0,
+        "ResultDetails": "",
+        "ResultStatus": "Invalid",
+        "State": "Invalid",
+        "Target": {
+          "Kind": "Invalid"
+        },
+        "TaskId": "",
+        "Version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates the execution state of a repair task.",
+      "url": "http://azure.local:19080/$/UpdateRepairExecutionState"
+    },
+    {
+      "body": {
+        "PerformPreparingHealthCheck": false,
+        "PerformRestoringHealthCheck": false,
+        "TaskId": "",
+        "Version": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates the health policy of the given repair task.",
+      "url": "http://azure.local:19080/$/UpdateRepairTaskHealthPolicy"
+    },
+    {
+      "body": {
+        "ApplicationHealthPolicyMap": {
+          "ApplicationHealthPolicyMap": [
+            {
+              "Key": "",
+              "Value": {
+                "ConsiderWarningAsError": false,
+                "DefaultServiceTypeHealthPolicy": {},
+                "MaxPercentUnhealthyDeployedApplications": 0,
+                "ServiceTypeHealthPolicyMap": {}
+              }
+            }
+          ]
+        },
+        "ClusterHealthPolicy": {
+          "ApplicationTypeHealthPolicyMap": [
+            {
+              "Key": "",
+              "Value": 0
+            }
+          ],
+          "ConsiderWarningAsError": false,
+          "MaxPercentUnhealthyApplications": 0,
+          "MaxPercentUnhealthyNodes": 0
+        },
+        "ClusterUpgradeHealthPolicy": {
+          "MaxPercentDeltaUnhealthyNodes": 0,
+          "MaxPercentUpgradeDomainDeltaUnhealthyNodes": 0
+        },
+        "EnableDeltaHealthEvaluation": false,
+        "UpdateDescription": {
+          "FailureAction": "Invalid",
+          "ForceRestart": false,
+          "HealthCheckRetryTimeoutInMilliseconds": "PT0H10M0S",
+          "HealthCheckStableDurationInMilliseconds": "PT0H2M0S",
+          "HealthCheckWaitDurationInMilliseconds": "0",
+          "InstanceCloseDelayDurationInSeconds": 4294967295,
+          "ReplicaSetCheckTimeoutInMilliseconds": 42949672925,
+          "RollingUpgradeMode": "Invalid",
+          "UpgradeDomainTimeoutInMilliseconds": "P10675199DT02H48M05.4775807S",
+          "UpgradeTimeoutInMilliseconds": "P10675199DT02H48M05.4775807S"
+        },
+        "UpgradeKind": "Invalid"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update the upgrade parameters of a Service Fabric cluster upgrade.",
+      "url": "http://azure.local:19080/$/UpdateUpgrade"
+    },
+    {
+      "body": {
+        "ApplicationHealthPolicyMap": {
+          "ApplicationHealthPolicyMap": [
+            {
+              "Key": "",
+              "Value": {
+                "ConsiderWarningAsError": false,
+                "DefaultServiceTypeHealthPolicy": {},
+                "MaxPercentUnhealthyDeployedApplications": 0,
+                "ServiceTypeHealthPolicyMap": {}
+              }
+            }
+          ]
+        },
+        "ClusterHealthPolicy": {
+          "ApplicationTypeHealthPolicyMap": [
+            {
+              "Key": "",
+              "Value": 0
+            }
+          ],
+          "ConsiderWarningAsError": false,
+          "MaxPercentUnhealthyApplications": 0,
+          "MaxPercentUnhealthyNodes": 0
+        },
+        "ClusterUpgradeHealthPolicy": {
+          "MaxPercentDeltaUnhealthyNodes": 0,
+          "MaxPercentUpgradeDomainDeltaUnhealthyNodes": 0
+        },
+        "CodeVersion": "",
+        "ConfigVersion": "",
+        "EnableDeltaHealthEvaluation": false,
+        "ForceRestart": false,
+        "InstanceCloseDelayDurationInSeconds": 4294967295,
+        "MonitoringPolicy": {
+          "FailureAction": "Invalid",
+          "HealthCheckRetryTimeoutInMilliseconds": "PT0H10M0S",
+          "HealthCheckStableDurationInMilliseconds": "PT0H2M0S",
+          "HealthCheckWaitDurationInMilliseconds": "0",
+          "UpgradeDomainTimeoutInMilliseconds": "P10675199DT02H48M05.4775807S",
+          "UpgradeTimeoutInMilliseconds": "P10675199DT02H48M05.4775807S"
+        },
+        "RollingUpgradeMode": "Invalid",
+        "SortOrder": "Invalid",
+        "UpgradeKind": "Invalid",
+        "UpgradeReplicaSetCheckTimeoutInSeconds": 42949672925
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Start upgrading the code or configuration version of a Service Fabric cluster.",
+      "url": "http://azure.local:19080/$/Upgrade"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the list of application types in the Service Fabric cluster.",
+      "url": "http://azure.local:19080/ApplicationTypes"
+    },
+    {
+      "body": {
+        "Async": false,
+        "Kind": "Invalid"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Provisions or registers a Service Fabric application type with the cluster using the '.sfpkg' package in the external store or using the application package in the image store.",
+      "url": "http://azure.local:19080/ApplicationTypes/$/Provision"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the list of application types in the Service Fabric cluster matching exactly the specified name.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/ApplicationTypes/{{APPLICATION_TYPE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the manifest describing an application type.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/ApplicationTypes/{{APPLICATION_TYPE_NAME}}/$/GetApplicationManifest"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the manifest describing a service type.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/ApplicationTypes/{{APPLICATION_TYPE_NAME}}/$/GetServiceManifest"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the list containing the information about service types that are supported by a provisioned application type in a Service Fabric cluster.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/ApplicationTypes/{{APPLICATION_TYPE_NAME}}/$/GetServiceTypes"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the information about a specific service type that is supported by a provisioned application type in a Service Fabric cluster.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/ApplicationTypes/{{APPLICATION_TYPE_NAME}}/$/GetServiceTypes/{{SERVICE_TYPE_NAME}}"
+    },
+    {
+      "body": {
+        "ApplicationTypeVersion": "",
+        "Async": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Removes or unregisters a Service Fabric application type from the cluster.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/ApplicationTypes/{{APPLICATION_TYPE_NAME}}/$/Unprovision"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the list of applications created in the Service Fabric cluster that match the specified filters.",
+      "url": "http://azure.local:19080/Applications"
+    },
+    {
+      "body": {
+        "ApplicationCapacity": {
+          "ApplicationMetrics": [
+            {
+              "MaximumCapacity": 0,
+              "Name": "",
+              "ReservationCapacity": 0,
+              "TotalApplicationCapacity": 0
+            }
+          ],
+          "MaximumNodes": 0,
+          "MinimumNodes": 0
+        },
+        "ManagedApplicationIdentity": {
+          "ManagedIdentities": [
+            {
+              "Name": "",
+              "PrincipalId": ""
+            }
+          ],
+          "TokenServiceEndpoint": ""
+        },
+        "Name": "",
+        "ParameterList": [
+          {
+            "Key": "",
+            "Value": ""
+          }
+        ],
+        "TypeName": "",
+        "TypeVersion": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a Service Fabric application.",
+      "url": "http://azure.local:19080/Applications/$/Create"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets information about a Service Fabric application.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/Applications/{{APPLICATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Deletes an existing Service Fabric application.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/Applications/{{APPLICATION_ID}}/$/Delete"
+    },
+    {
+      "body": {
+        "CleanBackup": false
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Disables periodic backup of Service Fabric application.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/Applications/{{APPLICATION_ID}}/$/DisableBackup"
+    },
+    {
+      "body": {
+        "BackupPolicyName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Enables periodic backup of stateful partitions under this Service Fabric application.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/Applications/{{APPLICATION_ID}}/$/EnableBackup"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets the Service Fabric application backup configuration information.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://azure.local:19080/Applications/{{APPLICATION_ID}}/$/GetBackupConfigurationInfo"
+    }
+  ]
+}

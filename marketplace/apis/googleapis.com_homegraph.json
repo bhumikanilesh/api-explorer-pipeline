@@ -1,0 +1,102 @@
+{
+  "id": "googleapis.com_homegraph",
+  "info": {
+    "base_url": "https://homegraph.googleapis.com/",
+    "description": "Unlinks the given third-party user from your smart home Action. All data related to this user will be deleted. For more details on how users link their accounts, see [fulfillment and...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "code-generation",
+      "text-generation"
+    ],
+    "title": "HomeGraph API",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {
+        "agentUserId": "",
+        "inputs": [
+          {
+            "payload": {
+              "devices": [
+                {
+                  "id": {}
+                }
+              ]
+            }
+          }
+        ],
+        "requestId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{HOMEGRAPH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/devices:query",
+      "note": "Replace {{HOMEGRAPH_API_KEY}} with your API key",
+      "url": "https://homegraph.googleapis.com//v1/devices:query"
+    },
+    {
+      "body": {
+        "agentUserId": "",
+        "eventId": "",
+        "followUpToken": "",
+        "payload": {
+          "devices": {
+            "notifications": {},
+            "states": {}
+          }
+        },
+        "requestId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{HOMEGRAPH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/devices:reportStateAndNotification",
+      "note": "Replace {{HOMEGRAPH_API_KEY}} with your API key",
+      "url": "https://homegraph.googleapis.com//v1/devices:reportStateAndNotification"
+    },
+    {
+      "body": {
+        "agentUserId": "",
+        "async": false
+      },
+      "headers": {
+        "Authorization": "Bearer {{HOMEGRAPH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/devices:requestSync",
+      "note": "Replace {{HOMEGRAPH_API_KEY}} with your API key",
+      "url": "https://homegraph.googleapis.com//v1/devices:requestSync"
+    },
+    {
+      "body": {
+        "agentUserId": "",
+        "requestId": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{HOMEGRAPH_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1/devices:sync",
+      "note": "Replace {{HOMEGRAPH_API_KEY}} with your API key",
+      "url": "https://homegraph.googleapis.com//v1/devices:sync"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{HOMEGRAPH_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/{agentUserId}",
+      "note": "Replace {{HOMEGRAPH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://homegraph.googleapis.com//v1/{{AGENT_USER_ID}}"
+    }
+  ]
+}

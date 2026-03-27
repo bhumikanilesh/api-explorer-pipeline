@@ -1,0 +1,263 @@
+{
+  "id": "infermedica.com",
+  "info": {
+    "base_url": "https://api.infermedica.com/v2",
+    "description": "Estimates triage level based on provided patient information.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Infermedica API",
+    "version": "v2"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /concepts",
+      "url": "https://api.infermedica.com/v2/concepts"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /concepts/{id}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.infermedica.com/v2/concepts/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all conditions",
+      "url": "https://api.infermedica.com/v2/conditions"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get condition by id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.infermedica.com/v2/conditions/{{ID}}"
+    },
+    {
+      "body": {
+        "age": "18",
+        "evaluated_at": "2020-06-02",
+        "evidence": [
+          {
+            "choice_id": "present",
+            "id": "s_1",
+            "observed_at": "2020-06-02",
+            "source": "initial"
+          }
+        ],
+        "extras": {},
+        "sex": "male"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Query diagnostic engine",
+      "url": "https://api.infermedica.com/v2/diagnosis"
+    },
+    {
+      "body": {
+        "age": "18",
+        "evaluated_at": "2020-06-02",
+        "evidence": [
+          {
+            "choice_id": "present",
+            "id": "s_1",
+            "observed_at": "2020-06-02",
+            "source": "initial"
+          }
+        ],
+        "extras": {},
+        "sex": "male",
+        "target": "c_1"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Query diagnostic engine for explanation",
+      "url": "https://api.infermedica.com/v2/explain"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get database information",
+      "url": "https://api.infermedica.com/v2/info"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all lab tests",
+      "url": "https://api.infermedica.com/v2/lab_tests"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get lab test by id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.infermedica.com/v2/lab_tests/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Find observation matching given phrase",
+      "url": "https://api.infermedica.com/v2/lookup"
+    },
+    {
+      "body": {
+        "concept_types": [
+          "symptom"
+        ],
+        "context": [
+          ""
+        ],
+        "correct_spelling": false,
+        "include_tokens": false,
+        "text": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Find mentions of observations in given text",
+      "url": "https://api.infermedica.com/v2/parse"
+    },
+    {
+      "body": {
+        "age": "18",
+        "evaluated_at": "2020-06-02",
+        "evidence": [
+          {
+            "choice_id": "present",
+            "id": "s_1",
+            "observed_at": "2020-06-02",
+            "source": "initial"
+          }
+        ],
+        "extras": {},
+        "sex": "male"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Query diagnostic engine for question rationale",
+      "url": "https://api.infermedica.com/v2/rationale"
+    },
+    {
+      "body": {
+        "age": "18",
+        "evaluated_at": "2020-06-02",
+        "evidence": [
+          {
+            "choice_id": "present",
+            "id": "s_1",
+            "observed_at": "2020-06-02",
+            "source": "initial"
+          }
+        ],
+        "extras": {},
+        "sex": "male"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Query the diagnostic engine for possible red flag symptoms",
+      "url": "https://api.infermedica.com/v2/red_flags"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all risk factors",
+      "url": "https://api.infermedica.com/v2/risk_factors"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get risk factor by id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.infermedica.com/v2/risk_factors/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Find observations matching given phrase",
+      "url": "https://api.infermedica.com/v2/search"
+    },
+    {
+      "body": {
+        "age": "18",
+        "evaluated_at": "2020-06-02",
+        "evidence": [
+          {
+            "choice_id": "present",
+            "id": "s_1",
+            "observed_at": "2020-06-02",
+            "source": "initial"
+          }
+        ],
+        "extras": {},
+        "sex": "male"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Query diagnostic engine for related symptoms",
+      "url": "https://api.infermedica.com/v2/suggest"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all symptoms",
+      "url": "https://api.infermedica.com/v2/symptoms"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get symptoms by id",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.infermedica.com/v2/symptoms/{{ID}}"
+    },
+    {
+      "body": {
+        "age": "18",
+        "evaluated_at": "2020-06-02",
+        "evidence": [
+          {
+            "choice_id": "present",
+            "id": "s_1",
+            "observed_at": "2020-06-02",
+            "source": "initial"
+          }
+        ],
+        "extras": {},
+        "sex": "male"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Query diagnostic engine for triage level",
+      "url": "https://api.infermedica.com/v2/triage"
+    }
+  ]
+}

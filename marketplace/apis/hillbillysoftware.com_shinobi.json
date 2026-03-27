@@ -1,0 +1,438 @@
+{
+  "id": "hillbillysoftware.com_shinobi",
+  "info": {
+    "base_url": "https://api.hillbillysoftware.com",
+    "description": "shinobiapi provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "shinobiapi",
+    "version": "v1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns data on queried actor/actress. Result set limited to 5 records",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Actors/Search/{{ACCESSTOKEN}}/{{QUERY}}"
+    },
+    {
+      "body": {
+        "AccessToken": "",
+        "Bio": "",
+        "BirthYear": "",
+        "DeathYear": "",
+        "Gender": "",
+        "Name": "",
+        "PopularityIndex": "",
+        "ProfileImage": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add new actor or actress to database",
+      "url": "https://api.hillbillysoftware.com/AddActor"
+    },
+    {
+      "body": {
+        "AccessToken": "",
+        "EpisodeCount": "",
+        "EpisodeRuntime": "",
+        "Genres": "",
+        "ImdbID": "",
+        "PremierYear": "",
+        "Seasons": "",
+        "ShowImage": "",
+        "ShowStatus": "",
+        "Synopsis": "",
+        "Title": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add new show to database",
+      "url": "https://api.hillbillysoftware.com/AddTVShow"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get known aliases for Movies or Television shows from passed imdbID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Aliases/ByID/{{ACCESS_TOKEN}}/{{IMDB_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get known aliases for Movies or Television shows",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Aliases/ByName/{{ACCESS_TOKEN}}/{{TITLE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all awards by nominiee",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Awards/ByWinner/{{ACCESS_TOKEN}}/{{NOMINEE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all awards for requested year",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Awards/ByYear/{{YEAR}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets TV Schedule for selected data",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Calendar/ByDate/{{ACCESS_TOKEN}}/{{DATE}}/{{COUNTRY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns list of available countries in calendar database",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Calendar/Countries/{{ACCESS_TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets a list of available networks",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Calendar/Networks/{{ACCESS_TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns list of seasons available in the calendar for show",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Calendar/Seasons/{{ACCESS_TOKEN}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Calendar by showname and season",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Calendar/Show/Season/{{ACCESS_TOKEN}}/{{NAME}}/{{SEASON}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Will return show schedule for queried showname and year",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Calendar/Show/{{ACCESS_TOKEN}}/{{NAME}}/{{YEAR}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Will return show schedule for today for all countries in database",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Calendar/Today/{{ACCESS_TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns all shows queried actor/actress is or has been in",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Cast/ActorBySearch/{{ACCESS_TOKEN}}/{{ACTOR}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns list of show actor is appearing in",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Cast/ByActor/{{ACCESS_TOKEN}}/{{ACTOR}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns all actors in queried tvshow",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Cast/ByTVShow/{{ACCESSTOKEN}}/{{SHOW_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get crew list by ID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Crew/ByID/{{ACCESS_TOKEN}}/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets list of productions searched person is/was involved in.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Crew/ByPerson/{{ACCESS_TOKEN}}/{{PERSON_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get crew list by showname",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Crew/ByShowName/{{ACCESS_TOKEN}}/{{SHOW_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns crew for queried show.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Crew/Search/{{ACCESS_TOKEN}}/{{PHRASE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all episodes for selected ID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Episodes/ByID/{{ACCESS_TOKEN}}/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets list of episodes for specified imdbID and Season number",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Episodes/BySeason/{{ACCESS_TOKEN}}/{{I_D}}/{{SEASON}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets all episodes for selected show",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Episodes/ByShowName/{{ACCESS_TOKEN}}/{{SHOWNAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets latest season number based on show name",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Episodes/LatestSeason/Show/{{ACCESS_TOKEN}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns last available season number in database, based on passed imdbID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Episodes/LatestSeason/{{ACCESS_TOKEN}}/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns number of available seasons and episodes",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Episodes/SeasonCount/{{ACCESS_TOKEN}}/{{I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets list of avaiable IMDB ids from Movies and TV Show databases, you can use those to query other end points that need ID's",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/GetIMDBid/ByID/{{ACCESS_TOKEN}}/{{QUERY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get images available for movie/tv show with passed imdbID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Images/ByID/{{ACCESS_TOKEN}}/{{IMDB_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get images available for movie/tv show with passed query",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Images/Search/{{ACCESSTOKEN}}/{{QUERY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets available magnet hashes on passed date (yyyy-mm-dd).  Feature not available on free plan, please donate to be able to use this feature.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Magnets/ByDate/{{ACCESS_TOKEN}}/{{DATE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns list of magnet hashes for passed IMDBID.  Feature not available on free plan, please donate to be able to use this feature.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Magnets/ByIMDB/{{ACCESS_TOKEN}}/{{IMDB_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Try and find magnet links for queried movie.  Feature not available on free plan, please donate to be able to use this feature",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Magnets/Search/{{ACCESS_TOKEN}}/{{QUERY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns results based on query, Feature not available on free plan, please donate to be able to use this feature.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Magnets/TVShow/{{ACCESS_TOKEN}}/{{T_V_SHOW}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /Movie/ByID/{accesstoken}/{imdbID}",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Movie/ByID/{{ACCESSTOKEN}}/{{IMDB_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Searches for movies, result set limited to 5 records",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Movie/Search/{{ACCESS_TOKEN}}/{{QUERY}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns Albumart for passed AlbumID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Albums/Art/{{ACCESS_TOKEN}}/{{ALBUM_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Gets CD art for passed MusicBrainzID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Albums/CoverArt/{{ACCESS_TOKEN}}/{{M_B_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get Artist / Band information on MusicBrainzID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Albums/MusicBrainzID/{{ACCESS_TOKEN}}/{{M_B_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get albums from passed ArtistID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Albums/{{ACCESS_TOKEN}}/{{ARTIST_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieves artist / band Banner and logo based on ArtistID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Artist/Art/ID/{{ACCESS_TOKEN}}/{{ARTIST_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieves artist / band Banner and logo based on artist or bandname",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Artist/Art/Name/{{ACCESS_TOKEN}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Provides extended information, which includes all known albums and music videos of artist / band",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Artist/Extended/{{ACCESS_TOKEN}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get information about passed band name or artist",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Artist/{{ACCESS_TOKEN}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns all lyrics for requested AlbumID",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Lyrics/AlbumID/{{ACCESS_TOKEN}}/{{ALBUM_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get lyrics for band or artist (record set limited to 25)",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Lyrics/ByName/{{ACCESS_TOKEN}}/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get lyrics on song title",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Lyrics/BySong/{{ACCESS_TOKEN}}/{{SONG}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get all tracks from requested album",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Tracks/{{ACCESS_TOKEN}}/{{ALBUM_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists all videos available for this Artist / Band",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Music/Videos/{{ACCESS_TOKEN}}/{{ARTIST_I_D}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Returns ratings from various resources(IMDB,Rotten Tomatoes, metaCritics, TVMaze etc) of passed IMDBid",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.hillbillysoftware.com/Rating/ByID/{{ACCESS_TOKEN}}/{{IMDB_I_D}}"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "id": "thesmsworks.co.uk",
+  "info": {
+    "base_url": "https://api.thesmsworks.co.uk/v1",
+    "description": "Returns the customer ID to the caller",
+    "source": "apis.guru",
+    "tags": [
+      "communication"
+    ],
+    "title": "The SMS Works API",
+    "version": "1.8.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /batch/any",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/batch/any"
+    },
+    {
+      "body": {
+        "content": "My super awesome batch message",
+        "deliveryreporturl": "http://your.domain.com/delivery/report/path",
+        "destinations": [
+          "447777777777",
+          "447777777778",
+          "447777777779"
+        ],
+        "schedule": "Wed Jul 19 2017 20:26:28 GMT+0100 (BST)",
+        "sender": "YourCompany",
+        "tag": "SummerSpecial",
+        "ttl": 10,
+        "validity": 1440
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /batch/schedule",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/batch/schedule"
+    },
+    {
+      "body": {
+        "content": "My super awesome batch message",
+        "deliveryreporturl": "http://your.domain.com/delivery/report/path",
+        "destinations": [
+          "447777777777",
+          "447777777778",
+          "447777777779"
+        ],
+        "schedule": "Wed Jul 19 2017 20:26:28 GMT+0100 (BST)",
+        "sender": "YourCompany",
+        "tag": "SummerSpecial",
+        "ttl": 10,
+        "validity": 1440
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /batch/send",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/batch/send"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /batch/{batchid}",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.thesmsworks.co.uk/v1/batch/{{BATCHID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /batches/schedule/{batchid}",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.thesmsworks.co.uk/v1/batches/schedule/{{BATCHID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /credits/balance",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/credits/balance"
+    },
+    {
+      "body": {
+        "content": "Your super awesome message",
+        "deliveryreporturl": "http://your.domain.com/delivery/report/path",
+        "destination": "447777777777",
+        "metadata": [
+          {
+            "key": "myKey1",
+            "value": "myValue1"
+          },
+          {
+            "key": "myKey2",
+            "value": "myValue2"
+          }
+        ],
+        "responseemail": [
+          "my.email@mycompany.co.uk",
+          "my.other.email@mycompany.co.uk"
+        ],
+        "schedule": "Sun Sep 03 2020 15:34:23 GMT+0100 (BST)",
+        "sender": "YourCompany",
+        "tag": "SummerSpecial",
+        "ttl": 10,
+        "validity": 1440
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /message/flash",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/message/flash"
+    },
+    {
+      "body": {
+        "content": "Your super awesome message",
+        "deliveryreporturl": "http://your.domain.com/delivery/report/path",
+        "destination": "447777777777",
+        "metadata": [
+          {
+            "key": "myKey1",
+            "value": "myValue1"
+          },
+          {
+            "key": "myKey2",
+            "value": "myValue2"
+          }
+        ],
+        "responseemail": [
+          "my.email@mycompany.co.uk",
+          "my.other.email@mycompany.co.uk"
+        ],
+        "schedule": "Sun Sep 03 2020 15:34:23 GMT+0100 (BST)",
+        "sender": "YourCompany",
+        "tag": "SummerSpecial",
+        "ttl": 10,
+        "validity": 1440
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /message/schedule",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/message/schedule"
+    },
+    {
+      "body": {
+        "content": "Your super awesome message",
+        "deliveryreporturl": "http://your.domain.com/delivery/report/path",
+        "destination": "447777777777",
+        "metadata": [
+          {
+            "key": "myKey1",
+            "value": "myValue1"
+          },
+          {
+            "key": "myKey2",
+            "value": "myValue2"
+          }
+        ],
+        "responseemail": [
+          "my.email@mycompany.co.uk",
+          "my.other.email@mycompany.co.uk"
+        ],
+        "schedule": "Sun Sep 03 2020 15:34:23 GMT+0100 (BST)",
+        "sender": "YourCompany",
+        "tag": "SummerSpecial",
+        "ttl": 10,
+        "validity": 1440
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /message/send",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/message/send"
+    },
+    {
+      "body": {
+        "credits": 2,
+        "destination": "447777777777",
+        "from": "Wed Jul 12 2017 20:26:28 GMT+0100 (BST)",
+        "keyword": "SKYWALKER",
+        "limit": 1000,
+        "metadata": [
+          {
+            "key": "myKey1",
+            "value": "myValue1"
+          },
+          {
+            "key": "myKey2",
+            "value": "myValue2"
+          }
+        ],
+        "sender": "YourCompany",
+        "skip": 2000,
+        "status": "SENT",
+        "to": "Wed Jul 19 2017 20:26:28 GMT+0100 (BST)",
+        "unread": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /messages",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/messages"
+    },
+    {
+      "body": {
+        "credits": 2,
+        "destination": "447777777777",
+        "from": "Wed Jul 12 2017 20:26:28 GMT+0100 (BST)",
+        "keyword": "SKYWALKER",
+        "limit": 1000,
+        "metadata": [
+          {
+            "key": "myKey1",
+            "value": "myValue1"
+          },
+          {
+            "key": "myKey2",
+            "value": "myValue2"
+          }
+        ],
+        "sender": "YourCompany",
+        "skip": 2000,
+        "status": "SENT",
+        "to": "Wed Jul 19 2017 20:26:28 GMT+0100 (BST)",
+        "unread": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /messages/failed",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/messages/failed"
+    },
+    {
+      "body": {
+        "credits": 2,
+        "destination": "447777777777",
+        "from": "Wed Jul 12 2017 20:26:28 GMT+0100 (BST)",
+        "keyword": "SKYWALKER",
+        "limit": 1000,
+        "metadata": [
+          {
+            "key": "myKey1",
+            "value": "myValue1"
+          },
+          {
+            "key": "myKey2",
+            "value": "myValue2"
+          }
+        ],
+        "sender": "YourCompany",
+        "skip": 2000,
+        "status": "SENT",
+        "to": "Wed Jul 19 2017 20:26:28 GMT+0100 (BST)",
+        "unread": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /messages/inbox",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/messages/inbox"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /messages/schedule",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/messages/schedule"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /messages/schedule/{messageid}",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.thesmsworks.co.uk/v1/messages/schedule/{{MESSAGEID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /messages/{messageid}",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.thesmsworks.co.uk/v1/messages/{{MESSAGEID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /messages/{messageid}",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.thesmsworks.co.uk/v1/messages/{{MESSAGEID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /utils/errors/{errorcode}",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.thesmsworks.co.uk/v1/utils/errors/{{ERRORCODE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{THE_SMS_WORKS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /utils/test",
+      "note": "Replace {{THE_SMS_WORKS_API_KEY}} with your API key",
+      "url": "https://api.thesmsworks.co.uk/v1/utils/test"
+    }
+  ]
+}

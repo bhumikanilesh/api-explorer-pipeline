@@ -1,0 +1,353 @@
+{
+  "id": "vtex.local_Profile-System",
+  "info": {
+    "base_url": "https://vtex.local",
+    "description": "Retrieves unmasked information of a specific prospect, by its `prospectId`.\n\r\n\r> Learn more about the [Profile System](https://developers.vtex.com/vtex-rest-api/docs/profile-system) and its other API...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "Profile System",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "birthDate": "1925-11-17",
+        "document": "12345678900",
+        "documentType": "CPF",
+        "email": "john.doe@example.com",
+        "firstName": "John",
+        "lastName": "Doe"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create client profile",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://vtex.local/api/storage/profile-system/profiles"
+    },
+    {
+      "body": {
+        "description": "This schema describes a b2c customer profile.",
+        "documentTTL": 1825,
+        "properties": {
+          "{fieldName}": {
+            "items": {
+              "type": "string"
+            },
+            "pii": true,
+            "sensitive": true,
+            "type": "string"
+          }
+        },
+        "required": [
+          "firstName",
+          "lastName",
+          "email",
+          "document",
+          "documentType"
+        ],
+        "title": "Client profile schema",
+        "type": "object",
+        "v-indexed": [
+          "email",
+          "document"
+        ],
+        "v-unique": [
+          "email",
+          "document"
+        ],
+        "version": 1
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Create or update profile schema",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/schema"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete client profile",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get profile",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}"
+    },
+    {
+      "body": {
+        "birthDate": "1925-11-17",
+        "document": "12345678900",
+        "documentType": "CPF",
+        "email": "john.doe@example.com",
+        "firstName": "John",
+        "lastName": "Doe"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Updates client profile",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get client addresses",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses"
+    },
+    {
+      "body": {
+        "administrativeAreaLevel1": "RJ",
+        "countryCode": "BR",
+        "countryName": "Brasil",
+        "locality": "Locality",
+        "localityAreaLevel1": "Locality area",
+        "postalCode": "20200-000",
+        "route": "51",
+        "streetNumber": "999"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create client address",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get unmasked client addresses",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses/unmask"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete address",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses/{{ADDRESS_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get address",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses/{{ADDRESS_ID}}"
+    },
+    {
+      "body": {
+        "administrativeAreaLevel1": "RJ",
+        "countryCode": "BR",
+        "countryName": "Brasil",
+        "locality": "Locality",
+        "localityAreaLevel1": "Locality area",
+        "postalCode": "20200-000",
+        "route": "Brasil",
+        "streetNumber": "Brasil"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update client address",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses/{{ADDRESS_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get unmasked address",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses/{{ADDRESS_ID}}/unmask"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get address by version",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses/{{ADDRESS_ID}}/versions/{{ADDRESS_VERSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get unmasked address by version",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/addresses/{{ADDRESS_ID}}/versions/{{ADDRESS_VERSION_ID}}/unmask"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete purchase information",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/purchase-info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get purchase information",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/purchase-info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update purchase information",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/purchase-info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create purchase information",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/purchase-info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get unmasked purchase information",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/purchase-info/unmask"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get unmasked profile",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/unmask"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get profile by version",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/versions/{{PROFILE_VERSION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get unmasked profile by version",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/profiles/{{PROFILE_ID}}/versions/{{PROFILE_VERSION_ID}}/unmask"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create prospect",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://vtex.local/api/storage/profile-system/prospects"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete prospect",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/prospects/{{PROSPECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get prospect",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/prospects/{{PROSPECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Update prospect",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/prospects/{{PROSPECT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PROFILE_SYSTEM_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get unmasked prospect",
+      "note": "Replace {{PROFILE_SYSTEM_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://vtex.local/api/storage/profile-system/prospects/{{PROSPECT_ID}}/unmask"
+    }
+  ]
+}

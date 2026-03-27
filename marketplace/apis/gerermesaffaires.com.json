@@ -1,0 +1,760 @@
+{
+  "id": "gerermesaffaires.com",
+  "info": {
+    "base_url": "https://sandbox.gerermesaffaires.com/api/v1/",
+    "description": "Add/Modify/Delete a person in a customer contract (except manager)",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "GererMesAffaires {REST:API}",
+    "version": "1.0.6"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /box/menus",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//box/menus"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /business-groups",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups"
+    },
+    {
+      "body": {
+        "Name": "Client Durand"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /business-groups",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups"
+    },
+    {
+      "body": {
+        "Name": "Client Durand"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /business-groups",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /business-groups/all",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups/all"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /business-groups/{id}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /business-groups/{id}/spaces",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups/{{ID}}/spaces"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /business-groups/{id}/spaces/{spaceId}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups/{{ID}}/spaces/{{SPACE_ID}}"
+    },
+    {
+      "body": {
+        "Groups": [
+          "tax",
+          "legal"
+        ],
+        "Role": "collaborator"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /business-groups/{id}/spaces/{spaceId}/legal-entities/{personId}/customers/{folderId}/guest-in-space",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups/{{ID}}/spaces/{{SPACE_ID}}/legal-entities/{{PERSON_ID}}/customers/{{FOLDER_ID}}/guest-in-space"
+    },
+    {
+      "body": {
+        "Logo": {
+          "Content64Encoded": "NIFHAZFA07GA=",
+          "Name": "toto.png"
+        },
+        "Name": "Mon Entreprise",
+        "TemplateSpaceId": "PKOJOFOFKAOKF",
+        "Type": "company"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /business-groups/{id}/spaces/{spaceId}/legal-entities/{personId}/customers/{folderId}/spaces",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//business-groups/{{ID}}/spaces/{{SPACE_ID}}/legal-entities/{{PERSON_ID}}/customers/{{FOLDER_ID}}/spaces"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /hub/business-groups/{Id}/menus",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//hub/business-groups/{{ID}}/menus"
+    },
+    {
+      "body": {
+        "Accounting": {
+          "AccountedOn": "20181202",
+          "Workbook": "fiscal",
+          "YearMonth": 201902
+        },
+        "AddContractAllowed": true,
+        "Author": "Antoine Dupond",
+        "Comment": "my document",
+        "Date": "20161203",
+        "File": {
+          "Content64Encoded": "gjgjJ9FJA829H9HA18B",
+          "Name": "Mon Document"
+        },
+        "Title": "Facture décembre"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /hub/documents",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//hub/documents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /hub/menus",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//hub/menus"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /hub/menus/all",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//hub/menus/all"
+    },
+    {
+      "body": {
+        "Accounting": {
+          "AccountedOn": "20181202",
+          "Workbook": "fiscal",
+          "YearMonth": 201902
+        },
+        "AddContractAllowed": true,
+        "Author": "Antoine Dupond",
+        "Comment": "my document",
+        "Date": "20161203",
+        "File": {
+          "Content64Encoded": "gjgjJ9FJA829H9HA18B",
+          "Name": "Mon Document"
+        },
+        "Title": "Facture décembre"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /hub/payslips",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//hub/payslips"
+    },
+    {
+      "body": {
+        "Accounting": {
+          "AccountedOn": "20181202",
+          "Workbook": "fiscal",
+          "YearMonth": 201902
+        },
+        "Author": "Antoine Dupond",
+        "Code": "COD",
+        "Comment": "my document",
+        "Date": "20161203",
+        "File": {
+          "Content64Encoded": "gjgjJ9FJA829H9HA18B",
+          "Name": "Mon Document"
+        },
+        "Title": "Facture décembre"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /hub/spaces/{spaceId}/documents",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//hub/spaces/{{SPACE_ID}}/documents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /hub/spaces/{spaceId}/menus",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//hub/spaces/{{SPACE_ID}}/menus"
+    },
+    {
+      "body": {
+        "Accounting": {
+          "AccountedOn": "20181202",
+          "Workbook": "fiscal",
+          "YearMonth": 201902
+        },
+        "Author": "Antoine Dupond",
+        "Code": "COD",
+        "Comment": "my document",
+        "Date": "20161203",
+        "File": {
+          "Content64Encoded": "gjgjJ9FJA829H9HA18B",
+          "Name": "Mon Document"
+        },
+        "Title": "Facture décembre"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /hub/spaces/{spaceId}/payslips",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//hub/spaces/{{SPACE_ID}}/payslips"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /menus",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//menus"
+    },
+    {
+      "body": {
+        "Author": "Antoine Dupond",
+        "Comment": "my document",
+        "Date": "20161203",
+        "File": {
+          "Content64Encoded": "gjgjJ9FJA829H9HA18B",
+          "Name": "Mon Document"
+        },
+        "Title": "Facture décembre"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /menus/{menuId}/documents",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//menus/{{MENU_ID}}/documents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /profile",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//profile"
+    },
+    {
+      "body": {
+        "Birth": {
+          "City": "Créteil",
+          "Country": "FR",
+          "Date": "19800101",
+          "ZipCode": "94000"
+        },
+        "BirthName": "Dupond",
+        "Email": "paule@durand.fr",
+        "FirstName": "Paule",
+        "IDFile": {
+          "Content64Encoded": "PIHFPAH20FBIA=",
+          "Name": "id.png"
+        },
+        "Name": "Durand",
+        "Sex": "male"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "PATCH /profile",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//profile"
+    },
+    {
+      "body": {
+        "Birth": {
+          "City": "Créteil",
+          "Country": "FR",
+          "Date": "19800101",
+          "ZipCode": "94000"
+        },
+        "BirthName": "Dupond",
+        "Email": "paule@durand.fr",
+        "FirstName": "Paule",
+        "IDFile": {
+          "Content64Encoded": "PIHFPAH20FBIA=",
+          "Name": "id.png"
+        },
+        "Name": "Durand",
+        "Sex": "male"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "POST /profile",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//profile"
+    },
+    {
+      "body": {
+        "Email": "paule@durand.fr"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "PATCH /profile/email",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//profile/email"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /profile/id-file",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//profile/id-file"
+    },
+    {
+      "body": {
+        "Mobile": 33606060606
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PATCH",
+      "name": "PATCH /profile/mobile",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//profile/mobile"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /registration",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//registration"
+    },
+    {
+      "body": {
+        "Code": "OJFOA",
+        "Secret": 123456
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /registration",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//registration"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /session",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//session"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces"
+    },
+    {
+      "body": {
+        "LegalStatut": "SA",
+        "Logo": {
+          "Content64Encoded": "NIFHAZFA07GA=",
+          "Name": "toto.png"
+        },
+        "Name": "Mon Entreprise",
+        "RegistrationNumber": 5146486846,
+        "TemplateSpaceId": "PKOJOFOFKAOKF",
+        "Type": "company"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /spaces",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/all",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/all"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /spaces/{id}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/{id}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}"
+    },
+    {
+      "body": {
+        "Logo": {
+          "Content64Encoded": "NIFHAZFA07GA=",
+          "Name": "toto.png"
+        },
+        "Name": "Mon Entreprise",
+        "TemplateSpaceId": "PHAOH8486"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /spaces/{id}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/{id}/accounting-year",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/accounting-year"
+    },
+    {
+      "body": {
+        "About": "<b> Mon premier dossier </b>",
+        "Comment": "ogm of the company",
+        "End": "20181231",
+        "Home": "yes",
+        "Keywords": [
+          "paris",
+          "comptabilité"
+        ],
+        "Level": "confidential",
+        "NetIncome": 52634.36,
+        "NetPosition": 14580.36,
+        "Start": "20180101",
+        "Tax": 45698.36,
+        "TaxableIncome": 869523.36,
+        "Turnover": 1025.36
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /spaces/{id}/accounting-year",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/accounting-year"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/{id}/collective-decision",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/collective-decision"
+    },
+    {
+      "body": {
+        "About": "<b> Mon premier dossier </b>",
+        "Comment": "ogm of the company",
+        "Date": "20180202",
+        "DividendDistributions": 1025.36,
+        "DividendDistributionsDate": "20180203",
+        "Event": "EGM",
+        "Home": "yes",
+        "Keywords": [
+          "paris",
+          "comptabilité"
+        ],
+        "Level": "confidential"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /spaces/{id}/collective-decision",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/collective-decision"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/{id}/company-entities",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/company-entities"
+    },
+    {
+      "body": {
+        "ApeCode": "420F",
+        "ArchivalDate": "20160203",
+        "Comment": "my brother",
+        "LegalName": "Mon entreprise Dupond",
+        "LegalStatut": "SAS",
+        "Name": "Dupond",
+        "RegistrationNumber": "236542158",
+        "Type": "EPT",
+        "VatNumber": "46546847864"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /spaces/{id}/company-entities",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/company-entities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/{id}/company-entities/all",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/company-entities/all"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/{id}/company-entities/{companyId}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/company-entities/{{COMPANY_ID}}"
+    },
+    {
+      "body": {
+        "ApeCode": "420F",
+        "ArchivalDate": "20160203",
+        "Comment": "my brother",
+        "LegalName": "Mon entreprise Dupond",
+        "LegalStatut": "SAS",
+        "Name": "Dupond",
+        "RegistrationNumber": "236542158",
+        "Type": "EPT",
+        "VatNumber": "46546847864"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /spaces/{id}/company-entities/{companyId}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/company-entities/{{COMPANY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/{id}/company-entities/{personId}/details",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/company-entities/{{PERSON_ID}}/details"
+    },
+    {
+      "body": {
+        "Address": {
+          "City": "Paris",
+          "Complement": "batiment A",
+          "Country": "France",
+          "Street": "2, rue du chateau",
+          "ZipCode": "75001"
+        },
+        "Designation": "Office",
+        "Email": [
+          [
+            "bertrand@monmail.com"
+          ]
+        ],
+        "Phone": [
+          [
+            "+33606060606"
+          ]
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /spaces/{id}/company-entities/{personId}/details",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/company-entities/{{PERSON_ID}}/details"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /spaces/{id}/company-entities/{personId}/details/{designation}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/company-entities/{{PERSON_ID}}/details/{{DESIGNATION}}"
+    },
+    {
+      "body": {
+        "DocumentId": [
+          "POFA872498"
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /spaces/{id}/documents/download",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/documents/download"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /spaces/{id}/folders/{folderId}/persons/{memberId}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/folders/{{FOLDER_ID}}/persons/{{MEMBER_ID}}"
+    },
+    {
+      "body": {
+        "Groups": [
+          "social",
+          "legal"
+        ],
+        "IsAdmin": false,
+        "Role": "collaborator"
+      },
+      "headers": {
+        "Authorization": "Bearer {{GERERMESAFFAIRES_RESTAPI_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /spaces/{id}/folders/{folderId}/persons/{memberId}",
+      "note": "Replace {{GERERMESAFFAIRES_RESTAPI_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox.gerermesaffaires.com/api/v1//spaces/{{ID}}/folders/{{FOLDER_ID}}/persons/{{MEMBER_ID}}"
+    }
+  ]
+}

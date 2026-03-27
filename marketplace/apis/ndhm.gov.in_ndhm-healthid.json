@@ -1,0 +1,723 @@
+{
+  "id": "ndhm.gov.in_ndhm-healthid",
+  "info": {
+    "base_url": "https://healthidsbx.ndhm.gov.in/api",
+    "description": "Create health id using mobile Authentication.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Health ID Service",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate Aadhaar OTP on registrered for link account with aadhar number",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/aadhaar/generateOTP"
+    },
+    {
+      "body": {
+        "otp": "",
+        "restrictions": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Verify Aadhaar OTP to complete KYC/re-KYC verification.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/aadhaar/verifyOTP"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get List of Benefits associated with HealthID.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/benefits"
+    },
+    {
+      "body": {
+        "newPassword": "",
+        "otp": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Change password via Aadhar for heath id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/change/passwd/byAadhaar"
+    },
+    {
+      "body": {
+        "newPassword": "",
+        "otp": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Change password via mobile for heath id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/change/passwd/byMobile"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Generate Aadhaar OTP on registrered mobile number.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/change/passwd/generateAadhaarOTP"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Generate Mobile OTP to start registration.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/change/passwd/generateMobileOTP"
+    },
+    {
+      "body": {
+        "newPassword": "",
+        "oldPassword": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Change password via password for heath id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/change/password"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Generate Health ID card in PDF format",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/getCard"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Generate Health ID card PNG",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/getPngCard"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Generate Health ID card SVG",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/getSvgCard"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete account",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/profile"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get account information.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/profile"
+    },
+    {
+      "body": {
+        "address": "",
+        "dayOfBirth": "",
+        "districtCode": "",
+        "email": "",
+        "firstName": "",
+        "healthId": "",
+        "lastName": "",
+        "middleName": "",
+        "monthOfBirth": "",
+        "password": "",
+        "pincode": 0,
+        "profilePhoto": "",
+        "stateCode": "",
+        "subdistrictCode": "",
+        "townCode": "",
+        "villageCode": "",
+        "wardCode": "",
+        "yearOfBirth": ""
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Update account information",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/profile"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Quick Response code in PNG format for this account.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/qrCode"
+    },
+    {
+      "body": {
+        "authToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Validate auth token",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/account/token"
+    },
+    {
+      "body": {
+        "healthId": "",
+        "password": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authenticate using Health ID number / Health ID and password",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/authPassword"
+    },
+    {
+      "body": {
+        "healthid": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authenticate request to generate Mobile OTP using Health ID number / Health ID",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/authWithMobile"
+    },
+    {
+      "body": {
+        "gender": "",
+        "healthId": "",
+        "name": "",
+        "token": "",
+        "txnId": "",
+        "yearOfBirth": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authenticate using verified Mobile Number and user data",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/authWithMobileToken"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Auth token public key.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/cert"
+    },
+    {
+      "body": {
+        "authType": "FINGERSCAN",
+        "bioType": "",
+        "pid": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authentication with Aadhaar Biometric based auth transaction.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/confirmWithAadhaarBio"
+    },
+    {
+      "body": {
+        "otp": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authentication with Aadhaar OTP based auth transaction.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/confirmWithAadhaarOtp"
+    },
+    {
+      "body": {
+        "gender": "",
+        "name": "",
+        "txnId": "",
+        "yearOfBirth": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authenticate using demographic data of user.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/confirmWithDemographics"
+    },
+    {
+      "body": {
+        "otp": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authentication with Mobile OTP based auth transaction.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/confirmWithMobileOTP"
+    },
+    {
+      "body": {
+        "password": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Authentication with PASSWORD based auth transaction.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/confirmWithPassword"
+    },
+    {
+      "body": {
+        "authMethod": "AADHAAR_OTP",
+        "healthid": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Initiate authentication process for given Health ID",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/init"
+    },
+    {
+      "body": {
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Resend Aadhaar/Mobile OTP for Authentication Transaction.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/auth/resendAuthOTP"
+    },
+    {
+      "body": {
+        "otp": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Verify aadhar OTP sent as part of forgetHealth id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/forgot/healthId/aadhaar"
+    },
+    {
+      "body": {
+        "aadhaar": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate Aadhaar OTP on registrered mobile number",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/forgot/healthId/aadhaar/generateOtp"
+    },
+    {
+      "body": {
+        "dayOfBirth": "",
+        "firstName": "",
+        "gender": "",
+        "lastName": "",
+        "middleName": "",
+        "monthOfBirth": "",
+        "name": "",
+        "otp": "",
+        "txnId": "",
+        "yearOfBirth": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Verify Mobile OTP sent as  part of forgetHealth id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/forgot/healthId/mobile"
+    },
+    {
+      "body": {
+        "mobile": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate Mobile OTP to start registration",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/forgot/healthId/mobile/generateOtp"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of districts in a given  State as per LGD.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/ha/lgd/districts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of states as per LGD.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/ha/lgd/states"
+    },
+    {
+      "body": {
+        "healthId": "",
+        "tags": {}
+      },
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete tag against HealthId.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/ha/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get list of Tags against HealthID.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/ha/tags"
+    },
+    {
+      "body": {
+        "healthId": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add tag against HealthId.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/ha/tags"
+    },
+    {
+      "body": {
+        "hfrUid": "",
+        "password": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate token for heath facility id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/health/facility/authenticate"
+    },
+    {
+      "body": {
+        "hfrUid": "",
+        "newPassword": "",
+        "oldPassword": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Change password for heath facility id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/health/facility/change/password"
+    },
+    {
+      "body": {
+        "email": "",
+        "firstName": "",
+        "healthId": "",
+        "lastName": "",
+        "middleName": "",
+        "password": "",
+        "profilePhoto": "",
+        "txnId": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate Health ID card SVG",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/health/facility/createHealthIdWithPreVerified"
+    },
+    {
+      "body": {
+        "hfrUid": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generates password for heath facility id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/health/facility/generate/password"
+    },
+    {
+      "body": {
+        "aadhaar": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate health hacility OTP on registrered mobile number",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/health/facility/generateOtp"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "generateSvgCard",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/health/facility/getSvgCard"
+    },
+    {
+      "body": {
+        "hfrUid": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reset password for heath facility id.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/health/facility/reset/password"
+    },
+    {
+      "body": {
+        "aadhaar": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate Aadhaar OTP on registrered mobile number",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/hid/benefit/aadhaar/generateOtp"
+    },
+    {
+      "body": {
+        "autoGeneratedBenefitId": false,
+        "benefitId": "",
+        "benefitName": "",
+        "consentHealthId": false,
+        "mobileNumber": "",
+        "otp": "",
+        "txnId": "",
+        "validity": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create health id using Aadhaar Number Otp.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/hid/benefit/aadhaar/verifyAadharOtp"
+    },
+    {
+      "body": {
+        "aadhaar": "",
+        "autoGeneratedBenefitId": false,
+        "benefitId": "",
+        "benefitName": "",
+        "bioType": "",
+        "consentHealthId": false,
+        "mobileNumber": "",
+        "pid": "",
+        "validity": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create health id using Biometric Authentication.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/hid/benefit/aadhaar/verifyBio"
+    },
+    {
+      "body": {
+        "aadharNumber": "",
+        "autoGeneratedBenefitId": false,
+        "benefitId": "",
+        "benefitName": "",
+        "consentHealthId": false,
+        "dateOfBirth": "",
+        "gender": "",
+        "mobileNumber": "",
+        "name": "",
+        "validity": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create health id using Aadhaar Demo Auth.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/hid/benefit/createHealthId/demo/auth"
+    },
+    {
+      "body": {
+        "benefitName": "",
+        "uidToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "De-Linked with hid.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/hid/benefit/delink"
+    },
+    {
+      "body": {
+        "benefitId": "",
+        "benefitName": "",
+        "stateCode": "",
+        "uidToken": "",
+        "validity": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Linked with hid.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/hid/benefit/link"
+    },
+    {
+      "body": {
+        "autoGeneratedBenefitId": false,
+        "benefitDocType": "VOTER_ID_CARD",
+        "benefitId": "",
+        "benefitName": "",
+        "consentHealthId": false,
+        "dateOfBirth": "",
+        "docNumber": "",
+        "fileType": "",
+        "gender": "",
+        "name": "",
+        "otp": "",
+        "txnId": "",
+        "uploadedDoc": "",
+        "validity": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{HEALTH_ID_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create health id using mobile Authentication.",
+      "note": "Replace {{HEALTH_ID_SERVICE_API_KEY}} with your API key",
+      "url": "https://healthidsbx.ndhm.gov.in/api/v1/hid/benefit/mobile/createHealthId"
+    }
+  ]
+}

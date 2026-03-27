@@ -1,0 +1,402 @@
+{
+  "id": "handwrytten.com",
+  "info": {
+    "base_url": "https://api.handwrytten.com/v1",
+    "description": "Provides all details on a template",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Handwrytten API",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "login": "john@jjf.com",
+        "password": "8yfqwiuy@!$"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Logs in to an existing account",
+      "url": "https://api.handwrytten.com/v1/auth/authorization"
+    },
+    {
+      "body": {
+        "new_password": "myn3wp455w0rd!",
+        "old_password": "myoldpassword1234!",
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "changes a user's password",
+      "url": "https://api.handwrytten.com/v1/auth/changePassword"
+    },
+    {
+      "body": {
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "logs out a session uid",
+      "url": "https://api.handwrytten.com/v1/auth/logout"
+    },
+    {
+      "body": {
+        "discount_code": "",
+        "fname": "John",
+        "lname": "Smith",
+        "login": "john@jjf.com",
+        "password": "8yfqwiuy@!$"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Registers a new account",
+      "url": "https://api.handwrytten.com/v1/auth/register"
+    },
+    {
+      "body": {
+        "login": "joe@bloggs.com"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "resets a user's password",
+      "url": "https://api.handwrytten.com/v1/auth/resetPasswordRequest"
+    },
+    {
+      "body": {
+        "card_id": 243,
+        "cover_id": 42,
+        "cover_size_percent": 100,
+        "footer_align": "center",
+        "footer_font_id": 1,
+        "footer_font_size": 16,
+        "footer_text": "Sample text for the footer",
+        "header_align": "center",
+        "header_auto_size": false,
+        "header_font_id": 8,
+        "header_font_size": 20,
+        "header_text": "Sample text for the header",
+        "logo_id": 20,
+        "logo_size_percent": 100,
+        "name": "my custom card design",
+        "type": "logo",
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a new custom card",
+      "url": "https://api.handwrytten.com/v1/cards/createCustomCard"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists information on cards",
+      "url": "https://api.handwrytten.com/v1/cards/list"
+    },
+    {
+      "body": {
+        "category_id": 14,
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Lists information on cards",
+      "url": "https://api.handwrytten.com/v1/cards/list"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "upload logo or cover image for card",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.handwrytten.com/v1/cards/uploadCustomLogo"
+    },
+    {
+      "body": {
+        "card_id": 14,
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Provides full information on a specific card",
+      "url": "https://api.handwrytten.com/v1/cards/view"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "GET /countries/list",
+      "url": "https://api.handwrytten.com/v1/countries/list"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists Handwryting styles available for use",
+      "url": "https://api.handwrytten.com/v1/fonts/list"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists fonts available for use with the card customizer",
+      "url": "https://api.handwrytten.com/v1/fonts/listForCustomizer"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Lists information on gift cards",
+      "url": "https://api.handwrytten.com/v1/giftCards/view"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Lists information on gift cards",
+      "url": "https://api.handwrytten.com/v1/giftCards/view"
+    },
+    {
+      "body": {
+        "card_id": 3404,
+        "credit_card_id": 34124,
+        "denomination_id": 12,
+        "font_label": "Chill Charity",
+        "message": "Dear Frank,\nThank you so much for your interest in our services.\nYours,\nJoe",
+        "recipient_address1": "123 E Main Street",
+        "recipient_address2": "Second Floor",
+        "recipient_business_name": "Spacely Space Sprockets",
+        "recipient_city": "Burlington",
+        "recipient_country": "Canada",
+        "recipient_country_id": 2,
+        "recipient_name": "Cosmo Spacely",
+        "recipient_state": "ON",
+        "recipient_zip": "L7L 0E9",
+        "sender_address1": "1430 E Indian School Road",
+        "sender_address2": "Suite 100",
+        "sender_business_name": "Handwrytten",
+        "sender_city": "Phoenix",
+        "sender_country": "United States",
+        "sender_country_id": 1,
+        "sender_name": "Joe Sender",
+        "sender_state": "AZ",
+        "sender_zip": "12345",
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "sends an order in a single step.  This is much easier than using other order commands",
+      "url": "https://api.handwrytten.com/v1/orders/singleStepOrder"
+    },
+    {
+      "body": {
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "gets the user's return address information",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.handwrytten.com/v1/profile/address"
+    },
+    {
+      "body": {
+        "address_id": 549494,
+        "uid": "33ce76fede1a31d5ee823179f78d9882"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "deletes an existing recipient address",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.handwrytten.com/v1/profile/deleteRecipient"
+    },
+    {
+      "body": {
+        "address1": "1430 E Indian School Rd",
+        "address2": "Suite 100",
+        "business_name": "Handwrytten LLC",
+        "city": "Phoenix",
+        "country": "United States",
+        "country_id": 0,
+        "name": "Joe Smith",
+        "state": "AZ",
+        "uid": "33ce76fede1a31d5ee823179f78d9882",
+        "zip": 85014
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "add a new recipient address",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.handwrytten.com/v1/profile/profileAddRecipient"
+    },
+    {
+      "body": {
+        "uid": "33ce76fede1a31d5ee823179f78d9882"
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "list the addresses in the user's account",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.handwrytten.com/v1/profile/recipientsList"
+    },
+    {
+      "body": {
+        "address1": "1430 E Indian School Rd",
+        "address2": "Suite 100",
+        "address_id": 42,
+        "business_name": "Handwrytten LLC",
+        "city": "Phoenix",
+        "country": "United States",
+        "country_id": 2,
+        "name": "Joe Smith",
+        "state": "AZ",
+        "uid": "33ce76fede1a31d5ee823179f78d9882",
+        "zip": 85014
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "update the user's return address information",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.handwrytten.com/v1/profile/updateAddress"
+    },
+    {
+      "body": {
+        "address1": "1430 E Indian School Rd",
+        "address2": "Suite 100",
+        "business_name": "Handwrytten LLC",
+        "city": "Phoenix",
+        "country": "United States",
+        "country_id": 0,
+        "id": 549494,
+        "name": "Joe Smith",
+        "state": "AZ",
+        "uid": "33ce76fede1a31d5ee823179f78d9882",
+        "zip": 85014
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "updates an existing new recipient address",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://api.handwrytten.com/v1/profile/updateRecipient"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List template categories",
+      "url": "https://api.handwrytten.com/v1/templateCategories/list"
+    },
+    {
+      "body": {
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List template categories",
+      "url": "https://api.handwrytten.com/v1/templateCategories/list"
+    },
+    {
+      "body": {
+        "message": "How do I love thee?  Let me count the ways",
+        "name": "My custom template",
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Creates a New Template in the User’s Account",
+      "url": "https://api.handwrytten.com/v1/templates/create"
+    },
+    {
+      "body": {
+        "template_id": 12,
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Deletes a users template",
+      "url": "https://api.handwrytten.com/v1/templates/delete"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List template categories",
+      "url": "https://api.handwrytten.com/v1/templates/list"
+    },
+    {
+      "body": {
+        "category_id": 12,
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "List template categories",
+      "url": "https://api.handwrytten.com/v1/templates/list"
+    },
+    {
+      "body": {
+        "message": "How do I love thee?  Let me count the ways",
+        "name": "My custom template",
+        "template_id": 12,
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Updates an Existing Template in the User’s Account",
+      "url": "https://api.handwrytten.com/v1/templates/update"
+    },
+    {
+      "body": {
+        "template_id": 12,
+        "uid": "fhqwfuihuifqwhiuwqfhiqwfh124"
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get all info on a template",
+      "url": "https://api.handwrytten.com/v1/templates/view"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "adyen.com_TfmAPIService",
+  "info": {
+    "base_url": "https://postfmapi-test.adyen.com/postfmapi/terminal/v1",
+    "description": "Returns a list of payment terminals associated with a company account, merchant account, or store. The response shows whether the terminals are in the inventory, or in-store (ready for boarding or...",
+    "source": "apis.guru",
+    "tags": [
+      "finance"
+    ],
+    "title": "POS Terminal Management API",
+    "version": "1"
+  },
+  "requests": [
+    {
+      "body": {
+        "companyAccount": "",
+        "merchantAccount": "",
+        "merchantInventory": false,
+        "store": "",
+        "terminals": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POS_TERMINAL_MANAGEMENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Assign terminals",
+      "note": "Replace {{POS_TERMINAL_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://postfmapi-test.adyen.com/postfmapi/terminal/v1/assignTerminals"
+    },
+    {
+      "body": {
+        "terminal": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POS_TERMINAL_MANAGEMENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get the account or store of a terminal",
+      "note": "Replace {{POS_TERMINAL_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://postfmapi-test.adyen.com/postfmapi/terminal/v1/findTerminal"
+    },
+    {
+      "body": {
+        "companyAccount": "",
+        "merchantAccount": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POS_TERMINAL_MANAGEMENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get the stores of an account",
+      "note": "Replace {{POS_TERMINAL_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://postfmapi-test.adyen.com/postfmapi/terminal/v1/getStoresUnderAccount"
+    },
+    {
+      "body": {
+        "terminal": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POS_TERMINAL_MANAGEMENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get the details of a terminal",
+      "note": "Replace {{POS_TERMINAL_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://postfmapi-test.adyen.com/postfmapi/terminal/v1/getTerminalDetails"
+    },
+    {
+      "body": {
+        "companyAccount": "",
+        "merchantAccount": "",
+        "store": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{POS_TERMINAL_MANAGEMENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get the list of terminals",
+      "note": "Replace {{POS_TERMINAL_MANAGEMENT_API_KEY}} with your API key",
+      "url": "https://postfmapi-test.adyen.com/postfmapi/terminal/v1/getTerminalsUnderAccount"
+    }
+  ]
+}

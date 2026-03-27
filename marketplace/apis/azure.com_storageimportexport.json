@@ -1,0 +1,241 @@
+{
+  "id": "azure.com_storageimportexport",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Returns the BitLocker Keys for all drives in the specified job.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "StorageImportExport",
+    "version": "2016-11-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.ImportExport/locations",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.ImportExport/locations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.ImportExport/locations/{locationName}",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.ImportExport/locations/{{LOCATION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.ImportExport/operations",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.ImportExport/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.ImportExport/jobs",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.ImportExport/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ImportExport/jobs",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.ImportExport/jobs"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ImportExport/jobs/{jobName}",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.ImportExport/jobs/{{JOB_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ImportExport/jobs/{jobName}",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.ImportExport/jobs/{{JOB_NAME}}"
+    },
+    {
+      "body": {
+        "properties": {
+          "backupDriveManifest": false,
+          "cancelRequested": false,
+          "deliveryPackage": {
+            "carrierName": "",
+            "driveCount": 0,
+            "shipDate": "",
+            "trackingNumber": ""
+          },
+          "driveList": [
+            {
+              "bitLockerKey": "",
+              "bytesSucceeded": 0,
+              "copyStatus": "",
+              "driveHeaderHash": "",
+              "driveId": "",
+              "errorLogUri": "",
+              "manifestFile": "",
+              "manifestHash": "",
+              "manifestUri": "",
+              "percentComplete": 0,
+              "state": "Specified",
+              "verboseLogUri": ""
+            }
+          ],
+          "logLevel": "",
+          "returnAddress": {
+            "city": "",
+            "countryOrRegion": "",
+            "email": "",
+            "phone": "",
+            "postalCode": "",
+            "recipientName": "",
+            "stateOrProvince": "",
+            "streetAddress1": "",
+            "streetAddress2": ""
+          },
+          "returnShipping": {
+            "carrierAccountNumber": "",
+            "carrierName": ""
+          },
+          "state": ""
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ImportExport/jobs/{jobName}",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.ImportExport/jobs/{{JOB_NAME}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "backupDriveManifest": false,
+          "cancelRequested": false,
+          "deliveryPackage": {
+            "carrierName": "",
+            "driveCount": 0,
+            "shipDate": "",
+            "trackingNumber": ""
+          },
+          "diagnosticsPath": "",
+          "driveList": [
+            {
+              "bitLockerKey": "",
+              "bytesSucceeded": 0,
+              "copyStatus": "",
+              "driveHeaderHash": "",
+              "driveId": "",
+              "errorLogUri": "",
+              "manifestFile": "",
+              "manifestHash": "",
+              "manifestUri": "",
+              "percentComplete": 0,
+              "state": "Specified",
+              "verboseLogUri": ""
+            }
+          ],
+          "export": {
+            "blobList": {
+              "blobPath": [
+                ""
+              ],
+              "blobPathPrefix": [
+                ""
+              ]
+            },
+            "blobListblobPath": ""
+          },
+          "incompleteBlobListUri": "",
+          "jobType": "",
+          "logLevel": "",
+          "percentComplete": 0,
+          "provisioningState": "",
+          "returnAddress": {
+            "city": "",
+            "countryOrRegion": "",
+            "email": "",
+            "phone": "",
+            "postalCode": "",
+            "recipientName": "",
+            "stateOrProvince": "",
+            "streetAddress1": "",
+            "streetAddress2": ""
+          },
+          "returnPackage": {
+            "carrierName": "",
+            "driveCount": 0,
+            "shipDate": "",
+            "trackingNumber": ""
+          },
+          "returnShipping": {
+            "carrierAccountNumber": "",
+            "carrierName": ""
+          },
+          "shippingInformation": {
+            "city": "",
+            "countryOrRegion": "",
+            "phone": "",
+            "postalCode": "",
+            "recipientName": "",
+            "stateOrProvince": "",
+            "streetAddress1": "",
+            "streetAddress2": ""
+          },
+          "state": "",
+          "storageAccountId": ""
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ImportExport/jobs/{jobName}",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.ImportExport/jobs/{{JOB_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{STORAGEIMPORTEXPORT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ImportExport/jobs/{jobName}/listBitLockerKeys",
+      "note": "Replace {{STORAGEIMPORTEXPORT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.ImportExport/jobs/{{JOB_NAME}}/listBitLockerKeys"
+    }
+  ]
+}

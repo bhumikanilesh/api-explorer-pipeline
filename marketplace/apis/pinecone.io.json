@@ -1,0 +1,284 @@
+{
+  "id": "pinecone.io",
+  "info": {
+    "base_url": "https://controller.{environment}.pinecone.io",
+    "description": "The Upsert operation writes vectors into a namespace. If a new value is upserted for an existing vector id, it will overwrite the previous value.",
+    "source": "apis.guru",
+    "tags": [
+      "embedding"
+    ],
+    "title": "Pinecone API",
+    "version": "20230401.1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List collections",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/collections"
+    },
+    {
+      "body": {
+        "name": "example",
+        "source": "example"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create collection",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/collections"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Collection",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/collections/{{COLLECTION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Describe collection",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/collections/{{COLLECTION_NAME}}"
+    },
+    {
+      "body": {
+        "filter": {
+          "hello": [
+            "alpha",
+            "bravo"
+          ]
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Describe Index Stats",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/describe_index_stats"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List indexes",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/indexes"
+    },
+    {
+      "body": {
+        "dimension": 0,
+        "metadata_config": {
+          "indexed": [
+            "hello"
+          ]
+        },
+        "metric": "euclidean",
+        "name": "example",
+        "pod_type": "s1.x1",
+        "pods": 1,
+        "replicas": 1,
+        "source_collection": "example"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create index",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/indexes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete Index",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/indexes/{{INDEX_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Describe index",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/indexes/{{INDEX_NAME}}"
+    },
+    {
+      "body": {
+        "pod_type": "s1.x1",
+        "replicas": 1
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "PATCH",
+      "name": "Configure index",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/indexes/{{INDEX_NAME}}"
+    },
+    {
+      "body": {
+        "filter": {
+          "hello": [
+            "alpha",
+            "bravo"
+          ]
+        },
+        "id": "vector-0",
+        "includeMetadata": false,
+        "includeValues": false,
+        "namespace": "namespace-0",
+        "sparseVector": {
+          "indices": [
+            1
+          ],
+          "values": [
+            2
+          ]
+        },
+        "topK": 100,
+        "vector": [
+          1,
+          2,
+          3
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Query",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/query"
+    },
+    {
+      "body": {
+        "deleteAll": false,
+        "filter": {
+          "hello": [
+            "alpha",
+            "bravo"
+          ]
+        },
+        "ids": [
+          "vector-0"
+        ],
+        "namespace": "namespace-0"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Delete",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/vectors/delete"
+    },
+    {
+      "body": {
+        "ids": [
+          "vector-0"
+        ],
+        "namespace": "namespace-0"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Fetch",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/vectors/fetch"
+    },
+    {
+      "body": {
+        "id": "",
+        "namespace": "namespace-0",
+        "setMetadata": {
+          "hello": "alpha"
+        },
+        "sparseValues": {
+          "indices": [
+            1
+          ],
+          "values": [
+            2
+          ]
+        },
+        "values": [
+          1,
+          2,
+          3
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Fetch",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/vectors/update"
+    },
+    {
+      "body": {
+        "namespace": "namespace-0",
+        "vectors": [
+          {
+            "id": "vector-0",
+            "metadata": {
+              "hello": "alpha"
+            },
+            "sparseValues": {
+              "indices": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            },
+            "values": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{PINECONE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upsert",
+      "note": "Replace {{PINECONE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://controller.{{ENVIRONMENT}}.pinecone.io/vectors/upsert"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "azure.com_compute-swagger",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Create a named template deployment using a template.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "ComputeManagementConvenienceClient",
+    "version": "2015-11-01"
+  },
+  "requests": [
+    {
+      "body": {
+        "properties": {
+          "mode": "Incremental",
+          "parameters": {
+            "adminPassword": {
+              "value": ""
+            },
+            "adminUsername": {
+              "value": ""
+            },
+            "dnsLabelPrefix": {
+              "value": ""
+            },
+            "osVersion": {
+              "value": "12.04.5-LTS"
+            }
+          },
+          "templateLink": {
+            "uri": "https://raw.githubusercontent.com/stankovski/azure-rest-api-specs/master/arm-compute/quickstart-templates/vm-simple-linux.json"
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{COMPUTEMANAGEMENTCONVENIENCECLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+      "note": "Replace {{COMPUTEMANAGEMENTCONVENIENCECLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "id": "dracoon.team",
+  "info": {
+    "base_url": "/api",
+    "description": "&#128640; Since v4.25.0\n\n### Description:  \nUpdates a list of file’s metadata.\n\n### Precondition:\nUser has &#128275; change permissions in parent room.\n\n### Postcondition:\nFile's metadata is...",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation"
+    ],
+    "title": "DRACOON API",
+    "version": "4.42.2"
+  },
+  "requests": [
+    {
+      "body": {
+        "authType": "basic",
+        "language": "",
+        "login": "",
+        "password": "",
+        "state": "",
+        "token": "",
+        "userName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Authenticate user (Login)",
+      "url": "/api/v4/auth/login"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Initiate OpenID Connect authentication",
+      "url": "/api/v4/auth/openid/login"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Complete OpenID Connect authentication",
+      "url": "/api/v4/auth/openid/login"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Ping",
+      "url": "/api/v4/auth/ping"
+    },
+    {
+      "body": {
+        "creatorLanguage": "",
+        "email": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Recover username",
+      "url": "/api/v4/auth/recover_username"
+    },
+    {
+      "body": {
+        "creatorLanguage": "",
+        "language": "",
+        "login": "",
+        "userName": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Request password reset",
+      "url": "/api/v4/auth/reset_password"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Validate information for password reset",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/auth/reset_password/{{TOKEN}}"
+    },
+    {
+      "body": {
+        "password": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Reset password",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/auth/reset_password/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request default values",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/defaults"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request general settings",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/general"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request infrastructure properties",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/infrastructure"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request list of notification channels",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/notifications/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request algorithms",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/policies/algorithms"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request classification policies",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/policies/classifications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request guest users policies",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/policies/guest_users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request password policies",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/policies/passwords"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request list of product packages",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/product_packages"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request list of currently enabled product packages",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/product_packages/current"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request list of configured S3 tags",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/info/s3_tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request system settings",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/settings"
+    },
+    {
+      "body": {
+        "items": [
+          {
+            "key": "",
+            "value": ""
+          }
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update system settings",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/config/settings"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Download avatar",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/downloads/avatar/{{USER_ID}}/{{UUID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Download ZIP archive",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/downloads/zip/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Download file",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/downloads/{{TOKEN}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request nodes",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/eventlog/audits/node_info"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request node assigned users with permissions",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/eventlog/audits/nodes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request system events",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/eventlog/events"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request allowed Log Operations",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/eventlog/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request list of user groups",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/groups"
+    },
+    {
+      "body": {
+        "expiration": {
+          "enableExpiration": false,
+          "expireAt": ""
+        },
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create new user group",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove user group",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request user group",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {
+        "expiration": {
+          "enableExpiration": false,
+          "expireAt": ""
+        },
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update user group's metadata",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request rooms where the group is defined as last admin group",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}/last_admin_rooms"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request list of roles assigned to the group",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}/roles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request rooms granted to the group or / and rooms that can be granted",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}/rooms"
+    },
+    {
+      "body": {
+        "ids": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove group members",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request group member users or / and users who can become a member",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}/users"
+    },
+    {
+      "body": {
+        "ids": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Add group members",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/groups/{{GROUP_ID}}/users"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Request subscription plan",
+      "url": "/api/v4/internal/tenant/subscription_plan"
+    },
+    {
+      "body": {
+        "subscriptionPlanId": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Set subscription plan",
+      "url": "/api/v4/internal/tenant/subscription_plan"
+    },
+    {
+      "body": {
+        "nodeIds": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove nodes",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/nodes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request list of nodes",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/nodes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove node comment",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/nodes/comments/{{COMMENT_ID}}"
+    },
+    {
+      "body": {
+        "text": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Edit node comment",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/nodes/comments/{{COMMENT_ID}}"
+    },
+    {
+      "body": {
+        "deletedNodeIds": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove nodes from recycle bin",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/nodes/deleted_nodes"
+    },
+    {
+      "body": {
+        "deletedNodeIds": [
+          0
+        ],
+        "keepShareLinks": false,
+        "parentId": 0,
+        "resolutionStrategy": "autorename"
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Restore deleted nodes",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/nodes/deleted_nodes/actions/restore"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Request deleted node",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "/api/v4/nodes/deleted_nodes/{{DELETED_NODE_ID}}"
+    },
+    {
+      "body": {
+        "isFavorite": false,
+        "objectIds": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Mark or unmark a list of nodes (room, folder or file) as favorite",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key",
+      "url": "/api/v4/nodes/favorites"
+    },
+    {
+      "body": {
+        "classification": 0,
+        "expiration": {
+          "enableExpiration": false,
+          "expireAt": ""
+        },
+        "objectIds": [
+          0
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{DRACOON_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Updates a list of  file’s metadata",
+      "note": "Replace {{DRACOON_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "/api/v4/nodes/files"
+    }
+  ]
+}

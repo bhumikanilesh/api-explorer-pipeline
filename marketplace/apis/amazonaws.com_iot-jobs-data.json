@@ -1,0 +1,68 @@
+{
+  "id": "amazonaws.com_iot-jobs-data",
+  "info": {
+    "base_url": "http://data.jobs.iot.{region}.amazonaws.com",
+    "description": "Gets and starts the next pending (status IN_PROGRESS or QUEUED) job execution for a thing.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS IoT Jobs Data Plane",
+    "version": "2017-09-29"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_JOBS_DATA_PLANE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /things/{thingName}/jobs/{jobId}",
+      "note": "Replace {{AWS_IOT_JOBS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://data.jobs.iot.{{REGION}}.amazonaws.com/things/{{THING_NAME}}/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {
+        "executionNumber": 0,
+        "expectedVersion": 0,
+        "includeJobDocument": false,
+        "includeJobExecutionState": false,
+        "status": "QUEUED",
+        "statusDetails": {},
+        "stepTimeoutInMinutes": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_JOBS_DATA_PLANE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /things/{thingName}/jobs/{jobId}",
+      "note": "Replace {{AWS_IOT_JOBS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://data.jobs.iot.{{REGION}}.amazonaws.com/things/{{THING_NAME}}/jobs/{{JOB_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_IOT_JOBS_DATA_PLANE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /things/{thingName}/jobs",
+      "note": "Replace {{AWS_IOT_JOBS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://data.jobs.iot.{{REGION}}.amazonaws.com/things/{{THING_NAME}}/jobs"
+    },
+    {
+      "body": {
+        "statusDetails": {},
+        "stepTimeoutInMinutes": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_IOT_JOBS_DATA_PLANE_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /things/{thingName}/jobs/$next",
+      "note": "Replace {{AWS_IOT_JOBS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://data.jobs.iot.{{REGION}}.amazonaws.com/things/{{THING_NAME}}/jobs/$next"
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+{
+  "id": "meraki.com",
+  "info": {
+    "base_url": "https://api.meraki.com/api/v1",
+    "description": "Return the status for all the ports of a switch",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Meraki Dashboard API",
+    "version": "v1.31.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the identity of the current user.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key",
+      "url": "https://api.meraki.com/api/v1/administered/identities/me"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return a single device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}"
+    },
+    {
+      "body": {
+        "lat": 37.4180951010362,
+        "lng": -122.098531723022,
+        "mac": "00:11:22:33:44:55",
+        "name": "My AP",
+        "serial": "Q234-ABCD-5678",
+        "tags": [
+          "recently-added"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update the attributes of a device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return the DHCP subnet information for an appliance",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/appliance/dhcp/subnets"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return the performance score for a single MX",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/appliance/performance"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return current delegated IPv6 prefixes on an appliance.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/appliance/prefixes/delegated"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return prefixes assigned to all IPv6 enabled VLANs on an appliance.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/appliance/prefixes/delegated/vlanAssignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return the uplink settings for an MX appliance",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/appliance/uplinks/settings"
+    },
+    {
+      "body": {
+        "interfaces": {
+          "wan1": {
+            "enabled": true,
+            "pppoe": {
+              "authentication": {
+                "enabled": true,
+                "password": "password",
+                "username": "username"
+              },
+              "enabled": true
+            },
+            "svis": {
+              "ipv4": {
+                "address": "9.10.11.10/16",
+                "assignmentMode": "static",
+                "gateway": "13.14.15.16",
+                "nameservers": {
+                  "addresses": [
+                    "1.2.3.4"
+                  ]
+                }
+              },
+              "ipv6": {
+                "address": "1:2:3::4",
+                "assignmentMode": "static",
+                "gateway": "1:2:3::5",
+                "nameservers": {
+                  "addresses": [
+                    "1001:4860:4860::8888",
+                    "1001:4860:4860::8844"
+                  ]
+                }
+              }
+            },
+            "vlanTagging": {
+              "enabled": true,
+              "vlanId": 1
+            }
+          },
+          "wan2": {
+            "enabled": true,
+            "pppoe": {
+              "authentication": {
+                "enabled": true,
+                "password": "password",
+                "username": "username"
+              },
+              "enabled": true
+            },
+            "svis": {
+              "ipv4": {
+                "address": "9.10.11.10/16",
+                "assignmentMode": "static",
+                "gateway": "13.14.15.16",
+                "nameservers": {
+                  "addresses": [
+                    "1.2.3.4"
+                  ]
+                }
+              },
+              "ipv6": {
+                "address": "1:2:3::4",
+                "assignmentMode": "static",
+                "gateway": "1:2:3::5",
+                "nameservers": {
+                  "addresses": [
+                    "1001:4860:4860::8888",
+                    "1001:4860:4860::8844"
+                  ]
+                }
+              }
+            },
+            "vlanTagging": {
+              "enabled": true,
+              "vlanId": 1
+            }
+          }
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update the uplink settings for an MX appliance",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/appliance/uplinks/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate a new vMX authentication token",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/appliance/vmx/authenticationToken"
+    },
+    {
+      "body": {
+        "duration": 20,
+        "duty": 50,
+        "period": 160
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Blink the LEDs on a device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/blinkLeds"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns live state from camera of analytics zones",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/analytics/live"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns an overview of aggregate analytics data for a timespan",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/analytics/overview"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns most recent record for analytics zones",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/analytics/recent"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns all configured analytic zones for this camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/analytics/zones"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return historical records for analytic zones",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/analytics/zones/{{ZONE_ID}}/history"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return custom analytics settings for a camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/customAnalytics"
+    },
+    {
+      "body": {
+        "artifactId": "1",
+        "enabled": true,
+        "parameters": [
+          {
+            "name": "detection_threshold",
+            "value": "0.5"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update custom analytics settings for a camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/customAnalytics"
+    },
+    {
+      "body": {
+        "fullframe": false,
+        "timestamp": "2021-04-30T15:18:08Z"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Generate a snapshot of what the camera sees at the specified time and return a link to that image.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/generateSnapshot"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns quality and retention settings for the given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/qualityAndRetention"
+    },
+    {
+      "body": {
+        "audioRecordingEnabled": false,
+        "motionBasedRetentionEnabled": false,
+        "motionDetectorVersion": 2,
+        "profileId": "1234",
+        "quality": "Standard",
+        "resolution": "1280x720",
+        "restrictedBandwidthModeEnabled": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update quality and retention settings for the given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/qualityAndRetention"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns sense settings for a given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/sense"
+    },
+    {
+      "body": {
+        "audioDetection": {
+          "enabled": false
+        },
+        "mqttBrokerId": "1234",
+        "senseEnabled": true
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update sense settings for the given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/sense"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the MV Sense object detection model list for the given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/sense/objectDetectionModels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns video settings for the given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/video/settings"
+    },
+    {
+      "body": {
+        "externalRtspEnabled": true
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update video settings for the given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/video/settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns video link to the specified camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/videoLink"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns wireless profile assigned to the given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/wirelessProfiles"
+    },
+    {
+      "body": {
+        "ids": {
+          "backup": "1",
+          "primary": "3",
+          "secondary": "2"
+        }
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Assign wireless profiles to the given camera",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/camera/wirelessProfiles"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return the SIM and APN configurations for a cellular device.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/cellular/sims"
+    },
+    {
+      "body": {
+        "apns": [
+          {
+            "allowedIpTypes": [
+              "ipv4",
+              "ipv6"
+            ],
+            "authentication": {
+              "password": "secret",
+              "type": "pap",
+              "username": "milesmeraki"
+            },
+            "name": "internet"
+          }
+        ],
+        "isPrimary": true,
+        "slot": "sim1"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Updates the SIM and APN configurations for a cellular device.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/cellular/sims"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show the LAN Settings of a MG",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/cellularGateway/lan"
+    },
+    {
+      "body": {
+        "deviceLanIp": "192.168.0.33",
+        "deviceName": "name of the MG",
+        "deviceSubnet": "192.168.0.32/27",
+        "fixedIpAssignments": [
+          {
+            "ip": "192.168.0.10",
+            "mac": "0b:00:00:00:00:ac",
+            "name": "server 1"
+          },
+          {
+            "ip": "192.168.0.20",
+            "mac": "0b:00:00:00:00:ab",
+            "name": "server 2"
+          }
+        ],
+        "reservedIpRanges": [
+          {
+            "comment": "A reserved IP range",
+            "end": "192.168.1.1",
+            "start": "192.168.1.0"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update the LAN Settings for a single MG.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/cellularGateway/lan"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Returns the port forwarding rules for a single MG.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/cellularGateway/portForwardingRules"
+    },
+    {
+      "body": {
+        "rules": [
+          {
+            "access": "any",
+            "lanIp": "172.31.128.5",
+            "localPort": "4",
+            "name": "test",
+            "protocol": "tcp",
+            "publicPort": "11-12",
+            "uplink": "both"
+          },
+          {
+            "access": "restricted",
+            "allowedIps": [
+              "10.10.10.10",
+              "10.10.10.11"
+            ],
+            "lanIp": "172.31.128.5",
+            "localPort": "5",
+            "name": "test 2",
+            "protocol": "tcp",
+            "publicPort": "99",
+            "uplink": "both"
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Updates the port forwarding rules for a single MG.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/cellularGateway/portForwardingRules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List the clients of a device, up to a maximum of a month ago",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/clients"
+    },
+    {
+      "body": {
+        "count": 2,
+        "target": "75.75.75.75"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Enqueue a job to ping a target host from the device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/liveTools/ping"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return a ping job",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/liveTools/ping/{{ID}}"
+    },
+    {
+      "body": {
+        "count": 3
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Enqueue a job to check connectivity status to the device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/liveTools/pingDevice"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return a ping device job",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/liveTools/pingDevice/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List LLDP and CDP information for a device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/lldpCdp"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get the uplink loss percentage and latency in milliseconds, and goodput in kilobits per second for a wired network device.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/lossAndLatencyHistory"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return the management interface settings for a device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/managementInterface"
+    },
+    {
+      "body": {
+        "wan1": {
+          "staticDns": [
+            "1.2.3.2",
+            "1.2.3.3"
+          ],
+          "staticGatewayIp": "1.2.3.1",
+          "staticIp": "1.2.3.4",
+          "staticSubnetMask": "255.255.255.0",
+          "usingStaticIp": true,
+          "vlan": 7,
+          "wanEnabled": "not configured"
+        },
+        "wan2": {
+          "usingStaticIp": false,
+          "vlan": 2,
+          "wanEnabled": "enabled"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Update the management interface settings for a device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/managementInterface"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Reboot a device",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/reboot"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List the sensor roles for a given sensor or camera device.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/sensor/relationships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Assign one or more sensor roles to a given sensor or camera device.",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/sensor/relationships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List the switch ports for a switch",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/switch/ports"
+    },
+    {
+      "body": {
+        "ports": [
+          "1",
+          "2-5",
+          "1_MA-MOD-8X10G_1",
+          "1_MA-MOD-8X10G_2-1_MA-MOD-8X10G_8"
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Cycle a set of switch ports",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/switch/ports/cycle"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{MERAKI_DASHBOARD_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Return the status for all the ports of a switch",
+      "note": "Replace {{MERAKI_DASHBOARD_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.meraki.com/api/v1/devices/{{SERIAL}}/switch/ports/statuses"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "id": "digitallocker.gov.in_authpartner",
+  "info": {
+    "base_url": "https://betaapi.digitallocker.gov.in/public",
+    "description": "Returns DigiLocker statistics such as the count of users, authentic documents, issuers and requesters as on a specific date.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Authorized Partner API Specification",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "action": "",
+        "clientid": "",
+        "digilockerid": 0,
+        "docid": "",
+        "hmac": "",
+        "issuedate": "",
+        "ts": "",
+        "uri": "",
+        "validfrom": 0,
+        "validto": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Push URI to Account",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/account/1/pushuri"
+    },
+    {
+      "body": {
+        "clientid": "",
+        "hmac": "",
+        "mobile": 0,
+        "ts": "",
+        "uid": 0
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Verify Account",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/account/2/verify"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get Authorization Code",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/authorize"
+    },
+    {
+      "body": {
+        "client_id": "",
+        "dl_mobile": 0,
+        "dl_username": "",
+        "response_type": "device_code"
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get Device Code",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/code"
+    },
+    {
+      "body": {
+        "Content-Type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Upload file to locker",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/file/upload"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get File from URI",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/file/{{URI}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get List of Self Uploaded Documents",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/files/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Issued Documents",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/files/issued"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get List of Self Uploaded Documents",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/files/{{ID}}"
+    },
+    {
+      "body": {
+        "clientid": "",
+        "hmac": "",
+        "orgid": "",
+        "ts": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get List of Documents Provided by an Issuer",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/pull/doctype"
+    },
+    {
+      "body": {
+        "clientid": "",
+        "hmac": "",
+        "ts": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get List of Issuers",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/pull/issuers"
+    },
+    {
+      "body": {
+        "clientid": "",
+        "doctype": "",
+        "hmac": "",
+        "orgid": "",
+        "ts": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get Search Parameters for a Document",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/pull/parameters"
+    },
+    {
+      "body": {
+        "chasis_no": "",
+        "consent": "",
+        "doctype": "",
+        "orgid": "",
+        "reg_no": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Pull Document",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/pull/pulldocument"
+    },
+    {
+      "body": {
+        "token": "",
+        "token_type_hint": "refresh_token"
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Revoke Token.",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/revoke"
+    },
+    {
+      "body": {
+        "Get access token using authorization code": {
+          "client_id": "ABCDEFG",
+          "client_secret": "a123456abcdeghijk7890",
+          "code": "ca82123a5476aa2f5e4638957c0ecc55c6ec07c1",
+          "code_verifier": "a123456abca",
+          "grant_type": "authorization_code",
+          "redirect_uri": "https://ndh.digitallocker.gov.in/oauth2-redirect.html"
+        },
+        "Get access token using device code and OTP": {
+          "client_id": "",
+          "device_code": "",
+          "dl_otp": "",
+          "grant_type": "urn:ietf:params:oauth:grant-type:device_code"
+        },
+        "Get access token using refresh token": {
+          "client_id": "ABCDEFG",
+          "client_secret": "a123456abcdeghijk7890",
+          "grant_type": "refresh_token",
+          "refresh_token": "ca82123a5476aa2f5e4638957c0ecc55c6ec07c1"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get Access Token",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/token"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get User Details",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/user"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get Certificate Data in XML Format from URI",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/1/xml/{{URI}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Issued Documents",
+      "note": "Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/2/files/issued"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get e-Aadhaar Data in XML Format",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/oauth2/2/xml/eaadhaar"
+    },
+    {
+      "body": {
+        "clientid": "",
+        "hmac": "",
+        "mobile": 0,
+        "otp": 0,
+        "ts": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Verify OTP",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/signup/1/demoauthverify"
+    },
+    {
+      "body": {
+        "clientid": "",
+        "consent": "",
+        "demoauth": "",
+        "dob": 0,
+        "gender": {},
+        "hmac": "",
+        "mobile": 0,
+        "name": "",
+        "ts": "",
+        "uid": 0,
+        "verification": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "SIGN UP",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/signup/2/demoauth"
+    },
+    {
+      "body": {
+        "clientid": "",
+        "hmac": "",
+        "ts": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Get Statistics",
+      "note": "Replace {{AUTHORIZED_PARTNER_API_SPECIFICATION_API_KEY}} with your API key",
+      "url": "https://betaapi.digitallocker.gov.in/public/statistics/1/counts"
+    }
+  ]
+}

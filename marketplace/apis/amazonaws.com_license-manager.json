@@ -1,0 +1,843 @@
+{
+  "id": "amazonaws.com_license-manager",
+  "info": {
+    "base_url": "http://license-manager.{region}.amazonaws.com",
+    "description": "Updates License Manager settings for the current Region.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS License Manager",
+    "version": "2018-08-01"
+  },
+  "requests": [
+    {
+      "body": {
+        "GrantArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.AcceptGrant",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.AcceptGrant"
+    },
+    {
+      "body": {
+        "Beneficiary": {},
+        "LicenseConsumptionToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CheckInLicense",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CheckInLicense"
+    },
+    {
+      "body": {
+        "CheckoutMetadata": {},
+        "ClientToken": {},
+        "DigitalSignatureMethod": {},
+        "Entitlements": {},
+        "LicenseArn": {},
+        "NodeId": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CheckoutBorrowLicense",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CheckoutBorrowLicense"
+    },
+    {
+      "body": {
+        "Beneficiary": {},
+        "CheckoutType": {},
+        "ClientToken": {},
+        "Entitlements": {},
+        "KeyFingerprint": {},
+        "NodeId": {},
+        "ProductSKU": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CheckoutLicense",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CheckoutLicense"
+    },
+    {
+      "body": {
+        "AllowedOperations": {},
+        "ClientToken": {},
+        "GrantName": {},
+        "HomeRegion": {},
+        "LicenseArn": {},
+        "Principals": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CreateGrant",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CreateGrant"
+    },
+    {
+      "body": {
+        "AllowedOperations": {},
+        "ClientToken": {},
+        "GrantArn": {},
+        "GrantName": {},
+        "Options": {
+          "ActivationOverrideBehavior": {}
+        },
+        "SourceVersion": {},
+        "Status": {},
+        "StatusReason": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CreateGrantVersion",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CreateGrantVersion"
+    },
+    {
+      "body": {
+        "Beneficiary": {},
+        "ClientToken": {},
+        "ConsumptionConfiguration": {
+          "BorrowConfiguration": {
+            "AllowEarlyCheckIn": {},
+            "MaxTimeToLiveInMinutes": {}
+          },
+          "ProvisionalConfiguration": {
+            "MaxTimeToLiveInMinutes": {}
+          },
+          "RenewType": {}
+        },
+        "Entitlements": {},
+        "HomeRegion": {},
+        "Issuer": {
+          "Name": {},
+          "SignKey": {}
+        },
+        "LicenseMetadata": {},
+        "LicenseName": {},
+        "ProductName": {},
+        "ProductSKU": {},
+        "Validity": {
+          "Begin": {},
+          "End": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CreateLicense",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CreateLicense"
+    },
+    {
+      "body": {
+        "Description": {},
+        "DisassociateWhenNotFound": {},
+        "LicenseCount": {},
+        "LicenseCountHardLimit": {},
+        "LicenseCountingType": {},
+        "LicenseRules": {},
+        "Name": {},
+        "ProductInformationList": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CreateLicenseConfiguration",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CreateLicenseConfiguration"
+    },
+    {
+      "body": {
+        "DestinationLicenseContext": {
+          "UsageOperation": {}
+        },
+        "ResourceArn": {},
+        "SourceLicenseContext": {
+          "UsageOperation": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CreateLicenseConversionTaskForResource",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CreateLicenseConversionTaskForResource"
+    },
+    {
+      "body": {
+        "ClientToken": {},
+        "Description": {},
+        "ReportContext": {
+          "licenseConfigurationArns": {}
+        },
+        "ReportFrequency": {
+          "period": {},
+          "value": {}
+        },
+        "ReportGeneratorName": {},
+        "Tags": {},
+        "Type": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CreateLicenseManagerReportGenerator",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CreateLicenseManagerReportGenerator"
+    },
+    {
+      "body": {
+        "ClientToken": {},
+        "ConsumptionConfiguration": {
+          "BorrowConfiguration": {
+            "AllowEarlyCheckIn": {},
+            "MaxTimeToLiveInMinutes": {}
+          },
+          "ProvisionalConfiguration": {
+            "MaxTimeToLiveInMinutes": {}
+          },
+          "RenewType": {}
+        },
+        "Entitlements": {},
+        "HomeRegion": {},
+        "Issuer": {
+          "Name": {},
+          "SignKey": {}
+        },
+        "LicenseArn": {},
+        "LicenseMetadata": {},
+        "LicenseName": {},
+        "ProductName": {},
+        "SourceVersion": {},
+        "Status": {},
+        "Validity": {
+          "Begin": {},
+          "End": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CreateLicenseVersion",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CreateLicenseVersion"
+    },
+    {
+      "body": {
+        "ClientToken": {},
+        "ExpirationInDays": {},
+        "LicenseArn": {},
+        "RoleArns": {},
+        "TokenProperties": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.CreateToken",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.CreateToken"
+    },
+    {
+      "body": {
+        "GrantArn": {},
+        "StatusReason": {},
+        "Version": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.DeleteGrant",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.DeleteGrant"
+    },
+    {
+      "body": {
+        "LicenseArn": {},
+        "SourceVersion": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.DeleteLicense",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.DeleteLicense"
+    },
+    {
+      "body": {
+        "LicenseConfigurationArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.DeleteLicenseConfiguration",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.DeleteLicenseConfiguration"
+    },
+    {
+      "body": {
+        "LicenseManagerReportGeneratorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.DeleteLicenseManagerReportGenerator",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.DeleteLicenseManagerReportGenerator"
+    },
+    {
+      "body": {
+        "TokenId": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.DeleteToken",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.DeleteToken"
+    },
+    {
+      "body": {
+        "DryRun": {},
+        "LicenseConsumptionToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ExtendLicenseConsumption",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ExtendLicenseConsumption"
+    },
+    {
+      "body": {
+        "Token": {},
+        "TokenProperties": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.GetAccessToken",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.GetAccessToken"
+    },
+    {
+      "body": {
+        "GrantArn": {},
+        "Version": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.GetGrant",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.GetGrant"
+    },
+    {
+      "body": {
+        "LicenseArn": {},
+        "Version": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.GetLicense",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.GetLicense"
+    },
+    {
+      "body": {
+        "LicenseConfigurationArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.GetLicenseConfiguration",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.GetLicenseConfiguration"
+    },
+    {
+      "body": {
+        "LicenseConversionTaskId": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.GetLicenseConversionTask",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.GetLicenseConversionTask"
+    },
+    {
+      "body": {
+        "LicenseManagerReportGeneratorArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.GetLicenseManagerReportGenerator",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.GetLicenseManagerReportGenerator"
+    },
+    {
+      "body": {
+        "LicenseArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.GetLicenseUsage",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.GetLicenseUsage"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.GetServiceSettings",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.GetServiceSettings"
+    },
+    {
+      "body": {
+        "LicenseConfigurationArn": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListAssociationsForLicenseConfiguration",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListAssociationsForLicenseConfiguration"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "GrantArns": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListDistributedGrants",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListDistributedGrants"
+    },
+    {
+      "body": {
+        "LicenseConfigurationArn": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListFailuresForLicenseConfigurationOperations",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListFailuresForLicenseConfigurationOperations"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "LicenseConfigurationArns": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListLicenseConfigurations",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListLicenseConfigurations"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListLicenseConversionTasks",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListLicenseConversionTasks"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListLicenseManagerReportGenerators",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListLicenseManagerReportGenerators"
+    },
+    {
+      "body": {
+        "MaxResults": {},
+        "NextToken": {},
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListLicenseSpecificationsForResource",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListLicenseSpecificationsForResource"
+    },
+    {
+      "body": {
+        "LicenseArn": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListLicenseVersions",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListLicenseVersions"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "LicenseArns": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListLicenses",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListLicenses"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "GrantArns": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListReceivedGrants",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListReceivedGrants"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "LicenseArn": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListReceivedGrantsForOrganization",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListReceivedGrantsForOrganization"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "LicenseArns": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListReceivedLicenses",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListReceivedLicenses"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListReceivedLicensesForOrganization",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListReceivedLicensesForOrganization"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListResourceInventory",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListResourceInventory"
+    },
+    {
+      "body": {
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListTagsForResource",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListTagsForResource"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "MaxResults": {},
+        "NextToken": {},
+        "TokenIds": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListTokens",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListTokens"
+    },
+    {
+      "body": {
+        "Filters": {},
+        "LicenseConfigurationArn": {},
+        "MaxResults": {},
+        "NextToken": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.ListUsageForLicenseConfiguration",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.ListUsageForLicenseConfiguration"
+    },
+    {
+      "body": {
+        "GrantArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.RejectGrant",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.RejectGrant"
+    },
+    {
+      "body": {
+        "ResourceArn": {},
+        "Tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.TagResource",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.TagResource"
+    },
+    {
+      "body": {
+        "ResourceArn": {},
+        "TagKeys": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.UntagResource",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.UntagResource"
+    },
+    {
+      "body": {
+        "Description": {},
+        "DisassociateWhenNotFound": {},
+        "LicenseConfigurationArn": {},
+        "LicenseConfigurationStatus": {},
+        "LicenseCount": {},
+        "LicenseCountHardLimit": {},
+        "LicenseRules": {},
+        "Name": {},
+        "ProductInformationList": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.UpdateLicenseConfiguration",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.UpdateLicenseConfiguration"
+    },
+    {
+      "body": {
+        "ClientToken": {},
+        "Description": {},
+        "LicenseManagerReportGeneratorArn": {},
+        "ReportContext": {
+          "licenseConfigurationArns": {}
+        },
+        "ReportFrequency": {
+          "period": {},
+          "value": {}
+        },
+        "ReportGeneratorName": {},
+        "Type": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.UpdateLicenseManagerReportGenerator",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.UpdateLicenseManagerReportGenerator"
+    },
+    {
+      "body": {
+        "AddLicenseSpecifications": {},
+        "RemoveLicenseSpecifications": {},
+        "ResourceArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.UpdateLicenseSpecificationsForResource",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.UpdateLicenseSpecificationsForResource"
+    },
+    {
+      "body": {
+        "EnableCrossAccountsDiscovery": {},
+        "OrganizationConfiguration": {
+          "EnableIntegration": {}
+        },
+        "S3BucketArn": {},
+        "SnsTopicArn": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_LICENSE_MANAGER_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /#X-Amz-Target=AWSLicenseManager.UpdateServiceSettings",
+      "note": "Replace {{AWS_LICENSE_MANAGER_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://license-manager.{{REGION}}.amazonaws.com/#X-Amz-Target=AWSLicenseManager.UpdateServiceSettings"
+    }
+  ]
+}

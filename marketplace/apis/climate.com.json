@@ -1,0 +1,304 @@
+{
+  "id": "climate.com",
+  "info": {
+    "base_url": "https://platform.climate.com/",
+    "description": "Check the status of an **Upload** by ID.",
+    "source": "apis.guru",
+    "tags": [
+      "weather"
+    ],
+    "title": "Climate FieldView Platform APIs",
+    "version": "4.0.11"
+  },
+  "requests": [
+    {
+      "body": {
+        "geometry": {
+          "coordinates": [
+            0,
+            0
+          ],
+          "type": "Point"
+        }
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Upload a boundary",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/boundaries"
+    },
+    {
+      "body": {
+        "ids": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Retrieve Boundaries in batch",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/boundaries/query"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a Boundary by ID",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/boundaries/{{BOUNDARY_ID}}"
+    },
+    {
+      "body": {
+        "contentType": "application/vnd.climate.acrsi.geojson",
+        "definition": {}
+      },
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Initiate a new export request.",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/exports"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the binary contents of a processed export request.",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/exports/{{EXPORT_ID}}/contents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the status of an Export.",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/exports/{{EXPORT_ID}}/status"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a specific farm organization by organization type and ID",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/farmOrganizations/{{FARM_ORGANIZATION_TYPE}}/{{FARM_ORGANIZATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve list of Fields",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/fields"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve list of all Fields the user has access to.",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/fields/all"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a specific Field by ID",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/fields/{{FIELD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of application activities",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/layers/asApplied"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the raw application activity",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/layers/asApplied/{{ACTIVITY_ID}}/contents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of harvest activities",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/layers/asHarvested"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the raw harvest activity",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/layers/asHarvested/{{ACTIVITY_ID}}/contents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of planting activities",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/layers/asPlanted"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the raw planting activity",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/layers/asPlanted/{{ACTIVITY_ID}}/contents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a list of scouting observations",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/layers/scoutingObservations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve individual scouting observation",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/layers/scoutingObservations/{{SCOUTING_OBSERVATION_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve attachments associated with a given scouting observation.",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/layers/scoutingObservations/{{SCOUTING_OBSERVATION_ID}}/attachments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the binary contents of a scouting observation’s attachment.",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/layers/scoutingObservations/{{SCOUTING_OBSERVATION_ID}}/attachments/{{ATTACHMENT_ID}}/contents"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve the operations accessible to a a given user.",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key",
+      "url": "https://platform.climate.com//v4/operations/all"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve a resource owner by ID",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/resourceOwners/{{RESOURCE_OWNER_ID}}"
+    },
+    {
+      "body": {
+        "contentType": "image/vnd.climate.thermal.geotiff",
+        "length": 0,
+        "md5": "",
+        "metadata": {}
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Initiate a new upload",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://platform.climate.com//v4/uploads"
+    },
+    {
+      "body": {
+        "ids": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Retrieve Upload statuses in batch",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads",
+      "url": "https://platform.climate.com//v4/uploads/status/query"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Chunked upload of data",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/uploads/{{UPLOAD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Retrieve Upload status",
+      "note": "Replace {{CLIMATE_FIELDVIEW_PLATFORM_APIS_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://platform.climate.com//v4/uploads/{{UPLOAD_ID}}/status"
+    }
+  ]
+}

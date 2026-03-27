@@ -1,0 +1,560 @@
+{
+  "id": "amazonaws.com_batch",
+  "info": {
+    "base_url": "http://batch.{region}.amazonaws.com",
+    "description": "Updates a scheduling policy.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "AWS Batch",
+    "version": "2016-08-10"
+  },
+  "requests": [
+    {
+      "body": {
+        "jobId": "",
+        "reason": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/canceljob",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/canceljob"
+    },
+    {
+      "body": {
+        "computeEnvironmentName": "",
+        "computeResources": {
+          "allocationStrategy": {},
+          "bidPercentage": {},
+          "desiredvCpus": {},
+          "ec2Configuration": {},
+          "ec2KeyPair": {},
+          "imageId": {},
+          "instanceRole": {},
+          "instanceTypes": {},
+          "launchTemplate": {
+            "launchTemplateId": {},
+            "launchTemplateName": {},
+            "version": {}
+          },
+          "maxvCpus": {},
+          "minvCpus": {},
+          "placementGroup": {},
+          "securityGroupIds": {},
+          "spotIamFleetRole": {},
+          "subnets": {},
+          "tags": {},
+          "type": {}
+        },
+        "eksConfiguration": {
+          "eksClusterArn": {},
+          "kubernetesNamespace": {}
+        },
+        "serviceRole": "",
+        "state": "ENABLED",
+        "tags": {},
+        "type": "MANAGED",
+        "unmanagedvCpus": 0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/createcomputeenvironment",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/createcomputeenvironment"
+    },
+    {
+      "body": {
+        "computeEnvironmentOrder": [
+          {
+            "computeEnvironment": {},
+            "order": {}
+          }
+        ],
+        "jobQueueName": "",
+        "priority": 0,
+        "schedulingPolicyArn": "",
+        "state": "ENABLED",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/createjobqueue",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/createjobqueue"
+    },
+    {
+      "body": {
+        "fairsharePolicy": {
+          "computeReservation": {},
+          "shareDecaySeconds": {},
+          "shareDistribution": {}
+        },
+        "name": "",
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/createschedulingpolicy",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/createschedulingpolicy"
+    },
+    {
+      "body": {
+        "computeEnvironment": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/deletecomputeenvironment",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/deletecomputeenvironment"
+    },
+    {
+      "body": {
+        "jobQueue": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/deletejobqueue",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/deletejobqueue"
+    },
+    {
+      "body": {
+        "arn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/deleteschedulingpolicy",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/deleteschedulingpolicy"
+    },
+    {
+      "body": {
+        "jobDefinition": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/deregisterjobdefinition",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/deregisterjobdefinition"
+    },
+    {
+      "body": {
+        "computeEnvironments": [
+          ""
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/describecomputeenvironments",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/describecomputeenvironments"
+    },
+    {
+      "body": {
+        "jobDefinitionName": "",
+        "jobDefinitions": [
+          ""
+        ],
+        "maxResults": 0,
+        "nextToken": "",
+        "status": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/describejobdefinitions",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/describejobdefinitions"
+    },
+    {
+      "body": {
+        "jobQueues": [
+          ""
+        ],
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/describejobqueues",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/describejobqueues"
+    },
+    {
+      "body": {
+        "jobs": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/describejobs",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/describejobs"
+    },
+    {
+      "body": {
+        "arns": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/describeschedulingpolicies",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/describeschedulingpolicies"
+    },
+    {
+      "body": {
+        "arrayJobId": "",
+        "filters": [
+          {
+            "name": {},
+            "values": {}
+          }
+        ],
+        "jobQueue": "",
+        "jobStatus": "SUBMITTED",
+        "maxResults": 0,
+        "multiNodeJobId": "",
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/listjobs",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/listjobs"
+    },
+    {
+      "body": {
+        "maxResults": 0,
+        "nextToken": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/listschedulingpolicies",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/listschedulingpolicies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /v1/tags/{resourceArn}",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "tags": {}
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/tags/{resourceArn}",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE_ARN}}"
+    },
+    {
+      "body": {
+        "containerProperties": {
+          "command": {},
+          "environment": {},
+          "ephemeralStorage": {
+            "sizeInGiB": {}
+          },
+          "executionRoleArn": {},
+          "fargatePlatformConfiguration": {
+            "platformVersion": {}
+          },
+          "image": {},
+          "instanceType": {},
+          "jobRoleArn": {},
+          "linuxParameters": {
+            "devices": {},
+            "initProcessEnabled": {},
+            "maxSwap": {},
+            "sharedMemorySize": {},
+            "swappiness": {},
+            "tmpfs": {}
+          },
+          "logConfiguration": {
+            "logDriver": {},
+            "options": {},
+            "secretOptions": {}
+          },
+          "memory": {},
+          "mountPoints": {},
+          "networkConfiguration": {
+            "assignPublicIp": {}
+          },
+          "privileged": {},
+          "readonlyRootFilesystem": {},
+          "resourceRequirements": {},
+          "secrets": {},
+          "ulimits": {},
+          "user": {},
+          "vcpus": {},
+          "volumes": {}
+        },
+        "eksProperties": {
+          "podProperties": {
+            "containers": {},
+            "dnsPolicy": {},
+            "hostNetwork": {},
+            "metadata": {
+              "labels": {}
+            },
+            "serviceAccountName": {},
+            "volumes": {}
+          }
+        },
+        "jobDefinitionName": "",
+        "nodeProperties": {
+          "mainNode": {},
+          "nodeRangeProperties": {},
+          "numNodes": {}
+        },
+        "parameters": {},
+        "platformCapabilities": [
+          "EC2"
+        ],
+        "propagateTags": false,
+        "retryStrategy": {
+          "attempts": {},
+          "evaluateOnExit": {}
+        },
+        "schedulingPriority": 0,
+        "tags": {},
+        "timeout": {
+          "attemptDurationSeconds": {}
+        },
+        "type": "container"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/registerjobdefinition",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/registerjobdefinition"
+    },
+    {
+      "body": {
+        "arrayProperties": {
+          "size": {}
+        },
+        "containerOverrides": {
+          "command": {},
+          "environment": {},
+          "instanceType": {},
+          "memory": {},
+          "resourceRequirements": {},
+          "vcpus": {}
+        },
+        "dependsOn": [
+          {
+            "jobId": {},
+            "type": {}
+          }
+        ],
+        "eksPropertiesOverride": {
+          "podProperties": {
+            "containers": {},
+            "metadata": {
+              "labels": {}
+            }
+          }
+        },
+        "jobDefinition": "",
+        "jobName": "",
+        "jobQueue": "",
+        "nodeOverrides": {
+          "nodePropertyOverrides": {},
+          "numNodes": {}
+        },
+        "parameters": {},
+        "propagateTags": false,
+        "retryStrategy": {
+          "attempts": {},
+          "evaluateOnExit": {}
+        },
+        "schedulingPriorityOverride": 0,
+        "shareIdentifier": "",
+        "tags": {},
+        "timeout": {
+          "attemptDurationSeconds": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/submitjob",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/submitjob"
+    },
+    {
+      "body": {
+        "jobId": "",
+        "reason": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/terminatejob",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/terminatejob"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1/tags/{resourceArn}#tagKeys",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/tags/{{RESOURCE_ARN}}#tagKeys"
+    },
+    {
+      "body": {
+        "computeEnvironment": "",
+        "computeResources": {
+          "allocationStrategy": {},
+          "bidPercentage": {},
+          "desiredvCpus": {},
+          "ec2Configuration": {},
+          "ec2KeyPair": {},
+          "imageId": {},
+          "instanceRole": {},
+          "instanceTypes": {},
+          "launchTemplate": {
+            "launchTemplateId": {},
+            "launchTemplateName": {},
+            "version": {}
+          },
+          "maxvCpus": {},
+          "minvCpus": {},
+          "placementGroup": {},
+          "securityGroupIds": {},
+          "subnets": {},
+          "tags": {},
+          "type": {},
+          "updateToLatestImageVersion": {}
+        },
+        "serviceRole": "",
+        "state": "ENABLED",
+        "unmanagedvCpus": 0,
+        "updatePolicy": {
+          "jobExecutionTimeoutMinutes": {},
+          "terminateJobsOnUpdate": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/updatecomputeenvironment",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/updatecomputeenvironment"
+    },
+    {
+      "body": {
+        "computeEnvironmentOrder": [
+          {
+            "computeEnvironment": {},
+            "order": {}
+          }
+        ],
+        "jobQueue": "",
+        "priority": 0,
+        "schedulingPolicyArn": "",
+        "state": "ENABLED"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/updatejobqueue",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/updatejobqueue"
+    },
+    {
+      "body": {
+        "arn": "",
+        "fairsharePolicy": {
+          "computeReservation": {},
+          "shareDecaySeconds": {},
+          "shareDistribution": {}
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AWS_BATCH_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /v1/updateschedulingpolicy",
+      "note": "Replace {{AWS_BATCH_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://batch.{{REGION}}.amazonaws.com/v1/updateschedulingpolicy"
+    }
+  ]
+}

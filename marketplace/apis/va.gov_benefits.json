@@ -1,0 +1,76 @@
+{
+  "id": "va.gov_benefits",
+  "info": {
+    "base_url": "https://sandbox-api.va.gov/services/vba_documents/{version}",
+    "description": "An endpoint that will allow you to see exactly what the server sees. We split apart all submitted docs and metadata and zip the file to make it available to you to help with debugging purposes. Files...",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Benefits Intake",
+    "version": "1.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Accepts document upload.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.va.gov/services/vba_documents/{{VERSION}}/path"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BENEFITS_INTAKE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get a location for subsequent document upload PUT request",
+      "note": "Replace {{BENEFITS_INTAKE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.va.gov/services/vba_documents/{{VERSION}}/uploads"
+    },
+    {
+      "body": {
+        "ids": [
+          "6d8433c1-cd55-4c24-affd-f592287a7572"
+        ]
+      },
+      "headers": {
+        "Content-Type": "multipart/form-data",
+        "X-API-Key": "{{BENEFITS_INTAKE_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get a bulk status report for a list of previous uploads",
+      "note": "Replace {{BENEFITS_INTAKE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.va.gov/services/vba_documents/{{VERSION}}/uploads/report"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Validate an individual document against system file requirements",
+      "note": "Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.va.gov/services/vba_documents/{{VERSION}}/uploads/validate_document"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BENEFITS_INTAKE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get status for a previous benefits document upload",
+      "note": "Replace {{BENEFITS_INTAKE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.va.gov/services/vba_documents/{{VERSION}}/uploads/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{BENEFITS_INTAKE_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Download zip of \"what the server sees\"",
+      "note": "Replace {{BENEFITS_INTAKE_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.va.gov/services/vba_documents/{{VERSION}}/uploads/{{ID}}/download"
+    }
+  ]
+}

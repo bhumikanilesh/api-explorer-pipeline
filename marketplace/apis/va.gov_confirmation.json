@@ -1,0 +1,33 @@
+{
+  "id": "va.gov_confirmation",
+  "info": {
+    "base_url": "https://sandbox-api.va.gov/services/veteran_confirmation/{version}",
+    "description": "Veteran Confirmation provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Veteran Confirmation",
+    "version": "0.0.1"
+  },
+  "requests": [
+    {
+      "body": {
+        "birth_date": "1965-01-01",
+        "first_name": "John",
+        "gender": "M",
+        "last_name": "Doe",
+        "middle_name": "Theodore",
+        "ssn": "555-55-5555"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{VETERAN_CONFIRMATION_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Get confirmation about an individual's Veteran status according to the VA",
+      "note": "Replace {{VETERAN_CONFIRMATION_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://sandbox-api.va.gov/services/veteran_confirmation/{{VERSION}}/status"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "azure.com_resources-policy",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Policy assignments are inherited by child resources. For example, when you apply a policy to a resource group that policy is assigned to all resources in the group.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "PolicyClient",
+    "version": "2016-04-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Authorization/policyassignments",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/policyassignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Authorization/policydefinitions",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/policydefinitions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /subscriptions/{subscriptionId}/providers/Microsoft.Authorization/policydefinitions/{policyDefinitionName}",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/policydefinitions/{{POLICY_DEFINITION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Authorization/policydefinitions/{policyDefinitionName}",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/policydefinitions/{{POLICY_DEFINITION_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "description": "",
+          "displayName": "",
+          "policyRule": {},
+          "policyType": "NotSpecified"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/providers/Microsoft.Authorization/policydefinitions/{policyDefinitionName}",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Authorization/policydefinitions/{{POLICY_DEFINITION_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Authorization/policyAssignments",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Authorization/policyAssignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}/providers/Microsoft.Authorization/policyassignments",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/{{PARENT_RESOURCE_PATH}}/{{RESOURCE_TYPE}}/{{RESOURCE_NAME}}/providers/Microsoft.Authorization/policyassignments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a policy assignment by ID.",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{POLICY_ASSIGNMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets a policy assignment by ID.",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{POLICY_ASSIGNMENT_ID}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "displayName": "",
+          "policyDefinitionId": "",
+          "scope": ""
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates a policy assignment by ID.",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{POLICY_ASSIGNMENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /{scope}/providers/Microsoft.Authorization/policyassignments/{policyAssignmentName}",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.Authorization/policyassignments/{{POLICY_ASSIGNMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /{scope}/providers/Microsoft.Authorization/policyassignments/{policyAssignmentName}",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.Authorization/policyassignments/{{POLICY_ASSIGNMENT_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "name": "",
+        "properties": {
+          "displayName": "",
+          "policyDefinitionId": "",
+          "scope": ""
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{POLICYCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Creates a policy assignment.",
+      "note": "Replace {{POLICYCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/{{SCOPE}}/providers/Microsoft.Authorization/policyassignments/{{POLICY_ASSIGNMENT_NAME}}"
+    }
+  ]
+}

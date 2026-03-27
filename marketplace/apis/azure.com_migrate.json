@@ -1,0 +1,493 @@
+{
+  "id": "azure.com_migrate",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Get all available options for the properties of an assessment on a project.",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "Azure Migrate V2",
+    "version": "2019-10-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get list of operations supported in the API.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Migrate/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all projects.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Migrate/assessmentProjects"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all assessments created in the project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/assessments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all groups",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the group",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a specific group.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}"
+    },
+    {
+      "body": {
+        "eTag": "",
+        "id": "",
+        "name": "",
+        "properties": {
+          "areAssessmentsRunning": false,
+          "assessments": [
+            ""
+          ],
+          "createdTimestamp": "",
+          "groupStatus": "Created",
+          "machineCount": 0,
+          "updatedTimestamp": ""
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create a new group with specified settings.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all assessments created for the specified group.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}/assessments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes an assessment from the project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}/assessments/{{ASSESSMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get an assessment.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}/assessments/{{ASSESSMENT_NAME}}"
+    },
+    {
+      "body": {
+        "eTag": "",
+        "id": "",
+        "name": "",
+        "properties": {
+          "azureDiskType": "Unknown",
+          "azureHybridUseBenefit": "Unknown",
+          "azureLocation": "Unknown",
+          "azureOfferCode": "Unknown",
+          "azurePricingTier": "Standard",
+          "azureStorageRedundancy": "Unknown",
+          "azureVmFamilies": [
+            "Unknown"
+          ],
+          "confidenceRatingInPercentage": 0.0,
+          "createdTimestamp": "",
+          "currency": "Unknown",
+          "discountPercentage": 0.0,
+          "eaSubscriptionId": "",
+          "monthlyBandwidthCost": 0.0,
+          "monthlyComputeCost": 0.0,
+          "monthlyPremiumStorageCost": 0.0,
+          "monthlyStandardSSDStorageCost": 0.0,
+          "monthlyStorageCost": 0.0,
+          "numberOfMachines": 0,
+          "percentile": "Percentile50",
+          "perfDataEndTime": "",
+          "perfDataStartTime": "",
+          "pricesTimestamp": "",
+          "reservedInstance": "None",
+          "scalingFactor": 0.0,
+          "sizingCriterion": "PerformanceBased",
+          "stage": "InProgress",
+          "status": "Created",
+          "timeRange": "Day",
+          "updatedTimestamp": "",
+          "vmUptime": {
+            "daysPerMonth": 0.0,
+            "hoursPerDay": 0.0
+          }
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or Update assessment.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}/assessments/{{ASSESSMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get assessed machines for assessment.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}/assessments/{{ASSESSMENT_NAME}}/assessedMachines"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get an assessed machine.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}/assessments/{{ASSESSMENT_NAME}}/assessedMachines/{{ASSESSED_MACHINE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Get download URL for the assessment report.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}/assessments/{{ASSESSMENT_NAME}}/downloadUrl"
+    },
+    {
+      "body": {
+        "eTag": "",
+        "properties": {
+          "machines": [
+            ""
+          ],
+          "operationType": "Add"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Update machines in group.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/groups/{{GROUP_NAME}}/updateMachines"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a list of Hyper-V collector.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/hypervcollectors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes Hyper-V collector from the project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/hypervcollectors/{{HYPER_V_COLLECTOR_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a Hyper-V collector.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/hypervcollectors/{{HYPER_V_COLLECTOR_NAME}}"
+    },
+    {
+      "body": {
+        "eTag": "",
+        "id": "",
+        "name": "",
+        "properties": {
+          "agentProperties": {
+            "id": "",
+            "lastHeartbeatUtc": "",
+            "spnDetails": {
+              "applicationId": "",
+              "audience": "",
+              "authority": "",
+              "objectId": "",
+              "tenantId": ""
+            },
+            "version": ""
+          },
+          "createdTimestamp": "",
+          "discoverySiteId": "",
+          "updatedTimestamp": ""
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or Update Hyper-V collector.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/hypervcollectors/{{HYPER_V_COLLECTOR_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all machines in the project",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/machines"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a specific machine.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/machines/{{MACHINE_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a list of VMware collector.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/vmwarecollectors"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes VMware collector from the project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/vmwarecollectors/{{VM_WARE_COLLECTOR_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a VMware collector.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/vmwarecollectors/{{VM_WARE_COLLECTOR_NAME}}"
+    },
+    {
+      "body": {
+        "eTag": "",
+        "id": "",
+        "name": "",
+        "properties": {
+          "agentProperties": {
+            "id": "",
+            "lastHeartbeatUtc": "",
+            "spnDetails": {
+              "applicationId": "",
+              "audience": "",
+              "authority": "",
+              "objectId": "",
+              "tenantId": ""
+            },
+            "version": ""
+          },
+          "createdTimestamp": "",
+          "discoverySiteId": "",
+          "updatedTimestamp": ""
+        },
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or Update VMware collector.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/vmwarecollectors/{{VM_WARE_COLLECTOR_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all projects.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete the project",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get the specified project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}"
+    },
+    {
+      "body": {
+        "eTag": "",
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "assessmentSolutionId": "",
+          "createdTimestamp": "",
+          "customerWorkspaceId": "",
+          "customerWorkspaceLocation": "",
+          "lastAssessmentTimestamp": "",
+          "numberOfAssessments": 0,
+          "numberOfGroups": 0,
+          "numberOfMachines": 0,
+          "projectStatus": "Active",
+          "provisioningState": "Accepted",
+          "serviceEndpoint": "",
+          "updatedTimestamp": ""
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}"
+    },
+    {
+      "body": {
+        "eTag": "",
+        "id": "",
+        "location": "",
+        "name": "",
+        "properties": {
+          "assessmentSolutionId": "",
+          "createdTimestamp": "",
+          "customerWorkspaceId": "",
+          "customerWorkspaceLocation": "",
+          "lastAssessmentTimestamp": "",
+          "numberOfAssessments": 0,
+          "numberOfGroups": 0,
+          "numberOfMachines": 0,
+          "projectStatus": "Active",
+          "provisioningState": "Accepted",
+          "serviceEndpoint": "",
+          "updatedTimestamp": ""
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Create or update project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Gets list of all available options for the properties of an assessment on a project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/assessmentOptions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{AZURE_MIGRATE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all available options for the properties of an assessment on a project.",
+      "note": "Replace {{AZURE_MIGRATE_V2_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Migrate/assessmentProjects/{{PROJECT_NAME}}/assessmentOptions/{{ASSESSMENT_OPTIONS_NAME}}"
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "id": "apacta.com",
+  "info": {
+    "base_url": "https://app.apacta.com/api/v1",
+    "description": "Apacta provides Other capabilities via REST API.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Apacta",
+    "version": "0.0.42"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Get a list of activities",
+      "url": "https://app.apacta.com/api/v1/activities"
+    },
+    {
+      "body": {
+        "hex_code": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create an activity",
+      "url": "https://app.apacta.com/api/v1/activities"
+    },
+    {
+      "body": {
+        "id": [
+          ""
+        ]
+      },
+      "headers": {},
+      "method": "DELETE",
+      "name": "Bulk delete activities",
+      "url": "https://app.apacta.com/api/v1/activities/bulkDelete"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete an activity",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/activities/{{ACTIVITY_ID}}"
+    },
+    {
+      "body": {
+        "hex_code": "",
+        "name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Edit an activity",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/activities/{{ACTIVITY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get list of cities supported in Apacta",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/cities"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get details about one city",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/cities/{{CITY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of clocking records",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/clocking_records"
+    },
+    {
+      "body": {
+        "checkin_latitude": "",
+        "checkin_longitude": "",
+        "checkout_latitude": "",
+        "checkout_longitude": "",
+        "project_id": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Create clocking record for authenticated user",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/clocking_records"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Checkout active clocking record for authenticated user",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/clocking_records/checkout"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a clocking record",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/clocking_records/{{CLOCKING_RECORD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Details of 1 clocking_record",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/clocking_records/{{CLOCKING_RECORD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Edit a clocking record",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/clocking_records/{{CLOCKING_RECORD_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of companies",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/companies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "URL for subscription selfservice",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/companies/subscription_self_service"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Details of 1 company",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "List a company integration feature settings",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/companies_integration_feature_settings"
+    },
+    {
+      "body": {
+        "integration_feature_setting_id": "",
+        "value": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add a company integration feature setting",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/companies_integration_feature_settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "View a company integration feature setting",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/companies_integration_feature_settings/{{C_INTEGRATION_FEATURE_SETTING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Edit a company integration feature setting",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/companies_integration_feature_settings/{{C_INTEGRATION_FEATURE_SETTING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of company form templates",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/form_templates/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a form template company",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/form_templates/{{FORM_TEMPLATE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a company form template",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/form_templates/{{FORM_TEMPLATE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of integration feature settings",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/integration_feature_settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Show details of 1 integration feature setting",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/integration_feature_settings/{{INTEGRATION_FEATURE_SETTING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of company integration settings",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/integration_settings"
+    },
+    {
+      "body": {
+        "integration_setting_id": "",
+        "value": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add a company integration setting",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/integration_settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a company integration setting",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/integration_settings/{{COMPANIES_INTEGRATION_SETTING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a company integration setting",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/integration_settings/{{COMPANIES_INTEGRATION_SETTING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Edit a company integration setting",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/integration_settings/{{COMPANIES_INTEGRATION_SETTING_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a company price margin",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/price_margins/{{PRICE_MARGINS_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of company price margins",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/price_margins/{{PRICE_MARGINS_ID}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "value": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add a company price margin",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies/{{COMPANY_ID}}/price_margins/{{PRICE_MARGINS_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of companies vendors",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/companies_vendors"
+    },
+    {
+      "body": {
+        "company_id": "",
+        "delivery_price": 0.0,
+        "free_delivery_price": 0.0,
+        "is_active": false,
+        "password": "",
+        "receive_automatic_price_files": false,
+        "receive_invoice_mails": false,
+        "reviewed": false,
+        "use_price_files": false,
+        "username": "",
+        "vendor_account_reference": "",
+        "vendor_department_id": "",
+        "vendor_email": "",
+        "vendor_id": "",
+        "vendor_name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add a new companies vendor",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/companies_vendors"
+    },
+    {
+      "body": {
+        "id": [
+          ""
+        ]
+      },
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Bulk delete companies vendors",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/companies_vendors/bulkDelete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a companies vendor",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies_vendors/{{COMPANIES_VENDOR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a companies vendor",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies_vendors/{{COMPANIES_VENDOR_ID}}"
+    },
+    {
+      "body": {
+        "company_id": "",
+        "delivery_price": 0.0,
+        "free_delivery_price": 0.0,
+        "is_active": false,
+        "password": "",
+        "receive_automatic_price_files": false,
+        "receive_invoice_mails": false,
+        "reviewed": false,
+        "use_price_files": false,
+        "username": "",
+        "vendor_account_reference": "",
+        "vendor_department_id": "",
+        "vendor_email": "",
+        "vendor_id": "",
+        "vendor_name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "Edit a companies vendor",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies_vendors/{{COMPANIES_VENDOR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get companies vendor expense statistics",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/companies_vendors/{{COMPANIES_VENDOR_ID}}/expense_statistics"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of company settings",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/company_settings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of contact custom field attributes",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/contact_custom_field_attributes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Details of 1 contact custom field attribute",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/contact_custom_field_attributes/{{CONTACT_CUSTOM_FIELD_ATTRIBUTE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get list of contact types supported in Apacta",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/contact_types"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get details about one contact type",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/contact_types/{{CONTACT_TYPE_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Get a list of contacts",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/contacts"
+    },
+    {
+      "body": {
+        "address": "",
+        "city_id": "",
+        "contact_types": {
+          "_ids": [
+            ""
+          ]
+        },
+        "cvr": "",
+        "description": "",
+        "email": "",
+        "erp_id": "",
+        "name": "",
+        "phone": "",
+        "website": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Add a new contact",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/contacts"
+    },
+    {
+      "body": {
+        "id": [
+          ""
+        ]
+      },
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Bulk delete contacts",
+      "note": "Replace {{APACTA_API_KEY}} with your API key",
+      "url": "https://app.apacta.com/api/v1/contacts/bulkDelete"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a contact",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/contacts/{{CONTACT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{APACTA_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "Details of 1 contact",
+      "note": "Replace {{APACTA_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://app.apacta.com/api/v1/contacts/{{CONTACT_ID}}"
+    }
+  ]
+}

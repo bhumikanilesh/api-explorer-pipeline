@@ -1,0 +1,471 @@
+{
+  "id": "bluemix.net_containers",
+  "info": {
+    "base_url": "https://containers-api.ng.bluemix.net/v3",
+    "description": "Retrieve a detailed list of information about a volume that is identified by the volume name (corresponding IBM Containers command: `cf ic volume inspect VOLNAME`).",
+    "source": "apis.guru",
+    "tags": [
+      "ai"
+    ],
+    "title": "IBM Containers API",
+    "version": "3.0.0"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Build a Docker image from a Dockerfile",
+      "url": "https://containers-api.ng.bluemix.net/v3/build"
+    },
+    {
+      "body": {
+        "BluemixApp": "",
+        "Cmd": [
+          ""
+        ],
+        "Cpuset": "",
+        "Env": [
+          ""
+        ],
+        "ExposedPorts": [
+          ""
+        ],
+        "HostConfig": {
+          "Binds": [
+            ""
+          ],
+          "ExtraHosts": [
+            ""
+          ],
+          "Links": [
+            ""
+          ],
+          "PortBindings": [
+            ""
+          ]
+        },
+        "Image": "",
+        "Memory": 0,
+        "NumberCpus": 0,
+        "Volumes": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create and start a single container",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/create"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List available public IP addresses in a space",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/floating-ips"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Request a public IP address for a space",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/floating-ips/request"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Release public IP address",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/floating-ips/{{IP}}/release"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all container groups in a space",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/groups"
+    },
+    {
+      "body": {
+        "Autorecovery": "",
+        "BluemixApp": "",
+        "Cmd": [
+          ""
+        ],
+        "Env": [
+          ""
+        ],
+        "Image": "",
+        "Memory": 0,
+        "Name": "",
+        "NumberInstances": {
+          "Desired": 0,
+          "Max": 0,
+          "Min": 0
+        },
+        "Port": 0,
+        "Route": {
+          "domain": "",
+          "host": ""
+        },
+        "Volumes": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create and start a container group.",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/groups"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Stop and delete all container instances in a container group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/groups/{{NAME_OR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Inspect a container group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/groups/{{NAME_OR_ID}}"
+    },
+    {
+      "body": {
+        "Autorecovery": "",
+        "Environment": [
+          ""
+        ],
+        "NumberInstances": {
+          "Desired": 0,
+          "Max": 0,
+          "Min": 0
+        }
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Update a container group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/groups/{{NAME_OR_ID}}"
+    },
+    {
+      "body": {
+        "domain": "",
+        "host": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Map a public route to a container group.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/groups/{{NAME_OR_ID}}/maproute"
+    },
+    {
+      "body": {
+        "domain": "",
+        "host": ""
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Unmap a public route from a container group",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/groups/{{NAME_OR_ID}}/unmaproute"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List single containers in a space.",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List messages for the user",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/messages"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve organization and space specific quota",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/quota"
+    },
+    {
+      "body": {
+        "floating_ips": 0,
+        "ram": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Update space quota",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/quota"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List container sizes and quota limits",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/usage"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List latest API version",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/version"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List the current state of a container.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{ID}}/status"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Bind a public IP address to a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/floating-ips/{{IP}}/bind"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Unbind a public IP address from a container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/floating-ips/{{IP}}/unbind"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Inspect a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Pause a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/pause"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Rename a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/rename"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Restart a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/restart"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Start a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/start"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Stop a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/stop"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Unpause a single container",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/containers/{{NAME_OR_ID}}/unpause"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all Docker images that are available in your private Bluemix registry.",
+      "url": "https://containers-api.ng.bluemix.net/v3/images/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Remove a Docker image.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/images/{{ID}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Inspect a Docker image in private Bluemix registry",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/images/{{NAME_OR_ID}}/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the namespace of an organization.",
+      "url": "https://containers-api.ng.bluemix.net/v3/registry/namespaces"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Check the availability of a namespace",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/registry/namespaces/{{NAMESPACE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Set a namespace for your private Bluemix registry.",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/registry/namespaces/{{NAMESPACE}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve the TLS Certificate",
+      "url": "https://containers-api.ng.bluemix.net/v3/tlskey"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "PUT",
+      "name": "Refresh the TLS Certificate",
+      "url": "https://containers-api.ng.bluemix.net/v3/tlskey/refresh"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "POST",
+      "name": "Create a volume in a space",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/create"
+    },
+    {
+      "body": {
+        "fsIOPS": 0.0,
+        "fsName": "",
+        "fsSize": 0
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a file share in a space",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/fs/create"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List available file share sizes",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/fs/flavors/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List available file shares in a space",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/fs/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a file share",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/fs/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Inspect a file share",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/fs/{{NAME}}/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "List all volumes for a space",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/json"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "DELETE",
+      "name": "Delete a volume",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/{{NAME}}"
+    },
+    {
+      "body": {
+        "addSpaces": [
+          ""
+        ],
+        "removeSpaces": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Share a volume with another space",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {},
+      "method": "GET",
+      "name": "Retrieve detailed information about a volume. ",
+      "note": "Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://containers-api.ng.bluemix.net/v3/volumes/{{NAME}}/json"
+    }
+  ]
+}

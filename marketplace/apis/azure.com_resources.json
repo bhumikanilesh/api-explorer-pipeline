@@ -1,0 +1,713 @@
+{
+  "id": "azure.com_resources",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Gets a deployment.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "ResourceManagementClient",
+    "version": "2019-10-01"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Management/managementGroups/{groupId}/providers/Microsoft.Resources/deployments/",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a deployment from the deployment history.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Management/managementGroups/{groupId}/providers/Microsoft.Resources/deployments/{deploymentName}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "debugSetting": {
+            "detailLevel": ""
+          },
+          "mode": "Incremental",
+          "onErrorDeployment": {
+            "deploymentName": "",
+            "type": "LastSuccessful"
+          },
+          "parameters": {},
+          "parametersLink": {
+            "contentVersion": "",
+            "uri": ""
+          },
+          "template": {},
+          "templateLink": {
+            "contentVersion": "",
+            "uri": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Deploys resources at management group scope.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Cancels a currently running template deployment.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Management/managementGroups/{groupId}/providers/Microsoft.Resources/deployments/{deploymentName}/exportTemplate",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/exportTemplate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Management/managementGroups/{groupId}/providers/Microsoft.Resources/deployments/{deploymentName}/operations",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Management/managementGroups/{groupId}/providers/Microsoft.Resources/deployments/{deploymentName}/operations/{operationId}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/operations/{{OPERATION_ID}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "debugSetting": {
+            "detailLevel": ""
+          },
+          "mode": "Incremental",
+          "onErrorDeployment": {
+            "deploymentName": "",
+            "type": "LastSuccessful"
+          },
+          "parameters": {},
+          "parametersLink": {
+            "contentVersion": "",
+            "uri": ""
+          },
+          "template": {},
+          "templateLink": {
+            "contentVersion": "",
+            "uri": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Management/managementGroups/{groupId}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Management/managementGroups/{{GROUP_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/validate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Resources/calculateTemplateHash",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/calculateTemplateHash"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Resources/deployments/",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a deployment from the deployment history.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Resources/deployments/{deploymentName}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "debugSetting": {
+            "detailLevel": ""
+          },
+          "mode": "Incremental",
+          "onErrorDeployment": {
+            "deploymentName": "",
+            "type": "LastSuccessful"
+          },
+          "parameters": {},
+          "parametersLink": {
+            "contentVersion": "",
+            "uri": ""
+          },
+          "template": {},
+          "templateLink": {
+            "contentVersion": "",
+            "uri": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Deploys resources at tenant scope.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Cancels a currently running template deployment.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Resources/deployments/{deploymentName}/exportTemplate",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/exportTemplate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Resources/deployments/{deploymentName}/operations",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Resources/deployments/{deploymentName}/operations/{operationId}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/operations/{{OPERATION_ID}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "debugSetting": {
+            "detailLevel": ""
+          },
+          "mode": "Incremental",
+          "onErrorDeployment": {
+            "deploymentName": "",
+            "type": "LastSuccessful"
+          },
+          "parameters": {},
+          "parametersLink": {
+            "contentVersion": "",
+            "uri": ""
+          },
+          "template": {},
+          "templateLink": {
+            "contentVersion": "",
+            "uri": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/validate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/Microsoft.Resources/operations",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key",
+      "url": "https://management.azure.com/providers/Microsoft.Resources/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /providers/{resourceProviderNamespace}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/providers/{{RESOURCE_PROVIDER_NAMESPACE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Resources/deployments/",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a deployment from the deployment history.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Resources/deployments/{deploymentName}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "debugSetting": {
+            "detailLevel": ""
+          },
+          "mode": "Incremental",
+          "onErrorDeployment": {
+            "deploymentName": "",
+            "type": "LastSuccessful"
+          },
+          "parameters": {},
+          "parametersLink": {
+            "contentVersion": "",
+            "uri": ""
+          },
+          "template": {},
+          "templateLink": {
+            "contentVersion": "",
+            "uri": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Deploys resources at subscription scope.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "Cancels a currently running template deployment.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/cancel"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.Resources/deployments/{deploymentName}/exportTemplate",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/exportTemplate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Resources/deployments/{deploymentName}/operations",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/Microsoft.Resources/deployments/{deploymentName}/operations/{operationId}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/operations/{{OPERATION_ID}}"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "debugSetting": {
+            "detailLevel": ""
+          },
+          "mode": "Incremental",
+          "onErrorDeployment": {
+            "deploymentName": "",
+            "type": "LastSuccessful"
+          },
+          "parameters": {},
+          "parametersLink": {
+            "contentVersion": "",
+            "uri": ""
+          },
+          "template": {},
+          "templateLink": {
+            "contentVersion": "",
+            "uri": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/validate"
+    },
+    {
+      "body": {
+        "location": "",
+        "properties": {
+          "debugSetting": {
+            "detailLevel": ""
+          },
+          "mode": "Incremental",
+          "onErrorDeployment": {
+            "deploymentName": "",
+            "type": "LastSuccessful"
+          },
+          "parameters": {},
+          "parametersLink": {
+            "contentVersion": "",
+            "uri": ""
+          },
+          "template": {},
+          "templateLink": {
+            "contentVersion": "",
+            "uri": ""
+          }
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/Microsoft.Resources/deployments/{deploymentName}/whatIf",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}/whatIf"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/providers/{resourceProviderNamespace}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/{{RESOURCE_PROVIDER_NAMESPACE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/{resourceProviderNamespace}/register",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/register"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/providers/{resourceProviderNamespace}/unregister",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/providers/{{RESOURCE_PROVIDER_NAMESPACE}}/unregister"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/resources",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{RESOURCE_GROUP_NAME}}/resources"
+    },
+    {
+      "body": {
+        "resources": [
+          ""
+        ],
+        "targetResourceGroup": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Moves resources from one resource group to another resource group.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{SOURCE_RESOURCE_GROUP_NAME}}/moveResources"
+    },
+    {
+      "body": {
+        "resources": [
+          ""
+        ],
+        "targetResourceGroup": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Validates whether resources can be moved from one resource group to another resource group.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourceGroups/{{SOURCE_RESOURCE_GROUP_NAME}}/validateMoveResources"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a resource group.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}"
+    },
+    {
+      "body": {
+        "managedBy": "",
+        "name": "",
+        "properties": {
+          "provisioningState": ""
+        },
+        "tags": {}
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Updates a resource group.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}"
+    },
+    {
+      "body": {
+        "id": "",
+        "location": "",
+        "managedBy": "",
+        "name": "",
+        "properties": {
+          "provisioningState": ""
+        },
+        "tags": {},
+        "type": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "PUT /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/deployments/{deploymentName}/operations",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/deployments/{{DEPLOYMENT_NAME}}/operations"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/deployments/{deploymentName}/operations/{operationId}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/deployments/{{DEPLOYMENT_NAME}}/operations/{{OPERATION_ID}}"
+    },
+    {
+      "body": {
+        "options": "",
+        "resources": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/exportTemplate",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/exportTemplate"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Resources/deployments/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Deletes a deployment from the deployment history.",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{RESOURCEMANAGEMENTCLIENT_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+      "note": "Replace {{RESOURCEMANAGEMENTCLIENT_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Resources/deployments/{{DEPLOYMENT_NAME}}"
+    }
+  ]
+}

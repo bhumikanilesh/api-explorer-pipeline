@@ -1,0 +1,575 @@
+{
+  "id": "vimeo.com",
+  "info": {
+    "base_url": "https://api.vimeo.com",
+    "description": "For additional information, see our [text track upload guide](https://developer.vimeo.com/api/upload/texttracks).",
+    "source": "apis.guru",
+    "tags": [
+      "code-generation",
+      "text-generation"
+    ],
+    "title": "Vimeo",
+    "version": "3.4"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get an API specification",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key",
+      "url": "https://api.vimeo.com/"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all categories",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key",
+      "url": "https://api.vimeo.com/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a specific category",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/categories/{{CATEGORY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the channels in a category",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/categories/{{CATEGORY}}/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the groups in a category",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/categories/{{CATEGORY}}/groups"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the videos in a category",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/categories/{{CATEGORY}}/videos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Check for a video in a category",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/categories/{{CATEGORY}}/videos/{{VIDEO_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all channels",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key",
+      "url": "https://api.vimeo.com/channels"
+    },
+    {
+      "body": {
+        "description": "We really love videos, and these are the videos we really, really love.",
+        "link": "staffpicks",
+        "name": "Vimeo Staff Picks",
+        "privacy": "anybody"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Create a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key",
+      "url": "https://api.vimeo.com/channels"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Delete a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a specific channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {
+        "description": "We really love videos, and these are the videos we really, really love.",
+        "link": "staffpicks",
+        "name": "Vimeo Staff Picks",
+        "privacy": "anybody"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Edit a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the categories in a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/categories"
+    },
+    {
+      "body": {
+        "channels": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Add a list of categories to a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/categories"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a category from a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/categories/{{CATEGORY}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Categorize a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/categories/{{CATEGORY}}"
+    },
+    {
+      "body": {
+        "user_uri": "/users/152184"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a list of channel moderators",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/moderators"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the moderators in a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/moderators"
+    },
+    {
+      "body": {
+        "user_uri": "/users/152184"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "Replace the moderators of a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/moderators"
+    },
+    {
+      "body": {
+        "user_uri": "/users/152184"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Add a list of channel moderators",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/moderators"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a specific channel moderator",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/moderators/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a specific channel moderator",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/moderators/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Add a specific channel moderator",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/moderators/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the users who can view a private channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/privacy/users"
+    },
+    {
+      "body": {
+        "users": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Permit a list of users to view a private channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/privacy/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Restrict a user from viewing a private channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/privacy/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Permit a specific user to view a private channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/privacy/users/{{USER_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the tags that have been added to a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/tags"
+    },
+    {
+      "body": {
+        "tag": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PUT",
+      "name": "Add a list of tags to a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a tag from a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/tags/{{WORD}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Check if a tag has been added to a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/tags/{{WORD}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Add a specific tag to a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/tags/{{WORD}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the followers of a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/users"
+    },
+    {
+      "body": {
+        "video_uri": "/videos/258684937"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a list of videos from a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the videos in a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos"
+    },
+    {
+      "body": {
+        "video_uri": "/videos/258684937"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "PUT",
+      "name": "Add a list of videos to a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "Remove a specific video from a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get a specific video in a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Add a specific video to a channel",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the comments on a video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/comments"
+    },
+    {
+      "body": {
+        "text": "I love this!"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Add a comment to a video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/comments"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the credited users in a video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/credits"
+    },
+    {
+      "body": {
+        "email": "user@example.com",
+        "name": "Sam Doe",
+        "role": "Producer",
+        "user_uri": "/users/152184"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Credit a user in a video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/credits"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the users who have liked a video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/likes"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the thumbnails of a video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/pictures"
+    },
+    {
+      "body": {
+        "active": "true",
+        "time": 300
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Add a video thumbnail",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/pictures"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the users who can view a user's private videos by default",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/privacy/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "PUT",
+      "name": "Permit a list of users to view a private video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/privacy/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get all the text tracks of a video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/texttracks"
+    },
+    {
+      "body": {
+        "active": "true",
+        "language": "en-US",
+        "name": "Commentary",
+        "type": "captions"
+      },
+      "headers": {
+        "Authorization": "Bearer {{VIMEO_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "multipart/form-data"
+      },
+      "method": "POST",
+      "name": "Add a text track to a video",
+      "note": "Replace {{VIMEO_API_KEY}} with your API key | Set Content-Type to multipart/form-data for file uploads | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://api.vimeo.com/channels/{{CHANNEL_ID}}/videos/{{VIDEO_ID}}/texttracks"
+    }
+  ]
+}

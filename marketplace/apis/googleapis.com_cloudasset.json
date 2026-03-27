@@ -1,0 +1,60 @@
+{
+  "id": "googleapis.com_cloudasset",
+  "info": {
+    "base_url": "https://cloudasset.googleapis.com/",
+    "description": "Exports assets with time and resource types to a given Cloud Storage location/BigQuery table. For Cloud Storage location destinations, the output format is newline-delimited JSON. Each line...",
+    "source": "apis.guru",
+    "tags": [
+      "maps"
+    ],
+    "title": "Cloud Asset API",
+    "version": "v1p7beta1"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_ASSET_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1p7beta1/{name}",
+      "note": "Replace {{CLOUD_ASSET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudasset.googleapis.com//v1p7beta1/{{NAME}}"
+    },
+    {
+      "body": {
+        "assetTypes": [
+          ""
+        ],
+        "contentType": "CONTENT_TYPE_UNSPECIFIED",
+        "outputConfig": {
+          "bigqueryDestination": {
+            "dataset": "",
+            "force": false,
+            "partitionSpec": {
+              "partitionKey": "PARTITION_KEY_UNSPECIFIED"
+            },
+            "separateTablesPerAssetType": false,
+            "table": ""
+          },
+          "gcsDestination": {
+            "uri": "",
+            "uriPrefix": ""
+          }
+        },
+        "readTime": "",
+        "relationshipTypes": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{CLOUD_ASSET_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1p7beta1/{parent}:exportAssets",
+      "note": "Replace {{CLOUD_ASSET_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://cloudasset.googleapis.com//v1p7beta1/{{PARENT}}:exportAssets"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "azure.com_applicationinsights-swagger",
+  "info": {
+    "base_url": "https://management.azure.com",
+    "description": "Executes an Analytics query for data. [Here](https://dev.applicationinsights.io/documentation/Using-the-API/Query) is an example for using POST with an Analytics query.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Application Insights Data Plane",
+    "version": "2018-04-20"
+  },
+  "requests": [
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get OData metadata",
+      "note": "Replace {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Insights/components/{{APPLICATION_NAME}}/events/$metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Execute OData query",
+      "note": "Replace {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Insights/components/{{APPLICATION_NAME}}/events/{{EVENT_TYPE}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Get an event",
+      "note": "Replace {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Insights/components/{{APPLICATION_NAME}}/events/{{EVENT_TYPE}}/{{EVENT_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve metric metadata",
+      "note": "Replace {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Insights/components/{{APPLICATION_NAME}}/metrics/metadata"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Retrieve metric data",
+      "note": "Replace {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Insights/components/{{APPLICATION_NAME}}/metrics/{{METRIC_ID}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "Execute an Analytics query",
+      "note": "Replace {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Insights/components/{{APPLICATION_NAME}}/query"
+    },
+    {
+      "body": {
+        "applications": [
+          ""
+        ],
+        "query": "",
+        "timespan": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "Execute an Analytics query",
+      "note": "Replace {{APPLICATION_INSIGHTS_DATA_PLANE_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://management.azure.com/subscriptions/{{SUBSCRIPTION_ID}}/resourcegroups/{{RESOURCE_GROUP_NAME}}/providers/Microsoft.Insights/components/{{APPLICATION_NAME}}/query"
+    }
+  ]
+}

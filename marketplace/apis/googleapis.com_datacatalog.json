@@ -1,0 +1,454 @@
+{
+  "id": "googleapis.com_datacatalog",
+  "info": {
+    "base_url": "https://datacatalog.googleapis.com/",
+    "description": "Returns the permissions that a caller has on the specified taxonomy or policy tag.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Google Cloud Data Catalog API",
+    "version": "v1beta1"
+  },
+  "requests": [
+    {
+      "body": {
+        "orderBy": "",
+        "pageSize": 0,
+        "pageToken": "",
+        "query": "",
+        "scope": {
+          "includeGcpPublicDatasets": false,
+          "includeOrgIds": [
+            ""
+          ],
+          "includeProjectIds": [
+            ""
+          ],
+          "restrictedLocations": [
+            ""
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/catalog:search",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key",
+      "url": "https://datacatalog.googleapis.com//v1beta1/catalog:search"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/entries:lookup",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key",
+      "url": "https://datacatalog.googleapis.com//v1beta1/entries:lookup"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "DELETE",
+      "name": "DELETE /v1beta1/{name}",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{name}",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {
+        "childPolicyTags": [
+          ""
+        ],
+        "description": "",
+        "displayName": "",
+        "name": "",
+        "parentPolicyTag": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "PATCH",
+      "name": "PATCH /v1beta1/{name}",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{NAME}}"
+    },
+    {
+      "body": {
+        "newEnumValueDisplayName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{name}:rename",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{NAME}}:rename"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/entries",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/entries"
+    },
+    {
+      "body": {
+        "bigqueryDateShardedSpec": {
+          "dataset": "",
+          "shardCount": "",
+          "tablePrefix": ""
+        },
+        "bigqueryTableSpec": {
+          "tableSourceType": "TABLE_SOURCE_TYPE_UNSPECIFIED",
+          "tableSpec": {
+            "groupedEntry": ""
+          },
+          "viewSpec": {
+            "viewQuery": ""
+          }
+        },
+        "description": "",
+        "displayName": "",
+        "gcsFilesetSpec": {
+          "filePatterns": [
+            ""
+          ],
+          "sampleGcsFileSpecs": [
+            {
+              "filePath": "",
+              "gcsTimestamps": {
+                "createTime": "",
+                "expireTime": "",
+                "updateTime": ""
+              },
+              "sizeBytes": ""
+            }
+          ]
+        },
+        "integratedSystem": "INTEGRATED_SYSTEM_UNSPECIFIED",
+        "linkedResource": "",
+        "name": "",
+        "schema": {
+          "columns": [
+            {
+              "column": "",
+              "description": "",
+              "mode": "",
+              "subcolumns": [
+                {}
+              ],
+              "type": ""
+            }
+          ]
+        },
+        "sourceSystemTimestamps": {
+          "createTime": "",
+          "expireTime": "",
+          "updateTime": ""
+        },
+        "type": "ENTRY_TYPE_UNSPECIFIED",
+        "usageSignal": {
+          "updateTime": "",
+          "usageWithinTimeRange": {}
+        },
+        "userSpecifiedSystem": "",
+        "userSpecifiedType": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/entries",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/entries"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/entryGroups",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/entryGroups"
+    },
+    {
+      "body": {
+        "dataCatalogTimestamps": {
+          "createTime": "",
+          "expireTime": "",
+          "updateTime": ""
+        },
+        "description": "",
+        "displayName": "",
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/entryGroups",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/entryGroups"
+    },
+    {
+      "body": {
+        "description": "",
+        "displayName": "",
+        "isRequired": false,
+        "name": "",
+        "order": 0,
+        "type": {
+          "enumType": {
+            "allowedValues": [
+              {
+                "displayName": ""
+              }
+            ]
+          },
+          "primitiveType": "PRIMITIVE_TYPE_UNSPECIFIED"
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/fields",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/fields"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/policyTags",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/policyTags"
+    },
+    {
+      "body": {
+        "childPolicyTags": [
+          ""
+        ],
+        "description": "",
+        "displayName": "",
+        "name": "",
+        "parentPolicyTag": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/policyTags",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/policyTags"
+    },
+    {
+      "body": {
+        "displayName": "",
+        "fields": {},
+        "name": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/tagTemplates",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/tagTemplates"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/tags",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/tags"
+    },
+    {
+      "body": {
+        "column": "",
+        "fields": {},
+        "name": "",
+        "template": "",
+        "templateDisplayName": ""
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/tags",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/tags"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/taxonomies",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/taxonomies"
+    },
+    {
+      "body": {
+        "activatedPolicyTypes": [
+          "POLICY_TYPE_UNSPECIFIED"
+        ],
+        "description": "",
+        "displayName": "",
+        "name": "",
+        "policyTagCount": 0,
+        "service": {
+          "identity": "",
+          "name": "MANAGING_SYSTEM_UNSPECIFIED"
+        },
+        "taxonomyTimestamps": {
+          "createTime": "",
+          "expireTime": "",
+          "updateTime": ""
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/taxonomies",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/taxonomies"
+    },
+    {
+      "body": {},
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}"
+      },
+      "method": "GET",
+      "name": "GET /v1beta1/{parent}/taxonomies:export",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/taxonomies:export"
+    },
+    {
+      "body": {
+        "inlineSource": {
+          "taxonomies": [
+            {
+              "activatedPolicyTypes": [
+                "POLICY_TYPE_UNSPECIFIED"
+              ],
+              "description": "",
+              "displayName": "",
+              "policyTags": [
+                {
+                  "childPolicyTags": {},
+                  "description": {},
+                  "displayName": {},
+                  "policyTag": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{parent}/taxonomies:import",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{PARENT}}/taxonomies:import"
+    },
+    {
+      "body": {
+        "options": {
+          "requestedPolicyVersion": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{resource}:getIamPolicy",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{RESOURCE}}:getIamPolicy"
+    },
+    {
+      "body": {
+        "policy": {
+          "bindings": [
+            {
+              "condition": {
+                "description": "",
+                "expression": "",
+                "location": "",
+                "title": ""
+              },
+              "members": [
+                ""
+              ],
+              "role": ""
+            }
+          ],
+          "etag": "",
+          "version": 0
+        }
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{resource}:setIamPolicy",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{RESOURCE}}:setIamPolicy"
+    },
+    {
+      "body": {
+        "permissions": [
+          ""
+        ]
+      },
+      "headers": {
+        "Authorization": "Bearer {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY_ACCESS_TOKEN}}",
+        "Content-Type": "application/json"
+      },
+      "method": "POST",
+      "name": "POST /v1beta1/{resource}:testIamPermissions",
+      "note": "Replace {{GOOGLE_CLOUD_DATA_CATALOG_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "https://datacatalog.googleapis.com//v1beta1/{{RESOURCE}}:testIamPermissions"
+    }
+  ]
+}

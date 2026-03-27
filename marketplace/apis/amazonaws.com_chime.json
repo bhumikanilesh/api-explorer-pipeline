@@ -1,0 +1,791 @@
+{
+  "id": "amazonaws.com_chime",
+  "info": {
+    "base_url": "http://service.chime.aws.amazon.com",
+    "description": "Lists the SIP rules under the administrator's AWS account.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Amazon Chime",
+    "version": "2018-05-01"
+  },
+  "requests": [
+    {
+      "body": {
+        "E164PhoneNumber": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/users/{userId}#operation=associate-phone-number",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/users/{{USER_ID}}#operation=associate-phone-number"
+    },
+    {
+      "body": {
+        "E164PhoneNumbers": [
+          ""
+        ],
+        "ForceAssociate": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /voice-connectors/{voiceConnectorId}#operation=associate-phone-numbers",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/voice-connectors/{{VOICE_CONNECTOR_ID}}#operation=associate-phone-numbers"
+    },
+    {
+      "body": {
+        "E164PhoneNumbers": [
+          ""
+        ],
+        "ForceAssociate": false
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /voice-connector-groups/{voiceConnectorGroupId}#operation=associate-phone-numbers",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/voice-connector-groups/{{VOICE_CONNECTOR_GROUP_ID}}#operation=associate-phone-numbers"
+    },
+    {
+      "body": {
+        "SigninDelegateGroups": [
+          {
+            "GroupName": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}#operation=associate-signin-delegate-groups",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}#operation=associate-signin-delegate-groups"
+    },
+    {
+      "body": {
+        "Attendees": [
+          {
+            "ExternalUserId": {},
+            "Tags": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /meetings/{meetingId}/attendees#operation=batch-create",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/meetings/{{MEETING_ID}}/attendees#operation=batch-create"
+    },
+    {
+      "body": {
+        "MemberArns": [
+          ""
+        ],
+        "Type": "DEFAULT"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channels/{channelArn}/memberships#operation=batch-create",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/channels/{{CHANNEL_ARN}}/memberships#operation=batch-create"
+    },
+    {
+      "body": {
+        "MembershipItemList": [
+          {
+            "MemberId": {},
+            "Role": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/rooms/{roomId}/memberships#operation=batch-create",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/rooms/{{ROOM_ID}}/memberships#operation=batch-create"
+    },
+    {
+      "body": {
+        "PhoneNumberIds": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /phone-numbers#operation=batch-delete",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/phone-numbers#operation=batch-delete"
+    },
+    {
+      "body": {
+        "UserIdList": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/users#operation=suspend",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/users#operation=suspend"
+    },
+    {
+      "body": {
+        "UserIdList": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/users#operation=unsuspend",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/users#operation=unsuspend"
+    },
+    {
+      "body": {
+        "UpdatePhoneNumberRequestItems": [
+          {
+            "CallingName": {},
+            "PhoneNumberId": {},
+            "ProductType": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /phone-numbers#operation=batch-update",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/phone-numbers#operation=batch-update"
+    },
+    {
+      "body": {
+        "UpdateUserRequestItems": [
+          {
+            "AlexaForBusinessMetadata": {
+              "AlexaForBusinessRoomArn": {},
+              "IsAlexaForBusinessEnabled": {}
+            },
+            "LicenseType": {},
+            "UserId": {},
+            "UserType": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/users",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/users"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts/{accountId}/users",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/users"
+    },
+    {
+      "body": {
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/accounts"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/accounts"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "Metadata": "",
+        "Name": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /app-instances",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/app-instances"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /app-instances",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/app-instances"
+    },
+    {
+      "body": {
+        "AppInstanceAdminArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /app-instances/{appInstanceArn}/admins",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/app-instances/{{APP_INSTANCE_ARN}}/admins"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /app-instances/{appInstanceArn}/admins",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/app-instances/{{APP_INSTANCE_ARN}}/admins"
+    },
+    {
+      "body": {
+        "AppInstanceArn": "",
+        "AppInstanceUserId": "",
+        "ClientRequestToken": "",
+        "Metadata": "",
+        "Name": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /app-instance-users",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/app-instance-users"
+    },
+    {
+      "body": {
+        "ExternalUserId": "",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /meetings/{meetingId}/attendees",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/meetings/{{MEETING_ID}}/attendees"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /meetings/{meetingId}/attendees",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/meetings/{{MEETING_ID}}/attendees"
+    },
+    {
+      "body": {
+        "DisplayName": "",
+        "Domain": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/bots",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/bots"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts/{accountId}/bots",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/bots"
+    },
+    {
+      "body": {
+        "AppInstanceArn": "",
+        "ClientRequestToken": "",
+        "Metadata": "",
+        "Mode": "UNRESTRICTED",
+        "Name": "",
+        "Privacy": "PUBLIC",
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channels",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/channels"
+    },
+    {
+      "body": {
+        "MemberArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channels/{channelArn}/bans",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/channels/{{CHANNEL_ARN}}/bans"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels/{channelArn}/bans",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/channels/{{CHANNEL_ARN}}/bans"
+    },
+    {
+      "body": {
+        "MemberArn": "",
+        "Type": "DEFAULT"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channels/{channelArn}/memberships",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/channels/{{CHANNEL_ARN}}/memberships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels/{channelArn}/memberships",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/channels/{{CHANNEL_ARN}}/memberships"
+    },
+    {
+      "body": {
+        "ChannelModeratorArn": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /channels/{channelArn}/moderators",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/channels/{{CHANNEL_ARN}}/moderators"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /channels/{channelArn}/moderators",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/channels/{{CHANNEL_ARN}}/moderators"
+    },
+    {
+      "body": {
+        "ChimeSdkMeetingConfiguration": {
+          "ArtifactsConfiguration": {
+            "Audio": {
+              "MuxType": {}
+            },
+            "Content": {
+              "MuxType": {},
+              "State": {}
+            },
+            "Video": {
+              "MuxType": {},
+              "State": {}
+            }
+          },
+          "SourceConfiguration": {
+            "SelectedVideoStreams": {
+              "AttendeeIds": {},
+              "ExternalUserIds": {}
+            }
+          }
+        },
+        "ClientRequestToken": "",
+        "SinkArn": "",
+        "SinkType": "S3Bucket",
+        "SourceArn": "",
+        "SourceType": "ChimeSdkMeeting"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /media-capture-pipelines",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/media-capture-pipelines"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /media-capture-pipelines",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/media-capture-pipelines"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "ExternalMeetingId": "",
+        "MediaRegion": "",
+        "MeetingHostId": "",
+        "NotificationsConfiguration": {
+          "SnsTopicArn": {},
+          "SqsQueueArn": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /meetings",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/meetings"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /meetings",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/meetings"
+    },
+    {
+      "body": {
+        "FromPhoneNumber": "",
+        "JoinToken": "",
+        "ToPhoneNumber": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /meetings/{meetingId}/dial-outs",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/meetings/{{MEETING_ID}}/dial-outs"
+    },
+    {
+      "body": {
+        "Attendees": [
+          {
+            "ExternalUserId": {},
+            "Tags": {}
+          }
+        ],
+        "ClientRequestToken": "",
+        "ExternalMeetingId": "",
+        "MediaRegion": "",
+        "MeetingHostId": "",
+        "NotificationsConfiguration": {
+          "SnsTopicArn": {},
+          "SqsQueueArn": {}
+        },
+        "Tags": [
+          {
+            "Key": {},
+            "Value": {}
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /meetings#operation=create-attendees",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/meetings#operation=create-attendees"
+    },
+    {
+      "body": {
+        "E164PhoneNumbers": [
+          ""
+        ],
+        "ProductType": "BusinessCalling"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /phone-number-orders",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/phone-number-orders"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /phone-number-orders",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/phone-number-orders"
+    },
+    {
+      "body": {
+        "Capabilities": [
+          "Voice"
+        ],
+        "ExpiryMinutes": 0,
+        "GeoMatchLevel": "Country",
+        "GeoMatchParams": {
+          "AreaCode": {},
+          "Country": {}
+        },
+        "Name": "",
+        "NumberSelectionBehavior": "PreferSticky",
+        "ParticipantPhoneNumbers": [
+          ""
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /voice-connectors/{voiceConnectorId}/proxy-sessions",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/voice-connectors/{{VOICE_CONNECTOR_ID}}/proxy-sessions"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /voice-connectors/{voiceConnectorId}/proxy-sessions",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/voice-connectors/{{VOICE_CONNECTOR_ID}}/proxy-sessions"
+    },
+    {
+      "body": {
+        "ClientRequestToken": "",
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/rooms",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/rooms"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts/{accountId}/rooms",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/rooms"
+    },
+    {
+      "body": {
+        "MemberId": "",
+        "Role": "Administrator"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /accounts/{accountId}/rooms/{roomId}/memberships",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/rooms/{{ROOM_ID}}/memberships"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /accounts/{accountId}/rooms/{roomId}/memberships",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/accounts/{{ACCOUNT_ID}}/rooms/{{ROOM_ID}}/memberships"
+    },
+    {
+      "body": {
+        "AwsRegion": "",
+        "Endpoints": [
+          {
+            "LambdaArn": {}
+          }
+        ],
+        "Name": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /sip-media-applications",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/sip-media-applications"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /sip-media-applications",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/sip-media-applications"
+    },
+    {
+      "body": {
+        "FromPhoneNumber": "",
+        "SipHeaders": {},
+        "ToPhoneNumber": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /sip-media-applications/{sipMediaApplicationId}/calls",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key | Replace path parameters (e.g. {{VOICE_ID}}) with actual values",
+      "url": "http://service.chime.aws.amazon.com/sip-media-applications/{{SIP_MEDIA_APPLICATION_ID}}/calls"
+    },
+    {
+      "body": {
+        "Disabled": false,
+        "Name": "",
+        "TargetApplications": [
+          {
+            "AwsRegion": {},
+            "Priority": {},
+            "SipMediaApplicationId": {}
+          }
+        ],
+        "TriggerType": "ToPhoneNumber",
+        "TriggerValue": ""
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "POST /sip-rules",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/sip-rules"
+    },
+    {
+      "body": {},
+      "headers": {
+        "X-API-Key": "{{AMAZON_CHIME_API_KEY}}"
+      },
+      "method": "GET",
+      "name": "GET /sip-rules",
+      "note": "Replace {{AMAZON_CHIME_API_KEY}} with your API key",
+      "url": "http://service.chime.aws.amazon.com/sip-rules"
+    }
+  ]
+}

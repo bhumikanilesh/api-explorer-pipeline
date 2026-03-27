@@ -1,0 +1,62 @@
+{
+  "id": "azure.com_cognitiveservices-AnomalyFinder",
+  "info": {
+    "base_url": "https://azure.local",
+    "description": "The operation will generate a model using points before the latest one, In this method, only history points are used for determine whether the target point is an anomaly. Latest point detecting...",
+    "source": "apis.guru",
+    "tags": [
+      "ai",
+      "text-generation"
+    ],
+    "title": "Anomaly Finder Client",
+    "version": "2.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "customInterval": 0,
+        "granularity": "yearly",
+        "maxAnomalyRatio": 0.0,
+        "period": 0,
+        "sensitivity": 0,
+        "series": [
+          {
+            "timestamp": "",
+            "value": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ANOMALY_FINDER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Find anomalies for the entire series in batch.",
+      "note": "Replace {{ANOMALY_FINDER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/entire/detect"
+    },
+    {
+      "body": {
+        "customInterval": 0,
+        "granularity": "yearly",
+        "maxAnomalyRatio": 0.0,
+        "period": 0,
+        "sensitivity": 0,
+        "series": [
+          {
+            "timestamp": "",
+            "value": 0.0
+          }
+        ]
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{ANOMALY_FINDER_CLIENT_API_KEY}}"
+      },
+      "method": "POST",
+      "name": "Detect anomaly status of the latest point in time series.",
+      "note": "Replace {{ANOMALY_FINDER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/timeseries/last/detect"
+    }
+  ]
+}

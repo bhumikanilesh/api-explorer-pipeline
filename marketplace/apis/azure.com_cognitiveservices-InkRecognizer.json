@@ -1,0 +1,79 @@
+{
+  "id": "azure.com_cognitiveservices-InkRecognizer",
+  "info": {
+    "base_url": "https://azure.local",
+    "description": "Ink Recognition operation is used to perform ink layout and recognition of written words and shapes. It allows passing the ink strokes to the service to get the recognition results in the response.",
+    "source": "apis.guru",
+    "tags": [
+      "other"
+    ],
+    "title": "Ink Recognizer Client",
+    "version": "1.0"
+  },
+  "requests": [
+    {
+      "body": {
+        "applicationType": "drawing",
+        "inkPointValueAttributes": [
+          {
+            "logicalMaximum": 0.0,
+            "logicalMinimum": 0.0,
+            "name": ""
+          }
+        ],
+        "inputDeviceKind": "digitizer",
+        "language": "en-US",
+        "strokes": [
+          {
+            "drawingAttributes": {
+              "color": {
+                "a": 0.0,
+                "b": 0.0,
+                "g": 0.0,
+                "r": 0.0
+              },
+              "fitToCurve": false,
+              "height": 0.0,
+              "ignorePressure": false,
+              "rasterOp": "noOperation",
+              "tip": "ellipse",
+              "width": 0.0
+            },
+            "id": 0,
+            "kind": "inkDrawing",
+            "language": "",
+            "points": [
+              {
+                "barrelPressure": 0.0,
+                "barrelSwitch": false,
+                "eraser": false,
+                "height": 0.0,
+                "inverted": false,
+                "secondaryTip": false,
+                "timestamp": 0.0,
+                "tipPressure": 0.0,
+                "tipSwitch": false,
+                "width": 0.0,
+                "x": 0.0,
+                "xTilt": 0.0,
+                "y": 0.0,
+                "yTilt": 0.0,
+                "z": 0.0
+              }
+            ]
+          }
+        ],
+        "unit": "mm",
+        "unitMultiple": 0.0
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Key": "{{INK_RECOGNIZER_CLIENT_API_KEY}}"
+      },
+      "method": "PUT",
+      "name": "PUT /recognize",
+      "note": "Replace {{INK_RECOGNIZER_CLIENT_API_KEY}} with your API key",
+      "url": "https://azure.local/recognize"
+    }
+  ]
+}
